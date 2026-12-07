@@ -2,52 +2,60 @@
 
 *A programme-agnostic architecture schema for sustainable aircraft.*
 
----
-
 ## What is S-ATLAS?
 
-S-ATLAS is the aircraft-focused band `000–099` of Q+ATLANTIDE. It classifies the aircraft-side functions, structures, systems, information domains and lifecycle interfaces that sustainable aviation needs.
+S-ATLAS is the aircraft-focused band `000–099` of Q+ATLANTIDE. It classifies aircraft functions, structures, systems and information domains, together with the interfaces through which the aircraft is serviced, operated and supported throughout its life.
 
-It is a **guide and a template**. For each function it says where the function lives and what must be documented about it. It never says which technology a programme chose, which value a programme fixed, or which aircraft a node applies to:
+It is a **guide and a template**. Each entry describes its scope and the information a programme records when using it. S-ATLAS gives a home to functions, never to molecules. It may name an architecture family, an energy carrier or an interface as an example, never as an assumption. It names no programme. Each programme owns its technology choices, parameter values, applicability and effectivity.
 
-- **No programme.** No programme is named in S-ATLAS.
-- **No value.** Parameters are named here; their values belong to the programmes that instantiate S-ATLAS.
-- **No applicability.** Applicability and effectivity live downstream, in each programme's own records.
+Chapter `000` shows how this works. Proposed group **[`000-400` — Top-Level Aircraft Requirements](000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/README.md)** defines the common TLAR template. Its nine subdivisions cover:
 
-S-ATLAS is neutral to the energy carrier and to the airframe geometry: it gives a home to functions, never to molecules.
+- safety;
+- mission and payload;
+- range and reserves;
+- cruise and block time;
+- field performance and airports;
+- energy and ground infrastructure;
+- environmental objectives;
+- certification;
+- economics, operations and maintenance.
+
+Each programme keeps its own TLAR in its requirements breakdown structure (ReqBS), where the TLAR conditions the programme's derived requirements. A reader uses the template to find where a range requirement belongs, then the programme TLAR to find the required range, payload, reserves and means of verification.
 
 ## Why is it needed?
 
-The chapter numbering of ATA grew around conventional aircraft and their engines. Batteries, hydrogen, fuel cells, high-voltage electric propulsion, digital product passports and lifecycle sustainability fit it only in part, or not at all. Added piece by piece into legacy chapters, they mix the new with the old and leave no common place to compare one architecture with another.
+Comparing aircraft architectures requires a common place to describe what each must do and how its systems interact. For example, ground energy supply involves both an aircraft interface and an airport service. The same template can capture that interface across aircraft using different energy carriers.
 
-S-ATLAS keeps the **form** of the ATA numbering, so that a reader who knows ATA finds the way. It gives the new functions homes of their own:
+S-ATLAS draws on ATA numbering conventions and assigns its own scope to each entry:
 
-- three propulsion ranges by class of propulsion (`060–089`);
-- type-specific architectures that reference the functional chapters without duplicating them (`090–099`);
-- in every chapter, a delta group `-900` for what ATA does not cover.
+- the ranges `060–089` distinguish three propulsion classes;
+- the range `090–099` describes type-specific architectures by referencing the functional chapters.
 
-Because every programme instantiates the same schema, certifiers learn one structure, programmes can be compared, and evidence and tooling are built once.
+Programmes can share documentation templates and tools. Each programme records the configuration and conditions for which its evidence is valid.
 
 ## The schema
 
+The proposed numbering and folder conventions are set out below.
+
 ```mermaid
 graph TD
-    B["<b>S-ATLAS</b><br/>band 000–099"] --> R["Master range<br/>NNN-NN9<br/>ten chapters"]
+    B["S-ATLAS<br/>band 000–099"] --> R["Master range<br/>0T0–0T9"]
     R --> C["Chapter<br/>NNN"]
-    C --> G["Group<br/>NNN-S00<br/>the depth ATA standardises"]
-    G --> S["Subdivision<br/>NNN-SD0<br/>nested in its group"]
+    C --> G["Group<br/>NNN-S00"]
+    G --> S["Subdivision<br/>NNN-SD0"]
 ```
 
 | Level | Code | Example |
 |---|---|---|
-| Master range | `NNN-NN9` | `000-009_General-Information-and-Service` |
+| Master range | `0T0–0T9` | `000-009_General-Information-and-Service` |
 | Chapter | `NNN` | `000_General` |
 | Group | `NNN-S00` | `000-000_General-Introduction` |
 | Subdivision | `NNN-SD0` | `000-050_Numbering-and-Structure-Orientation` |
 
-- Every coded folder holds one file, its `README.md`.
-- A number takes the form of an ATA number written ×10 (ATA `CC-SD` → `0CC-SD0`). It carries the **form, not the meaning**: an equivalence with an ATA entry is declared entry by entry.
-- The units digit is always `0`. The group `NNN-000` is the general group of a chapter; the group `NNN-900` is its delta group.
+- **Codes.** A master range spans ten chapter numbers. Within a chapter, `S` identifies the group. Within a group, `D` runs from 1 to 9, and each subdivision sits inside its group. The final digit of a group or subdivision code is zero.
+- **Folders.** Each coded folder contains one file, its `README.md`, alongside any child folders.
+- **Relation to ATA.** The form `CC-SD` maps to the S-ATLAS notation `0CC-SD0`. A correspondence in meaning is documented entry by entry, with the ATA reference and revision. Any claim about ATA coverage requires an explicit mapping.
+- **Reserved groups.** Group `NNN-000` provides the chapter introduction. Group `NNN-900` is the delta group of the chapter, for functions without an ATA equivalent.
 
 The full rules are in [`000-050` — Numbering and Structure Orientation](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md).
 
@@ -66,6 +74,4 @@ The full rules are in [`000-050` — Numbering and Structure Orientation](000-00
 | [`080–089`](080-089_Alternative-and-Quantum-Propulsion/README.md) | Alternative and Quantum Propulsion |
 | [`090–099`](090-099_Type-Specific-Architectures-and-Expansion/README.md) | Type-Specific Architectures and Expansion |
 
----
-
-S-ATLAS is the band `000–099` of Q+ATLANTIDE. It is not an ASD S-Series specification; the name denotes Sustainable Aviation.
+S-ATLAS is a Q+ATLANTIDE schema. ASD S-Series specifications are separate publications.
