@@ -6,7 +6,7 @@ level: subdivision
 group: 000-400
 agnostic: true
 status: draft
-version: "0.1.0"
+version: "0.2.3"
 date: "2026-12-07"
 ---
 
@@ -29,7 +29,7 @@ How far the aircraft flies with which payload, and what it keeps in reserve.
 | Alternate distance | km | `assumption` | Mission analysis | With the reason for the value |
 | Energy at the end of the mission | kWh or kg | `decision` | Analysis | What remains, and of which carrier, when the reserves are counted |
 
-Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §3](../README.md#3-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
+Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §4](../README.md#4-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
 
 ## Guidance
 
@@ -38,4 +38,4 @@ Each line becomes one or more requirement records of the programme instance, wit
 
 ---
 
-*Document footprint: S-ATLAS-000-430 · v0.1.0 · 2026-12-07 · Status: draft*
+*Document footprint: S-ATLAS-000-430 · v0.2.3 · 2026-12-07 · Status: draft*

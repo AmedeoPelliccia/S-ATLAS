@@ -5,7 +5,7 @@ code: 000-000
 level: group
 agnostic: true
 status: draft
-version: "0.2.0"
+version: "0.3.0"
 date: "2026-12-07"
 ---
 
@@ -113,7 +113,8 @@ Governed under the **SSOT+PUB** doctrine. Lifecycle stages follow the Q+ATLANTID
 | **Agnostic** | Content attribute: no programme- or product-specific assumption. |
 | **iSpec 2200** | Airlines for America (formerly the Air Transport Association) information standards for aviation maintenance; they incorporate the former ATA Spec 100 and Spec 2100. |
 | **S1000D** | International specification for technical publications; defines data module codes and CSDB rules. |
-| **Delta group** | The group `NNN-900` of a chapter, for functions with no ATA equivalent; tagged `[G]`. |
+| **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
 | **SAF** | Sustainable Aviation Fuel. |
 
 ---
@@ -159,7 +160,7 @@ This overview is the map of group `000-000`. It orients a new reader to the purp
 
 **S-ATLAS** (Sustainable Aviation Top-Level Architecture Schema) is a programme- and product-**agnostic** architectural standard for aviation systems. It defines functions, limits, zones, and intervals in neutral terms — terms that hold true regardless of whether the aircraft uses battery-electric, hydrogen, ammonia, SAF, hybrid, or any other energy carrier, and regardless of airframe geometry (tube-and-wing, blended-wing-body, etc.).
 
-S-ATLAS takes the chapter–section numbering form of **ATA 100 / iSpec 2200** (×10), so that a reader who knows ATA finds the way; an equivalence of meaning with an ATA entry is declared entry by entry, never assumed (`000-060`). Where ATA has no equivalent — primarily for novel energy carriers and sustainability accounting — S-ATLAS adds **agnostic delta groups** (suffix `-900`).
+S-ATLAS takes the chapter–section numbering form of **ATA 100 / iSpec 2200** (×10), so that a reader who knows ATA finds the way; an equivalence of meaning with an ATA entry is declared entry by entry, never assumed (`000-060`). Where ATA has no equivalent — primarily for novel energy carriers and sustainability accounting — S-ATLAS places the function in the **agnostic Delta** of the chapter: the subdivision `NNN-980` of the closure group `NNN-900`.
 
 ---
 
@@ -253,4 +254,4 @@ flowchart LR
 
 ---
 
-*Document footprint: S-ATLAS-000-000 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-000 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

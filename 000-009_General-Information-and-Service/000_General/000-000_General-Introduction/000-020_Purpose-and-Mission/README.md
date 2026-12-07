@@ -6,7 +6,7 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.2.0"
+version: "0.3.0"
 date: "2026-12-07"
 ---
 
@@ -48,7 +48,7 @@ ATA 100 / iSpec 2200 was designed for conventional aircraft. It does not define 
 S-ATLAS fills this gap by:
 
 1. Following the form of ATA chapter–section numbering (×10), so that a reader who knows ATA finds the way; an equivalence of meaning with an ATA entry is declared entry by entry, never assumed (`000-060`).
-2. Adding **agnostic delta groups** (`NNN-900`) for functions that ATA has no equivalent for.
+2. Adding an **agnostic Delta** to each chapter (`NNN-980`, inside the closure group `NNN-900`) for functions that ATA has no equivalent for.
 3. Keeping every slot energy-carrier-neutral and geometry-neutral so the same standard applies to tube-and-wing, blended-wing-body, and any future geometry.
 
 ### 2.2 Enable Multi-Programme Reuse
@@ -125,7 +125,8 @@ graph TD
 | **MDC** | Model Digital Constitution — constitutional authority for S-ATLAS. |
 | **DMC** | Data Module Code — S1000D identifier for a programme data module. |
 | **LC-A** | First Q+ATLANTIDE lifecycle stage: Conceptual Design. |
-| **Delta group** | The group `NNN-900` of a chapter, for functions with no ATA equivalent; tagged `[G]`. |
+| **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
 | **ATA** | Air Transport Association of America, now Airlines for America (A4A) — publisher of ATA Spec 100 and iSpec 2200. |
 | **iSpec 2200** | Airlines for America (formerly the Air Transport Association) information standards for aviation maintenance; they incorporate the former ATA Spec 100 and Spec 2100. |
 | **DPP** | Digital Product Passport — lifecycle sustainability data record. |
@@ -147,4 +148,4 @@ graph TD
 
 ---
 
-*Document footprint: S-ATLAS-000-020 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-020 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

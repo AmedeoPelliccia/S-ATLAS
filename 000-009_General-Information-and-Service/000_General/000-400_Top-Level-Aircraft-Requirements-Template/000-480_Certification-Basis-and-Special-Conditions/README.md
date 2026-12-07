@@ -6,7 +6,7 @@ level: subdivision
 group: 000-400
 agnostic: true
 status: draft
-version: "0.1.0"
+version: "0.2.3"
 date: "2026-12-07"
 ---
 
@@ -28,7 +28,7 @@ Against which specification the aircraft is certified, and what that specificati
 | Equivalent safety findings and elections | — | `decision` | Agreement with the authority | — |
 | Operational rules the aircraft must allow | — | `source` | — | The air operations rules of the markets served |
 
-Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §3](../README.md#3-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
+Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §4](../README.md#4-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
 
 ## Guidance
 
@@ -37,4 +37,4 @@ Each line becomes one or more requirement records of the programme instance, wit
 
 ---
 
-*Document footprint: S-ATLAS-000-480 · v0.1.0 · 2026-12-07 · Status: draft*
+*Document footprint: S-ATLAS-000-480 · v0.2.3 · 2026-12-07 · Status: draft*

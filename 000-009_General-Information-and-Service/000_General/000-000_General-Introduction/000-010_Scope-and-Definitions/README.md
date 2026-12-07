@@ -6,7 +6,7 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.2.0"
+version: "0.3.0"
 date: "2026-12-07"
 ---
 
@@ -65,7 +65,8 @@ The scope includes:
 | **Chapter** | `NNN`, a folder inside a master range (e.g. `000_General`); its number takes the form of an ATA chapter number. |
 | **Group** | `NNN-S00`, a folder inside a chapter (e.g. `000-000`); the first digit of the section, the depth that ATA standardises. |
 | **Subdivision** | `NNN-SD0`, a folder inside its group (e.g. `000-010`); S-ATLAS assigns the digit D, and the units digit stays 0. Each holds one file, its README. |
-| **Delta group** | The group `NNN-900` of a chapter, for functions with no ATA equivalent; tagged `[G]`. |
+| **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
 
 ### 2.2 Publication and Governance Terms
 
@@ -135,7 +136,8 @@ graph LR
 | **Chapter** | `NNN`, a folder inside a master range (e.g. `000_General`); its number takes the form of an ATA chapter number. |
 | **Group** | `NNN-S00`, a folder inside a chapter (e.g. `000-000`); the first digit of the section, the depth that ATA standardises. |
 | **Subdivision** | `NNN-SD0`, a folder inside its group (e.g. `000-010`); S-ATLAS assigns the digit D, and the units digit stays 0. Each holds one file, its README. |
-| **Delta group** | The group `NNN-900` of a chapter, for functions with no ATA equivalent; tagged `[G]`. |
+| **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
 | **SSOT** | Single Source of Truth — the authoritative S-ATLAS standard repository. |
 | **PUB** | Programme publication — S1000D CSDB instance derived from SSOT. |
 | **CSDB** | Common Source DataBase — S1000D-compliant programme document store. |
@@ -165,4 +167,4 @@ graph LR
 
 ---
 
-*Document footprint: S-ATLAS-000-010 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-010 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

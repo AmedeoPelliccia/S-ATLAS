@@ -6,7 +6,7 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.2.0"
+version: "0.3.0"
 date: "2026-12-07"
 ---
 
@@ -64,7 +64,7 @@ S-ATLAS/                                          ← band index (this repositor
 | File | Purpose |
 |---|---|
 | [`S-ATLAS/README.md`](../../../../README.md) | Band overview, governance framework, all master ranges |
-| [`000-009_.../README.md`](../../../README.md) | Group register, numbering rules, green-delta table |
+| [`000-009_.../README.md`](../../../README.md) | Scope and chapter register of the master range |
 | [`000_General/README.md`](../../README.md) | Chapter-level navigation |
 | [`000-000_.../README.md`](../README.md) | Group subdivision set, governance, navigation |
 
@@ -81,7 +81,7 @@ Subdivisions carry the following navigation tags in their front matter:
 | `code`, `level`, `group` | The identity of the folder: its code, its level (group or subdivision) and, for a subdivision, its group |
 | `agnostic: true` | Subdivision contains no programme- or product-specific assumption |
 | `status` | `draft` until ratified; `baseline` once formally approved and under change control (`000-070`) |
-| `[G]` in group title | Agnostic green-architecture delta group (suffix `-900`) |
+| `[G]` | Marks the Delta, the subdivision `NNN-980` of the closure group |
 
 ---
 
@@ -120,7 +120,8 @@ Subdivisions carry the following navigation tags in their front matter:
 | Group identifier | `NNN-S00` | `000-000` |
 | Subdivision identifier | `NNN-SD0`, nested in its group | `000-010` |
 | Content | one `README.md` per coded folder | `000-010_Scope-and-Definitions/README.md` |
-| Delta group | suffix `-900`, tagged `[G]` | `000-900` |
+| Closure group | suffix `-900` | `000-900` |
+| Delta | subdivision `-980` of the closure group, tagged `[G]` | `000-980` |
 | Numbering form | ATA `CC-SD` written ×10 → `0CC-SD0`; form, not meaning (`000-060`) | `05-50 → 005-500` |
 | Retired terms | ~~code range~~ → **master range**; ~~node~~ → **group**; ~~item~~ → **subdivision** | — |
 
@@ -164,7 +165,8 @@ flowchart TD
 | **Q-DATAGOV** | Q-Division responsible for S-ATLAS content governance. |
 | **Agnostic** | No programme- or product-specific assumption. |
 | **Baseline** | Formally approved; under change control. |
-| **Delta group** | The group `NNN-900` of a chapter, for functions with no ATA equivalent; tagged `[G]`. |
+| **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
 | **Master range** | Ten-chapter block within a band (e.g. `000–009`). |
 | **Band** | Top-level S-ATLAS numbering block (e.g. `000–099`). |
 | **ATA** | Air Transport Association of America, now Airlines for America (A4A) — publisher of ATA Spec 100 and iSpec 2200. |
@@ -176,11 +178,11 @@ flowchart TD
 | # | Reference | External Link | Applicability |
 |---|---|---|---|
 | R1 | S-ATLAS Band README | [`S-ATLAS/README.md`](../../../../README.md) | Band-level orientation and master-range register |
-| R2 | Master Range README | [`000-009_.../README.md`](../../../README.md) | Group register and green-delta table |
+| R2 | Master Range README | [`000-009_.../README.md`](../../../README.md) | Scope and chapter register of the master range |
 | R3 | ATA 100 / iSpec 2200 (Airlines for America) | <https://www.airlines.org/data/ispec-2200/> | Numbering conventions and structure standard |
 | R4 | S1000D Issue 4.2 | <https://www.s1000d.net/> | CSDB, DMC, and data module rules |
 | R5 | Document Control (subdivision 007) | [`000-070_Document-Control-and-Configuration/`](../000-070_Document-Control-and-Configuration/README.md) | Change control and SSOT+PUB rules |
 
 ---
 
-*Document footprint: S-ATLAS-000-040 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-040 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

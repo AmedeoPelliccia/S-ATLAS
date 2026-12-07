@@ -6,7 +6,7 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.3.0"
+version: "0.4.0"
 date: "2026-12-07"
 ---
 
@@ -80,7 +80,8 @@ Each coded folder holds one file, its `README.md`. There are no flat subdivision
 | Example | `000-000_General-Introduction` |
 | Numbering | S is the first digit of the ATA section: the depth that ATA standardises |
 | `-000` | The general group of the chapter |
-| `-900` | The delta group, for functions with no ATA equivalent; tagged `[G]`. Unrelated to ATA section `-90` (`000-060` §2.2) |
+| `-900` | The closure group of the chapter: evidence, glossary, register. Unrelated to ATA section `-90` (`000-060` §2.2) |
+| `-980` | The Delta, a subdivision of the closure group, tagged `[G]`: in a chapter numbered after ATA, the topics ATA does not cover; in `060–099`, the topics that find no place in the chapter's groups |
 
 ### Level 5 — Subdivision
 
@@ -104,7 +105,8 @@ An ATA chapter–section number `CC-SD`, written ×10, gives the form of the S-A
 | `05-10` | `005-100` | group |
 | `05-50` | `005-500` | group |
 | `32-40` | `032-400` | group |
-| — (delta) | `000-900` | delta group |
+| — (closure) | `000-900` | group |
+| — (Delta) | `000-980` | subdivision |
 
 **The rule gives the form, not the meaning.** ATA standardises the chapter and the first digit of the section; the ATA code does not reference the fourth digit (FAA, JASC code table). S-ATLAS assigns that digit to its own subdivisions, so a subdivision number can coincide with an ATA or JASC code of another meaning. An equivalence with ATA is declared only with the ATA entry, its edition and a comparison of meaning (`000-060`).
 
@@ -170,7 +172,8 @@ graph TD
 | **Chapter** | `NNN`, a folder inside a master range (e.g. `000_General`); its number takes the form of an ATA chapter number. |
 | **Group** | `NNN-S00`, a folder inside a chapter (e.g. `000-000`); the first digit of the section, the depth that ATA standardises. |
 | **Subdivision** | `NNN-SD0`, a folder inside its group (e.g. `000-010`); S-ATLAS assigns the digit D, and the units digit stays 0. Each holds one file, its README. |
-| **Delta group** | The group `NNN-900` of a chapter, for functions with no ATA equivalent; tagged `[G]`. |
+| **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
 | **Numbering rule (×10)** | ATA `CC-SD` written ×10 gives the form `0CC-SD0`; the form, not the meaning. |
 | **Code range** | Retired term for *master range*. |
 | **ATA** | Air Transport Association of America, now Airlines for America (A4A) — publisher of ATA Spec 100 and iSpec 2200. |
@@ -192,4 +195,4 @@ graph TD
 
 ---
 
-*Document footprint: S-ATLAS-000-050 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-050 · v0.4.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

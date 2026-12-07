@@ -6,7 +6,7 @@ level: subdivision
 group: 000-400
 agnostic: true
 status: draft
-version: "0.1.0"
+version: "0.2.3"
 date: "2026-12-07"
 ---
 
@@ -24,12 +24,12 @@ What the aircraft must not do to the people on board and on the ground, stated b
 | Parameter | Unit | Usual basis | Verification | Note |
 |---|---|---|---|---|
 | Safety objective per failure condition class | probability per flight hour | `source` | Safety assessment | The classes and their objectives come from the certification basis (CS 25.1309 and its acceptable means) |
-| Development assurance approach | — | `decision` | Plan review | For example the process of ARP4754A, with the safety assessment of ARP4761 |
+| Development assurance approach | — | `decision` | Plan review | For example the process of ARP4754B with the safety assessment of ARP4761A, or ARP4754A with ARP4761, at the revisions the certification basis recognises (`000-480`) |
 | Occupant protection and evacuation | s, number of exits | `source` | Analysis, demonstration | Emergency evacuation within the time the certification basis states |
 | Hazards specific to the energy carrier | — | `decision` | Safety assessment | Fire, thermal runaway, cryogenic or toxic release: each carrier brings its own; see `000-460` |
 | Crashworthiness of the energy storage | — | `source` | Analysis, test | Where the storage sits relative to the occupied volume |
 
-Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §3](../README.md#3-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
+Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §4](../README.md#4-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
 
 ## Guidance
 
@@ -38,4 +38,4 @@ Each line becomes one or more requirement records of the programme instance, wit
 
 ---
 
-*Document footprint: S-ATLAS-000-410 · v0.1.0 · 2026-12-07 · Status: draft*
+*Document footprint: S-ATLAS-000-410 · v0.2.3 · 2026-12-07 · Status: draft*

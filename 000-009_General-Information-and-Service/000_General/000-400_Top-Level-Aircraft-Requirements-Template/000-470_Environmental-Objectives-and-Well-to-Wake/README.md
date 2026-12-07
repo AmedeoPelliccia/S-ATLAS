@@ -6,7 +6,7 @@ level: subdivision
 group: 000-400
 agnostic: true
 status: draft
-version: "0.1.0"
+version: "0.2.3"
 date: "2026-12-07"
 ---
 
@@ -15,7 +15,7 @@ date: "2026-12-07"
 > **Subdivision:** `000-470` of [`000-400`](../README.md)
 > **Status:** draft · **Agnostic:** yes
 
-What the aircraft must achieve for the climate and the environment, each objective with a metric, a threshold and a verification.
+What the aircraft must achieve for the climate (CO₂ and non-CO₂), community noise, LTO emissions and local air quality, and circularity and end of life, each objective with a metric, a threshold and a verification.
 
 ---
 
@@ -30,7 +30,7 @@ What the aircraft must achieve for the climate and the environment, each objecti
 | Well-to-wake assessment | per functional unit | `decision` | Analysis | A life-cycle assessment to ISO 14040 and 14044, with its system boundary |
 | Circularity and end of life | % | `ambition or decision` | Analysis | Recovery and recycling at retirement |
 
-Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §3](../README.md#3-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
+Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §4](../README.md#4-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
 
 ## Guidance
 
@@ -39,4 +39,4 @@ Each line becomes one or more requirement records of the programme instance, wit
 
 ---
 
-*Document footprint: S-ATLAS-000-470 · v0.1.0 · 2026-12-07 · Status: draft*
+*Document footprint: S-ATLAS-000-470 · v0.2.3 · 2026-12-07 · Status: draft*

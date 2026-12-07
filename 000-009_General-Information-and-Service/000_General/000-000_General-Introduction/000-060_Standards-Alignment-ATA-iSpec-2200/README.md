@@ -6,7 +6,7 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.3.0"
+version: "0.4.0"
 date: "2026-12-07"
 ---
 
@@ -69,7 +69,7 @@ S-ATLAS group and subdivision numbers take the form of ATA section numbers scale
 | ATA 05-10 | `005-100` |
 | ATA 05-50 | `005-500` |
 
-**Section `-90` and the delta group.** The ×10 rule writes an ATA section `CC-90` as `0CC-900`, the number S-ATLAS reserves for the delta group. The two are unrelated. An ATA extended list, marked out of date, gives `20-90` as reserved for airline use and uses `-90` for systems in other chapters, for example `49-90` (APU oil) and `57-90` (wing folding). In the source tree, `020-900`, `049-900` and `057-900` are delta groups with scopes of their own. Where an ATA `-90` section has a counterpart in S-ATLAS, an explicit mapping places it; the ×10 rule never does.
+**Section `-90`, the closure group and the Delta.** The ×10 rule writes an ATA section `CC-90` as `0CC-900`, the number of the closure group of the chapter; its Delta is `0CC-980`. Neither is related to ATA section `-90`. An ATA extended list, marked out of date, gives `20-90` as reserved for airline use and uses `-90` for systems in other chapters, for example `49-90` (APU oil) and `57-90` (wing folding). Where an ATA `-90` section has a counterpart in S-ATLAS, an explicit mapping places it; the ×10 rule never does. Wing folding, for example, sits at `057-450`, in the wing-tip group.
 
 ### 2.3 What S-ATLAS Adds
 
@@ -79,7 +79,7 @@ ATA 100 does not define architecture content for:
 - Lifecycle-phase sustainability accounting (LC-letter stages LC-A through LC-N)
 - Post-retirement nature-sustainment
 
-S-ATLAS adds **agnostic delta groups** (`NNN-900`) for each of these. These groups are formally labelled `[G]` and have no ATA equivalent.
+S-ATLAS places them in chapters of its own or in the **agnostic Delta** of a chapter (`NNN-980`, inside the closure group `NNN-900`), labelled `[G]`. None has an ATA equivalent.
 
 ### 2.4 Chapters Reserved by ATA for Operators
 
@@ -87,21 +87,21 @@ S-ATLAS adds **agnostic delta groups** (`NNN-900`) for each of these. These grou
 
 ### 2.5 Propulsion Chapters in ATA and S-ATLAS
 
-In `060–089` the numbers coincide with ATA chapters of another meaning. ATA uses them for propellers, rotors and engines. S-ATLAS uses them for three propulsion classes: combustion of sustainable energy carriers (`060–069`), electric and hybrid-electric (`070–079`), alternative and emerging (`080–089`). The table sets the two side by side for ATA chapters 60 to 85.
+In `060–089` the numbers coincide with ATA chapters of another meaning. ATA uses them for propellers, rotors and engines. S-ATLAS uses them for three propulsion classes: combustion of sustainable energy carriers (`060–069`), electric and hybrid-electric with every propulsor (`070–079`), alternative and emerging (`080–089`). The table sets the two side by side for ATA chapters 60 to 85.
 
 - ATA titles come from public secondary lists (R6, R10). The text of iSpec 2200 has not been read.
-- The last column is a candidate home found by title, in this repository or in the source tree. It is a proposal, not ratified, and not a declared equivalence (§2.2).
+- The last column gives the home of the ATA function. Rows 61 to 67 follow the decision of 2026-12-07: chapter `077` holds every propulsor, whatever drives it, with its drives, its folding and its flight control. The other rows are candidates found by title, not ratified. No row is a declared equivalence (§2.2).
 
 | No. | ATA chapter (secondary lists) | S-ATLAS chapter of the same number | Candidate home of the ATA function, by title |
 |---|---|---|---|
 | 60 | Standard practices – propeller/rotor | `060` General and Range Doctrine | `020` Standard Maintenance Practices |
-| 61 | Propellers/propulsors | `061` Powerplant Installation and Nacelle Integration | `077` for an electric propulsor (`077-200` open propeller, `077-700` pitch). None for a propeller driven by a combustion engine: **gap** |
-| 62 | Main rotor(s) | `062` Combustion Machinery | None: **gap** |
-| 63 | Main rotor drive(s) | `063` Combustion Systems for Sustainable Carriers | None: **gap** |
-| 64 | Tail rotor | `064` Carrier Delivery Metering and Conditioning | None: **gap** |
-| 65 | Tail rotor drive | `065` Engine Air and Thermal Management | None: **gap** |
-| 66 | Folding blades/pylon | `066` Control Monitoring and Indicating | None: **gap** |
-| 67 | Rotors flight control | `067` Exhaust Emissions and Contrail Management | None: **gap** |
+| 61 | Propellers/propulsors | `061` Powerplant Installation and Nacelle Integration | `077`, whatever drives the propulsor: `077-210` propellers, `077-110` ducted fans, `077-230` open rotors |
+| 62 | Main rotor(s) | `062` Combustion Machinery | `077-220` Lift Rotors and Antitorque Rotors |
+| 63 | Main rotor drive(s) | `063` Combustion Systems for Sustainable Carriers | `077-610` Rotor Drives, Gearboxes and Rotor Brakes |
+| 64 | Tail rotor | `064` Carrier Delivery Metering and Conditioning | `077-220` Lift Rotors and Antitorque Rotors |
+| 65 | Tail rotor drive | `065` Engine Air and Thermal Management | `077-610` Rotor Drives, Gearboxes and Rotor Brakes |
+| 66 | Folding blades/pylon | `066` Control Monitoring and Indicating | `077-520` Blade and Pylon Folding |
+| 67 | Rotors flight control | `067` Exhaust Emissions and Contrail Management | `077-720` Rotor Flight Control, Cyclic and Collective Pitch |
 | 68 | Not assigned in the ATA lists read. S1000D Issue 6 lists a system 68, integrated flight and propulsion controls, in its maintained SNS (R11) | `068` Turbogenerators and Power Offtakes | — |
 | 69 | Not assigned in the ATA lists read | `069` Lubrication Ignition Starting and Accessories | — |
 | 70 | Standard practices – engine | `070` General and Range Doctrine | `020` Standard Maintenance Practices |
@@ -111,7 +111,7 @@ In `060–089` the numbers coincide with ATA chapters of another meaning. ATA us
 | 74 | Ignition | `074` Propulsion Energy Storage Systems | `069` |
 | 75 | Air (bleed air) | `075` Fuel Cell Electric Powertrains | `065` |
 | 76 | Engine controls | `076` Propulsion Power Distribution and Protection | `066` |
-| 77 | Engine indicating | `077` Electric Propulsors Installation and Distributed Integration | `066` |
+| 77 | Engine indicating | `077` Propulsors Installation and Distributed Integration | `066` |
 | 78 | Exhaust | `078` Thermal Management of Electric Propulsion | `067` |
 | 79 | Oil | `079` High Voltage Safety and System Evidence | `069` |
 | 80 | Starting | `080` General Doctrine Maturity and Graduation | `069` |
@@ -121,12 +121,7 @@ In `060–089` the numbers coincide with ATA chapters of another meaning. ATA us
 | 84 | Propulsion augmentation | `084` Beamed and Remote Energy Propulsion | Not identified |
 | 85 | The lists disagree: fuel cell systems (R10) or reciprocating engine (R6) | `085` Superconducting and Cryo Electric Propulsion | `075` for a fuel cell; `062-800` for a reciprocating engine |
 
-Two gaps follow, both open for the authority:
-
-1. **Rotors.** The functions of ATA 62–67 (main rotor and its drive, tail rotor and its drive, blade folding, rotor flight control) have no functional chapter. `094` Rotorcraft and Powered Lift Class holds the integration constraints of a type class and, by the rule of its range, does not duplicate system chapters.
-2. **Propellers on combustion engines.** `077` covers electric propulsors only, and `061` has no propeller group.
-
-The search was by folder name; a function described inside a README under another name would not have been found.
+The two gaps found on the source tree, the rotor functions of ATA 62–67 and the propellers of combustion engines, are closed by that decision. The candidate homes were searched by folder name; a function described inside a README under another name would not have been found.
 
 ### 2.6 ATA Chapters Without an S-ATLAS Home
 
@@ -192,7 +187,7 @@ DMC-<PROGRAMME>-<code>
 
 Examples:
 - `DMC-<PROG>-000-010` — a programme CSDB module for subdivision `000-010`
-- `DMC-<PROG>-004-900` — a programme CSDB module for the delta group `004-900`
+- `DMC-<PROG>-004-980` — a programme CSDB module for the Delta `004-980`
 
 ### 4.2 Issue Alignment
 
@@ -260,7 +255,8 @@ graph TD
 | **SSOT** | Single Source of Truth — the authoritative S-ATLAS repository. |
 | **PUB** | Programme publication — S1000D CSDB instance derived from SSOT via impact study. |
 | **SSOT+PUB** | Two-layer publication architecture: SSOT standard + PUB programme instances. |
-| **Delta group** | The group `NNN-900` of a chapter, for functions with no ATA equivalent; tagged `[G]`. |
+| **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
 | **DPP** | Digital Product Passport — lifecycle sustainability data record. |
 | **LC-letter stage** | Q+ATLANTIDE lifecycle maturity phase (LC-A … LC-N). |
 | **ICAO** | International Civil Aviation Organization — publisher of Annex 8 (Airworthiness). |
@@ -287,4 +283,4 @@ graph TD
 
 ---
 
-*Document footprint: S-ATLAS-000-060 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-060 · v0.4.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

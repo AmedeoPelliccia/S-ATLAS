@@ -6,7 +6,7 @@ level: subdivision
 group: 000-400
 agnostic: true
 status: draft
-version: "0.1.0"
+version: "0.2.3"
 date: "2026-12-07"
 ---
 
@@ -15,7 +15,7 @@ date: "2026-12-07"
 > **Subdivision:** `000-490` of [`000-400`](../README.md)
 > **Status:** draft · **Agnostic:** yes
 
-What the aircraft costs to operate and to maintain, and how it is operated.
+What the aircraft costs to operate and to maintain, and how it is operated, including reliability and dispatch, and growth and family potential (stretch and derivatives).
 
 ---
 
@@ -28,8 +28,9 @@ What the aircraft costs to operate and to maintain, and how it is operated.
 | Maintenance programme approach | — | `decision` | Analysis | For example a task analysis in the MSG-3 manner |
 | Design service goal | cycles, hours, years | `decision` | Analysis, test | — |
 | Crew complement | — | `decision` | Analysis | — |
+| Growth and family potential | — | `decision` | Analysis | Stretch, shrink and derivative provisions the design keeps open; class-level provisions in `098` |
 
-Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §3](../README.md#3-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
+Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §4](../README.md#4-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
 
 ## Guidance
 
@@ -38,4 +39,4 @@ Each line becomes one or more requirement records of the programme instance, wit
 
 ---
 
-*Document footprint: S-ATLAS-000-490 · v0.1.0 · 2026-12-07 · Status: draft*
+*Document footprint: S-ATLAS-000-490 · v0.2.3 · 2026-12-07 · Status: draft*

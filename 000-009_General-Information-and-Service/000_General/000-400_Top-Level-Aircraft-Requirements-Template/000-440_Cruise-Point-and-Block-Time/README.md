@@ -6,7 +6,7 @@ level: subdivision
 group: 000-400
 agnostic: true
 status: draft
-version: "0.1.0"
+version: "0.2.3"
 date: "2026-12-07"
 ---
 
@@ -29,7 +29,7 @@ At what speed and altitude the aircraft cruises, and how long the reference sect
 | Block time on reference sectors | min | `decision` | Analysis | Against a reference aircraft if the programme compares |
 | Buffet and manoeuvre margin | g | `source` | Analysis, flight test | From the certification basis |
 
-Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §3](../README.md#3-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
+Each line becomes one or more requirement records of the programme instance, with the fields of [`000-400` §4](../README.md#4-the-requirement-record). The *usual basis* is a guide; the instance declares the basis each value actually has.
 
 ## Guidance
 
@@ -38,4 +38,4 @@ Each line becomes one or more requirement records of the programme instance, wit
 
 ---
 
-*Document footprint: S-ATLAS-000-440 · v0.1.0 · 2026-12-07 · Status: draft*
+*Document footprint: S-ATLAS-000-440 · v0.2.3 · 2026-12-07 · Status: draft*

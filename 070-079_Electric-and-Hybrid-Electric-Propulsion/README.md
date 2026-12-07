@@ -15,7 +15,7 @@ Electric drivetrains and architectures: motors, drives, distributed propulsion, 
 | `074` | Propulsion Energy Storage Systems |
 | `075` | Fuel Cell Electric Powertrains |
 | `076` | Propulsion Power Distribution and Protection |
-| `077` | Electric Propulsors Installation and Distributed Integration |
+| `077` | Propulsors Installation and Distributed Integration |
 | `078` | Thermal Management of Electric Propulsion |
 | `079` | High Voltage Safety and System Evidence |
 
