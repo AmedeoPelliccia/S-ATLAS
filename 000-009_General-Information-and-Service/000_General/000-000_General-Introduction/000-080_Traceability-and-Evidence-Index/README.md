@@ -6,7 +6,7 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.2.0"
+version: "0.3.0"
 date: "2026-12-07"
 ief_anchor:
   sha256: "<to-be-stamped-at-baseline>"
@@ -100,7 +100,7 @@ Anchors marked `<sha256: TBS>` indicate the subdivision is approved in content b
 | Short-form DMC | `DMC-<PROG>-<code>` — for internal cross-referencing |
 | Full S1000D DMC | Constructed by the programme at PUB stage (adds MIC, disassembly code, info code, applicability) |
 | Issue alignment | S1000D Issue 4.2 baseline; programme may adopt later issue in PUB without SSOT amendment |
-| SNS alignment | Chapter `0CC` aligns to S1000D SNS system `CC`; sub-system and subject codes follow the group and subdivision numbers (not verified against the S1000D text: finding F-080-4) |
+| SNS alignment | Chapter `NNN` fills the S1000D SNS system code with three characters; the group and subdivision digits fill the sub-system and sub-sub-system codes; the assembly code belongs to the programme (`000-060` §4.1, from secondary sources) |
 
 ---
 
@@ -151,7 +151,7 @@ graph TD
 | **SSOT** | Single Source of Truth — the authoritative S-ATLAS repository. |
 | **PUB** | Programme publication — S1000D CSDB derived from SSOT via impact study. |
 | **CSDB** | Common Source DataBase — S1000D document store for programme data modules. |
-| **SNS** | System/Sub-system/Subject — S1000D code component. |
+| **SNS** | Standard Numbering System of S1000D: the system, sub-system, sub-sub-system and assembly codes of a data module code. |
 | **MIC** | Model Identification Code — S1000D DMC component identifying the aircraft model. |
 | **TBS** | To Be Stamped — indicator that a SHA-256 anchor is pending formal baseline ceremony. |
 | **Traceability chain** | Four-link structure: Subdivision → parent requirement → applicable standard → evidence → DMC. |
@@ -174,4 +174,4 @@ graph TD
 
 ---
 
-*Document footprint: S-ATLAS-000-080 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-080 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

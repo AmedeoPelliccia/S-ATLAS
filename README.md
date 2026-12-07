@@ -52,10 +52,10 @@ graph TD
 | Group | `NNN-S00` | `000-000_General-Introduction` |
 | Subdivision | `NNN-SD0` | `000-050_Numbering-and-Structure-Orientation` |
 
-- **Codes.** A master range spans ten chapter numbers. Within a chapter, `S` identifies the group. Within a group, `D` runs from 1 to 9, and each subdivision sits inside its group. The final digit of a group or subdivision code is zero.
+- **Codes.** A master range `0T0–0T9` runs from the first to the last of ten consecutive chapters; `T` is the tens digit. Within a chapter, `S` identifies the group. Within a group, `D` runs from 1 to 9, and each subdivision sits inside its group. The final digit of a group or subdivision code is zero.
 - **Folders.** Each coded folder contains one file, its `README.md`, alongside any child folders.
-- **Relation to ATA.** The form `CC-SD` maps to the S-ATLAS notation `0CC-SD0`. A correspondence in meaning is documented entry by entry, with the ATA reference and revision. Any claim about ATA coverage requires an explicit mapping.
-- **Reserved groups.** Group `NNN-000` provides the chapter introduction. Group `NNN-900` is the delta group of the chapter, for functions without an ATA equivalent.
+- **Relation to ATA.** The form `CC-SD` maps to the S-ATLAS notation `0CC-SD0`; the meaning does not follow. In `060–089` the numbers coincide with ATA propeller, rotor and engine chapters of another meaning. A correspondence in meaning is documented entry by entry, with the ATA reference and revision, in [`000-060`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-060_Standards-Alignment-ATA-iSpec-2200/README.md). Any claim about ATA coverage requires an explicit mapping. S-ATLAS stops at the subdivision: the level below, the ATA subject (as in `32-41-00`), belongs to each programme.
+- **Reserved groups.** Group `NNN-000` provides the chapter introduction. Group `NNN-900` is the delta group of the chapter, for functions without an ATA equivalent; it is unrelated to ATA section `-90`, which some ATA lists reserve for airline use.
 
 The full rules are in [`000-050` — Numbering and Structure Orientation](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md).
 

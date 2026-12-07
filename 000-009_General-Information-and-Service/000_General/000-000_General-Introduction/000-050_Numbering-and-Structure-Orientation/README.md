@@ -6,7 +6,7 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.2.0"
+version: "0.3.0"
 date: "2026-12-07"
 ---
 
@@ -60,7 +60,7 @@ Each coded folder holds one file, its `README.md`. There are no flat subdivision
 
 | Attribute | Value |
 |---|---|
-| Format | `NNN-NN9_<Title>`, ten chapters |
+| Format | `0T0-0T9_<Title>`: ten consecutive chapters, from `0T0` to `0T9`; `T` is the tens digit |
 | Example | `000-009_General-Information-and-Service` |
 | Note | Previously called *code range* — that term is retired |
 
@@ -80,7 +80,7 @@ Each coded folder holds one file, its `README.md`. There are no flat subdivision
 | Example | `000-000_General-Introduction` |
 | Numbering | S is the first digit of the ATA section: the depth that ATA standardises |
 | `-000` | The general group of the chapter |
-| `-900` | The delta group, for functions with no ATA equivalent; tagged `[G]` |
+| `-900` | The delta group, for functions with no ATA equivalent; tagged `[G]`. Unrelated to ATA section `-90` (`000-060` §2.2) |
 
 ### Level 5 — Subdivision
 
@@ -90,6 +90,7 @@ Each coded folder holds one file, its `README.md`. There are no flat subdivision
 | Example | `000-050_Numbering-and-Structure-Orientation` |
 | Numbering | S-ATLAS assigns D, from 1 to 9; a group holds at most nine subdivisions |
 | Units digit | Always 0 in the published taxonomy; the digits 1–9 are not assigned |
+| Below | The unit or component level, the ATA subject (as in `32-41-00`), belongs to the programme, with the S1000D assembly code (`000-060` §4.1) |
 
 ---
 
@@ -113,7 +114,7 @@ An ATA chapter–section number `CC-SD`, written ×10, gives the form of the S-A
 
 | Element | Rule | Example |
 |---|---|---|
-| Master-range folder | `<NNN-NN9>_<Title>` | `000-009_General-Information-and-Service` |
+| Master-range folder | `<0T0-0T9>_<Title>` | `000-009_General-Information-and-Service` |
 | Chapter folder | `<NNN>_<Title>` | `000_General` |
 | Group folder | `<NNN-S00>_<Title>` | `000-000_General-Introduction` |
 | Subdivision folder | `<NNN-SD0>_<Title>` | `000-050_Numbering-and-Structure-Orientation` |
@@ -141,7 +142,7 @@ S-ATLAS/                                                   ← band 000–099 (t
 ```mermaid
 graph TD
     T1["Level 1 — Band<br/>000–099<br/>this repository"]
-    T2["Level 2 — Master range<br/>NNN-NN9_Title<br/>000-009_General-Information-and-Service"]
+    T2["Level 2 — Master range<br/>0T0-0T9_Title<br/>000-009_General-Information-and-Service"]
     T3["Level 3 — Chapter<br/>NNN_Title<br/>000_General"]
     T4["Level 4 — Group<br/>NNN-S00_Title<br/>000-000_General-Introduction"]
     T5["Level 5 — Subdivision<br/>NNN-SD0_Title<br/>000-050_Numbering-and-Structure-Orientation"]
@@ -165,7 +166,7 @@ graph TD
 | Term / Acronym | Definition |
 |---|---|
 | **Band** | Top-level S-ATLAS numbering block (e.g. `000–099`). |
-| **Master range** | Ten-chapter block within a band. Previously called *code range* (retired term). |
+| **Master range** | Ten-chapter block within a band, coded `0T0–0T9`, where `T` is the tens digit. Previously called *code range* (retired term). |
 | **Chapter** | `NNN`, a folder inside a master range (e.g. `000_General`); its number takes the form of an ATA chapter number. |
 | **Group** | `NNN-S00`, a folder inside a chapter (e.g. `000-000`); the first digit of the section, the depth that ATA standardises. |
 | **Subdivision** | `NNN-SD0`, a folder inside its group (e.g. `000-010`); S-ATLAS assigns the digit D, and the units digit stays 0. Each holds one file, its README. |
@@ -174,7 +175,7 @@ graph TD
 | **Code range** | Retired term for *master range*. |
 | **ATA** | Air Transport Association of America, now Airlines for America (A4A) — publisher of ATA Spec 100 and iSpec 2200. |
 | **iSpec 2200** | Airlines for America (formerly the Air Transport Association) information standards for aviation maintenance; they incorporate the former ATA Spec 100 and Spec 2100. |
-| **SNS** | System/Sub-system/Subject — S1000D code component. |
+| **SNS** | Standard Numbering System of S1000D: the system, sub-system, sub-sub-system and assembly codes of a data module code. |
 | **Title-Case-With-Hyphens** | S-ATLAS naming convention for folder titles. |
 
 ---
@@ -184,11 +185,11 @@ graph TD
 | # | Reference | External Link | Applicability |
 |---|---|---|---|
 | R1 | ATA 100 / iSpec 2200 (Airlines for America) | <https://www.airlines.org/data/ispec-2200/> | Chapter–section–subject numbering basis and section scaling reference |
-| R2 | S1000D Issue 4.2 — SNS rules | <https://www.s1000d.net/> | System/Sub-system/Subject code alignment with group and subdivision numbering |
+| R2 | S1000D Issue 4.2 — SNS rules | <https://www.s1000d.net/> | Standard Numbering System (SNS) and its fit with group and subdivision numbering (`000-060` §4.1) |
 | R3 | S-ATLAS Band README | [`S-ATLAS/README.md`](../../../../README.md) | Band-level numbering overview and master-range register |
 | R4 | Master Range README | [`000-009_.../README.md`](../../../README.md) | Chapter-level group register |
 | R5 | FAA — JASC code table | <https://sdrs.faa.gov/documents/JASC_Code.pdf> | Four-digit system codes; the ATA code does not reference the fourth digit |
 
 ---
 
-*Document footprint: S-ATLAS-000-050 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-050 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

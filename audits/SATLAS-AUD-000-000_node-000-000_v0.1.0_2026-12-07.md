@@ -170,4 +170,4 @@ All ten source files had `status: baseline` and owner `Q-DATAGOV`, and none had 
 
 | Version | Date | Change |
 |---|---|---|
-| 0.1.0 | 2026-12-07 | First issue. Amended in review on 2026-12-07: front matter reduced to the fields of a template (C-11); identity history moved here (§2.1) |
+| 0.1.0 | 2026-12-07 | First issue. Amended in review on 2026-12-07: front matter reduced to the fields of a template (C-11); identity history moved here (§2.1). A second reading of the band README, `000-050` and `000-060` is arbitrated in `SATLAS-AUD-ARB-002`, which closes O-03 and opens O-10 to O-16 |
