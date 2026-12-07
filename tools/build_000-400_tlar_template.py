@@ -13,7 +13,6 @@ import sys
 DAY = "2026-12-07"
 VERSION = "0.1.0"
 GROUP = "000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template"
-STATUS = "status: draft\nstatus_note: \"New in this repository on 2026-12-07; proposed by the reviewer and not ratified.\""
 
 BASIS = """| Basis | Meaning | Example of use |
 |---|---|---|
@@ -128,8 +127,7 @@ def front(code, title, level):
     lines = [f"document_id: S-ATLAS-{code}", f'title: "{code} — {title}"', f"code: {code}", f"level: {level}"]
     if level == "subdivision":
         lines.append("group: 000-400")
-    lines += ["ata_ref: null", 'ata_ref_note: "No ATA equivalence is declared (000-060)."', "owner: to be assigned", "agnostic: true", STATUS,
-              f'version: "{VERSION}"', f'date: "{DAY}"']
+    lines += ["agnostic: true", "status: draft", f'version: "{VERSION}"', f'date: "{DAY}"']
     return "---\n" + "\n".join(lines) + "\n---\n"
 
 
@@ -142,7 +140,7 @@ def group_readme():
     return front("000-400", "Top-Level Aircraft Requirements — Template", "group") + f"""
 # 000-400 — Top-Level Aircraft Requirements — Template
 
-> **Group:** `000-400` · **ATA ref:** none declared (see [`000-060`](../000-000_General-Introduction/000-060_Standards-Alignment-ATA-iSpec-2200/README.md))
+> **Group:** `000-400`
 > **Status:** draft · **Agnostic:** yes
 
 **Safety first.** The Top-Level Aircraft Requirements of a programme open with its safety objectives ([`000-410`](000-410_Safety-Objectives/README.md)). No performance, environmental or economic requirement may be traded against them.
@@ -248,7 +246,7 @@ def sub_readme(n):
     return front(code, title, "subdivision") + f"""
 # {code} — {title}
 
-> **Subdivision:** `{code}` of [`000-400`](../README.md) · **ATA ref:** none declared
+> **Subdivision:** `{code}` of [`000-400`](../README.md)
 > **Status:** draft · **Agnostic:** yes
 
 {purpose}

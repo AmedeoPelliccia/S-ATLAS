@@ -30,8 +30,8 @@ Every correction below was made by a deterministic script. Its old texts name pr
 
 | ID | Correction | Plane |
 |---|---|---|
-| C-01 | Front matter: new code and document id (`S-ATLAS-000-0N0`), `level`, `group`; the former folder code and document id kept in `former_identifiers` | 2 |
-| C-02 | `ata_ref: null`; the former value kept in `ata_ref_former`, with a note: it was assigned inside S-ATLAS and never read in an ATA source | 1 |
+| C-01 | Front matter: new code and document id (`S-ATLAS-000-0N0`), `level`, `group`; the former identifiers are recorded in §2.1 of this audit | 2 |
+| C-02 | The `ata_ref` field removed: its values were assigned inside S-ATLAS and never read in an ATA source; they are recorded in §2.1 | 1 |
 | C-03 | The codes of the retired items become those of the subdivisions in titles, tables, reading orders, diagrams and DMC short forms (`000-000-00N` and `000-000-N00` → `000-0N0`) | 2 |
 | C-04 | Links inside the node follow it. The band, range and chapter READMEs are those of this repository. Documents of Q+ATLANTIDE outside S-ATLAS are linked where they live, in Q-plus-A | — |
 | C-05 | Terms: *node* → *group*, *item* → *subdivision*, in text, headings, anchors and diagrams | 2 |
@@ -39,7 +39,24 @@ Every correction below was made by a deterministic script. Its old texts name pr
 | C-07 | The retired name G-ATLAS, in anchors and diagram identifiers, becomes S-ATLAS | 2 |
 | C-08 | The placeholder `00X-900` becomes `NNN-900` | 2 |
 | C-09 | Editorial: "an S-ATLAS", "a subdivision" | — |
-| C-10 | `status: draft`; the former `baseline` kept in `status_former`, with the note that no integrity anchor was ever stamped (see O-05). Version 0.2.0 | 2 |
+| C-10 | `status: draft`; the former `baseline` is recorded in §2.1, with the note that no integrity anchor was ever stamped (see O-05). Version 0.2.0 | 2 |
+| C-11 | At the authority's review of 2026-12-07, a template keeps only the fields it needs: `document_id`, `title`, `code`, `level`, `group`, `agnostic`, `status`, `version`, `date` (and the `ief_anchor` that `000-070` prescribes). `owner`, the former identifiers, the ATA reference and the source leave the front matter, the owner and the ATA reference also leave the header lines and footprints, and the tags table of `000-040` follows | 2 |
+
+### 2.1 Identity history
+
+All ten source files had `status: baseline` and owner `Q-DATAGOV`, and none had a stamped integrity anchor.
+
+| Code here | Source folder | Source document id | Source ATA reference (assigned inside S-ATLAS) |
+|---|---|---|---|
+| `000-000` | `000-000_General-Introduction` and `000-000-000_General-Introduction-Overview` | `S-ATLAS-000-000-README` and `S-ATLAS-000-000-000` | `00-00` and `00-00-00` |
+| `000-010` | `000-000-100_Scope-and-Definitions` | `S-ATLAS-000-000-001` | `00-00-01` |
+| `000-020` | `000-000-200_Purpose-and-Mission` | `S-ATLAS-000-000-002` | `00-00-02` |
+| `000-030` | `000-000-300_Programme-and-Product-Agnosticism` | `S-ATLAS-000-000-003` | `00-00-03` |
+| `000-040` | `000-000-400_How-to-Use-This-Architecture-and-Data-Set` | `S-ATLAS-000-000-004` | `00-00-04` |
+| `000-050` | `000-000-500_Numbering-and-Structure-Orientation` | `S-ATLAS-000-000-005` | `00-00-05` |
+| `000-060` | `000-000-600_Standards-Alignment-ATA-iSpec-2200` | `S-ATLAS-000-000-006` | `00-00-06` |
+| `000-070` | `000-000-700_Document-Control-and-Configuration` | `S-ATLAS-000-000-007` | `00-00-07` |
+| `000-080` | `000-000-800_Traceability-and-Evidence-Index` | `S-ATLAS-000-000-008` | `00-00-08` |
 
 ## 3. Findings and their correction (F)
 
@@ -48,9 +65,9 @@ Every correction below was made by a deterministic script. Its old texts name pr
 | ID | Finding | Correction | Plane |
 |---|---|---|---|
 | A-01 | All outward links were broken by a wrong depth: the Model Digital Constitution, the lifecycle model, the evidence framework (IEF), the ATA/iSpec 2200 and S1000D standards folders, and the band README | Linked where they live (C-04) | — |
-| F-000-1 | The overview was a separate item `000-000-000`, the "General Introduction Overview", beside the README that introduced the same group | Joined to the group README as its *Overview* section, one heading level down. One glossary and one reference list; the overview's terms and its CS-25 reference added | 2 |
+| F-000-1 | The overview was a separate item `000-000-000`, the "General Introduction Overview", beside the README that introduced the same group | Joined to the group README as its *Overview* section, one heading level down. One glossary and one reference list; the overview's terms and its CS-25 reference added. Its former identity is in §2.1 | 2 |
 | F-000-2 | The canonical path pointed into Q-plus-A | Path in this repository | — |
-| F-000-3 | The item table gave each item an "ATA ref" (`00-00-01` …) that no ATA source supports | Column removed; the former values kept in each front matter (C-02) | 1 |
+| F-000-3 | The item table gave each item an "ATA ref" (`00-00-01` …) that no ATA source supports | Column removed; the former values recorded in §2.1 (C-02) | 1 |
 | F-000-4 | Navigation pointed to sibling groups not in this repository | Points to the chapter README and to `000-400` | — |
 | F-000-5 | "S-ATLAS mirrors the structure of ATA 100 / iSpec 2200 so that every chapter, section, and subject has a direct analogue", and "Group `000-000` (ATA 00-00)" | Form, not meaning: the equivalence is declared entry by entry (`000-060`) | 1 |
 | F-000-6 | The "Four-Tier Hierarchy" diagram showed five tiers, the last one "Individual Markdown Files" | Hierarchy of this repository | 2 |
@@ -153,4 +170,4 @@ Every correction below was made by a deterministic script. Its old texts name pr
 
 | Version | Date | Change |
 |---|---|---|
-| 0.1.0 | 2026-12-07 | First issue |
+| 0.1.0 | 2026-12-07 | First issue. Amended in review on 2026-12-07: front matter reduced to the fields of a template (C-11); identity history moved here (§2.1) |

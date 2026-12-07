@@ -4,19 +4,15 @@ title: "000-410 — Safety Objectives"
 code: 000-410
 level: subdivision
 group: 000-400
-ata_ref: null
-ata_ref_note: "No ATA equivalence is declared (000-060)."
-owner: to be assigned
 agnostic: true
 status: draft
-status_note: "New in this repository on 2026-12-07; proposed by the reviewer and not ratified."
 version: "0.1.0"
 date: "2026-12-07"
 ---
 
 # 000-410 — Safety Objectives
 
-> **Subdivision:** `000-410` of [`000-400`](../README.md) · **ATA ref:** none declared
+> **Subdivision:** `000-410` of [`000-400`](../README.md)
 > **Status:** draft · **Agnostic:** yes
 
 What the aircraft must not do to the people on board and on the ground, stated before any other objective. **Safety First sits above every other requirement of the TLAR**: no performance, environmental or economic objective may be traded against it.

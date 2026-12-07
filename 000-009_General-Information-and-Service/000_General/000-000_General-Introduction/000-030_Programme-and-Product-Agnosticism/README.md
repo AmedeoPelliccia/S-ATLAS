@@ -4,23 +4,16 @@ title: "000-030 — Programme and Product Agnosticism"
 code: 000-030
 level: subdivision
 group: 000-000
-former_identifiers: [folder code 000-000-300, document_id S-ATLAS-000-000-003]
-ata_ref: null
-ata_ref_former: "00-00-03"
-ata_ref_note: "The former value was assigned inside S-ATLAS and not read in an ATA source. The code is S-ATLAS numbering (x10) and declares no equivalence with ATA or JASC: an equivalence needs the ATA entry, its edition and a comparison of meaning (see 000-060)."
-owner: Q-DATAGOV
 agnostic: true
 status: draft
-status_former: "baseline (IEF anchor never stamped)"
 version: "0.2.0"
 date: "2026-12-07"
-source: "Q-plus-A 4da4efdd, folder code 000-000-300"
 ---
 
 # 000-030 — Programme and Product Agnosticism
 
-> **Subdivision:** `000-030` · **ATA ref:** none declared (see `000-060`)
-> **Owner:** Q-DATAGOV · **Status:** draft · **Agnostic:** yes
+> **Subdivision:** `000-030`
+> **Status:** draft · **Agnostic:** yes
 
 ---
 
@@ -163,4 +156,4 @@ graph LR
 
 ---
 
-*Document footprint: S-ATLAS-000-030 · v0.2.0 · 2026-12-07 · Owner: Q-DATAGOV · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-030 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

@@ -4,23 +4,16 @@ title: "000-010 — Scope and Definitions"
 code: 000-010
 level: subdivision
 group: 000-000
-former_identifiers: [folder code 000-000-100, document_id S-ATLAS-000-000-001]
-ata_ref: null
-ata_ref_former: "00-00-01"
-ata_ref_note: "The former value was assigned inside S-ATLAS and not read in an ATA source. The code is S-ATLAS numbering (x10) and declares no equivalence with ATA or JASC: an equivalence needs the ATA entry, its edition and a comparison of meaning (see 000-060)."
-owner: Q-DATAGOV
 agnostic: true
 status: draft
-status_former: "baseline (IEF anchor never stamped)"
 version: "0.2.0"
 date: "2026-12-07"
-source: "Q-plus-A 4da4efdd, folder code 000-000-100"
 ---
 
 # 000-010 — Scope and Definitions
 
-> **Subdivision:** `000-010` · **ATA ref:** none declared (see `000-060`)
-> **Owner:** Q-DATAGOV · **Status:** draft · **Agnostic:** yes
+> **Subdivision:** `000-010`
+> **Status:** draft · **Agnostic:** yes
 
 ---
 
@@ -172,4 +165,4 @@ graph LR
 
 ---
 
-*Document footprint: S-ATLAS-000-010 · v0.2.0 · 2026-12-07 · Owner: Q-DATAGOV · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-010 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

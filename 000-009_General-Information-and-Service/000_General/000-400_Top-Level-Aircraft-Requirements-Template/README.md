@@ -3,19 +3,15 @@ document_id: S-ATLAS-000-400
 title: "000-400 — Top-Level Aircraft Requirements — Template"
 code: 000-400
 level: group
-ata_ref: null
-ata_ref_note: "No ATA equivalence is declared (000-060)."
-owner: to be assigned
 agnostic: true
 status: draft
-status_note: "New in this repository on 2026-12-07; proposed by the reviewer and not ratified."
 version: "0.1.0"
 date: "2026-12-07"
 ---
 
 # 000-400 — Top-Level Aircraft Requirements — Template
 
-> **Group:** `000-400` · **ATA ref:** none declared (see [`000-060`](../000-000_General-Introduction/000-060_Standards-Alignment-ATA-iSpec-2200/README.md))
+> **Group:** `000-400`
 > **Status:** draft · **Agnostic:** yes
 
 **Safety first.** The Top-Level Aircraft Requirements of a programme open with its safety objectives ([`000-410`](000-410_Safety-Objectives/README.md)). No performance, environmental or economic requirement may be traded against them.

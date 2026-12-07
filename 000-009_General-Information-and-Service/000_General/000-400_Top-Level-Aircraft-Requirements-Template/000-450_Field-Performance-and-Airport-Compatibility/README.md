@@ -4,19 +4,15 @@ title: "000-450 — Field Performance and Airport Compatibility"
 code: 000-450
 level: subdivision
 group: 000-400
-ata_ref: null
-ata_ref_note: "No ATA equivalence is declared (000-060)."
-owner: to be assigned
 agnostic: true
 status: draft
-status_note: "New in this repository on 2026-12-07; proposed by the reviewer and not ratified."
 version: "0.1.0"
 date: "2026-12-07"
 ---
 
 # 000-450 — Field Performance and Airport Compatibility
 
-> **Subdivision:** `000-450` of [`000-400`](../README.md) · **ATA ref:** none declared
+> **Subdivision:** `000-450` of [`000-400`](../README.md)
 > **Status:** draft · **Agnostic:** yes
 
 From which airports the aircraft operates and how it fits them.

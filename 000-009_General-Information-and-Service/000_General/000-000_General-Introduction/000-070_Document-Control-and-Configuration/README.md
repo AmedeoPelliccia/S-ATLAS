@@ -4,17 +4,10 @@ title: "000-070 — Document Control and Configuration"
 code: 000-070
 level: subdivision
 group: 000-000
-former_identifiers: [folder code 000-000-700, document_id S-ATLAS-000-000-007]
-ata_ref: null
-ata_ref_former: "00-00-07"
-ata_ref_note: "The former value was assigned inside S-ATLAS and not read in an ATA source. The code is S-ATLAS numbering (x10) and declares no equivalence with ATA or JASC: an equivalence needs the ATA entry, its edition and a comparison of meaning (see 000-060)."
-owner: Q-DATAGOV
 agnostic: true
 status: draft
-status_former: "baseline (IEF anchor never stamped)"
 version: "0.2.0"
 date: "2026-12-07"
-source: "Q-plus-A 4da4efdd, folder code 000-000-700"
 ief_anchor:
   sha256: "<to-be-stamped-at-baseline>"
   stamped_at: "<ISO-8601 timestamp>"
@@ -23,8 +16,8 @@ ief_anchor:
 
 # 000-070 — Document Control and Configuration
 
-> **Subdivision:** `000-070` · **ATA ref:** none declared (see `000-060`)
-> **Owner:** Q-DATAGOV · **Status:** draft · **Agnostic:** yes
+> **Subdivision:** `000-070`
+> **Status:** draft · **Agnostic:** yes
 
 ---
 
@@ -203,4 +196,4 @@ flowchart TD
 
 ---
 
-*Document footprint: S-ATLAS-000-070 · v0.2.0 · 2026-12-07 · Owner: Q-DATAGOV · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-070 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

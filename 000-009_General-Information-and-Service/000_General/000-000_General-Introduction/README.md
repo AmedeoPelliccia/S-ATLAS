@@ -3,17 +3,10 @@ document_id: S-ATLAS-000-000
 title: "000-000 — General Introduction"
 code: 000-000
 level: group
-former_identifiers: [folder code 000-000, overview 000-000-000 (S-ATLAS-000-000-000) joined, document_id S-ATLAS-000-000-README]
-ata_ref: null
-ata_ref_former: "00-00"
-ata_ref_note: "The former value was assigned inside S-ATLAS and not read in an ATA source. The code is S-ATLAS numbering (x10) and declares no equivalence with ATA or JASC: an equivalence needs the ATA entry, its edition and a comparison of meaning (see 000-060)."
-owner: Q-DATAGOV
 agnostic: true
 status: draft
-status_former: "baseline (IEF anchor never stamped)"
 version: "0.2.0"
 date: "2026-12-07"
-source: "Q-plus-A 4da4efdd, folder code 000-000, overview 000-000-000 (S-ATLAS-000-000-000) joined"
 ---
 
 # 000-000 — General Introduction
@@ -26,8 +19,8 @@ source: "Q-plus-A 4da4efdd, folder code 000-000, overview 000-000-000 (S-ATLAS-0
 > **Band:** `000–099` S-ATLAS (Sustainable Aviation Top-Level Architecture Schema)
 > **Master range:** `000–009` General Information and Service
 > **Chapter:** `000` (General)
-> **Group:** `000-000` · numbering in the form of ATA 00-00; no equivalence declared (`000-060`)
-> **Owner:** Q-DATAGOV · **Status:** draft · **Agnostic:** yes (programme/product-neutral)
+> **Group:** `000-000`
+> **Status:** draft · **Agnostic:** yes (programme/product-neutral)
 
 ---
 
@@ -140,7 +133,10 @@ Governed under the **SSOT+PUB** doctrine. Lifecycle stages follow the Q+ATLANTID
 
 ## Overview
 
-*Formerly the subdivision `000-000-000` (`S-ATLAS-000-000-000`), joined to this README in the L2×10 grammar.*
+# 000-000 — General Introduction
+
+> **Group:** `000-000`
+> **Status:** draft · **Agnostic:** yes
 
 This overview is the map of group `000-000`. It orients a new reader to the purpose and layout of the entire S-ATLAS data set and to this group's role within it.
 
@@ -257,4 +253,4 @@ flowchart LR
 
 ---
 
-*Document footprint: S-ATLAS-000-000 · v0.2.0 · 2026-12-07 · Owner: Q-DATAGOV · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-000 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

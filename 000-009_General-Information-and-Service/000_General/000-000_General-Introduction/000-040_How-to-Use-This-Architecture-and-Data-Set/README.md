@@ -4,23 +4,16 @@ title: "000-040 — How to Use This Architecture and Data Set"
 code: 000-040
 level: subdivision
 group: 000-000
-former_identifiers: [folder code 000-000-400, document_id S-ATLAS-000-000-004]
-ata_ref: null
-ata_ref_former: "00-00-04"
-ata_ref_note: "The former value was assigned inside S-ATLAS and not read in an ATA source. The code is S-ATLAS numbering (x10) and declares no equivalence with ATA or JASC: an equivalence needs the ATA entry, its edition and a comparison of meaning (see 000-060)."
-owner: Q-DATAGOV
 agnostic: true
 status: draft
-status_former: "baseline (IEF anchor never stamped)"
 version: "0.2.0"
 date: "2026-12-07"
-source: "Q-plus-A 4da4efdd, folder code 000-000-400"
 ---
 
 # 000-040 — How to Use This Architecture and Data Set
 
-> **Subdivision:** `000-040` · **ATA ref:** none declared (see `000-060`)
-> **Owner:** Q-DATAGOV · **Status:** draft · **Agnostic:** yes
+> **Subdivision:** `000-040`
+> **Status:** draft · **Agnostic:** yes
 
 ---
 
@@ -85,10 +78,10 @@ Subdivisions carry the following navigation tags in their front matter:
 
 | Tag | Meaning |
 |---|---|
+| `code`, `level`, `group` | The identity of the folder: its code, its level (group or subdivision) and, for a subdivision, its group |
 | `agnostic: true` | Subdivision contains no programme- or product-specific assumption |
-| `status: baseline` | Subdivision is formally approved and under change control |
+| `status` | `draft` until ratified; `baseline` once formally approved and under change control (`000-070`) |
 | `[G]` in group title | Agnostic green-architecture delta group (suffix `-900`) |
-| `owner: Q-DATAGOV` | The Q-Division responsible for the subdivision |
 
 ---
 
@@ -190,4 +183,4 @@ flowchart TD
 
 ---
 
-*Document footprint: S-ATLAS-000-040 · v0.2.0 · 2026-12-07 · Owner: Q-DATAGOV · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-040 · v0.2.0 · 2026-12-07 · Status: draft · SHA-256: TBS*

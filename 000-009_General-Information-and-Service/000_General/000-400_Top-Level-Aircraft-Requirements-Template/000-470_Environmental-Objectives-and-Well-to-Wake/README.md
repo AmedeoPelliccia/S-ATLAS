@@ -4,19 +4,15 @@ title: "000-470 — Environmental Objectives and Well-to-Wake"
 code: 000-470
 level: subdivision
 group: 000-400
-ata_ref: null
-ata_ref_note: "No ATA equivalence is declared (000-060)."
-owner: to be assigned
 agnostic: true
 status: draft
-status_note: "New in this repository on 2026-12-07; proposed by the reviewer and not ratified."
 version: "0.1.0"
 date: "2026-12-07"
 ---
 
 # 000-470 — Environmental Objectives and Well-to-Wake
 
-> **Subdivision:** `000-470` of [`000-400`](../README.md) · **ATA ref:** none declared
+> **Subdivision:** `000-470` of [`000-400`](../README.md)
 > **Status:** draft · **Agnostic:** yes
 
 What the aircraft must achieve for the climate and the environment, each objective with a metric, a threshold and a verification.
