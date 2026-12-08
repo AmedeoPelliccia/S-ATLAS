@@ -74,4 +74,6 @@ The full rules are in [`000-050` — Numbering and Structure Orientation](000-00
 | [`080–089`](080-089_Alternative-and-Quantum-Propulsion/README.md) | Alternative and Quantum Propulsion |
 | [`090–099`](090-099_Type-Specific-Architectures-and-Expansion/README.md) | Type-Specific Architectures and Expansion |
 
+[INDEX.md](INDEX.md) lists every folder of the tree, with a link to its README.
+
 S-ATLAS is a Q+ATLANTIDE schema. ASD S-Series specifications are separate publications.
