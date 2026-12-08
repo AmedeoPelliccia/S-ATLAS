@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-002-200
 title: "002-200 — Crew Roles and Responsibilities"
-code: 002-200
+code: "002-200"
 level: group
 agnostic: true
 status: stub

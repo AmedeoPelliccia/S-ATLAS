@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-004
 title: "004 — Airworthiness Limitations"
-code: 004
+code: "004"
 level: chapter
 agnostic: true
 status: stub

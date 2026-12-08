@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-008-000
 title: "008-000 — Levelling and Weighing General"
-code: 008-000
+code: "008-000"
 level: group
 agnostic: true
 status: stub

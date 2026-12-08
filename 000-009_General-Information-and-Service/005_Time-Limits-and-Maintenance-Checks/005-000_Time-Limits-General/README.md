@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-005-000
 title: "005-000 — Time Limits General"
-code: 005-000
+code: "005-000"
 level: group
 agnostic: true
 status: stub

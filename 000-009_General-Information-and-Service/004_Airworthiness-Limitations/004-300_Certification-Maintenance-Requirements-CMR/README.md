@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-004-300
 title: "004-300 — Certification Maintenance Requirements CMR"
-code: 004-300
+code: "004-300"
 level: group
 agnostic: true
 status: stub

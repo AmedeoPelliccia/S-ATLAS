@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-003-300
 title: "003-300 — Safety Zones and Hazard Management General"
-code: 003-300
+code: "003-300"
 level: group
 agnostic: true
 status: stub

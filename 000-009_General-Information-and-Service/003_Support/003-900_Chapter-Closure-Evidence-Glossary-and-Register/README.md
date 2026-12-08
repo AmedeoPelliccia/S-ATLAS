@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-003-900
 title: "003-900 — Chapter Closure Evidence Glossary and Register"
-code: 003-900
+code: "003-900"
 level: group
 agnostic: true
 status: stub

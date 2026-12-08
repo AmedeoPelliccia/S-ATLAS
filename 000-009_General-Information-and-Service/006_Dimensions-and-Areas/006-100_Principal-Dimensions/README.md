@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-006-100
 title: "006-100 — Principal Dimensions"
-code: 006-100
+code: "006-100"
 level: group
 agnostic: true
 status: stub

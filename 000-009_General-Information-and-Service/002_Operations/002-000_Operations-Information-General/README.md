@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-002-000
 title: "002-000 — Operations Information General"
-code: 002-000
+code: "002-000"
 level: group
 agnostic: true
 status: stub

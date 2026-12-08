@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-001-200
 title: "001-200 — Maintenance Programme Structure MSG 3"
-code: 001-200
+code: "001-200"
 level: group
 agnostic: true
 status: stub

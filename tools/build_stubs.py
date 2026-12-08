@@ -14,6 +14,9 @@ SHA    the full commit of Q-plus-A whose folders hold the source text
 
 A stub carries the identity of a node, its place, its children and the source of its text for the audit.
 It carries no doctrine. A README is a stub while its front matter says status: stub; the audited text replaces it.
+The code is written in double quotes: a YAML 1.1 reader takes 001 or 010 written bare for the integers 1 and 8.
+
+When the plan refuses a node, the run writes nothing, INDEX.md included, and ends with status 1.
 
 Closure groups: when the tree renamed a former group NNN-900 of the source into the closure group, the text of the
 former group, with any overview merged into it, goes to the node named by the field former_text_to of the tree;
@@ -31,7 +34,7 @@ import subprocess
 import sys
 import urllib.parse
 
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 SOURCE_REPO = "https://github.com/AmedeoPelliccia/q-plus-a/tree"
 SOURCE_BAND = "01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q+ATLANTIDE/000-099_S-ATLAS"
 TITLE = r"[A-Za-z0-9][A-Za-z0-9-]*"
@@ -87,7 +90,7 @@ def render_stub(parts, kids, source):
     """The stub README of the folder whose path from the root is parts (range, chapter[, group[, subdivision]])."""
     depth = len(parts)
     code, title, parent = code_of(parts[-1]), title_of(parts[-1]), code_of(parts[-2])
-    lines = ["---", f"document_id: S-ATLAS-{code}", f'title: "{code} — {title}"', f"code: {code}",
+    lines = ["---", f"document_id: S-ATLAS-{code}", f'title: "{code} — {title}"', f'code: "{code}"',
              f"level: {LEVEL[depth]}", "agnostic: true", "status: stub", 'version: "0.0.0"', "---", "",
              f"# {code} — {title}", "",
              f"**{LEVEL[depth].capitalize()}** of {LEVEL[depth - 1]} [`{parent}`](../README.md) · **Status:** stub, not yet audited", "",
@@ -322,6 +325,10 @@ def main(argv):
                   f"{sum(1 for _, d in moves if d.endswith('-980'))} to the Delta")
             for c, d in moves:
                 print(f"   {c} -> {d}  {by[c]['canonical_folder']}")
+        refused = sum(len(plan["refused"]) for plan in totals.values())
+        if refused:
+            print(f"\nREFUSED: the plan refuses {refused} node(s); nothing is written")
+            return 1
         if a.apply:
             for readme, text in writes:
                 readme.parent.mkdir(parents=True, exist_ok=True)

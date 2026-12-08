@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-008-100
 title: "008-100 — Weighing and Balancing"
-code: 008-100
+code: "008-100"
 level: group
 agnostic: true
 status: stub

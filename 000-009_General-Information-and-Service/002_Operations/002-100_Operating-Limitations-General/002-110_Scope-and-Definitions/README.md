@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-002-110
 title: "002-110 — Scope and Definitions"
-code: 002-110
+code: "002-110"
 level: subdivision
 agnostic: true
 status: stub

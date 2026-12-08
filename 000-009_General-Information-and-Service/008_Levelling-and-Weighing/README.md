@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-008
 title: "008 — Levelling and Weighing"
-code: 008
+code: "008"
 level: chapter
 agnostic: true
 status: stub

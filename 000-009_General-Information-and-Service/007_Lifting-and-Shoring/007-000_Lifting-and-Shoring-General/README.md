@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-007-000
 title: "007-000 — Lifting and Shoring General"
-code: 007-000
+code: "007-000"
 level: group
 agnostic: true
 status: stub

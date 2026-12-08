@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-006-200
 title: "006-200 — Stations Zones and Major Areas"
-code: 006-200
+code: "006-200"
 level: group
 agnostic: true
 status: stub

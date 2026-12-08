@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-006
 title: "006 — Dimensions and Areas"
-code: 006
+code: "006"
 level: chapter
 agnostic: true
 status: stub

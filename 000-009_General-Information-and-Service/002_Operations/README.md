@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-002
 title: "002 — Operations"
-code: 002
+code: "002"
 level: chapter
 agnostic: true
 status: stub

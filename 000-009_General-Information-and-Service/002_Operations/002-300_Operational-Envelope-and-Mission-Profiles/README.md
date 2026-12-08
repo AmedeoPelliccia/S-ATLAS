@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-002-300
 title: "002-300 — Operational Envelope and Mission Profiles"
-code: 002-300
+code: "002-300"
 level: group
 agnostic: true
 status: stub

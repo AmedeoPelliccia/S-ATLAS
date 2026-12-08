@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-005-980
 title: "005-980 — Delta"
-code: 005-980
+code: "005-980"
 level: subdivision
 agnostic: true
 status: stub

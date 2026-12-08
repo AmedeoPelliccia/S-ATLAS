@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-008-300
 title: "008-300 — Weight and Balance Reference Data"
-code: 008-300
+code: "008-300"
 level: group
 agnostic: true
 status: stub

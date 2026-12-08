@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-007-200
 title: "007-200 — Shoring Points and Procedures"
-code: 007-200
+code: "007-200"
 level: group
 agnostic: true
 status: stub

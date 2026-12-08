@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-000-100
 title: "000-100 — Applicability and Effectivity Boundary"
-code: 000-100
+code: "000-100"
 level: group
 agnostic: true
 status: stub

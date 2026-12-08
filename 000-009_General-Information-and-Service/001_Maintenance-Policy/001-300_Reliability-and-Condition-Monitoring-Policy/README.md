@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-001-300
 title: "001-300 — Reliability and Condition Monitoring Policy"
-code: 001-300
+code: "001-300"
 level: group
 agnostic: true
 status: stub

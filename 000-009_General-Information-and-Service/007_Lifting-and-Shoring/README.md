@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-007
 title: "007 — Lifting and Shoring"
-code: 007
+code: "007"
 level: chapter
 agnostic: true
 status: stub

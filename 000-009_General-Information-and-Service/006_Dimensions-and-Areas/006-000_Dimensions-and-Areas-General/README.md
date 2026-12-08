@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-006-000
 title: "006-000 — Dimensions and Areas General"
-code: 006-000
+code: "006-000"
 level: group
 agnostic: true
 status: stub

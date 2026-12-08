@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-004-200
 title: "004-200 — Systems Airworthiness Limitations"
-code: 004-200
+code: "004-200"
 level: group
 agnostic: true
 status: stub

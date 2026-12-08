@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-003
 title: "003 — Support"
-code: 003
+code: "003"
 level: chapter
 agnostic: true
 status: stub

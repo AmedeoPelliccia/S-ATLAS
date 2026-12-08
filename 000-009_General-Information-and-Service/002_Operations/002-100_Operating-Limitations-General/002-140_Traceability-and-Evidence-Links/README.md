@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-002-140
 title: "002-140 — Traceability and Evidence Links"
-code: 002-140
+code: "002-140"
 level: subdivision
 agnostic: true
 status: stub

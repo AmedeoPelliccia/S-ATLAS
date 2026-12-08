@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-005-100
 title: "005-100 — Time Limits and Life Limited Parts"
-code: 005-100
+code: "005-100"
 level: group
 agnostic: true
 status: stub

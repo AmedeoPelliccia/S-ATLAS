@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-005-200
 title: "005-200 — Scheduled Maintenance Checks"
-code: 005-200
+code: "005-200"
 level: group
 agnostic: true
 status: stub

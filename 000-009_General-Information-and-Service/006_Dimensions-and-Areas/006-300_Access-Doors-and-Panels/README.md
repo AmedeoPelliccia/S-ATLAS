@@ -1,7 +1,7 @@
 ---
 document_id: S-ATLAS-006-300
 title: "006-300 — Access Doors and Panels"
-code: 006-300
+code: "006-300"
 level: group
 agnostic: true
 status: stub
