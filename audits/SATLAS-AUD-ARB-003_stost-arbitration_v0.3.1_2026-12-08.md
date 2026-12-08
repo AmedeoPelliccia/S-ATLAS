@@ -23,7 +23,7 @@
 - the views come out identical under four hash seeds and equal to the delivered file;
 - the registry digest printed in the views matches the file;
 - `--check-view` passes, `--plan` gives an empty diff, and `--apply` is idempotent and refuses a hand-written file;
-- `--impact` flags E02, E03, P05 and S04 for its four events.
+- `--impact` covers its seven events, on four sources: four are still to review, on E02, E03, P05 and S04, and three are acknowledged.
 
 **The binding stays pinned at `5246b89`.** Its 27 nodes match the tree there and also at `main` (`234445e`). The record STOST-TEST-A6-001 certifies the registry and the views by their digests, so re-pinning would change the bytes it certifies.
 
@@ -183,5 +183,5 @@ This is the arbiter's position; the authority decides.
 |---|---|---|
 | 0.1.0 | 2026-12-08 | First issue: arbitration of the SToST v0.1 specification and views |
 | 0.2.0 | 2026-12-08 | Replication of the v0.1 package; C2, C4, C5, C6 and C8 confirmed by the registry; C12–C14 added |
-| 0.3.1 | 2026-12-08 | Records `STOST-SPEC-001` 0.2.1: section 0 added at the authority's request, no rule changes |
+| 0.3.1 | 2026-12-08 | Records `STOST-SPEC-001` 0.2.1: section 0 added at the authority's request, no rule changes. Corrects §1: the v0.2 registry has seven events, not four; four of them are still to review |
 | 0.3.0 | 2026-12-08 | Replication of v0.2; C1–C11 verified as done; C15 and C16 added; G10 §§185–186, the DO-160H schedule, the IGOM edition and the subject level verified. Filed with the package in the repository |
