@@ -6,8 +6,8 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.4.0"
-date: "2026-12-07"
+version: "0.4.1"
+date: "2026-12-08"
 ---
 
 # 000-050 — Numbering and Structure Orientation
@@ -82,6 +82,7 @@ Each coded folder holds one file, its `README.md`. There are no flat subdivision
 | `-000` | The general group of the chapter |
 | `-900` | The closure group of the chapter: evidence, glossary, register. Unrelated to ATA section `-90` (`000-060` §2.2) |
 | `-980` | The Delta, a subdivision of the closure group, tagged `[G]`: in a chapter numbered after ATA, the topics ATA does not cover; in `060–099`, the topics that find no place in the chapter's groups |
+| `-910` to `-970`, `-990` | Further subdivisions of the closure group. A Delta topic that needs its own address takes one of them, tagged `[G]`, and `-980` lists it |
 
 ### Level 5 — Subdivision
 
@@ -173,7 +174,7 @@ graph TD
 | **Group** | `NNN-S00`, a folder inside a chapter (e.g. `000-000`); the first digit of the section, the depth that ATA standardises. |
 | **Subdivision** | `NNN-SD0`, a folder inside its group (e.g. `000-010`); S-ATLAS assigns the digit D, and the units digit stays 0. Each holds one file, its README. |
 | **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
-| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. A Delta topic that needs its own address takes another subdivision of the closure group, also tagged `[G]`, and `NNN-980` lists it. |
 | **Numbering rule (×10)** | ATA `CC-SD` written ×10 gives the form `0CC-SD0`; the form, not the meaning. |
 | **Code range** | Retired term for *master range*. |
 | **ATA** | Air Transport Association of America, now Airlines for America (A4A) — publisher of ATA Spec 100 and iSpec 2200. |
@@ -195,4 +196,4 @@ graph TD
 
 ---
 
-*Document footprint: S-ATLAS-000-050 · v0.4.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-050 · v0.4.1 · 2026-12-08 · Status: draft · SHA-256: TBS*

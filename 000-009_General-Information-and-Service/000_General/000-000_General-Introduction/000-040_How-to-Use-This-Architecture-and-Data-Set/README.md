@@ -6,8 +6,8 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.3.0"
-date: "2026-12-07"
+version: "0.3.1"
+date: "2026-12-08"
 ---
 
 # 000-040 — How to Use This Architecture and Data Set
@@ -81,7 +81,7 @@ Subdivisions carry the following navigation tags in their front matter:
 | `code`, `level`, `group` | The identity of the folder: its code, its level (group or subdivision) and, for a subdivision, its group |
 | `agnostic: true` | Subdivision contains no programme- or product-specific assumption |
 | `status` | `draft` until ratified; `baseline` once formally approved and under change control (`000-070`) |
-| `[G]` | Marks the Delta, the subdivision `NNN-980` of the closure group |
+| `[G]` | Marks the Delta: the subdivision `NNN-980` of the closure group, and any other subdivision of it that holds a Delta topic |
 
 ---
 
@@ -166,7 +166,7 @@ flowchart TD
 | **Agnostic** | No programme- or product-specific assumption. |
 | **Baseline** | Formally approved; under change control. |
 | **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
-| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. A Delta topic that needs its own address takes another subdivision of the closure group, also tagged `[G]`, and `NNN-980` lists it. |
 | **Master range** | Ten-chapter block within a band (e.g. `000–009`). |
 | **Band** | Top-level S-ATLAS numbering block (e.g. `000–099`). |
 | **ATA** | Air Transport Association of America, now Airlines for America (A4A) — publisher of ATA Spec 100 and iSpec 2200. |
@@ -185,4 +185,4 @@ flowchart TD
 
 ---
 
-*Document footprint: S-ATLAS-000-040 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-040 · v0.3.1 · 2026-12-08 · Status: draft · SHA-256: TBS*

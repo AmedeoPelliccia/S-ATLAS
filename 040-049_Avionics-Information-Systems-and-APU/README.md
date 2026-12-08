@@ -8,15 +8,15 @@ Avionics, information systems, hosted-function platforms (`042`), protective atm
 
 | Chapter | Title |
 |---|---|
-| `040` | Reserved |
-| `041` | Reserved |
-| `042` | Integrated Modular Avionics |
-| `043` | Reserved |
-| `044` | Cabin Systems |
-| `045` | Onboard Maintenance Systems |
-| `046` | Information Systems |
-| `047` | Inerting and Protective Atmospheres |
-| `048` | Reserved |
-| `049` | Auxiliary Power Module |
+| [`040`](040_Multisystem/README.md) | Multisystem |
+| [`041`](041_Mass-Balance-and-CG-Management/README.md) | Mass Balance and CG Management |
+| [`042`](042_Integrated-Modular-Avionics/README.md) | Integrated Modular Avionics |
+| [`043`](043_Aircraft-Energy-Management-System/README.md) | Aircraft Energy Management System |
+| [`044`](044_Cabin-Systems/README.md) | Cabin Systems |
+| [`045`](045_Onboard-Maintenance-Systems/README.md) | Onboard Maintenance Systems |
+| [`046`](046_Information-Systems/README.md) | Information Systems |
+| [`047`](047_Inerting-and-Protective-Atmospheres/README.md) | Inerting and Protective Atmospheres |
+| [`048`](048_In-flight-Environmental-Monitoring-and-Contrail-Mitigation/README.md) | In-Flight Environmental Monitoring and Contrail Mitigation |
+| [`049`](049_Auxiliary-Power-Module/README.md) | Auxiliary Power Module |
 
 Up: [S-ATLAS](../README.md)

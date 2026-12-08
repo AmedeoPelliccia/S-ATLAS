@@ -6,8 +6,8 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.3.0"
-date: "2026-12-07"
+version: "0.3.1"
+date: "2026-12-08"
 ---
 
 # 000-010 — Scope and Definitions
@@ -66,7 +66,7 @@ The scope includes:
 | **Group** | `NNN-S00`, a folder inside a chapter (e.g. `000-000`); the first digit of the section, the depth that ATA standardises. |
 | **Subdivision** | `NNN-SD0`, a folder inside its group (e.g. `000-010`); S-ATLAS assigns the digit D, and the units digit stays 0. Each holds one file, its README. |
 | **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
-| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. A Delta topic that needs its own address takes another subdivision of the closure group, also tagged `[G]`, and `NNN-980` lists it. |
 
 ### 2.2 Publication and Governance Terms
 
@@ -137,7 +137,7 @@ graph LR
 | **Group** | `NNN-S00`, a folder inside a chapter (e.g. `000-000`); the first digit of the section, the depth that ATA standardises. |
 | **Subdivision** | `NNN-SD0`, a folder inside its group (e.g. `000-010`); S-ATLAS assigns the digit D, and the units digit stays 0. Each holds one file, its README. |
 | **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
-| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. A Delta topic that needs its own address takes another subdivision of the closure group, also tagged `[G]`, and `NNN-980` lists it. |
 | **SSOT** | Single Source of Truth — the authoritative S-ATLAS standard repository. |
 | **PUB** | Programme publication — S1000D CSDB instance derived from SSOT. |
 | **CSDB** | Common Source DataBase — S1000D-compliant programme document store. |
@@ -167,4 +167,4 @@ graph LR
 
 ---
 
-*Document footprint: S-ATLAS-000-010 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-010 · v0.3.1 · 2026-12-08 · Status: draft · SHA-256: TBS*
