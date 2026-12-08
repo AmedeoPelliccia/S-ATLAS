@@ -13,7 +13,7 @@ Type-specific architecture chapters define cross-domain configuration provisions
 | `092` | Advanced Tube and Wing Class |
 | `093` | Regional and Commuter Class |
 | `094` | Rotorcraft and Powered Lift Class |
-| `095` | Unmanned and Optionally Piloted Cargo Class |
+| `095` | Dedicated Cargo and Logistics Class |
 | `096` | High Speed and Supersonic Transport Class |
 | `097` | Stratospheric Platform and HAPS Class |
 | `098` | Family Commonality and Derivative Provisions |

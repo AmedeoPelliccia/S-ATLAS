@@ -154,9 +154,9 @@ Up: [S-ATLAS](README.md)
 </details>
 
 <details>
-<summary><b><code>070–079</code> Electric and Hybrid Electric Propulsion</b> · no chapter folder yet</summary>
+<summary><b><code>070–079</code> Electric Hybrid Electric Propulsion and Propulsors</b> · no chapter folder yet</summary>
 
-[Master range `070–079`](070-079_Electric-and-Hybrid-Electric-Propulsion/README.md)
+[Master range `070–079`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/README.md)
 
 
 </details>

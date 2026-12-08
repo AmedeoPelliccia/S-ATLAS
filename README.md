@@ -70,7 +70,7 @@ The full rules are in [`000-050` — Numbering and Structure Orientation](000-00
 | [`040–049`](040-049_Avionics-Information-Systems-and-APU/README.md) | Avionics, Information Systems and APU |
 | [`050–059`](050-059_Primary-Structures-and-Programme-Interfaces/README.md) | Primary Structures and Programme Interfaces |
 | [`060–069`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md) | Sustainable Energy Carrier Combustion Propulsion |
-| [`070–079`](070-079_Electric-and-Hybrid-Electric-Propulsion/README.md) | Electric and Hybrid-Electric Propulsion |
+| [`070–079`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/README.md) | Electric, Hybrid-Electric Propulsion and Propulsors |
 | [`080–089`](080-089_Alternative-and-Quantum-Propulsion/README.md) | Alternative and Quantum Propulsion |
 | [`090–099`](090-099_Type-Specific-Architectures-and-Expansion/README.md) | Type-Specific Architectures and Expansion |
 

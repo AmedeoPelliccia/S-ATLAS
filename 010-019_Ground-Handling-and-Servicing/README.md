@@ -15,8 +15,8 @@ Ground handling, servicing procedures, ground-equipment coordination and operati
 | `014` | Reserved |
 | `015` | Reserved |
 | `016` | Reserved |
-| `017` | Reserved |
-| `018` | Reserved |
+| `017` | End-of-Life Disassembly and Recycling |
+| `018` | Vibration, Noise and Community Noise |
 | `019` | Reserved |
 
 Up: [S-ATLAS](../README.md)

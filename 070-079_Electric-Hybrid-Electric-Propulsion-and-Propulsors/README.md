@@ -1,4 +1,4 @@
-# 070–079 — Electric and Hybrid Electric Propulsion
+# 070–079 — Electric, Hybrid-Electric Propulsion and Propulsors
 
 **Master range** of [S-ATLAS](../README.md)
 

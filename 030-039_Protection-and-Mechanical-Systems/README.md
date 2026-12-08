@@ -16,7 +16,7 @@ Protection and mechanical systems, including drain and vent provisions (`030-720
 | `035` | Oxygen |
 | `036` | Pneumatic |
 | `037` | Vacuum |
-| `038` | Reserved |
-| `039` | Reserved |
+| `038` | Water and Waste |
+| `039` | Electrical and Electronic Panels and Multipurpose Components |
 
 Up: [S-ATLAS](../README.md)
