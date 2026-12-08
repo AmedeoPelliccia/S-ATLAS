@@ -3,10 +3,10 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-RES-BAND-001` |
-| Version | 0.1.0 |
-| Date | 2026-12-08 |
+| Version | 0.2.0 |
+| Date | 2026-12-09 |
 | Author | Claude, for wave W1 of the README plan approved by the architecture authority on 2026-12-08 |
-| Base | S-ATLAS at `5246b89`, the binding pin, and `main` at `234445e`. SToST method `STOST-SPEC-001` 0.2.1. Binding `SATLAS-STOST-BND-001` 0.3.0. Lifecycle: Q-plus-A `02_LIFECYCLE_MODEL/README.md` at `4da4efd` |
+| Base | S-ATLAS at `5246b89`, the binding pin, and `main` at `234445e`. SToST method `STOST-SPEC-001` 0.2.1. Binding `SATLAS-STOST-BND-001` 0.4.0. Lifecycle: Q-plus-A `02_LIFECYCLE_MODEL/README.md` at `4da4efd` |
 | Register | [`stost_band.yaml`](stost_band.yaml), with generated views in [`stost_band_views.md`](stost_band_views.md) |
 | Status | Research record for audit. Nothing here is ratified |
 
@@ -18,17 +18,17 @@
 
 The band register holds the sources that give the same answer, at a given stage, for every node of a profile. A chapter research reuses them and looks only for the sources specific to its own functions.
 
-- **Register:** 27 sources, 20 questions, 27 references at the root `S-ATLAS`, 3 findings and 2 events. The validator accepts it, and the views are identical under four hash seeds.
+- **Register:** 27 sources, 20 questions, 27 references at the root `S-ATLAS`, 3 findings and 2 events. The validator accepts it, and the views are identical under four hash seeds. The root README shows the 27 references in its section "Common sources by stage", a block generated from the register (binding §6).
 - **Status of the sources:** 19 verified on the publisher's or authority's page, 3 on a stored copy, 4 partly verified, 1 carried from the pilot register (§3).
-- **Inheritance:** every reference is opt-in and filtered by profile, so index and governance nodes receive none. The trial nodes receive 25 candidates at `028-110` and `032-310` (system) and 18 at `032-110` (structure).
+- **Inheritance:** every reference is opt-in and filtered by profile, so index and governance nodes below the root receive none. The trial nodes receive 25 candidates at `028-110` and `032-310` (system) and 19 at `032-110` (structure).
 - **Findings:**
   - G11: industry revision B of the development-assurance guidelines is ahead of the FAA's recognition.
-  - G12: the EU ecodesign framework sets no requirement for aircraft.
-  - G13: the EU has no regulation specific to aircraft at end of life.
+  - G12: no product-specific ecodesign requirement for aircraft was found; whether one reaches aircraft parts is open.
+  - G13: EASA states that the EU has no regulation specific to aircraft at end of life.
 - **Open reviews:** two events are not yet reviewed:
   - SAE's clarification notice to ARP4754B;
   - the applicability of Amendment 2 to ICAO Annex 19.
-- **Binding:** the register needs `SATLAS-STOST-BND-001` 0.3.0, which adds thirteen class-level roles and the profiles of PRP-002 (§7).
+- **Binding:** the register needs `SATLAS-STOST-BND-001` 0.4.0, which adds thirteen class-level roles, the profiles of PRP-002 and the README projection (§7).
 
 ## 2. Method
 
@@ -76,13 +76,13 @@ Every reference sits at the root, sets `descendants: true` and carries a profile
 | System, structure, interface | B15, B16 |
 | System, structure, interface, activity | B20 |
 | System, function, interface, activity, information | B18 |
-| System, function, interface, activity | B19 |
+| System, structure, function, interface, activity | B19 |
 | System, structure, function | B11 |
 | System, structure | B10, B17, B21, B26, B27 |
 | Architecture class | B24 |
 | Information | B25 |
 
-A structure node receives no development-assurance or safety-assessment reference. ARP4761A addresses aircraft, systems and equipment. Structural failure is governed by the structural requirements of the certification basis. This is a plane-2 choice, listed for the authority (§8).
+A structure node receives no development-assurance or safety-assessment reference. ARP4761A addresses aircraft, systems and equipment. Structural failure is governed by the structural requirements of the certification basis. This is a plane-2 choice, listed for the authority (§8). Structure nodes do receive B19, because their in-service occurrences also flow into a safety management system (review of pull request 5).
 
 ### 2.4 Verification
 
@@ -157,7 +157,7 @@ Each finding records the searches that could have disproved it (§5).
 - FAA AC 20-174, still active, recognises revision A of 2010.
 - EASA CM-DASA-002, issued on 2024-12-17, gives guidance on a structured approach "as detailed in ED-79B/ARP 4754B". A certification memorandum is guidance, not an acceptable means of compliance.
 
-**Searches that could have refuted it.**
+**Searches that could have refuted it** (search log below).
 - The FAA AC listing shows AC 20-174 with status active, issued 2011-09-30, and no later revision was found.
 - EASA documents show a CS-25 Amendment 28 item titled "Amendment of AMC 25.1309 – Development assurance and AMC 20 references". Its content was not read, so whether that AMC cites ED-79B stays open.
 - A vendor page states that the FAA's 2026 Transport Airplane Issues List says that AC 20-174 "addresses required aspects of ARP4754B". That was not verified on an FAA page.
@@ -172,7 +172,7 @@ Each finding records the searches that could have disproved it (§5).
 - horizontal measures;
 - sixteen energy-related products.
 
-**Search that could have refuted it.** The working-plan text read on a stored copy mentions neither aircraft nor aviation nor aircraft parts. The exclusions read for PRP-003 (M8) concern vehicles under Regulations 167/2013, 168/2013 and 2018/858, and aircraft are not named there.
+**Searches that could have refuted it** (search log below). The working-plan text read on a stored copy mentions neither aircraft nor aviation nor aircraft parts. The exclusions read for PRP-003 (M8) concern vehicles under Regulations 167/2013, 168/2013 and 2018/858, and aircraft are not named there. The delegated acts themselves were not searched; that legal review is what G12 asks for.
 
 **Closure.** A delegated act or working-plan entry that covers aircraft or their parts, or an authoritative statement that excludes them.
 
@@ -183,12 +183,33 @@ Each finding records the searches that could have disproved it (§5).
 - An aircraft at end of life falls under the general waste legislation for its materials, including the Waste Framework Directive.
 - Industry practice is the AFRA guidance, Revision 5.2, effective 2026-01-01.
 
-**Searches that could have refuted it.**
+**Searches that could have refuted it** (search log below).
 - The Commission's page on the new end-of-life vehicles regulation shows it in force from 2026-08-13 and applicable from 2028-09-01, for vehicles.
 - A LIFE project of 2005 on aircraft end of life states that the vehicle rules are not aircraft specific.
-- No aircraft instrument was found.
+- These searches found no aircraft-specific instrument. EUR-Lex and ICAO were not searched directly, so the finding rests on the EASA statement and the searches of the log.
 
 **Closure.** An aircraft-specific end-of-life instrument, or an authority position that general waste law and industry practice suffice.
+
+### Search log
+
+All searches ran on 2026-12-08 with the search and fetch tools of the session. A result is what the tool returned, not a full reading of the page.
+
+| # | Finding | Query or page | Result |
+|---|---|---|---|
+| 1 | G11 | Search: `FAA advisory circular recognizes ARP4754B development assurance AC 20-174` | FAA page: AC 20-174 active, issued 2011-09-30, recognises ARP4754A. A vendor page cites the FAA's 2026 issues list; not verified |
+| 2 | G11 | Search: `EASA AMC 25.1309 ED-79B ARP4754B CS-25 amendment` | EASA document of CS-25 Amendment 28 with an item amending AMC 25.1309 on development assurance; its content was not read |
+| 3 | G11 | Search: `EASA CS-25 Amendment 29 large aeroplanes ED Decision` | CS-25 Amendment 28 is ED Decision 2023/021/R; a later amendment was not confirmed |
+| 4 | G11 | Search: `EASA CM-DASA-002 certification memorandum development assurance ED-79B` | CM-DASA-002 Issue 01 of 2024-12-17 and its consultation page |
+| 5 | G11 | Search: `SAE ARP4754B EUROCAE ED-79B published` | Joint publication on 2023-12-20; AIR4757 listed on SAE MOBILUS |
+| 6 | G11 | Fetch: SAE MOBILUS page of AIR4757 | Information report, issue date shown as 6/11/2026 |
+| 7 | G12 | Search: `Ecodesign for Sustainable Products Regulation working plan 2025-2030 priority products list` | Priorities of COM(2025) 187 |
+| 8 | G12 | Fetch: Council document ST 8225/25, stored copy of 2026-10-29 | No mention of aircraft, aviation or aircraft parts |
+| 9 | G13 | Search: `aircraft end-of-life regulation EU no specific legislation end-of-life vehicles directive does not cover aircraft` | EASA page: no specific regulation for aircraft. Commission page on the end-of-life vehicles regulation. LIFE project PAMELA |
+| 10 | G13 | Search: `AFRA Best Management Practice aircraft disassembly recycling version` | AFRA guidance, revision 5.2, effective 2026-01-01 |
+| 11 | S1000D | Search: `S1000D Issue 7.0 release date` | s-series.org gives Issue 6 as the latest released issue; no page announces a later issue |
+| 12 | S1000D | Fetch: users.s1000d.org, stored copy of unknown date | Issue 6 listed as the latest |
+
+Not searched: EUR-Lex and ICAO directly, for G12 and G13; the catalogues of standards bodies, because G12 and G13 are regulatory questions.
 
 ## 6. Events
 
@@ -201,21 +222,21 @@ Both reviews stay open, because the texts were not read. `--impact` lists them.
 
 ## 7. Binding extension
 
-The register embeds `SATLAS-STOST-BND-001` at 0.3.0. The pilot register stays at 0.2.0, valid and unchanged.
+The register embeds `SATLAS-STOST-BND-001` at 0.4.0. The pilot register stays at 0.2.0, valid and unchanged.
 
 | Change | Content |
 |---|---|
-| Profiles | The eight profiles of PRP-002 v0.2.0. `navigation` stays as the profile of index nodes until C12 is decided, because the validator requires one profile per node |
+| Profiles | The eight profiles of PRP-002 v0.2.0. `navigation` stays as the profile of index nodes until C12 is decided, because the validator requires one profile per node. It is a register value, not a README field |
 | Roles | Thirteen class-level roles for process and frame decisions. All thirty roles of 0.2.0 are kept with the same IDs and labels |
 | Nodes | Eleven nodes: the root, ranges `020-029` and `030-039`, the lineage of `028-110`, and the lineages of `032-110` and `032-310`. They resolve identically at `5246b89` and at `main` (`234445e`) |
-| Trial nodes | `028-110` (system), `032-110` (structure) and `032-310` (system). Their profiles are working assumptions for the view; W2 assigns profiles under PRP-002 |
+| Trial nodes | The root `S-ATLAS`, whose README carries the common sources, and `028-110` (system), `032-110` (structure) and `032-310` (system). The profiles of the last three are working assumptions for the view; W2 assigns profiles under PRP-002 |
 
 ## 8. Points for the authority
 
 - **S1000D.** s-series.org gives Issue 6 as the latest released issue. The S1000D user site lists no later issue, and a search found none. If a later issue has been released, its source and date are needed. It would get a key of its own and a publication event.
-- **Profile filters.** Under the filters of §2.3, structure nodes inherit neither ARP4754B nor ARP4761A references. Confirm, or name the structural nodes that need them.
-- **READMEs.** A system leaf receives 25 candidates. Repeating them in every lifecycle table would drown the node's own rows. The research brief proposes one pointer line per README to the band view.
-- **Binding 0.3.0.** The new roles and profiles are working positions for ratification.
+- **Profile filters.** Under the filters of §2.3, structure nodes inherit neither ARP4754B nor ARP4761A references; since 0.2.0 they inherit B19 on safety management. Confirm, or name the structural nodes that need them.
+- **READMEs.** A system leaf receives 25 candidates. Repeating them in every lifecycle table would drown the node's own rows. They appear once, in the root README, section "Common sources by stage". A node README summarises them in one line of its generated block (binding §6).
+- **Binding 0.4.0.** The new roles, the profiles and the README projection are working positions for ratification.
 
 ## 9. What W2 receives
 
@@ -223,13 +244,13 @@ The register embeds `SATLAS-STOST-BND-001` at 0.3.0. The pilot register stays at
 |---|---|---|---|
 | `028-110` | system | 25 | B24 (architecture class), B25 (information) |
 | `032-310` | system | 25 | B24, B25 |
-| `032-110` | structure | 18 | B03–B07, B18, B19, B24, B25 |
+| `032-110` | structure | 19 | B03–B07, B18, B24, B25 |
 
 For each candidate, W2 records an override: keep, narrow or suppress. Then it adds the chapter's own references.
 
 ## 10. What changed and what stays open
 
-**Changed.** This record is new. So are the band register, its views and binding 0.3.0, which arrives in the same pull request.
+**Changed in 0.2.0.** The review of pull request 5 is arbitrated in SATLAS-AUD-ARB-004: B19 reaches structure nodes, B26 and G12 no longer read as settled, a search log backs G11–G13, and C18 records the missing verification status. The root joins the trial nodes, and its README carries the common sources (binding 0.4.0).
 
 **Open.**
 - The three findings and the two event reviews.
@@ -240,6 +261,7 @@ For each candidate, W2 records an override: keep, narrow or suppress. Then it ad
   - the date of the eCFR page;
   - the two store listings of Annex 16, Volume III;
   - the AS9102C transition.
+- SToST requests C12, `navigation` as a profile, and C18, a verification status in the source records.
 - Ratification of everything here.
 
 ## Sources
@@ -259,4 +281,5 @@ The register gives the URL of each source. Pages read only for the refutation se
 
 | Version | Date | Change |
 |---|---|---|
+| 0.2.0 | 2026-12-09 | Review of pull request 5 arbitrated (SATLAS-AUD-ARB-004); search log; README projection of the root |
 | 0.1.0 | 2026-12-08 | First issue, for audit |
