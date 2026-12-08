@@ -1,0 +1,1070 @@
+format: 0.2.0
+method:
+  id: STOST-SPEC-001
+  version: 0.2.1
+snapshot: '2026-12-08'
+reviewer: W1 band research, SATLAS-RES-BAND-001, 2026-12-08
+binding:
+  document_id: SATLAS-STOST-BND-001
+  version: 0.3.0
+  taxonomy: S-ATLAS
+  revision: 5246b891c6e7367fe83a1c7177d5f29faecd2edf
+  index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/5246b891c6e7367fe83a1c7177d5f29faecd2edf/INDEX.md
+  lifecycle: Q+ATLANTIDE
+  lifecycle_revision: 4da4efdd4c93ce17c1077e63b512dda141aa0e87
+  lifecycle_source: https://github.com/AmedeoPelliccia/Q-plus-A/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/README.md
+  root: S-ATLAS
+  stages: [LC-A, LC-B, LC-C, LC-D, LC-E, LC-F, LC-G, LC-H, LC-I, LC-J, LC-K, LC-L, LC-M, LC-N]
+  profiles: [system, structure, function, interface, activity, information, governance, architecture class, navigation]
+  trial: ['028-110', '032-110', '032-310']
+  nodes:
+    S-ATLAS:
+      parent: null
+      title: S-ATLAS
+      path: README.md
+      profiles: [navigation]
+    '020-029':
+      parent: S-ATLAS
+      title: Core Aircraft Systems
+      path: 020-029_Core-Aircraft-Systems/README.md
+      profiles: [navigation]
+    '028':
+      parent: '020-029'
+      title: Energy Carrier Storage and Distribution
+      path: 020-029_Core-Aircraft-Systems/028_Energy-Carrier-Storage-and-Distribution/README.md
+      profiles: [navigation]
+    '028-100':
+      parent: '028'
+      title: Energy Carrier Storage
+      path: 020-029_Core-Aircraft-Systems/028_Energy-Carrier-Storage-and-Distribution/028-100_Energy-Carrier-Storage/README.md
+      profiles: [navigation]
+    '028-110':
+      parent: '028-100'
+      title: Primary Storage Unit
+      path: 020-029_Core-Aircraft-Systems/028_Energy-Carrier-Storage-and-Distribution/028-100_Energy-Carrier-Storage/028-110_Primary-Storage-Unit/README.md
+      profiles: [system]
+    '030-039':
+      parent: S-ATLAS
+      title: Protection and Mechanical Systems
+      path: 030-039_Protection-and-Mechanical-Systems/README.md
+      profiles: [navigation]
+    '032':
+      parent: '030-039'
+      title: Landing Gear
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/README.md
+      profiles: [navigation]
+    '032-100':
+      parent: '032'
+      title: Main Landing Gear and Doors
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-100_Main-Landing-Gear-and-Doors/README.md
+      profiles: [navigation]
+    '032-110':
+      parent: '032-100'
+      title: Main Landing Gear Structure
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-100_Main-Landing-Gear-and-Doors/032-110_Main-Landing-Gear-Structure/README.md
+      profiles: [structure]
+    '032-300':
+      parent: '032'
+      title: Extension and Retraction
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-300_Extension-and-Retraction/README.md
+      profiles: [navigation]
+    '032-310':
+      parent: '032-300'
+      title: Main Gear Extension Retraction Electric EMA
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-300_Extension-and-Retraction/032-310_Main-Gear-Extension-Retraction-Electric-EMA/README.md
+      profiles: [system]
+  roles:
+    integration-designer: Integration designer
+    servicing-interface-lead: Servicing interface lead
+    integration-verifier: Integration verifier
+    interface-verification-lead: Interface verification lead
+    ramp-integration-coordinator: Ramp integration coordinator
+    aircraft-interface-lead: Aircraft interface lead
+    infrastructure-interface-lead: Ground infrastructure interface lead
+    ground-operator: Ground operations practitioner
+    operating-procedures-lead: Operator or handler procedures lead
+    objective-author: Environmental objective author
+    environmental-analysis-lead: Environmental analysis lead
+    finance-analyst: Sustainable finance analyst
+    financial-screening-lead: Financial screening lead
+    environmental-communications-lead: Environmental communications lead
+    claims-lead: Commercial claims lead
+    climate-analyst: Climate analyst
+    objective-verification-lead: Environmental objective verification lead
+    operational-data-analyst: Operational environmental data analyst
+    operator-reporting-lead: Operator reporting lead
+    storage-designer: Storage systems designer
+    safety-integration-lead: Safety integration lead
+    energy-carrier-specialist: Energy carrier quality specialist
+    carrier-specification-lead: Energy carrier specification lead
+    end-of-life-practitioner: End-of-life practitioner
+    component-disposition-lead: Component disposition lead
+    environmental-test-lead: Environmental test lead
+    qualification-lead: Equipment qualification lead
+    life-cycle-analyst: Life-cycle analyst
+    environmental-comparison-lead: Environmental comparison lead
+    environmental-certification-lead: Environmental certification lead
+    systems-engineering-lead: Systems engineering lead
+    requirements-lead: Requirements engineering lead
+    development-assurance-lead: Development assurance lead
+    safety-assessment-lead: Safety assessment lead
+    configuration-manager: Configuration manager
+    product-data-lead: Product data lead
+    simulation-credibility-lead: Modelling and simulation credibility lead
+    certification-lead: Certification lead
+    production-quality-lead: Production quality lead
+    safety-management-lead: Safety management lead
+    continuing-airworthiness-lead: Continuing airworthiness lead
+    maintenance-programme-lead: Maintenance programme lead
+    technical-publications-lead: Technical publications lead
+  node_pattern: S-ATLAS|0[0-9]{2}(?:-0[0-9]9|-[0-9]{2}0)?
+sources:
+  iso15288:
+    identifiers: [ISO/IEC/IEEE 15288:2023]
+    title: Systems and software engineering — System life cycle processes
+    publisher: ISO, IEC and IEEE
+    jurisdiction: International
+    type: Process standard
+    edition: Edition 2, 2023-05
+    access: publisher_scope
+    url: https://www.iso.org/standard/81702.html
+    locator: ISO catalogue page and abstract. The processes cover conception, development, production, utilization, support and retirement. Clause-level use needs the text.
+    checked_on: '2026-12-08'
+    scopes:
+      lifecycle: Life cycle processes for a system of interest and its elements, from conception to retirement
+  iso29148:
+    identifiers: [ISO/IEC/IEEE 29148:2018]
+    title: Systems and software engineering — Life cycle processes — Requirements engineering
+    publisher: ISO, IEC and IEEE
+    jurisdiction: International
+    type: Process standard
+    edition: Edition 2, 2018-11, last confirmed in 2024
+    access: publisher_scope
+    url: https://www.iso.org/standard/72089.html
+    locator: ISO catalogue page. Edition 3 is a draft at enquiry stage (ISO/IEC/IEEE DIS 29148, catalogue number 94091) that will replace this edition; catalogue it separately when it is published.
+    checked_on: '2026-12-08'
+    scopes:
+      requirements: Requirements engineering processes and their information items for systems and software
+  arp4754b:
+    identifiers: [SAE ARP4754B, EUROCAE ED-79B]
+    title: Guidelines for Development of Civil Aircraft and Systems
+    publisher: SAE International and EUROCAE
+    jurisdiction: International (industry)
+    type: Process recommended practice
+    edition: Revision B, 2023-12-20, published jointly
+    access: publisher_scope
+    url: https://saemobilus.sae.org/content/arp4754b
+    locator: SAE MOBILUS page, revised December 2023. The EUROCAE document history lists ED-79B of 2023-12-20 as latest. Detailed assignment of assurance levels moved to ARP4761A/ED-135. Recognition by the authorities is tracked in G11.
+    checked_on: '2026-12-08'
+    scopes:
+      development-assurance: Development of civil aircraft and systems, including development assurance and requirements validation
+    excerpt: https://www.eurocae.net/?p=20934
+  arp4761a:
+    identifiers: [SAE ARP4761A, EUROCAE ED-135]
+    title: Guidelines for Conducting the Safety Assessment Process on Civil Aircraft, Systems, and Equipment
+    publisher: SAE International and EUROCAE
+    jurisdiction: International (industry)
+    type: Process recommended practice
+    edition: Revision A, 2023-12-20, published jointly with ED-135
+    access: publisher_scope
+    url: https://saemobilus.sae.org/content/ARP4761A
+    locator: SAE MOBILUS scope. It may be used for compliance under 14 CFR/CS Parts 23, 25, 27 and 29, 14 CFR Parts 33 and 35, CS-E and CS-P. It does not address in-service safety assessment, which ARP5150A and ARP5151A cover, nor security threats.
+    checked_on: '2026-12-08'
+    scopes:
+      safety-assessment: Safety assessment of civil aircraft, systems and equipment during development
+  ac20-174:
+    identifiers: [FAA AC 20-174]
+    title: Development of Civil Aircraft and Systems
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Advisory circular
+    edition: Original issue, 2011-09-30, status active
+    access: official_text
+    url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1019527
+    locator: FAA advisory circular page and PDF, paragraph 1. It recognises SAE ARP4754A of 21 December 2010 as an acceptable method for establishing a development assurance process.
+    checked_on: '2026-12-08'
+    scopes:
+      recognition: FAA recognition of an industry development assurance document
+    excerpt: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-174.pdf
+  cm-dasa-002:
+    identifiers: [EASA CM-DASA-002]
+    title: Development Assurance Considerations in Product Certification
+    publisher: European Union Aviation Safety Agency
+    jurisdiction: European Union
+    type: Certification memorandum
+    edition: Issue 01, 2024-12-17
+    access: official_text
+    url: https://easa.europa.eu/sites/default/files/dfu/cm-dasa-002_issue-1_final.pdf
+    locator: Certification memorandum issued on 17 December 2024. The consultation page states its purpose, guidance on a structured approach to development assurance as detailed in ED-79B/ARP 4754B. EASA states that certification memoranda do not introduce or modify certification requirements.
+    checked_on: '2026-12-08'
+    scopes:
+      guidance: EASA guidance on structured development assurance in product certification
+    excerpt: https://www.easa.europa.eu/en/node/139382
+  iso10007:
+    identifiers: [ISO 10007:2017]
+    title: Quality management — Guidelines for configuration management
+    publisher: ISO
+    jurisdiction: International
+    type: Process guideline
+    edition: Edition 3, 2017-03, corrected version 2019-07
+    access: publisher_scope
+    url: https://www.iso.org/standard/70400.html
+    locator: ISO catalogue page. Edition 4 is a working draft (ISO/WD 10007, catalogue number 92170) that will replace it.
+    checked_on: '2026-12-08'
+    scopes:
+      configuration: Configuration management planning, identification, change control, status accounting and audit
+  eia649c:
+    identifiers: [SAE EIA-649C]
+    title: Configuration Management Standard
+    publisher: SAE International
+    jurisdiction: International (industry)
+    type: Process standard
+    edition: Revision C, 2019-02-07
+    access: publisher_scope
+    url: https://saemobilus.sae.org/content/EIA649C
+    locator: SAE MOBILUS page. Five configuration management functions and their principles. The companions EIA-649-1 (defence contracts) and EIA-649-2A (aeronautics and space acquisition) are separate documents.
+    checked_on: '2026-12-08'
+    scopes:
+      configuration: Configuration management functions and principles
+  step242:
+    identifiers: [ISO 10303-242:2025]
+    title: 'Industrial automation systems and integration — Product data representation and exchange — Part 242: Application protocol: Managed model-based 3D engineering'
+    publisher: ISO
+    jurisdiction: International
+    type: Data exchange standard
+    edition: Edition 4, 2025-08
+    access: publisher_scope
+    url: https://www.iso.org/standard/84300.html
+    locator: ISO catalogue page (stored copy read). Conformance classes and the exchange profile are agreed per programme and partner.
+    checked_on: '2026-12-08'
+    scopes:
+      product-data: Exchange and long-term archiving of model-based 3D product definitions
+  nasa7009:
+    identifiers: [NASA-STD-7009B]
+    title: Standard for Models and Simulations
+    publisher: National Aeronautics and Space Administration
+    jurisdiction: United States (NASA)
+    type: Process standard
+    edition: Revision B with Change 1; the NASA page shows document date 03/05/2024
+    access: publisher_scope
+    url: https://standards.nasa.gov/standard/nasa/nasa-std-7009
+    locator: NASA Technical Standards System page, status active. The same page shows a change date of 12/07/2016, earlier than the document date; read the document history before citing the change.
+    checked_on: '2026-12-08'
+    scopes:
+      credibility: Credibility of models and simulations whose results support decisions
+  as9102:
+    identifiers: [SAE AS9102C, EN 9102:2024]
+    title: Aerospace Series — First Article Inspection Requirements
+    publisher: IAQG, through SAE International and ASD-STAN
+    jurisdiction: International (industry)
+    type: Process standard
+    edition: Revision C (AS9102C-2023, EN 9102:2024)
+    access: publisher_scope
+    url: https://webstore.ansi.org/standards/sae/sae9102c2023
+    locator: ANSI catalogue page for SAE AS 9102C-2023, listed as most recent. IAQG published a summary of changes from B to C on 2023-07-11. The transition terms were not checked.
+    checked_on: '2026-12-08'
+    scopes:
+      first-article: First article inspection of production parts and assemblies
+    excerpt: https://ma.iaqg.org/wp-content/uploads/2019/10/9102_Changes_07112023.pdf
+  as9100:
+    identifiers: [SAE AS9100D, EN 9100:2018, JIS Q 9100:2016]
+    title: Quality Management Systems — Requirements for Aviation, Space, and Defense Organizations
+    publisher: International Aerospace Quality Group (IAQG)
+    jurisdiction: International (industry)
+    type: Quality management system standard
+    edition: Revision D (AS9100 Rev D, 2016-09-20; EN 9100:2018, 2018-05-30)
+    access: publisher_scope
+    url: https://iaqg.org/wp-content/uploads/2026/02/2026-02-13-Standards-Register-for-Publication.pdf
+    locator: IAQG Standards Register, revision of February 2026, row 9100. Certification bodies announce a revision to be published as IA9100 in late 2026 or early 2027; its publication was not verified on 2026-12-08.
+    checked_on: '2026-12-08'
+    scopes:
+      quality-system: Quality management system of organisations that design, produce or maintain aviation products
+  msg3:
+    identifiers: [A4A MSG-3]
+    title: Operator/Manufacturer Scheduled Maintenance Development
+    publisher: Airlines for America (A4A)
+    jurisdiction: International (industry, used through the IMRBPB process)
+    type: Process document
+    edition: Revision 2022.1 of Volumes 1 and 2, as cited by an EASA IMRBPB issue paper of March 2024
+    access: public_excerpt
+    url: https://easa.europa.eu/en/document-library/imrbpb-issue-papers
+    locator: Revision read from IMRBPB issue paper CIP CASA 2024-01. Minutes on the EASA site state that an MSG-3 revision 2025 was expected; its publication and the A4A catalogue were not checked. Volume 1 covers fixed-wing aircraft, Volume 2 rotorcraft.
+    checked_on: '2026-12-08'
+    scopes:
+      scheduled-maintenance: Decision logic for initial scheduled maintenance tasks and intervals
+    excerpt: https://www.easa.europa.eu/et/downloads/139644/en
+  ispec2200:
+    identifiers: [ATA iSpec 2200]
+    title: 'iSpec 2200: Information Standards for Aviation Maintenance'
+    publisher: Airlines for America (A4A)
+    jurisdiction: International (industry)
+    type: Information standard
+    edition: Revision 2025.1
+    access: publisher_scope
+    url: https://publications.airlines.org/products/ispec-2200-information-standards-for-aviation-maintenance-revision-2025-1
+    locator: A4A catalogue page. It includes the industry numbering of aircraft systems (chapter numbers). A later revision was not found on 2026-12-08.
+    checked_on: '2026-12-08'
+    scopes:
+      maintenance-information: Content, structure and exchange of aircraft maintenance information
+  s1000d:
+    identifiers: [S1000D]
+    title: International specification for technical publications
+    publisher: S1000D Steering Committee
+    jurisdiction: International (industry)
+    type: Information specification
+    edition: Issue 6, the latest issue listed on 2026-12-08
+    access: publisher_scope
+    url: https://s-series.org/s1000d
+    locator: s-series.org states that the latest released issue is Issue 6. users.s1000d.org lists no later issue (stored copy, retrieval date unknown). A search for a later issue on 2026-12-08 found none.
+    checked_on: '2026-12-08'
+    scopes:
+      data-modules: Data modules, common source database and business rules for technical publications
+  lca:
+    identifiers: [ISO 14040:2006]
+    title: Environmental management — Life cycle assessment — Principles and framework
+    publisher: ISO
+    jurisdiction: International
+    type: Process standard
+    edition: 2006, base edition examined
+    access: publisher_scope
+    url: https://www.iso.org/standard/37456.html
+    locator: Public scope on LCA goal and scope. Check amendments and full clauses for normative use. Record carried from the pilot register.
+    checked_on: '2026-12-08'
+    scopes:
+      lca: Goal, system boundary and comparability of an LCA study
+  afra:
+    identifiers: [AFRA BMP for Disassembly, AFRA BMP for Recycling]
+    title: Best Management Practice for Management of Used Aircraft Parts and Assemblies and for Recycling of Aircraft Materials
+    publisher: Aircraft Fleet Recycling Association (AFRA)
+    jurisdiction: International (industry)
+    type: Industry best practice and accreditation basis
+    edition: Revision 5.2, effective 2026-01-01
+    access: publisher_scope
+    url: https://afraassociation.org/afra-best-management-practice-bmp/
+    locator: AFRA page. Revision 5.2 of the disassembly and recycling guides and a new dismantling guide took effect on 1 January 2026 and serve accreditation audits.
+    checked_on: '2026-12-08'
+    scopes:
+      disassembly: Disassembly of aircraft and engines and management of the removed parts
+      recycling: Recycling of aircraft materials at the end of service life
+  espr:
+    identifiers: [Regulation (EU) 2024/1781]
+    title: Framework for the setting of ecodesign requirements for sustainable products
+    publisher: European Parliament and Council
+    jurisdiction: European Union
+    type: Regulation
+    edition: Text published in the Official Journal on 2024-06-28
+    access: official_text
+    url: https://eur-lex.europa.eu/eli/reg/2024/1781/2024-06-28/eng
+    locator: EUR-Lex text. Obligations arise only from product-specific delegated acts. The working plan 2025–2030 names no aircraft or aircraft part (source espr-plan).
+    checked_on: '2026-12-08'
+    scopes:
+      ecodesign: Framework for ecodesign requirements and the digital product passport
+  espr-plan:
+    identifiers: [COM(2025) 187 final]
+    title: Ecodesign for Sustainable Products and Energy Labelling Working Plan 2025-2030
+    publisher: European Commission
+    jurisdiction: European Union
+    type: Commission communication
+    edition: Communication of 16 April 2025
+    access: official_text
+    url: https://data.consilium.europa.eu/doc/document/ST-8225-2025-INIT/en/pdf
+    locator: Council transmission of COM(2025) 187 final (stored copy read). Priority final products are textiles and apparel, furniture, tyres and mattresses; intermediate products are iron and steel and aluminium; horizontal measures cover repairability and recycled content and recyclability of electrical and electronic equipment. Aircraft, aviation and aircraft parts are not mentioned.
+    checked_on: '2026-12-08'
+    scopes:
+      priorities: Product groups prioritised for ecodesign requirements in 2025–2030
+  easa-eol:
+    identifiers: [EASA, Sustainability in the end-of-life phase of aircraft]
+    title: Sustainability in the end-of-life phase of aircraft
+    publisher: European Union Aviation Safety Agency
+    jurisdiction: European Union
+    type: Authority information page
+    edition: Web page, undated, read on 2026-12-08
+    access: public_excerpt
+    url: https://easa.europa.eu/en/light/topics/sustainability-end-life-phase-aircraft
+    locator: EASA states that road vehicles have specific EU end-of-life directives while aircraft have no specific regulation, and that an aircraft at end of life falls under the general waste legislation for its materials, including the Waste Framework Directive.
+    checked_on: '2026-12-08'
+    scopes:
+      end-of-life: Regulatory situation of aircraft at end of life in the European Union
+  eu-basic:
+    identifiers: [Regulation (EU) 2018/1139]
+    title: Common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency
+    publisher: European Parliament and Council
+    jurisdiction: European Union
+    type: Regulation
+    edition: Consolidated text of 2026-08-02 (02018R1139-20260802)
+    access: official_text
+    url: https://eur-lex.europa.eu/eli/reg/2018/1139/2026-08-02/eng
+    locator: EUR-Lex consolidated text, a documentation tool without legal effect; the texts published in the Official Journal are authentic. The regulation covers, among other domains, airworthiness and environmental protection.
+    checked_on: '2026-12-08'
+    scopes:
+      airworthiness: Framework and essential requirements for the airworthiness and environmental protection of products
+  part21-eu:
+    identifiers: [Regulation (EU) No 748/2012]
+    title: Airworthiness and environmental certification of aircraft and related products, parts and appliances, and capability of design and production organisations (Part 21)
+    publisher: European Commission
+    jurisdiction: European Union
+    type: Regulation
+    edition: As amended; EASA Easy Access Rules, revision from November 2025
+    access: publisher_scope
+    url: https://www.easa.europa.eu/en/document-library/general-publications/easy-access-rules-initial-airworthiness
+    locator: EASA page of the Easy Access Rules, revision from November 2025, which incorporates among others Delegated Regulations (EU) 2024/1108 and 2025/1065 and Implementing Regulations (EU) 2024/1110 and 2025/2293. Delegated Regulation (EU) 2026/56 of 23 October 2025 amends the certificate of airworthiness provisions; check the EUR-Lex consolidated text for the state in force.
+    checked_on: '2026-12-08'
+    scopes:
+      type-certification: Type certification and design organisation approval
+      production: Production organisation approval and release of products and parts
+  part21-us:
+    identifiers: [14 CFR Part 21]
+    title: Certification Procedures for Products and Articles
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Regulation
+    edition: Current text in the eCFR; the page read showed Title 14 up to date as of 6/16/2026
+    access: official_text
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-21
+    locator: eCFR, an authoritative but unofficial edition of the CFR. Subparts cover type certificates, production certificates, airworthiness certificates, PMA and TSO approvals.
+    checked_on: '2026-12-08'
+    scopes:
+      type-certification: Design approvals
+      production: Production approvals
+  caw:
+    identifiers: [Regulation (EU) No 1321/2014]
+    title: Continuing airworthiness of aircraft and aeronautical products, parts and appliances, and approval of organisations and personnel involved in these tasks
+    publisher: European Commission
+    jurisdiction: European Union
+    type: Regulation
+    edition: As amended; EASA Easy Access Rules published on 2025-09-10
+    access: publisher_scope
+    url: https://easa.europa.eu/en/regulations/continuing-airworthiness
+    locator: EASA regulations page. EASA states that Regulation (EU) 2025/111 is not incorporated in the September 2025 revision and will be in the next. Annexes Part-M, Part-145, Part-66, Part-147 and Part-T.
+    checked_on: '2026-12-08'
+    scopes:
+      continuing-airworthiness: Continuing airworthiness, maintenance organisations and certifying staff
+  airops:
+    identifiers: [Regulation (EU) No 965/2012]
+    title: Technical requirements and administrative procedures related to air operations
+    publisher: European Commission
+    jurisdiction: European Union
+    type: Regulation
+    edition: Consolidated text of 2026-02-22
+    access: official_text
+    url: https://eur-lex.europa.eu/eli/reg/2012/965/2026-02-22/eng/pdf
+    locator: EUR-Lex consolidated PDF. The EASA Easy Access Rules for Air Operations, Revision 24 of March 2026, add the AMC and GM.
+    checked_on: '2026-12-08'
+    scopes:
+      operations: Requirements on air operations and operators
+  annex19:
+    identifiers: [ICAO Annex 19]
+    title: Safety Management
+    publisher: International Civil Aviation Organization
+    jurisdiction: International (ICAO Contracting States)
+    type: Standards and Recommended Practices
+    edition: Second edition (July 2016), with Amendment 2 applicable from 2026-11-26
+    access: publisher_scope
+    url: https://www.icao.int/safety/safetymanagement/Pages/default.aspx
+    locator: ICAO safety management page. Amendment 2 was adopted on 23 June 2025 (State letter AN 25/64 of 18 July 2025), effective on 4 November 2025 and applicable on 26 November 2026. The second edition superseded earlier editions on 7 November 2019.
+    checked_on: '2026-12-08'
+    scopes:
+      safety-management: State safety programme and the safety management systems of service providers
+  annex16-3:
+    identifiers: [ICAO Annex 16, Volume III]
+    title: Environmental Protection — Volume III — Aeroplane CO2 Emissions
+    publisher: International Civil Aviation Organization
+    jurisdiction: International (ICAO Contracting States)
+    type: Standards and Recommended Practices
+    edition: Second Edition, August 2026
+    access: publisher_scope
+    url: https://store.icao.int/annex-16-environmental-protection-volume-iii-aeroplane-co2-emissions
+    locator: ICAO store page. It follows the first edition of July 2017 and its Amendments 1 and 2. Volumes I (noise) and II (engine emissions) were not checked in W1.
+    checked_on: '2026-12-08'
+    scopes:
+      co2: Certification of aeroplane CO2 emissions
+events:
+  air4757:
+    source: arp4754b
+    date: '2026-06-11'
+    type: related_act
+    fact: SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026.
+    url: https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice
+  annex19-amdt2:
+    source: annex19
+    date: '2026-11-26'
+    type: application
+    fact: Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026.
+    url: https://www.icao.int/safety/safetymanagement/Pages/default.aspx
+questions:
+  lifecycle-processes:
+    text: Which life-cycle processes frame the engineering of this item, and how are they tailored?
+    reader: systems-engineering-lead
+  requirements-engineering:
+    text: How are the requirements of this item elicited, written, validated and traced?
+    reader: requirements-lead
+  information-architecture:
+    text: Which specifications structure the technical information that will describe this item?
+    reader: technical-publications-lead
+  lca-boundary:
+    text: Which functional unit and system boundary define the environmental objective?
+    reader: objective-author
+  development-assurance:
+    text: Which development assurance process allocates and justifies the assurance of this function or system?
+    reader: development-assurance-lead
+  safety-assessment-plan:
+    text: Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements?
+    reader: safety-assessment-lead
+  configuration-control:
+    text: How is the configuration of this item identified, changed, accounted for and audited?
+    reader: configuration-manager
+  product-data-exchange:
+    text: In which neutral format is the product definition of this item exchanged and archived?
+    reader: product-data-lead
+  circular-design:
+    text: Which legal frame sets circularity and product-information requirements for this item?
+    reader: environmental-analysis-lead
+  model-credibility:
+    text: How is the credibility of a model or simulation that produces evidence about this item established?
+    reader: simulation-credibility-lead
+  certification-frame:
+    text: Within which legal frame, and by which approval route, is the design of this item certified?
+    reader: certification-lead
+  safety-assessment-evidence:
+    text: Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives?
+    reader: certification-lead
+  scheduled-maintenance:
+    text: Which logic derives the scheduled maintenance tasks and intervals of this item?
+    reader: maintenance-programme-lead
+  environmental-certification:
+    text: Which environmental certification standard applies to the aircraft class that this item helps define?
+    reader: environmental-certification-lead
+  production-approval:
+    text: Under which production approval and quality management system is this item produced and released?
+    reader: production-quality-lead
+  first-article:
+    text: How is the first production article of this item verified against its design definition?
+    reader: production-quality-lead
+  operations-frame:
+    text: Which operating rules frame the use of this item in service?
+    reader: operating-procedures-lead
+  safety-management:
+    text: Into which safety management system do the hazards and occurrences of this item flow in service?
+    reader: safety-management-lead
+  continuing-airworthiness:
+    text: Which rules govern the continuing airworthiness and maintenance of this item?
+    reader: continuing-airworthiness-lead
+  end-of-life:
+    text: Which practices govern the disassembly, reuse and recycling of this item at retirement?
+    reader: end-of-life-practitioner
+links:
+  B01:
+    node: S-ATLAS
+    stage: LC-A
+    decision: lifecycle-processes
+    source: iso15288
+    kind: process
+    scope: [lifecycle]
+    owner: [systems-engineering-lead]
+    covers: A common set of life-cycle processes from which the programme builds its life-cycle model and plans.
+    stops_at: The standard names processes; the programme tailors them and decides the life-cycle model. It does not replace the LC-letter stages of the binding.
+    evidence: Tailored process set and life-cycle model of the programme, with the rationale of the tailoring.
+    home: Programme systems engineering management plan
+    check: Read the ISO catalogue page. Confirm the edition and obtain the text for clause-level tailoring.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, function, interface, activity, information, architecture class]
+  B02:
+    node: S-ATLAS
+    stage: LC-A
+    decision: requirements-engineering
+    source: iso29148
+    kind: process
+    scope: [requirements]
+    owner: [requirements-lead]
+    covers: Processes and information items for eliciting, specifying, validating and tracing requirements.
+    stops_at: Requirement values belong to the programme. Edition 3 is in draft; its changes are not known here.
+    evidence: Requirements specification and traceability records of the item, with validation status.
+    home: Programme requirements baseline (ReqBS)
+    check: Read the ISO catalogue page and the status of DIS 29148 (catalogue number 94091). Record the edition used.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, function, interface, architecture class]
+  B03:
+    node: S-ATLAS
+    stage: LC-B
+    decision: development-assurance
+    source: arp4754b
+    kind: process
+    scope: [development-assurance]
+    owner: [development-assurance-lead]
+    covers: A development process for aircraft and systems with development assurance and requirements validation.
+    stops_at: Authority recognition of revision B is partial (G11). The assurance levels and their allocation belong to the programme safety assessment.
+    evidence: Development assurance plan with function and item assurance levels and their justification.
+    home: Programme development assurance plan
+    check: Read the SAE page and the EUROCAE document history. Check the AIR4757 event and the authority guidance that the programme will use.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: [G11]
+    descendants: true
+    profiles: [system, function, interface]
+  B04:
+    node: S-ATLAS
+    stage: LC-B
+    decision: development-assurance
+    source: ac20-174
+    kind: frame
+    scope: [recognition]
+    owner: [development-assurance-lead]
+    covers: FAA recognition of ARP4754A as an acceptable method for a development assurance process.
+    stops_at: It recognises revision A, not revision B. Whether its use covers a process built on revision B is open (G11).
+    evidence: Statement in the certification plan of the revision used and the recognition relied on.
+    home: Programme certification plan
+    check: Read the FAA advisory circular page and paragraph 1 of the PDF. Check for a later revision of the AC.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: [G11]
+    descendants: true
+    profiles: [system, function, interface]
+  B05:
+    node: S-ATLAS
+    stage: LC-B
+    decision: development-assurance
+    source: cm-dasa-002
+    kind: frame
+    scope: [guidance]
+    owner: [development-assurance-lead]
+    covers: EASA guidance on a structured development assurance approach as detailed in ED-79B/ARP4754B, across product types.
+    stops_at: A certification memorandum gives guidance; it does not introduce or modify certification requirements. The product type and certification basis select what applies.
+    evidence: Mapping of the development assurance plan to the memorandum, where the programme uses it.
+    home: Programme certification plan
+    check: Read the CM PDF of 17 December 2024 and its consultation page. Check for a later issue.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: [G11]
+    descendants: true
+    profiles: [system, function, interface]
+  B06:
+    node: S-ATLAS
+    stage: LC-B
+    decision: safety-assessment-plan
+    source: arp4761a
+    kind: process
+    scope: [safety-assessment]
+    owner: [safety-assessment-lead]
+    covers: Functional hazard assessment and preliminary safety assessments that derive safety requirements.
+    stops_at: It does not cover in-service safety assessment or security threats. Structural failure is governed by the structural requirements of the certification basis.
+    evidence: Functional hazard assessment and preliminary safety assessment with the derived safety requirements.
+    home: Programme safety assessment
+    check: Read the SAE scope. Confirm the joint ED-135 identity and the edition used.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, function, interface]
+  B07:
+    node: S-ATLAS
+    stage: LC-J
+    decision: safety-assessment-evidence
+    source: arp4761a
+    kind: process
+    scope: [safety-assessment]
+    owner: [safety-assessment-lead]
+    covers: System safety assessment that closes the failure conditions against their objectives.
+    stops_at: Compliance is shown against the certification basis, which the programme agrees with the authority.
+    evidence: System safety assessment and its traceability to the functional hazard assessment.
+    home: Programme compliance record
+    check: Read the SAE scope. Confirm the edition accepted in the certification basis.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, function, interface]
+  B08:
+    node: S-ATLAS
+    stage: LC-C
+    decision: configuration-control
+    source: iso10007
+    kind: process
+    scope: [configuration]
+    owner: [configuration-manager]
+    covers: Guidance on configuration identification, change control, status accounting and audit from concept to disposal.
+    stops_at: Guidance only. Baselines, items and change authority belong to the programme. Edition 4 is in preparation.
+    evidence: Configuration management plan, baselines and change records of the item.
+    home: Programme configuration management plan
+    check: Read the ISO catalogue page and the status of the working draft (catalogue number 92170).
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, interface, information]
+  B09:
+    node: S-ATLAS
+    stage: LC-C
+    decision: configuration-control
+    source: eia649c
+    kind: process
+    scope: [configuration]
+    owner: [configuration-manager]
+    covers: The five configuration management functions and their principles.
+    stops_at: Contractual requirements come from companion documents or from the programme.
+    evidence: Configuration management plan mapped to the five functions.
+    home: Programme configuration management plan
+    check: Read the SAE page. Confirm the revision used.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, interface, information]
+  B10:
+    node: S-ATLAS
+    stage: LC-C
+    decision: product-data-exchange
+    source: step242
+    kind: process
+    scope: [product-data]
+    owner: [product-data-lead]
+    covers: A neutral format for exchanging and archiving model-based 3D product definitions.
+    stops_at: Conformance classes, validation properties and the partners' profile are agreed by the programme.
+    evidence: Data exchange agreement naming the edition, conformance classes and validation properties.
+    home: Programme product data management plan
+    check: Read the ISO catalogue page. Confirm edition 4 and the conformance classes used.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure]
+  B11:
+    node: S-ATLAS
+    stage: LC-D
+    decision: model-credibility
+    source: nasa7009
+    kind: process
+    scope: [credibility]
+    owner: [simulation-credibility-lead]
+    covers: A method for assessing and reporting the credibility of models and simulations used for decisions.
+    stops_at: Published for NASA programmes. This source does not establish acceptance of simulation results as evidence for civil certification.
+    evidence: Credibility assessment of each model whose results are used as evidence, with its intended use.
+    home: Programme verification plan
+    check: Read the NASA standards page and the document history of revision B.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, function]
+  B12:
+    node: S-ATLAS
+    stage: LC-J
+    decision: certification-frame
+    source: eu-basic
+    kind: frame
+    scope: [airworthiness]
+    owner: [certification-lead]
+    covers: The EU legal frame and essential requirements for the airworthiness and environmental protection of products.
+    stops_at: The competent authority, the certification basis and the product category are programme decisions.
+    evidence: Certification basis and compliance programme agreed with the competent authority.
+    home: Programme certification plan
+    check: Read the EUR-Lex consolidated text and check for a later consolidation.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, function, interface, activity, information, architecture class]
+  B13:
+    node: S-ATLAS
+    stage: LC-J
+    decision: certification-frame
+    source: part21-eu
+    kind: frame
+    scope: [type-certification]
+    owner: [certification-lead]
+    covers: EU procedures for type certification and design organisation approval.
+    stops_at: The certification specifications are chosen by product category in the certification basis. The text in force must be read on EUR-Lex.
+    evidence: Application, certification basis and compliance documentation of the type design.
+    home: Programme certification plan
+    check: Read the EASA Easy Access Rules page and the EUR-Lex consolidated text, including Delegated Regulation (EU) 2026/56.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, function, interface, activity, information, architecture class]
+  B14:
+    node: S-ATLAS
+    stage: LC-J
+    decision: certification-frame
+    source: part21-us
+    kind: frame
+    scope: [type-certification]
+    owner: [certification-lead]
+    covers: US procedures for design approvals.
+    stops_at: Pertinent where the FAA is the certifying or validating authority, which the programme decides.
+    evidence: Application and certification basis agreed with the FAA, where it applies.
+    home: Programme certification plan
+    check: Read the eCFR part and note its currency date.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, function, interface, activity, information, architecture class]
+  B15:
+    node: S-ATLAS
+    stage: LC-K
+    decision: production-approval
+    source: part21-eu
+    kind: frame
+    scope: [production]
+    owner: [production-quality-lead]
+    covers: EU production organisation approval and the release of products, parts and appliances.
+    stops_at: The production route and organisation are programme decisions.
+    evidence: Production organisation approval and release documentation.
+    home: Programme production plan
+    check: Read the EASA Easy Access Rules page and the EUR-Lex consolidated text.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, interface]
+  B16:
+    node: S-ATLAS
+    stage: LC-K
+    decision: production-approval
+    source: as9100
+    kind: process
+    scope: [quality-system]
+    owner: [production-quality-lead]
+    covers: Quality management system requirements for aviation, space and defence organisations.
+    stops_at: A revision to be published as IA9100 is announced; the edition in force for an organisation is fixed by its certificate.
+    evidence: Quality management system certificate and its scope.
+    home: Supplier and production quality records
+    check: Read the IAQG Standards Register and check for IA9100 publication.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, interface]
+  B17:
+    node: S-ATLAS
+    stage: LC-K
+    decision: first-article
+    source: as9102
+    kind: process
+    scope: [first-article]
+    owner: [production-quality-lead]
+    covers: First article inspection of production parts and assemblies against their design definition.
+    stops_at: The transition terms from revision B to C were not checked.
+    evidence: First article inspection reports for the production configuration.
+    home: Production quality records
+    check: Read the catalogue entries for AS9102C and EN 9102:2024 and the IAQG summary of changes.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure]
+  B18:
+    node: S-ATLAS
+    stage: LC-L
+    decision: operations-frame
+    source: airops
+    kind: frame
+    scope: [operations]
+    owner: [operating-procedures-lead]
+    covers: EU requirements on air operations that shape what an operator needs to know about the item.
+    stops_at: The type of operation and the operator are programme and operator decisions.
+    evidence: Operational documentation and procedures that use the item.
+    home: Operator documentation
+    check: Read the EUR-Lex consolidated text and the current Easy Access Rules revision.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, function, interface, activity, information]
+  B19:
+    node: S-ATLAS
+    stage: LC-L
+    decision: safety-management
+    source: annex19
+    kind: frame
+    scope: [safety-management]
+    owner: [safety-management-lead]
+    covers: The international frame for state safety programmes and service-provider safety management systems.
+    stops_at: Applies through national and EU rules. Amendment 2 is now applicable; its effect on this reference is not yet reviewed.
+    evidence: Hazard and occurrence data of the item in the safety management system of the organisations concerned.
+    home: Safety management records of the operator and of the design and production organisations
+    check: Read the ICAO safety management page and the State letter on Amendment 2.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, function, interface, activity]
+  B20:
+    node: S-ATLAS
+    stage: LC-M
+    decision: continuing-airworthiness
+    source: caw
+    kind: frame
+    scope: [continuing-airworthiness]
+    owner: [continuing-airworthiness-lead]
+    covers: EU rules for continuing airworthiness, maintenance organisations and certifying staff.
+    stops_at: The Easy Access Rules lag behind Regulation (EU) 2025/111; the text in force must be read on EUR-Lex.
+    evidence: Maintenance programme and continuing airworthiness records of the item.
+    home: Continuing airworthiness records
+    check: Read the EASA regulations page and the EUR-Lex consolidated text.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, interface, activity]
+  B21:
+    node: S-ATLAS
+    stage: LC-J
+    decision: scheduled-maintenance
+    source: msg3
+    kind: process
+    scope: [scheduled-maintenance]
+    owner: [maintenance-programme-lead]
+    covers: Decision logic for initial scheduled maintenance tasks and intervals, used in the maintenance review board process.
+    stops_at: Revision read from an authority document, not from the publisher. A revision 2025 was announced and not verified.
+    evidence: Maintenance review board report or equivalent analysis covering the item.
+    home: Programme maintenance review board report
+    check: Read the IMRBPB issue papers page and check the A4A catalogue for the current revision.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure]
+  B22:
+    node: S-ATLAS
+    stage: LC-A
+    decision: information-architecture
+    source: s1000d
+    kind: process
+    scope: [data-modules]
+    owner: [technical-publications-lead]
+    covers: Data modules, a common source database and business rules from which the programme's publications are produced.
+    stops_at: The issue adopted and the business rules belong to the programme. Issue 6 is the latest found; a later issue was not found.
+    evidence: Programme business rules, data module requirements list and the issue adopted.
+    home: Programme publication architecture
+    check: Read s-series.org and the S1000D user site. Confirm the latest released issue.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, function, interface, activity, information]
+  B23:
+    node: S-ATLAS
+    stage: LC-A
+    decision: information-architecture
+    source: ispec2200
+    kind: process
+    scope: [maintenance-information]
+    owner: [technical-publications-lead]
+    covers: Content, structure and exchange of maintenance information, including the chapter numbering of aircraft systems.
+    stops_at: S-ATLAS codes are not ATA chapters; an ATA mapping is a cross-reference only.
+    evidence: Programme statement of the standard and revision used for maintenance information.
+    home: Programme publication architecture
+    check: Read the A4A catalogue page. Confirm the revision.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [system, structure, function, interface, activity, information]
+  B24:
+    node: S-ATLAS
+    stage: LC-J
+    decision: environmental-certification
+    source: annex16-3
+    kind: frame
+    scope: [co2]
+    owner: [environmental-certification-lead]
+    covers: The international standard for certification of aeroplane CO2 emissions.
+    stops_at: Applicability depends on the aeroplane class and on its adoption in national and EU rules. Noise and engine emissions volumes were not checked.
+    evidence: CO2 emissions evaluation for the aeroplane type, where the standard applies.
+    home: Programme environmental certification record
+    check: Read the ICAO store page. Confirm the edition and its adoption by the competent authority.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [architecture class]
+  B25:
+    node: S-ATLAS
+    stage: LC-A
+    decision: lca-boundary
+    source: lca
+    kind: process
+    scope: [lca]
+    owner: [environmental-analysis-lead]
+    covers: LCA goal and scope, and the definition of a comparable environmental objective.
+    stops_at: Mission, functional unit, inventory, thresholds and allocation belong to the downstream study.
+    evidence: Documented functional unit, boundary and comparison basis for the objective.
+    home: Programme TLAR and environmental dossier
+    check: Check the ISO abstract. Obtain the edition, amendments and text for clause-level use.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles: [information]
+  B26:
+    node: S-ATLAS
+    stage: LC-C
+    decision: circular-design
+    source: espr
+    kind: frame
+    scope: [ecodesign]
+    owner: [environmental-analysis-lead]
+    covers: The EU framework for ecodesign requirements and the digital product passport.
+    stops_at: Obligations arise only from product-specific delegated acts, and none covers aircraft (G12).
+    evidence: Legal review of whether any delegated act applies to the item or its parts.
+    home: Programme environmental dossier
+    check: Read the EUR-Lex text and the current working plan. Search for delegated acts that name aircraft parts.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: [G12]
+    descendants: true
+    profiles: [system, structure]
+  B27:
+    node: S-ATLAS
+    stage: LC-N
+    decision: end-of-life
+    source: afra
+    kind: process
+    scope: [disassembly, recycling]
+    owner: [end-of-life-practitioner]
+    covers: Industry best practice for disassembly, parts management and material recycling at the end of service life.
+    stops_at: An industry practice used for accreditation, not a regulation. No aircraft-specific end-of-life regulation exists in the EU (G13).
+    evidence: End-of-life plan of the item with disassembly, parts disposition and recycling routes.
+    home: Programme end-of-life plan
+    check: Read the AFRA page. Confirm the revision in force.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: [G13]
+    descendants: true
+    profiles: [system, structure]
+overrides: []
+gaps:
+  G11:
+    type: edition-recognition
+    state: open
+    since: '2026-12-08'
+    nodes: [S-ATLAS]
+    sources: [arp4754b, ac20-174, cm-dasa-002]
+    question: Which authority guidance recognises ARP4754B/ED-79B as an acceptable development assurance method?
+    exit: An FAA or EASA acceptable means of compliance or advisory circular that cites revision B, or an authority statement that revision A remains the recognised baseline.
+    home: Development assurance plan and certification basis of the programme
+  G12:
+    type: regulatory-question
+    state: open
+    since: '2026-12-08'
+    nodes: [S-ATLAS]
+    sources: [espr, espr-plan]
+    question: Does any ecodesign requirement under Regulation (EU) 2024/1781 apply to an aircraft or to an aircraft part?
+    exit: A delegated act or a working-plan entry that covers aircraft or aircraft parts, or an authoritative statement that excludes them.
+    home: Environmental dossier and legal review of the programme
+  G13:
+    type: regulatory-question
+    state: open
+    since: '2026-12-08'
+    nodes: [S-ATLAS]
+    sources: [easa-eol, afra]
+    question: Which binding rules govern the end-of-life treatment of an aircraft beyond general waste law?
+    exit: An aircraft-specific end-of-life instrument, or an authority position that general waste law and industry practice suffice.
+    home: End-of-life plan of the programme
