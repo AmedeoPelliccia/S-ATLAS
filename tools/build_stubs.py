@@ -16,20 +16,22 @@ A stub carries the identity of a node, its place, its children and the source of
 It carries no doctrine. A README is a stub while its front matter says status: stub; the audited text replaces it.
 
 Closure groups: when the tree renamed a former group NNN-900 of the source into the closure group, the text of the
-former group, with any overview merged into it, is the source of the Delta NNN-980 (README of the band, "Opening,
-closure and Delta"). The closure group itself then has no source.
+former group, with any overview merged into it, goes to the node named by the field former_text_to of the tree;
+without that field, to the node of the chapter that carries the former title, or else to the Delta NNN-980
+(README of the band, "Opening, closure and Delta"). The closure group itself then has no source.
 """
 import argparse
 import csv
 import hashlib
 import json
 import pathlib
+import posixpath
 import re
 import subprocess
 import sys
 import urllib.parse
 
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 SOURCE_REPO = "https://github.com/AmedeoPelliccia/q-plus-a/tree"
 SOURCE_BAND = "01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q+ATLANTIDE/000-099_S-ATLAS"
 TITLE = r"[A-Za-z0-9][A-Za-z0-9-]*"
@@ -104,11 +106,12 @@ def source_url(sha, path):
     return f"{SOURCE_REPO}/{sha}/" + "/".join(urllib.parse.quote(s, safe="-_.~") for s in segments)
 
 
-def source_paragraph(code, paths, moved, sha, kids):
+def source_paragraph(code, paths, moved, sha):
+    """moved maps a closure group to (code, relative link) of the node that receives its former text."""
     if code in moved:
-        delta = moved[code]
-        folder = next(k for k in kids if code_of(k) == delta)
-        return f"**Source for the audit:** none. The text of the former group `{code}` of the source goes to the Delta [`{delta}`]({folder}/README.md)."
+        dest, link = moved[code]
+        where = f"the Delta [`{dest}`]({link})" if dest.endswith("-980") else f"[`{dest}`]({link})"
+        return f"**Source for the audit:** none. The text of the former group `{code}` of the source goes to {where}."
     if not paths:
         return "**Source for the audit:** none; the node is new in this tree."
     refs = [f"[`{p.rsplit('/', 1)[-1]}`]({source_url(sha, p)})" for p in paths]
@@ -126,11 +129,26 @@ def sources(tree, merged):
     moved = {}
     for n in tree["nodes"]:
         c = n["code"]
-        if n["level"] == "section" and c.endswith("-900") and n["origin"] == "canonical-renamed" and c[:3] + "-980" in by:
-            moved[c] = c[:3] + "-980"
-            src[moved[c]] = src[c] + src[moved[c]]
-            src[c] = []
+        if n["level"] != "section" or not c.endswith("-900") or n["origin"] != "canonical-renamed":
+            continue
+        dest = n.get("former_text_to")
+        if not dest:
+            former = norm(n["canonical_folder"][len(c) + 1:])
+            same = [m["code"] for m in tree["nodes"] if m["code"][:3] == c[:3] and m["code"] != c
+                    and norm(m["folder"][len(m["code"]) + 1:]) == former]
+            if len(same) > 1:
+                raise SystemExit(f"REFUSED: {c}: several nodes carry the former title: {same}")
+            dest = same[0] if same else c[:3] + "-980"
+        if dest not in by:
+            raise SystemExit(f"REFUSED: {c}: the node {dest} that receives the former text is not in the tree")
+        moved[c] = dest
+        src[dest] = src[c] + src[dest]
+        src[c] = []
     return src, moved
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
 def build_index(root):
@@ -271,7 +289,12 @@ def main(argv):
                     continue
                 held.discard(rel)
                 kids = sorted(set(kids_of.get(n["code"], [])) | set(children(d, depth)))
-                text = render_stub(p, kids, source_paragraph(n["code"], src[n["code"]], moved, a.source, kids))
+                links = {}
+                if n["code"] in moved:
+                    dest = moved[n["code"]]
+                    target = "/".join(parts(by[dest]) + ["README.md"])
+                    links[n["code"]] = (dest, posixpath.relpath(target, rel))
+                text = render_stub(p, kids, source_paragraph(n["code"], src[n["code"]], links, a.source))
                 readme = d / "README.md"
                 if not readme.exists():
                     plan["create"].append(rel)
@@ -295,11 +318,10 @@ def main(argv):
                     print(f"   refused  … {len(plan[k]) - 10} more")
         moves = sorted((c, d) for c, d in moved.items() if by[c]["range"] in want)
         if moves:
-            notes = {n["code"] for n in tree["nodes"] if "former content" in (n.get("note") or "")}
-            print(f"\nclosure groups whose former text goes to the Delta: {len(moves)}"
-                  f" (the notes of the tree say so for {sum(1 for _, d in moves if d in notes)})")
+            print(f"\nclosure groups whose former text goes elsewhere: {len(moves)}, "
+                  f"{sum(1 for _, d in moves if d.endswith('-980'))} to the Delta")
             for c, d in moves:
-                print(f"   {c} -> {d}  {by[c]['canonical_folder']}{'' if d in notes else '   (not in the notes of the tree)'}")
+                print(f"   {c} -> {d}  {by[c]['canonical_folder']}")
         if a.apply:
             for readme, text in writes:
                 readme.parent.mkdir(parents=True, exist_ok=True)
