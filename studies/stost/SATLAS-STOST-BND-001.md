@@ -2,7 +2,7 @@
 
 | Document ID | Version | Date | Status | Language |
 |---|---|---|---|---|
-| `SATLAS-STOST-BND-001` | 0.3.0 | 2026-12-08 | Working candidate for authority review | English |
+| `SATLAS-STOST-BND-001` | 0.4.0 | 2026-12-09 | Working candidate for authority review | English |
 
 The method is [STOST-SPEC-001](STOST-SPEC-001.md). Start with the [decision views](stost_views.md) to use the pilot or the [register](stost_pilot.yaml) to review its evidence. The views carry this binding's ID and a representation label.
 
@@ -73,11 +73,11 @@ Version 0.3.0 extends the binding for the band research of wave W1, recorded in 
 
 | Change | Content |
 |---|---|
-| Profiles | The eight profiles of PRP-002 v0.2.0: system, structure, function, interface, activity, information, governance and architecture class. `navigation` stays as the profile of index nodes until C12 is decided, because the validator requires one profile per node |
+| Profiles | The eight profiles of PRP-002 v0.2.0: system, structure, function, interface, activity, information, governance and architecture class. `navigation` stays as the profile of index nodes until C12 is decided, because the validator requires one profile per node. It is a value of the register, not a README field: index, pointer and closure READMEs carry no profile, as PRP-002 provides |
 | Roles | Thirteen class-level roles for process and frame decisions: systems engineering, requirements, development assurance, safety assessment, configuration, product data, modelling and simulation credibility, certification, production quality, safety management, continuing airworthiness, maintenance programme and technical publications. The thirty roles of 0.2.0 keep their IDs and labels |
 | Nodes | The band register embeds the root, ranges `020-029` and `030-039`, and the lineages of `028-110`, `032-110` and `032-310`. They resolve identically at the pinned `5246b89` and at `main` (`234445e`) |
-| Trial nodes | `028-110`, `032-110` and `032-310`, where W2 starts. Their profiles are working assumptions for the view |
-| References | Band references sit at the root, inherit explicitly and carry a profile filter, so index and governance nodes receive none |
+| Trial nodes | The root `S-ATLAS`, whose README carries the common sources (§6), and `028-110`, `032-110` and `032-310`, where W2 starts. The profiles of the last three are working assumptions for the view |
+| References | Band references sit at the root, inherit explicitly and carry a profile filter, so index and governance nodes below the root receive none. At the root they are direct whatever their filter, because the filter governs inheritance only; the root README shows them (§6) |
 
 ```sh
 python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml
@@ -86,9 +86,32 @@ python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml --imp
 python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml --impact annex19-amdt2
 ```
 
+## 6. README projection
+
+A README carries the references of its node in a generated block between two markers, with paths relative to the repository root:
+
+```text
+<!-- SToST:begin node=<code> register=<register path> views=<views path> -->
+<!-- SToST:end -->
+```
+
+`stost_check.py <register> --project-apply .` writes the lines between the markers, `--project-plan .` previews them and `--check-project .` compares them. Lint T9 refuses a block that differs from its generated form. Nobody edits a block by hand; the register is edited instead.
+
+| Rule | Content |
+|---|---|
+| One block | A README holds at most one block, for its own node: the binding path of the node must be that README |
+| Trial node | The node is a trial node of the register, so the generated views carry the card of every reference that the block links to |
+| Rows | The block lists the references anchored at the node, with reader, decision, evidence and home. Each reference links to its card in the views |
+| Inherited | Inherited references are summarised by the node that anchors them, with a link to that node's README. The node's overrides follow with their reason: kept, narrowed or suppressed |
+| Open | Open event reviews and open findings of the node's references are listed |
+| Outside the block | The text around the markers is written by hand, and the generator never changes it |
+
+The root README carries the common sources of the band in its section "Common sources by stage". Chapter READMEs do not repeat them.
+
 ## Revision
 
 | Version | Change |
 |---|---|
+| 0.4.0 | Section 6: README projection by generated blocks, checked by lint T9. The root becomes a trial node of the band register. Section 5 states that `navigation` is not a README field and that root references are direct at the root. No rule of 0.3.0 changes otherwise |
 | 0.3.0 | Section 5: profiles of PRP-002, thirteen class-level roles and the node subset of the W1 band register. No rule of 0.2.0 changes, and the pilot register remains valid on 0.2.0 |
 | 0.2.0 | Binding of the SToST v0.2 pilot to S-ATLAS and the Q+ATLANTIDE lifecycle |
