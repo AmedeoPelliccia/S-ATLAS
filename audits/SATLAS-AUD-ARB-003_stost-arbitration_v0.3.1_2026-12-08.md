@@ -3,9 +3,9 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-AUD-ARB-003` |
-| Version | 0.3.0 |
+| Version | 0.3.1 |
 | Date | 2026-12-08 |
-| Object | SToST, written by a second model at the request of the authority. **v0.1**: `SToST_v0.1.zip`, 30,126 bytes, sha256 `ad6096a6…02f0`. **v0.2**: `SToST_v0.2.zip`, 40,704 bytes, sha256 `b3cdab70…734a`. The v0.2 package holds the method `STOST-SPEC-001`, the binding `SATLAS-STOST-BND-001`, the test record `STOST-TEST-A6-001`, the registry, the views, the validator and the tests. It is filed byte for byte in [`studies/stost/`](../studies/stost/SATLAS-STOST-BND-001.md) |
+| Object | SToST, written by a second model at the request of the authority. **v0.1**: `SToST_v0.1.zip`, 30,126 bytes, sha256 `ad6096a6…02f0`. **v0.2**: `SToST_v0.2.zip`, 40,704 bytes, sha256 `b3cdab70…734a`. The v0.2 package holds the method `STOST-SPEC-001`, the binding `SATLAS-STOST-BND-001`, the test record `STOST-TEST-A6-001`, the registry, the views, the validator and the tests. It is filed byte for byte in [`studies/stost/`](../studies/stost/SATLAS-STOST-BND-001.md), except `STOST-SPEC-001`: at the authority's request, its version 0.2.1 adds a section 0 on what SToST is, with no rule changes |
 | Base | `SATLAS-RVW-PRP-003` v0.3.0. S-ATLAS at `5246b89`, the revision the binding pins, and `main` at `234445e`. Q-plus-A lifecycle at `4da4efd` |
 | Arbiter | Claude, author of PRP-003. **The arbiter is not neutral**: several of the checks arbitrated here correct its own text. The authority ratifies |
 | Result | Both packages replicate. v0.2 implements C1–C11. C12–C14 stay open and two minor points are added (C15, C16). This is not a ratification |
@@ -183,4 +183,5 @@ This is the arbiter's position; the authority decides.
 |---|---|---|
 | 0.1.0 | 2026-12-08 | First issue: arbitration of the SToST v0.1 specification and views |
 | 0.2.0 | 2026-12-08 | Replication of the v0.1 package; C2, C4, C5, C6 and C8 confirmed by the registry; C12–C14 added |
+| 0.3.1 | 2026-12-08 | Records `STOST-SPEC-001` 0.2.1: section 0 added at the authority's request, no rule changes |
 | 0.3.0 | 2026-12-08 | Replication of v0.2; C1–C11 verified as done; C15 and C16 added; G10 §§185–186, the DO-160H schedule, the IGOM edition and the subject level verified. Filed with the package in the repository |
