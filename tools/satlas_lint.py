@@ -8,15 +8,50 @@
 Checks
   T1  coded folders follow the grammar: range NNN-NN9, chapter NNN, group NNN-S00, subdivision NNN-SD0 nested in its group
   T2  a coded folder holds exactly one file, README.md
-  T3  the front matter of a group or a subdivision carries its own code, document id and level, and agnostic: true
+  T3  the front matter of a group or a subdivision carries its own code, document id and level, and agnostic: true;
+      any front matter of a coded folder gives its own code, and a code made only of digits in double quotes
+      (a YAML 1.1 reader takes 001 or 010 written bare for the integers 1 and 8)
   T4  every relative link of every Markdown file resolves
   T5  no retired name (G-ATLAS) and no denied word
+  T6  every stub README equals the stub that tools/build_stubs.py writes from the folders, with its own source line
+  T7  INDEX.md equals the index that tools/build_stubs.py writes from the folders
+  T8  a children table of a README written by hand lists every child folder, with the title of the folder,
+      and a row that links points at the folder of its own code
 Exit status 0 when every check passes.
 """
 import os
 import pathlib
 import re
 import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import build_stubs  # noqa: E402
+
+HEADS = {"Range", "Chapter", "Group", "Subdivision"}
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def children_tables(text):
+    """Rows (code, title, link or None) of every table whose header reads Range, Chapter, Group or Subdivision,
+    then Title or Name."""
+    lines = text.split("\n")
+    for i, line in enumerate(lines[:-1]):
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if not line.startswith("|") or len(cells) < 2 or cells[0] not in HEADS or cells[1] not in ("Title", "Name"):
+            continue
+        rows = []
+        for row in lines[i + 2:]:
+            if not row.startswith("|"):
+                break
+            c = [x.strip() for x in row.strip().strip("|").split("|")]
+            m = re.search(r"`(\d{3}(?:[-–]\d{3})?)`", c[0])
+            link = re.search(r"\]\(([^)\s]+)\)", c[0])
+            if m and len(c) > 1:
+                rows.append((m.group(1).replace("–", "-"), c[1], link.group(1) if link else None))
+        yield rows
 
 TITLE = r"[A-Za-z0-9][A-Za-z0-9-]*"
 RANGE = re.compile(rf"^(\d{{2}})0-(\d{{2}})9_{TITLE}$")
@@ -38,7 +73,7 @@ def main(argv):
     deny = []
     if "--deny" in argv:
         deny = [w.strip() for w in pathlib.Path(argv[argv.index("--deny") + 1]).read_text(encoding="utf-8").splitlines() if w.strip()]
-    bad = {k: [] for k in ("T1", "T2", "T3", "T4", "T5")}
+    bad = {k: [] for k in ("T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8")}
     coded = 0
     for d in sorted(p for p in root.rglob("*") if p.is_dir()):
         rel = d.relative_to(root)
@@ -67,13 +102,47 @@ def main(argv):
         if files != ["README.md"]:
             bad["T2"].append(f"{rel}: {files}")
             continue
+        text = (d / "README.md").read_text(encoding="utf-8")
+        f = front(text)
+        code = name.split("_", 1)[0]
         if depth >= 3:
-            code, level = name.split("_", 1)[0], "group" if depth == 3 else "subdivision"
-            f = front((d / "README.md").read_text(encoding="utf-8"))
+            level = "group" if depth == 3 else "subdivision"
             want = {"code": code, "document_id": f"S-ATLAS-{code}", "level": level, "agnostic": "true"}
             wrong = [k for k, v in want.items() if f.get(k, "").strip().strip('"') != v]
             if wrong:
                 bad["T3"].append(f"{rel}: {', '.join(wrong)}")
+        if "code" in f:
+            raw = f["code"].strip()
+            if raw.strip('"') != code:
+                bad["T3"].append(f"{rel}: code {raw} is not the code of the folder")
+            elif code.isdigit() and raw != f'"{code}"':
+                bad["T3"].append(f"{rel}: code {raw} must be written in double quotes")
+        if depth >= 2 and build_stubs.is_stub(text):
+            source = next((l for l in text.split("\n") if l.startswith("**Source")), None)
+            if source is None or text != build_stubs.render_stub(rel.parts, build_stubs.children(d, depth), source):
+                bad["T6"].append(str(rel))
+    index = root / build_stubs.INDEX
+    if not index.is_file() or index.read_text(encoding="utf-8") != build_stubs.build_index(root):
+        bad["T7"].append(f"{build_stubs.INDEX}: run tools/build_stubs.py . --index --apply")
+    for d in [root] + sorted(p for p in root.rglob("*") if p.is_dir()):
+        rel = d.relative_to(root)
+        depth = len(rel.parts)
+        if depth > 3 or (depth and rel.parts[0] in SUPPORT) or not (d / "README.md").is_file():
+            continue
+        text = (d / "README.md").read_text(encoding="utf-8")
+        if build_stubs.is_stub(text) or (depth and not build_stubs.GRAMMAR[depth].match(d.name)):
+            continue
+        kids = {build_stubs.code_of(k): build_stubs.title_of(k) for k in build_stubs.children(d, depth)}
+        folders = {build_stubs.code_of(k): k for k in build_stubs.children(d, depth)}
+        for rows in children_tables(text):
+            listed = {code: title for code, title, _ in rows}
+            for code, title, link in rows:
+                if code in kids and norm(title) != norm(kids[code]):
+                    bad["T8"].append(f"{rel or 'README'}: {code} reads '{title}', the folder reads '{kids[code]}'")
+                if code in folders and link and os.path.normpath(link.split("#")[0]) not in (folders[code], f"{folders[code]}/README.md"):
+                    bad["T8"].append(f"{rel or 'README'}: {code} links {link}, its folder is {folders[code]}")
+            for code in sorted(set(kids) - set(listed)):
+                bad["T8"].append(f"{rel or 'README'}: child folder {code} is not listed")
     for md in sorted(root.rglob("*.md")):
         if ".git" in md.parts:
             continue
@@ -89,7 +158,8 @@ def main(argv):
                 if re.search(rf"\b{re.escape(w)}\b", text):
                     bad["T5"].append(f"{md.relative_to(root)}: {w}")
     names = {"T1": "grammar of coded folders", "T2": "one README per coded folder", "T3": "identity in the front matter",
-             "T4": "relative links resolve", "T5": "no retired or denied word"}
+             "T4": "relative links resolve", "T5": "no retired or denied word", "T6": "stubs match the folders",
+             "T7": "the index matches the folders", "T8": "children tables match the folders"}
     for k, v in bad.items():
         print(f"{'PASS' if not v else 'FAIL'} {k} {names[k]}" + (f": {len(v)}" if v else ""))
         for line in v[:20]:
