@@ -2,11 +2,11 @@ format: 0.2.0
 method:
   id: STOST-SPEC-001
   version: 0.2.1
-snapshot: '2026-12-08'
-reviewer: W1 band research, SATLAS-RES-BAND-001, 2026-12-08
+snapshot: '2026-12-09'
+reviewer: W1 band research, SATLAS-RES-BAND-001 v0.2.0, 2026-12-09
 binding:
   document_id: SATLAS-STOST-BND-001
-  version: 0.3.0
+  version: 0.4.0
   taxonomy: S-ATLAS
   revision: 5246b891c6e7367fe83a1c7177d5f29faecd2edf
   index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/5246b891c6e7367fe83a1c7177d5f29faecd2edf/INDEX.md
@@ -16,7 +16,7 @@ binding:
   root: S-ATLAS
   stages: [LC-A, LC-B, LC-C, LC-D, LC-E, LC-F, LC-G, LC-H, LC-I, LC-J, LC-K, LC-L, LC-M, LC-N]
   profiles: [system, structure, function, interface, activity, information, governance, architecture class, navigation]
-  trial: ['028-110', '032-110', '032-310']
+  trial: [S-ATLAS, '028-110', '032-110', '032-310']
   nodes:
     S-ATLAS:
       parent: null
@@ -894,7 +894,7 @@ links:
     seen: []
     gaps: []
     descendants: true
-    profiles: [system, function, interface, activity]
+    profiles: [system, structure, function, interface, activity]
   B20:
     node: S-ATLAS
     stage: LC-M
@@ -1012,7 +1012,7 @@ links:
     scope: [ecodesign]
     owner: [environmental-analysis-lead]
     covers: The EU framework for ecodesign requirements and the digital product passport.
-    stops_at: Obligations arise only from product-specific delegated acts, and none covers aircraft (G12).
+    stops_at: Obligations arise only from product-specific delegated acts. The working plan 2025–2030 names no aircraft or aircraft part; whether a delegated act reaches aircraft parts stays open (G12).
     evidence: Legal review of whether any delegated act applies to the item or its parts.
     home: Programme environmental dossier
     check: Read the EUR-Lex text and the current working plan. Search for delegated acts that name aircraft parts.
