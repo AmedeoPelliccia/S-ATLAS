@@ -5,8 +5,8 @@ code: 000-000
 level: group
 agnostic: true
 status: draft
-version: "0.3.0"
-date: "2026-12-07"
+version: "0.3.1"
+date: "2026-12-08"
 ---
 
 # 000-000 — General Introduction
@@ -114,7 +114,7 @@ Governed under the **SSOT+PUB** doctrine. Lifecycle stages follow the Q+ATLANTID
 | **iSpec 2200** | Airlines for America (formerly the Air Transport Association) information standards for aviation maintenance; they incorporate the former ATA Spec 100 and Spec 2100. |
 | **S1000D** | International specification for technical publications; defines data module codes and CSDB rules. |
 | **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
-| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. A Delta topic that needs its own address takes another subdivision of the closure group, also tagged `[G]`, and `NNN-980` lists it. |
 | **SAF** | Sustainable Aviation Fuel. |
 
 ---
@@ -254,4 +254,4 @@ flowchart LR
 
 ---
 
-*Document footprint: S-ATLAS-000-000 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-000 · v0.3.1 · 2026-12-08 · Status: draft · SHA-256: TBS*

@@ -6,8 +6,8 @@ level: subdivision
 group: 000-000
 agnostic: true
 status: draft
-version: "0.3.0"
-date: "2026-12-07"
+version: "0.3.1"
+date: "2026-12-08"
 ---
 
 # 000-030 — Programme and Product Agnosticism
@@ -66,7 +66,7 @@ The S-ATLAS SSOT does not change when a binding is made. Only the programme's PU
 
 ### 2.3 The Delta for Novel Functions
 
-Where ATA has no equivalent function slot, S-ATLAS places the function in the **agnostic Delta** of the chapter: the subdivision `NNN-980` of the closure group `NNN-900`, labelled `[G]` (green-architecture delta). In `060–099`, where no number carries an ATA meaning, the Delta holds the topics that find no place in the chapter's groups. The Delta is part of the standard; programmes bind it exactly as they bind any other subdivision.
+Where ATA has no equivalent function slot, S-ATLAS places the function in the **agnostic Delta** of the chapter: the subdivision `NNN-980` of the closure group `NNN-900`, labelled `[G]` (green-architecture delta). In `060–099`, where no number carries an ATA meaning, the Delta holds the topics that find no place in the chapter's groups. A Delta topic that needs its own address takes another subdivision of the closure group, also tagged `[G]`, and `NNN-980` lists it. The Delta is part of the standard; programmes bind it exactly as they bind any other subdivision.
 
 ---
 
@@ -131,7 +131,7 @@ graph LR
 | **Agnostic** | No programme- or product-specific assumption; valid for any energy carrier and geometry. |
 | **Function slot** | An S-ATLAS group/subdivision defined in terms of function, limit, zone, or interval — not technology. |
 | **Closure group** | The group `NNN-900` of a chapter: evidence, glossary, register. |
-| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. |
+| **Delta** | The subdivision `NNN-980` of the closure group, tagged `[G]`. In a chapter numbered after ATA it holds the topics ATA does not cover; in `060–099`, where no number carries an ATA meaning, the topics that find no place in the chapter's groups. A Delta topic that needs its own address takes another subdivision of the closure group, also tagged `[G]`, and `NNN-980` lists it. |
 | **Impact study** | Documented process mapping S-ATLAS groups to programme-specific DMCs and engineering values. |
 | **SSOT** | Single Source of Truth — the authoritative S-ATLAS repository; not modified by programmes. |
 | **PUB** | Programme publication — S1000D CSDB instance reflecting programme-specific bindings. |
@@ -157,4 +157,4 @@ graph LR
 
 ---
 
-*Document footprint: S-ATLAS-000-030 · v0.3.0 · 2026-12-07 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-030 · v0.3.1 · 2026-12-08 · Status: draft · SHA-256: TBS*
