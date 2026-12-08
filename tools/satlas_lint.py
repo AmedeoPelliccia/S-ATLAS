@@ -59,7 +59,7 @@ CHAPTER = re.compile(rf"^(\d{{3}})_{TITLE}$")
 GROUP = re.compile(rf"^(\d{{3}})-(\d)00_{TITLE}$")
 SUB = re.compile(rf"^(\d{{3}})-(\d)([1-9])0_{TITLE}$")
 SUPPORT = {"tools", "studies", "audits", ".github", ".git"}
-LINK = re.compile(r"\]\((?!https?:|mailto:|#)([^)\s]+)\)")
+LINK = re.compile(r"\]\(<?(?!https?:|mailto:|#)([^)\s<>]+)>?\)")   # also the form ](<target>) of CommonMark
 RETIRED = re.compile(r"(?i)g-?atlas")
 
 
