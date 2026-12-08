@@ -2,7 +2,27 @@
 
 | Document ID | Version | Date | Status | Language |
 |---|---|---|---|---|
-| `STOST-SPEC-001` | 0.2.0 | 2026-12-08 | Candidate for review | English |
+| `STOST-SPEC-001` | 0.2.1 | 2026-12-08 | Candidate for review | English |
+
+## 0. What SToST is
+
+**SToST — Standard of Standard** is a rule for how an engineering record uses external sources: regulations, certification specifications and their means of compliance, industry standards, guidance, roadmaps and research reports. It adds no technical requirement. It standardises the link between a source and a decision, so that a reader can see, for each decision, which edition of which source supports it, how far, with what authority, and what remains to prove.
+
+**Why.** A list of "applicable documents" says neither which decision a document supports nor where it stops. When an edition changes, a court annuls a provision or a draft slips, nobody can tell which decisions to review. For a new technology, a missing standard stays invisible unless it is recorded. SToST makes these visible and traceable:
+- a **reference** ties one decision to one source edition, with its coverage, its limit, the evidence expected and the role that owns it;
+- a **finding** records what no source covers yet, with a type, a closure test and the search that tried to refute it;
+- an **event** records a change of the source and opens a review on every reference that depends on it.
+
+**What a decision is.** A decision is a question asked at a node of a controlled taxonomy, at a stage of a controlled lifecycle: node × stage × question. The same source can serve one decision fully, another in part and a third not at all. TSO-C179b supports the qualification of an installed battery (`024-360` in S-ATLAS), but the authorities declare it insufficient for a propulsion battery (`074`). The key is never the source alone, nor the stage alone.
+
+**What SToST is not.**
+- Not a catalogue of standards: the catalogue is a by-product of the references.
+- Not a determination of applicability, compliance or certification basis. The register states pertinence at class level. A programme decides applicability, the edition it adopts and the credit it seeks, with the competent authority.
+- Not a substitute for the sources: a reference points to the text and never restates a requirement.
+
+**Outputs.** A register, which is the editing source; generated views that a README can project; a review queue driven by events; and a register of findings that can inform the bodies that write standards.
+
+**Neutrality.** The method names no taxonomy. A binding supplies the taxonomy, the lifecycle and the roles. S-ATLAS with the Q+ATLANTIDE lifecycle (LC-A to LC-N) is the first binding, `SATLAS-STOST-BND-001`.
 
 ## 1. Decision and source
 
@@ -68,4 +88,5 @@ The validator tests structure, referential integrity, role membership, scope pro
 
 | Version | Change |
 |---|---|
+| 0.2.1 | Section 0 states what SToST is, why it exists and what it is not, at the request of the architecture authority. No rule changes: a register built on 0.2.0 remains valid. |
 | 0.2.0 | Separately identified neutral method. Decision-level reader, controlled roles, explicit source-edition references and traceable generated views. The 0.1.0 trial combined method and binding in one Italian document. |
