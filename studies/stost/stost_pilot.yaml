@@ -1,0 +1,1055 @@
+format: 0.2.0
+method:
+  id: STOST-SPEC-001
+  version: 0.2.0
+snapshot: '2026-12-08'
+reviewer: SToST pilot editorial review, 2026-12-08
+binding:
+  document_id: SATLAS-STOST-BND-001
+  version: 0.2.0
+  taxonomy: S-ATLAS
+  revision: 5246b891c6e7367fe83a1c7177d5f29faecd2edf
+  index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/5246b891c6e7367fe83a1c7177d5f29faecd2edf/INDEX.md
+  lifecycle: Q+ATLANTIDE
+  lifecycle_revision: 4da4efdd4c93ce17c1077e63b512dda141aa0e87
+  lifecycle_source: https://github.com/AmedeoPelliccia/Q-plus-A/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/README.md
+  root: S-ATLAS
+  stages:
+  - LC-A
+  - LC-B
+  - LC-C
+  - LC-D
+  - LC-E
+  - LC-F
+  - LC-G
+  - LC-H
+  - LC-I
+  - LC-J
+  - LC-K
+  - LC-L
+  - LC-M
+  - LC-N
+  profiles:
+  - system
+  - activity
+  - information
+  - navigation
+  - interface
+  trial:
+  - 012-110
+  - 000-470
+  - 028-110
+  nodes:
+    S-ATLAS:
+      parent: null
+      title: S-ATLAS
+      path: README.md
+      profiles:
+      - navigation
+    010-019:
+      parent: S-ATLAS
+      title: Ground Handling and Servicing
+      path: 010-019_Ground-Handling-and-Servicing/README.md
+      profiles:
+      - navigation
+    '012':
+      parent: 010-019
+      title: Servicing
+      path: 010-019_Ground-Handling-and-Servicing/012_Servicing/README.md
+      profiles:
+      - navigation
+    012-100:
+      parent: '012'
+      title: Replenishing
+      path: 010-019_Ground-Handling-and-Servicing/012_Servicing/012-100_Replenishing/README.md
+      profiles:
+      - navigation
+    012-110:
+      parent: 012-100
+      title: Energy Carrier Servicing
+      path: 010-019_Ground-Handling-and-Servicing/012_Servicing/012-100_Replenishing/012-110_Energy-Carrier-Servicing/README.md
+      profiles:
+      - activity
+      - interface
+    000-009:
+      parent: S-ATLAS
+      title: General Information and Service
+      path: 000-009_General-Information-and-Service/README.md
+      profiles:
+      - navigation
+    '000':
+      parent: 000-009
+      title: General
+      path: 000-009_General-Information-and-Service/000_General/README.md
+      profiles:
+      - navigation
+    000-400:
+      parent: '000'
+      title: Top Level Aircraft Requirements Template
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/README.md
+      profiles:
+      - navigation
+    000-470:
+      parent: 000-400
+      title: Environmental Objectives and Well to Wake
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-470_Environmental-Objectives-and-Well-to-Wake/README.md
+      profiles:
+      - information
+    020-029:
+      parent: S-ATLAS
+      title: Core Aircraft Systems
+      path: 020-029_Core-Aircraft-Systems/README.md
+      profiles:
+      - navigation
+    028:
+      parent: 020-029
+      title: Energy Carrier Storage and Distribution
+      path: 020-029_Core-Aircraft-Systems/028_Energy-Carrier-Storage-and-Distribution/README.md
+      profiles:
+      - navigation
+    028-100:
+      parent: 028
+      title: Energy Carrier Storage
+      path: 020-029_Core-Aircraft-Systems/028_Energy-Carrier-Storage-and-Distribution/028-100_Energy-Carrier-Storage/README.md
+      profiles:
+      - navigation
+    028-110:
+      parent: 028-100
+      title: Primary Storage Unit
+      path: 020-029_Core-Aircraft-Systems/028_Energy-Carrier-Storage-and-Distribution/028-100_Energy-Carrier-Storage/028-110_Primary-Storage-Unit/README.md
+      profiles:
+      - system
+    '024':
+      parent: 020-029
+      title: Electrical Power
+      path: 020-029_Core-Aircraft-Systems/024_Electrical-Power/README.md
+      profiles:
+      - navigation
+    024-700:
+      parent: '024'
+      title: Electrical Wiring Harnesses
+      path: 020-029_Core-Aircraft-Systems/024_Electrical-Power/024-700_Electrical-Wiring-Harnesses/README.md
+      profiles:
+      - navigation
+    '003':
+      parent: 000-009
+      title: Support
+      path: 000-009_General-Information-and-Service/003_Support/README.md
+      profiles:
+      - navigation
+    003-300:
+      parent: '003'
+      title: Safety Zones and Hazard Management General
+      path: 000-009_General-Information-and-Service/003_Support/003-300_Safety-Zones-and-Hazard-Management-General/README.md
+      profiles:
+      - navigation
+    040-049:
+      parent: S-ATLAS
+      title: Avionics Information Systems and APU
+      path: 040-049_Avionics-Information-Systems-and-APU/README.md
+      profiles:
+      - navigation
+    048:
+      parent: 040-049
+      title: In flight Environmental Monitoring and Contrail Mitigation
+      path: 040-049_Avionics-Information-Systems-and-APU/048_In-flight-Environmental-Monitoring-and-Contrail-Mitigation/README.md
+      profiles:
+      - navigation
+    048-200:
+      parent: 048
+      title: Contrail Prediction and Detection
+      path: 040-049_Avionics-Information-Systems-and-APU/048_In-flight-Environmental-Monitoring-and-Contrail-Mitigation/048-200_Contrail-Prediction-and-Detection/README.md
+      profiles:
+      - navigation
+    070-079:
+      parent: S-ATLAS
+      title: Electric Hybrid Electric Propulsion and Propulsors
+      path: 070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/README.md
+      profiles:
+      - navigation
+    '074':
+      parent: 070-079
+      title: Propulsion Energy Storage Systems
+      path: 070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/074_Propulsion-Energy-Storage-Systems/README.md
+      profiles:
+      - navigation
+    '020':
+      parent: 020-029
+      title: Standard Maintenance Practices
+      path: 020-029_Core-Aircraft-Systems/020_Standard-Maintenance-Practices/README.md
+      profiles:
+      - navigation
+    020-800:
+      parent: '020'
+      title: Electrical Wiring and Connector Practices
+      path: 020-029_Core-Aircraft-Systems/020_Standard-Maintenance-Practices/020-800_Electrical-Wiring-and-Connector-Practices/README.md
+      profiles:
+      - navigation
+    024-300:
+      parent: '024'
+      title: DC Power Sourcing
+      path: 020-029_Core-Aircraft-Systems/024_Electrical-Power/024-300_DC-Power-Sourcing/README.md
+      profiles:
+      - navigation
+    024-360:
+      parent: 024-300
+      title: Aircraft Energy Storage
+      path: 020-029_Core-Aircraft-Systems/024_Electrical-Power/024-300_DC-Power-Sourcing/024-360_Aircraft-Energy-Storage/README.md
+      profiles:
+      - navigation
+    079:
+      parent: 070-079
+      title: High Voltage Safety and System Evidence
+      path: 070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/079_High-Voltage-Safety-and-System-Evidence/README.md
+      profiles:
+      - navigation
+  node_pattern: S-ATLAS|0[0-9]{2}(?:-0[0-9]9|-[0-9]{2}0)?
+  roles:
+    integration-designer: Integration designer
+    servicing-interface-lead: Servicing interface lead
+    integration-verifier: Integration verifier
+    interface-verification-lead: Interface verification lead
+    ramp-integration-coordinator: Ramp integration coordinator
+    aircraft-interface-lead: Aircraft interface lead
+    infrastructure-interface-lead: Ground infrastructure interface lead
+    ground-operator: Ground operations practitioner
+    operating-procedures-lead: Operator or handler procedures lead
+    objective-author: Environmental objective author
+    environmental-analysis-lead: Environmental analysis lead
+    finance-analyst: Sustainable finance analyst
+    financial-screening-lead: Financial screening lead
+    environmental-communications-lead: Environmental communications lead
+    claims-lead: Commercial claims lead
+    climate-analyst: Climate analyst
+    objective-verification-lead: Environmental objective verification lead
+    operational-data-analyst: Operational environmental data analyst
+    operator-reporting-lead: Operator reporting lead
+    storage-designer: Storage systems designer
+    safety-integration-lead: Safety integration lead
+    energy-carrier-specialist: Energy carrier quality specialist
+    carrier-specification-lead: Energy carrier specification lead
+    end-of-life-practitioner: End-of-life practitioner
+    component-disposition-lead: Component disposition lead
+    environmental-test-lead: Environmental test lead
+    qualification-lead: Equipment qualification lead
+    life-cycle-analyst: Life-cycle analyst
+    environmental-comparison-lead: Environmental comparison lead
+    environmental-certification-lead: Environmental certification lead
+sources:
+  station24:
+    identifiers:
+    - EUROCAE ER-034
+    - SAE AIR8466
+    title: Hydrogen Fueling Stations for Airports in both gaseous and liquid form
+    publisher: EUROCAE / SAE International
+    jurisdiction: International
+    type: Joint industry report
+    edition: Joint issues of 17 October and 11 November 2024
+    access: publisher_scope
+    url: https://www.eurocae.net/eurocae-and-sae-international-publish-first-global-guidelines-for-airport-hydrogen-fueling-stations/
+    locator: EUROCAE announcement of joint development with SAE. One line of evidence under two identifiers.
+      Textual identity of the two publications requires the full documents.
+    checked_on: '2026-12-08'
+    scopes:
+      gh2: Airport fuelling stations for gaseous hydrogen
+      lh2: Airport fuelling stations for liquid hydrogen
+  work-lh2:
+    identifiers:
+    - EUROCAE WG-80 SG-1 work programme
+    title: Hydrogen Fueling Stations for Airports — deliverables
+    publisher: EUROCAE
+    jurisdiction: International
+    type: Work programme
+    edition: Work programme checked 2026-12-08
+    access: publisher_scope
+    url: https://www.eurocae.net/working-group/wg-80-sg-1/
+    locator: Deliverables table. The high-flow process and coupling item is shown as draft with a 2026-09-30
+      target. The separate performance and safety guidance is shown as draft with a 2027-12-31 target.
+    checked_on: '2026-12-08'
+    scopes:
+      lh2: Development of guidance for liquid hydrogen transfer and couplings
+  lca:
+    identifiers:
+    - ISO 14040:2006
+    title: Environmental management — Life cycle assessment — Principles and framework
+    publisher: ISO
+    jurisdiction: International
+    type: Process standard
+    edition: 2006, base edition examined
+    access: publisher_scope
+    url: https://www.iso.org/standard/37456.html
+    locator: Public scope on LCA goal and scope. Check amendments and full clauses for normative use.
+    checked_on: '2026-12-08'
+    scopes:
+      lca: Goal, system boundary and comparability of an LCA study
+  hydrogen25:
+    identifiers:
+    - ISO 14687:2025
+    title: Hydrogen fuel quality — Product specification
+    publisher: ISO
+    jurisdiction: International
+    type: Product standard
+    edition: Edition 2, 2025-02
+    access: public_excerpt
+    url: https://www.iso.org/standard/82660.html
+    locator: Table 2 on printed page 4, PDF page 10 in the linked preview. The check concerns listed uses.
+      Individual impurity limits require the applicable tables and consumer specification.
+    checked_on: '2026-12-08'
+    scopes:
+      groundgas: Type I grade C gaseous hydrogen for aerospace ground support, subject to the PEM exception
+        in Table 2
+      liquid: Type II grade C liquid hydrogen for on-board propulsion and electric power
+    excerpt: https://cdn.standards.iteh.ai/sist-preview/82660/00a0f57031654e3d81cb3cf22366ed44/ISO-14687-2025.pdf#page=10
+  fuel26:
+    identifiers:
+    - ASTM D7566-26A
+    title: Standard Specification for Aviation Turbine Fuel Containing Synthesized Hydrocarbons
+    publisher: ASTM International
+    jurisdiction: International
+    type: Product standard
+    edition: D7566-26A, updated 2026-07-30
+    access: publisher_scope
+    url: https://store.astm.org/standards/d7566
+    locator: Consult the designation and Scope for the edition examined. The catalogue can move to a later
+      edition.
+    checked_on: '2026-12-08'
+    scopes:
+      turbinefuel: Aviation turbine fuel containing synthesized hydrocarbons
+  tax23:
+    identifiers:
+    - Commission Delegated Regulation (EU) 2023/2485, Annex I, point 2, section 3.21
+    title: Technical screening criteria for manufacture of aircraft
+    publisher: European Commission
+    jurisdiction: EU
+    type: Delegated regulation
+    edition: Original provision as published in 2023/2485
+    access: official_text
+    url: https://eur-lex.europa.eu/eli/reg_del/2023/2485/oj
+    locator: Annex I, point 2, introduction of section 3.21. See the judgment and the later act in the event
+      register.
+    checked_on: '2026-12-08'
+    scopes:
+      finance: Financial classification of the economic activity of aircraft manufacture
+  tax26:
+    identifiers:
+    - C(2026) 8398 final
+    title: Amendment of technical screening criteria in Delegated Regulation (EU) 2021/2139
+    publisher: European Commission
+    jurisdiction: EU
+    type: Adopted delegated act
+    edition: Adopted text of 2026-11-26
+    access: official_text
+    url: https://ec.europa.eu/finance/docs/level-2-measures/taxonomy-regulation-delegated-act-2026-8398_en.pdf#page=16
+    locator: Recitals 33, 34 and 51, Annex I and Article 2. Compare the dates in recital 51 and Article 2 in
+      the same version. The Commission announcement documents scrutiny.
+    checked_on: '2026-12-08'
+    scopes:
+      finance: Amended financial screening criteria including the manufacture of aircraft
+  claims24:
+    identifiers:
+    - Directive (EU) 2024/825
+    title: Empowering consumers for the green transition
+    publisher: European Parliament and Council
+    jurisdiction: EU
+    type: Directive
+    edition: 2024/825
+    access: official_text
+    url: https://eur-lex.europa.eu/eli/dir/2024/825/oj/eng
+    locator: Article 4 and Annex point 2, adding point 4a to Annex I to Directive 2005/29/EC. Check national
+      implementation and the intended B2C claim.
+    checked_on: '2026-12-08'
+    scopes:
+      b2c: Consumer-facing commercial practices and generic environmental claims
+  ancen:
+    identifiers:
+    - ANCEN TG4
+    title: Gaps and uncertainties in aviation non-CO₂ effects on climate
+    publisher: ANCEN / EASA
+    jurisdiction: International
+    type: Research summary
+    edition: Task Group 4 public summary consulted 2026-12-08
+    access: publisher_scope
+    url: https://www.easa.europa.eu/en/newsroom-and-events/news/new-ancen-report-maps-key-knowledge-gaps-aviations-non-co2-climate-effects
+    locator: Official EASA summary of scientific uncertainties, including contrails and aviation aerosols.
+    checked_on: '2026-12-08'
+    scopes:
+      climate: Scientific uncertainty in non-CO₂ climate effects of aviation
+  mrv24:
+    identifiers:
+    - Commission Implementing Regulation (EU) 2024/2493
+    title: Amendments concerning monitoring and reporting of emissions and non-CO₂ effects
+    publisher: European Commission
+    jurisdiction: EU
+    type: Implementing regulation
+    edition: 2024/2493, amending instrument
+    access: official_text
+    url: https://eur-lex.europa.eu/eli/reg_impl/2024/2493/oj/eng
+    locator: Amendments to Regulation 2018/2066 concerning operator monitoring of non-CO₂ effects. Check the
+      consolidated text for the reporting period.
+    checked_on: '2026-12-08'
+    scopes:
+      operator: Monitoring and reporting of non-CO₂ effects by operators within scope
+  ramp:
+    identifiers:
+    - IATA IGOM
+    title: IATA Ground Operations Manual
+    publisher: IATA
+    jurisdiction: International
+    type: Industry operations manual
+    edition: 14, for 2026
+    access: publisher_scope
+    url: https://www.iata.org/en/publications/manuals/iata-ground-operations-manual/
+    locator: IATA publication catalogue and IATA Annual Safety Report 2025, executive summary, PDF p. 48 for
+      edition 14. The catalogue now lists edition 15.
+    checked_on: '2026-12-08'
+    scopes:
+      ramp: Ground handling practices
+    excerpt: https://www.iata.org/contentassets/a8e49941e8824a058fee3f5ae0c005d9/safety-report-executive-summary-and-safety-overview_2025.pdf#page=48
+  faa-h2:
+    identifiers:
+    - FAA Hydrogen-Fueled Aircraft Safety and Certification Roadmap
+    title: Hydrogen-Fueled Aircraft Safety and Certification Roadmap
+    publisher: FAA
+    jurisdiction: United States
+    type: Research and certification roadmap
+    edition: December 2024
+    access: official_text
+    url: https://www.faa.gov/aircraft/air_cert/step/disciplines/propulsion_systems/hydrogen-fueled_aircraft_roadmap
+    locator: FAA roadmap, printed pp. 5–6 and scope statement. Aircraft storage and containment are discussed.
+      Airport distribution falls outside the roadmap.
+    checked_on: '2026-12-08'
+    scopes:
+      gas: Containment of gaseous hydrogen in service
+      liquid: Containment of liquid hydrogen in service
+      crash: Storage and airframe crash-protection interface
+  afra:
+    identifiers:
+    - AFRA Disassembly BMP
+    title: Disassembly Best Management Practice
+    publisher: Aircraft Fleet Recycling Association
+    jurisdiction: International
+    type: Industry best practices
+    edition: 5.2, effective 2026-01-01 per publisher
+    access: publisher_scope
+    url: https://afraassociation.org/AFRA_BMP
+    locator: Identify the Disassembly BMP 5.2 among the separately issued disassembly, recycling and dismantling
+      material.
+    checked_on: '2026-12-08'
+    scopes:
+      end: Disassembly and disposition of removed components
+  faa-rd:
+    identifiers:
+    - FAA AMRP FY2026–2027
+    title: Annual Modal Research Plan
+    publisher: FAA / US DOT
+    jurisdiction: United States
+    type: Research plan
+    edition: FY2026–2027, FY2026 portion
+    access: official_text
+    url: https://www.transportation.gov/sites/dot.gov/files/2026-09/AMRP%20FY2026-2027%20FAA.pdf#page=32
+    locator: Propulsion and Fuel Systems, printed pp. 16–17 / PDF pp. 31–32. Both items are expected research
+      outputs. An interval or qualification value requires the resulting evidence.
+    checked_on: '2026-12-08'
+    scopes:
+      battery: Expected evidence on battery ageing and degradation
+      hv: Expected evidence for maintenance intervals of high-voltage cables
+  equip16g:
+    identifiers:
+    - RTCA DO-160G
+    title: Environmental Conditions and Test Procedures for Airborne Equipment
+    publisher: RTCA
+    jurisdiction: International
+    type: Environmental test standard
+    edition: G, 2010. Change 1 listed by RTCA
+    access: publisher_scope
+    url: https://www.rtca.org/do-160/
+    locator: RTCA DO-160G scope and FAA AC 21-16G. See the SC-135 schedule event for H. Selection of test categories
+      requires the installation environment and the standard.
+    checked_on: '2026-12-08'
+    scopes:
+      installed: Environmental testing of installed airborne equipment
+    excerpt: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_21-16G.pdf#page=1
+  corsia24:
+    identifiers:
+    - ICAO CORSIA Methodology for Calculating Actual Life Cycle Emissions Values
+    title: CORSIA Methodology for Calculating Actual Life Cycle Emissions Values
+    publisher: ICAO
+    jurisdiction: International
+    type: CORSIA calculation methodology
+    edition: October 2024, edition examined
+    access: official_text
+    url: https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Fuels/ICAO-document-07-Methodology-for-Actual-Life-Cycle-Emissions-October-2024.pdf#page=7
+    locator: Introduction, functional unit and scope of eligible fuels in the cited edition. Establish the
+      eligible pathway used in a claim.
+    checked_on: '2026-12-08'
+    scopes:
+      cef: Actual life-cycle emissions of CORSIA eligible fuels
+  icao-co2:
+    identifiers:
+    - ICAO Annex 16, Volume III
+    title: Environmental Protection — Aeroplane CO₂ Emissions
+    publisher: ICAO
+    jurisdiction: International
+    type: Standards and recommended practices
+    edition: 2017 initial publication, used to identify the metric
+    access: publisher_scope
+    url: https://www.icao.int/environmental-protection/climate-change-technology-standards
+    locator: ICAO technology standards overview, aeroplane CO₂ certification standard in Annex 16 Volume III.
+      Establish the applicable edition and amendment downstream.
+    checked_on: '2026-12-08'
+    scopes:
+      type: Aeroplane type certification CO₂ metric
+  ramp15:
+    identifiers:
+    - IATA IGOM
+    title: IATA Ground Operations Manual
+    publisher: IATA
+    jurisdiction: International
+    type: Industry operations manual
+    edition: 15, for 2027
+    access: publisher_scope
+    url: https://www.iata.org/en/publications/manuals/iata-ground-operations-manual/
+    locator: IATA publication catalogue, 15th edition for 2027, and publisher's September 2026 announcement
+      in the event register. Catalogue access only.
+    checked_on: '2026-12-08'
+    scopes:
+      ramp: Ground handling practices
+events:
+  tax-judgment:
+    source: tax23
+    date: '2026-06-24'
+    type: judgment
+    fact: The General Court annulled section 3.21 in its entirety. Paragraphs 185–186 distinguish separable
+      transport and leasing criteria. The effect over time requires the procedural record and Article 60 of
+      the Statute.
+    url: https://juris.curia.europa.eu/juris/document/document.jsf?docid=312830&doclang=EN
+  tax-notice:
+    source: tax23
+    date: '2026-08-10'
+    type: notice
+    fact: The Official Journal published the notice of the judgment, C/2026/4179.
+    url: https://eur-lex.europa.eu/eli/C/2026/4179/oj/eng
+  tax-later-act:
+    source: tax23
+    date: '2026-11-26'
+    type: related_act
+    fact: The Commission adopted a later text addressing T-77/24. Review dependencies of the 2023 provision.
+    url: https://ec.europa.eu/finance/docs/level-2-measures/taxonomy-regulation-delegated-act-2026-8398_en.pdf#page=16
+    successor: tax26
+  tax-adopt-26:
+    source: tax26
+    date: '2026-11-26'
+    type: adoption
+    fact: The Commission adopted the replacement text and announced scrutiny. Article 2 provides for entry
+      into force on the twentieth day after OJ publication and application from 2028-01-01, with a transition.
+    url: https://finance.ec.europa.eu/news/commission-adopts-amended-criteria-simplify-eu-taxonomy-2026-11-26_en
+  tax-text-dates:
+    source: tax26
+    date: '2026-12-08'
+    type: notice
+    fact: Editorial comparison of the adopted text. Recital 51 names 2027-01-01 and the 2026 financial year.
+      Article 2 names 2028-01-01 and the 2027 financial year. Check the published OJ text and any corrigendum
+      for the period reviewed.
+    url: https://ec.europa.eu/finance/docs/level-2-measures/taxonomy-regulation-delegated-act-2026-8398_en.pdf#page=16
+  do160h-schedule:
+    source: equip16g
+    date: '2026-09-24'
+    type: schedule_review
+    fact: SC-135 terms of reference approved on this date, p. 2, schedule DO-160H publication for March 2027.
+      The generic RTCA page still refers to March 2026. A committee target is evidence of schedule only.
+    url: https://www.rtca.org/wp-content/uploads/2026/09/SC-135-TOR-Approved-2026-09-24.pdf#page=2
+  igom15-release:
+    source: ramp
+    successor: ramp15
+    date: '2026-09-07'
+    type: publication
+    fact: IATA announced release of its 2027 ground operations manuals. Its IGOM catalogue identifies the 15th
+      edition for 2027. Review the S04 operating instruction against the period and locally adopted manual.
+    url: https://www.iata.org/en/pressroom/2026-releases/09-07-iata-releases-2027-cargo-ground-operations-manuals/
+questions:
+  reserve:
+    text: Which provisions should the design reserve for replenishment interfaces?
+    reader: integration-designer
+  coupling:
+    text: What evidence demonstrates the compatibility of the aircraft and ground coupling?
+    reader: integration-verifier
+  ramp-zone:
+    text: Who defines the ramp safety zone and verifies the interface with the airport?
+    reader: ramp-integration-coordinator
+  ground-task:
+    text: Which controlled instruction does the servicing team use?
+    reader: ground-operator
+  lca-boundary:
+    text: Which functional unit and system boundary define the environmental objective?
+    reader: objective-author
+  finance-screen:
+    text: Which dated financial taxonomy text supports the manufacturing comparison for the reporting period?
+    reader: finance-analyst
+  external-claim:
+    text: What evidence supports a specific environmental claim made to consumers?
+    reader: environmental-communications-lead
+  climate-ranking:
+    text: Does the ranking of design options hold across uncertainties in non-CO₂ effects?
+    reader: climate-analyst
+  feedback:
+    text: Which flight and weather data feed the operational non-CO₂ indicator?
+    reader: operational-data-analyst
+  storage-hazards:
+    text: Which hazards shape a comparison of storage architectures?
+    reader: storage-designer
+  carrier-quality:
+    text: Which quality specification addresses the carrier intended for storage?
+    reader: energy-carrier-specialist
+  disposition:
+    text: What evidence supports disposition of a removed unit?
+    reader: end-of-life-practitioner
+  qualify-equipment:
+    text: Which environmental exposures must be evaluated for equipment at the intended installation site?
+    reader: environmental-test-lead
+  aircraft-metric:
+    text: Which metric supports aeroplane type CO₂ certification?
+    reader: objective-author
+  corsia-method-boundary:
+    text: Which fuel pathways, functional unit and life-cycle boundary does the chosen CORSIA method cover?
+    reader: life-cycle-analyst
+links:
+  S01:
+    node: 012-110
+    stage: LC-B
+    decision: reserve
+    source: station24
+    kind: product-class
+    scope:
+    - gh2
+    - lh2
+    owner:
+    - servicing-interface-lead
+    covers: Station-side provisions relevant to replenishment interface design.
+    stops_at: The programme and airport determine installation provisions and local procedures.
+    evidence: Interface description with an owner on each side and a proposed demonstration.
+    home: Programme interface study
+    check: Compare the joint announcement and both publisher entries. Count the joint guidance once.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+  S02:
+    node: 012-110
+    stage: LC-I
+    decision: coupling
+    source: work-lh2
+    kind: product-class
+    scope:
+    - lh2
+    owner:
+    - interface-verification-lead
+    covers: The public development status of the liquid hydrogen high-flow coupling guidance.
+    stops_at: The draft and its target date supply no published acceptance criteria for an aircraft coupling.
+    evidence: An agreed interface test protocol, the edition actually available, and responsibilities on the
+      aircraft and station sides.
+    home: Aircraft–station interface verification dossier
+    check: Read the coupling deliverable name, status and target in the work programme. Search the publisher
+      catalogue for its final issue.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps:
+    - G2
+  S03:
+    node: 012-110
+    stage: LC-I
+    decision: ramp-zone
+    source: station24
+    kind: product-class
+    scope:
+    - gh2
+    - lh2
+    owner:
+    - aircraft-interface-lead
+    - infrastructure-interface-lead
+    covers: Station safety topics relevant to the aircraft and ramp interface.
+    stops_at: Local hazards, the airport operator and the authorities determine actual zones and limits.
+    evidence: Allocation of responsibility, assumptions and a joint demonstration for the installation and
+      ramp.
+    home: 003-300 for the class; downstream interface dossier and airport plan
+    check: Separate the zone decision from coupling acceptance. Check the station scope before seeking local
+      evidence.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+  S04:
+    node: 012-110
+    stage: LC-L
+    decision: ground-task
+    source: ramp
+    kind: process
+    scope:
+    - ramp
+    owner:
+    - operating-procedures-lead
+    covers: Ground handling instruction types and their intended users.
+    stops_at: Determine the relevant period, adopted manual and specific carrier-handling instruction with
+      the operator and handler.
+    evidence: A controlled operator or handler instruction and traceable supporting sources.
+    home: Operator and ground handler publications
+    check: Review edition 14 in the IATA safety report, edition 15 in the catalogue, and the locally controlled
+      instruction.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+  E01:
+    node: S-ATLAS
+    stage: LC-A
+    decision: lca-boundary
+    source: lca
+    kind: process
+    scope:
+    - lca
+    owner:
+    - environmental-analysis-lead
+    covers: LCA goal and scope, and the definition of a comparable environmental objective.
+    stops_at: Mission, functional unit, inventory, thresholds and allocation belong to the downstream study.
+    evidence: Documented functional unit, boundary and comparison basis for the objective.
+    home: Programme TLAR and environmental dossier
+    check: Check the ISO abstract. Obtain the edition, amendments and text for clause-level use.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles:
+    - information
+  E02:
+    node: 000-470
+    stage: LC-A
+    decision: finance-screen
+    source: tax23
+    kind: frame
+    scope:
+    - finance
+    owner:
+    - financial-screening-lead
+    covers: Historic financial screening criteria for aircraft manufacture.
+    stops_at: Judicial effect over time and the later act need a dated legal assessment for the actual reporting
+      period.
+    evidence: Instrument relevant to the financial year, appeal and effective-date check, and review of subsequent
+      acts.
+    home: Financial reporting legal assessment
+    check: Read the operative part and §§185–186 of T-77/24, Statute Article 60, OJ notice, and the later adopted
+      text.
+    checked_on: '2026-12-08'
+    seen:
+    - tax-judgment
+    - tax-notice
+    gaps:
+    - G10
+  E03:
+    node: 000-470
+    stage: LC-A
+    decision: finance-screen
+    source: tax26
+    kind: frame
+    scope:
+    - finance
+    owner:
+    - financial-screening-lead
+    covers: Adopted replacement criteria and the sequence in Article 2.
+    stops_at: Scrutiny, OJ publication, entry into force and application have separate dates. Recital 51 and
+      Article 2 differ in the adopted text.
+    evidence: Published OJ text, any corrigendum and the effective provisions for the reporting year.
+    home: Financial reporting legal assessment
+    check: Compare recital 51 with Article 2. Check the OJ, scrutiny and appeal record on the review date.
+    checked_on: '2026-12-08'
+    seen:
+    - tax-adopt-26
+    gaps:
+    - G10
+  E04:
+    node: 000-470
+    stage: LC-A
+    decision: external-claim
+    source: claims24
+    kind: frame
+    scope:
+    - b2c
+    owner:
+    - claims-lead
+    covers: Treatment of generic environmental claims in consumer-facing communications.
+    stops_at: Evidence for a commercial claim depends on its wording, context, market and national implementation.
+    evidence: Record of the exact claim, audience, evidence and national implementing measure.
+    home: Commercial claims review
+    check: Read Article 4 and the addition to Annex I of Directive 2005/29/EC.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+  E05:
+    node: 000-470
+    stage: LC-D
+    decision: climate-ranking
+    source: ancen
+    kind: product-class
+    scope:
+    - climate
+    owner:
+    - objective-verification-lead
+    covers: Scientific uncertainties that can change the ranking of design options on non-CO₂ effects.
+    stops_at: The research summary supplies no acceptance threshold or universal ranking.
+    evidence: Mission and weather sensitivity, a stated uncertainty interval, and comparison with independent
+      observations.
+    home: Objective verification; see 048-200 for contrail detection and prediction
+    check: Read the ANCEN/EASA uncertainty summary, then identify the evidence for the missions and conditions
+      being compared.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps:
+    - G5
+    related:
+      E06: Trace operational monitoring data before testing representativeness for the comparison.
+  E06:
+    node: 000-470
+    stage: LC-L
+    decision: feedback
+    source: mrv24
+    kind: frame
+    scope:
+    - operator
+    owner:
+    - operator-reporting-lead
+    covers: Flight and atmospheric data used in non-CO₂ monitoring within the instrument's operator scope.
+    stops_at: Transfer to an architecture comparison requires a separate representativeness check.
+    evidence: Monitoring plan, flight-data provenance and a check of coverage for the objective.
+    home: Operator monitoring record and environmental analysis
+    check: Review the non-CO₂ amendments to Regulation 2018/2066 and the operator/reporting period in scope.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    related:
+      E05: Use the monitoring record to check the design comparison over the stated domain.
+  P01:
+    node: 028-100
+    stage: LC-B
+    decision: storage-hazards
+    source: faa-h2
+    kind: product-class
+    scope:
+    - gas
+    - liquid
+    - crash
+    owner:
+    - safety-integration-lead
+    covers: Safety questions for on-board hydrogen storage.
+    stops_at: The roadmap identifies research questions. A particular unit requires its own qualification.
+    evidence: Hazard list, structural interfaces and planned verification.
+    home: Storage dossier; see 053-920 for crash protection
+    check: Read the FAA scope and objective. Separate on-board containment from airport distribution.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+    descendants: true
+    profiles:
+    - system
+  P02:
+    node: 028-110
+    stage: LC-J
+    decision: carrier-quality
+    source: hydrogen25
+    kind: product-class
+    scope:
+    - liquid
+    owner:
+    - carrier-specification-lead
+    covers: Table 2 assigns Type II grade C liquid hydrogen to uses including on-board propulsion and electric
+      power.
+    stops_at: The installation integrator must verify the consumer, tank and interface requirements. The competent
+      authority determines any recognition for compliance credit.
+    evidence: Quality requirement for the intended use, any stricter consumer limits and sampling or checks
+      at the delivery point.
+    home: Programme carrier specification and installation interface dossier
+    check: Compare the ISO catalogue and Table 2 in the preview. Type I grade C is the separate gaseous ground-support
+      entry.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps:
+    - G9
+  P03:
+    node: 028-110
+    stage: LC-J
+    decision: carrier-quality
+    source: fuel26
+    kind: product-class
+    scope:
+    - turbinefuel
+    owner:
+    - carrier-specification-lead
+    covers: Quality specification for aviation turbine fuel containing synthesized hydrocarbons.
+    stops_at: Fuel batch quality and the suitability of the storage installation need separate evidence.
+    evidence: Batch identity and quality requirements for the stated use.
+    home: Programme carrier specification
+    check: Confirm designation and Scope for the specified edition. Consult the full text for clauses.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+  P04:
+    node: 028-110
+    stage: LC-N
+    decision: disposition
+    source: afra
+    kind: process
+    scope:
+    - end
+    owner:
+    - component-disposition-lead
+    covers: Disassembly practices and records accompanying a removed component.
+    stops_at: Airworthiness release or second-life suitability requires an assessment of the individual component.
+    evidence: Identity, residual condition, authorised route and custody transfer.
+    home: Component disposition record
+    check: Identify the AFRA Disassembly BMP 5.2, then check component-specific records.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+  P05:
+    node: 028-110
+    stage: LC-G
+    decision: qualify-equipment
+    source: equip16g
+    kind: product-class
+    scope:
+    - installed
+    owner:
+    - qualification-lead
+    covers: Environmental tests selected for installed equipment and its installation site.
+    stops_at: Equipment test results cover only part of storage-unit and installation qualification. DO-160H
+      has a schedule event.
+    evidence: Environment, category and test matrix with sample configuration and outstanding integration evidence.
+    home: Equipment qualification plan and environmental qualification form
+    check: Read the RTCA product page, SC-135 terms of reference p. 2 and FAA AC 21-16G. Confirm the issue,
+      installation environment and selected categories.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+  E07:
+    node: 000-470
+    stage: LC-A
+    decision: corsia-method-boundary
+    source: corsia24
+    kind: process
+    scope:
+    - cef
+    owner:
+    - environmental-comparison-lead
+    covers: The accounting boundary and functional unit defined by the cited method for eligible fuel pathways.
+    stops_at: Grid electricity and other carriers need an independently justified method. Type certification
+      uses a separate aeroplane metric.
+    evidence: Method boundary, pathway eligibility and differences relative to the programme objective.
+    home: Environmental indicator definition and LCA method record
+    check: Read the introduction and functional unit in the October 2024 ICAO methodology.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+  E08:
+    node: 000-470
+    stage: LC-A
+    decision: aircraft-metric
+    source: icao-co2
+    kind: frame
+    scope:
+    - type
+    owner:
+    - environmental-certification-lead
+    covers: The object of the aeroplane CO₂ certification metric.
+    stops_at: Energy supply-chain emissions require a separate inventory. Establish the certification basis
+      for the product.
+    evidence: Metric definition and cross-reference to the certification basis, edition and amendments.
+    home: Metrics catalogue and certification plan
+    check: Find Annex 16 Volume III in ICAO's technology standards overview, then identify the edition relevant
+      to the claim.
+    checked_on: '2026-12-08'
+    seen: []
+    gaps: []
+overrides:
+- node: 028-110
+  link: P01
+  scope:
+  - gas
+  - liquid
+  reason: This unit addresses in-service containment. Follow the authoritative structural home at 053-920 for
+    crash protection.
+  checked_on: '2026-12-08'
+  seen: []
+gaps:
+  G2:
+    type: standard-in-development
+    state: open
+    since: '2026-12-08'
+    nodes:
+    - 012-110
+    sources:
+    - work-lh2
+    question: Which published guidance addresses the high-flow LH₂ coupling?
+    exit: Find the published deliverable and scope, then revisit the interface verification plan.
+    home: Standards group and interface verification lead
+  G5:
+    type: technical-evidence
+    state: open
+    since: '2026-12-08'
+    nodes:
+    - 000-470
+    - 048-200
+    sources:
+    - ancen
+    question: Does the ranking hold across the stated range of non-CO₂ uncertainties?
+    exit: Reproduce the sensitivity range in the declared domain using independent observations. A programme
+      decision is recorded separately.
+    home: Climate research and objective verification
+  G10:
+    type: legal-status-change
+    state: open
+    since: '2026-06-24'
+    nodes:
+    - 000-470
+    sources:
+    - tax23
+    - tax26
+    question: Which financial criteria have legal effect for the period under review?
+    exit: Establish the appeal record and timing under Article 60. Check scrutiny, OJ publication, any corrigendum,
+      legal effect and the recital 51 / Article 2 discrepancy.
+    home: Legal reviewer for the reporting period
+  G9:
+    type: search-limit
+    state: refuted
+    since: '2026-12-08'
+    nodes:
+    - 028-110
+    sources:
+    - hydrogen25
+    question: Does ISO 14687:2025 omit all on-board aircraft uses?
+    exit: Check the assignment of uses in Table 2.
+    home: Standards evidence register
+    resolution:
+      date: '2026-12-08'
+      source: hydrogen25
+      finding: Table 2 includes on-board propulsion and electric power, Type II liquid grade C. The broad absence
+        claim is refuted. Consumer-specific requirements and installation suitability remain separate decisions.
+  G4a:
+    type: technical-evidence
+    state: open
+    since: '2026-12-08'
+    nodes:
+    - '074'
+    - 024-360
+    sources:
+    - faa-rd
+    question: Which published degradation data support an ageing model for the battery duty cycle?
+    exit: Find battery ageing results and record the relevance of chemistry, function, duty cycle and conditions.
+    home: Battery performance and degradation research
+  G4b:
+    type: technical-evidence
+    state: open
+    since: '2026-12-08'
+    nodes:
+    - 024-700
+    - 020-800
+    - 079
+    sources:
+    - faa-rd
+    question: Which service evidence supports inspection or maintenance intervals for HV cables?
+    exit: Find cable degradation or in-service results, and justify transfer to the route, environment and
+      duty cycle.
+    home: Electrical wiring and maintenance research
