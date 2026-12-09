@@ -3,10 +3,10 @@ method:
   id: STOST-SPEC-001
   version: 0.2.1
 snapshot: '2026-12-09'
-reviewer: W1 band research, SATLAS-RES-BAND-001 v0.2.0, 2026-12-09
+reviewer: W1 band research, SATLAS-RES-BAND-001 v0.3.0, 2026-12-09
 binding:
   document_id: SATLAS-STOST-BND-001
-  version: 0.4.0
+  version: 0.5.0
   taxonomy: S-ATLAS
   revision: 5246b891c6e7367fe83a1c7177d5f29faecd2edf
   index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/5246b891c6e7367fe83a1c7177d5f29faecd2edf/INDEX.md
@@ -17,6 +17,7 @@ binding:
   stages: [LC-A, LC-B, LC-C, LC-D, LC-E, LC-F, LC-G, LC-H, LC-I, LC-J, LC-K, LC-L, LC-M, LC-N]
   profiles: [system, structure, function, interface, activity, information, governance, architecture class, navigation]
   trial: [S-ATLAS, '028-110', '032-110', '032-310']
+  readme_blocks: [S-ATLAS]
   nodes:
     S-ATLAS:
       parent: null
@@ -200,6 +201,32 @@ sources:
     scopes:
       guidance: EASA guidance on structured development assurance in product certification
     excerpt: https://www.easa.europa.eu/en/node/139382
+  moc5-scvtol:
+    identifiers: [EASA MOC-5 SC-VTOL]
+    title: Fifth Publication of Means of Compliance with the Special Condition VTOL
+    publisher: European Union Aviation Safety Agency
+    jurisdiction: European Union
+    type: Means of compliance
+    edition: Issue 2, 2026-11-05, final publication
+    access: official_text
+    url: https://www.easa.europa.eu/en/downloads/144423/en
+    locator: Section 10(b), page 24, aircraft and system development assurance. It recognises ED-79B/ARP4754B as an acceptable guideline for the aircraft and for systems of FDAL A, B, C or D. The extent of application may vary with the complexity of the systems, their interaction with other systems and their criticality, and early concurrence with the Agency is essential.
+    checked_on: '2026-12-09'
+    scopes:
+      development-assurance: Development assurance of aircraft and systems under the Special Condition VTOL
+  faa-issues-list:
+    identifiers: [FAA Transport Airplane Issues List]
+    title: Transport Airplane Issues List
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Issues list
+    edition: First quarter of 2026, list date 2026-03-30
+    access: official_text
+    url: https://www.faa.gov/aircraft/air_cert/design_approvals/product_issues_lists/transport_issues_list_2026q1
+    locator: Item T-0321, avionics, unique flight deck failure modes and effects, read on a stored copy of 2026-12-07. It states that AC 20-174 addresses required aspects of ARP4754B. For Amendment 152 and later it names AC 25.1309-1B as an acceptable means of compliance; before Amendment 152 an issue paper may be needed for complex integrated avionics installations.
+    checked_on: '2026-12-09'
+    scopes:
+      certification-issues: Issues met in transport aeroplane certification projects and their usual resolution
   iso10007:
     identifiers: [ISO 10007:2017]
     title: Quality management — Guidelines for configuration management
@@ -245,13 +272,14 @@ sources:
     publisher: National Aeronautics and Space Administration
     jurisdiction: United States (NASA)
     type: Process standard
-    edition: Revision B with Change 1; the NASA page shows document date 03/05/2024
-    access: publisher_scope
+    edition: Revision B, 2024-03-05
+    access: official_text
     url: https://standards.nasa.gov/standard/nasa/nasa-std-7009
-    locator: NASA Technical Standards System page, status active. The same page shows a change date of 12/07/2016, earlier than the document date; read the document history before citing the change.
-    checked_on: '2026-12-08'
+    locator: NASA Technical Standards System page, status active. The cover of the PDF, read on a stored copy of 2026-12-08, gives Revision B approved on 2024-03-05, superseding NASA-STD-7009A with Change 1. Its document history dates Change 1 2016-12-07 and assigns it to Revision A. The catalogue page shows that change date beside the date of Revision B; the change does not belong to Revision B.
+    checked_on: '2026-12-09'
     scopes:
       credibility: Credibility of models and simulations whose results support decisions
+    excerpt: https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7009B-Final-3-5-2024.pdf
   as9102:
     identifiers: [SAE AS9102C, EN 9102:2024]
     title: Aerospace Series — First Article Inspection Requirements
@@ -312,13 +340,27 @@ sources:
     publisher: S1000D Steering Committee
     jurisdiction: International (industry)
     type: Information specification
-    edition: Issue 6, the latest issue listed on 2026-12-08
+    edition: Issue 6
     access: publisher_scope
     url: https://s-series.org/s1000d
-    locator: s-series.org states that the latest released issue is Issue 6. users.s1000d.org lists no later issue (stored copy, retrieval date unknown). A search for a later issue on 2026-12-08 found none.
-    checked_on: '2026-12-08'
+    locator: s-series.org still states that the latest released issue is Issue 6, and users.s1000d.org listed no later issue on a stored copy of unknown date. Both pages are behind the S-Series news of the release of Issue 7 (event s1000d-issue7, source s1000d-7).
+    checked_on: '2026-12-09'
     scopes:
       data-modules: Data modules, common source database and business rules for technical publications
+  s1000d-7:
+    identifiers: [S1000D]
+    title: International specification for technical publications
+    publisher: S1000D Steering Committee
+    jurisdiction: International (industry)
+    type: Information specification
+    edition: Issue 7
+    access: publisher_scope
+    url: https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/
+    locator: S-Series news item dated 10 September 2026 in the search index; the stored copy read shows no date. The S1000D Steering Committee released Issue 7, free to download from s1000d.org, with changes to the standard numbering system, the XML schemas, the data dictionary and the default BREX. The s1000d.org data dictionaries page lists the S1000D 7 Data Dictionary dated 2026-8-27. A change of the first digit marks a major revision (users.s1000d.org). The catalogue entry cited by the re-audit of PR 5 could not be read from this session.
+    checked_on: '2026-12-09'
+    scopes:
+      data-modules: Data modules, common source database and business rules for technical publications
+    excerpt: https://s1000d.org/?page_id=1003
   lca:
     identifiers: [ISO 14040:2006]
     title: Environmental management — Life cycle assessment — Principles and framework
@@ -355,8 +397,8 @@ sources:
     edition: Text published in the Official Journal on 2024-06-28
     access: official_text
     url: https://eur-lex.europa.eu/eli/reg/2024/1781/2024-06-28/eng
-    locator: EUR-Lex text. Obligations arise only from product-specific delegated acts. The working plan 2025–2030 names no aircraft or aircraft part (source espr-plan).
-    checked_on: '2026-12-08'
+    locator: EUR-Lex text. Ecodesign requirements arise only from delegated acts, for a product group or, under Article 5(7), as horizontal requirements common to several product groups. Under Article 18(3) the Commission adopts a working plan that lists the product groups to be prioritised and the estimated timelines, for at least three years. Article 1(2) excludes, among others, vehicles for the aspects covered by sector-specific Union vehicle legislation; aircraft are not named. The working plan 2025–2030 names no aircraft or aircraft part (source espr-plan).
+    checked_on: '2026-12-09'
     scopes:
       ecodesign: Framework for ecodesign requirements and the digital product passport
   espr-plan:
@@ -458,13 +500,14 @@ sources:
     publisher: International Civil Aviation Organization
     jurisdiction: International (ICAO Contracting States)
     type: Standards and Recommended Practices
-    edition: Second edition (July 2016), with Amendment 2 applicable from 2026-11-26
+    edition: Third edition, November 2025
     access: publisher_scope
     url: https://www.icao.int/safety/safetymanagement/Pages/default.aspx
-    locator: ICAO safety management page. Amendment 2 was adopted on 23 June 2025 (State letter AN 25/64 of 18 July 2025), effective on 4 November 2025 and applicable on 26 November 2026. The second edition superseded earlier editions on 7 November 2019.
-    checked_on: '2026-12-08'
+    locator: ICAO catalogue, Supplement No. 11 of November 2025, read on a stored copy, lists Annex 19 in its third edition of November 2025. Amendment 2 was adopted on 23 June 2025 (State letter AN 25/64 of 18 July 2025), effective on 4 November 2025 and applicable on 26 November 2026. Whether the third edition consolidates Amendment 2 is not stated in what was read.
+    checked_on: '2026-12-09'
     scopes:
       safety-management: State safety programme and the safety management systems of service providers
+    excerpt: https://www.icao.int/sites/default/files/publications/catalogue/cat_2025_sup11_en.pdf
   annex16-3:
     identifiers: [ICAO Annex 16, Volume III]
     title: Environmental Protection — Volume III — Aeroplane CO2 Emissions
@@ -491,6 +534,13 @@ events:
     type: application
     fact: Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026.
     url: https://www.icao.int/safety/safetymanagement/Pages/default.aspx
+  s1000d-issue7:
+    source: s1000d
+    date: '2026-09-10'
+    type: publication
+    fact: The S1000D Steering Committee released Issue 7 of S1000D, announced in the S-Series news and free to download from s1000d.org. Issue 6, the edition of this reference, is no longer the latest issue; the issue a programme adopts stays a programme choice.
+    url: https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/
+    successor: s1000d-7
 questions:
   lifecycle-processes:
     text: Which life-cycle processes frame the engineering of this item, and how are they tailored?
@@ -889,8 +939,8 @@ links:
     stops_at: Applies through national and EU rules. Amendment 2 is now applicable; its effect on this reference is not yet reviewed.
     evidence: Hazard and occurrence data of the item in the safety management system of the organisations concerned.
     home: Safety management records of the operator and of the design and production organisations
-    check: Read the ICAO safety management page and the State letter on Amendment 2.
-    checked_on: '2026-12-08'
+    check: Read the ICAO catalogue for the current edition, the ICAO safety management page and the State letter on Amendment 2.
+    checked_on: '2026-12-09'
     seen: []
     gaps: []
     descendants: true
@@ -940,11 +990,11 @@ links:
     scope: [data-modules]
     owner: [technical-publications-lead]
     covers: Data modules, a common source database and business rules from which the programme's publications are produced.
-    stops_at: The issue adopted and the business rules belong to the programme. Issue 6 is the latest found; a later issue was not found.
+    stops_at: The issue adopted and the business rules belong to the programme. This reference names Issue 6; Issue 7 is out (event s1000d-issue7) and the review of this reference against it is open.
     evidence: Programme business rules, data module requirements list and the issue adopted.
     home: Programme publication architecture
-    check: Read s-series.org and the S1000D user site. Confirm the latest released issue.
-    checked_on: '2026-12-08'
+    check: Read the S-Series news, s1000d.org and its data dictionaries page. Confirm the latest released issue.
+    checked_on: '2026-12-09'
     seen: []
     gaps: []
     descendants: true
@@ -1012,11 +1062,11 @@ links:
     scope: [ecodesign]
     owner: [environmental-analysis-lead]
     covers: The EU framework for ecodesign requirements and the digital product passport.
-    stops_at: Obligations arise only from product-specific delegated acts. The working plan 2025–2030 names no aircraft or aircraft part; whether a delegated act reaches aircraft parts stays open (G12).
+    stops_at: Ecodesign requirements arise only from delegated acts, for a product group or as horizontal requirements (Article 5(7)). The working plan 2025–2030 names no aircraft or aircraft part; whether a delegated act reaches aircraft parts stays open (G12).
     evidence: Legal review of whether any delegated act applies to the item or its parts.
     home: Programme environmental dossier
-    check: Read the EUR-Lex text and the current working plan. Search for delegated acts that name aircraft parts.
-    checked_on: '2026-12-08'
+    check: Read the EUR-Lex text and the current working plan. Search for delegated acts, for a product group or horizontal, whose scope covers aircraft parts.
+    checked_on: '2026-12-09'
     seen: []
     gaps: [G12]
     descendants: true
@@ -1046,9 +1096,9 @@ gaps:
     state: open
     since: '2026-12-08'
     nodes: [S-ATLAS]
-    sources: [arp4754b, ac20-174, cm-dasa-002]
-    question: Which authority guidance recognises ARP4754B/ED-79B as an acceptable development assurance method?
-    exit: An FAA or EASA acceptable means of compliance or advisory circular that cites revision B, or an authority statement that revision A remains the recognised baseline.
+    sources: [arp4754b, ac20-174, cm-dasa-002, moc5-scvtol, faa-issues-list]
+    question: Which authority guidance recognises ARP4754B/ED-79B as an acceptable development assurance method, and for which certification basis?
+    exit: For each category frame of the band, an authority document that recognises revision B, with its scope, or that keeps revision A as the baseline. Recorded so far are SC-VTOL, through MOC-5 SC-VTOL Issue 2 (the aircraft and systems of FDAL A to D, with early concurrence), and 14 CFR Part 25 in part, through item T-0321 of the FAA issues list (AC 20-174 addresses required aspects of ARP4754B). Still to verify are CS-23, CS-25 (the AMC 25.1309 of Amendment 28), CS-27, CS-29, 14 CFR Parts 23, 27 and 29, and Part 25 beyond item T-0321.
     home: Development assurance plan and certification basis of the programme
   G12:
     type: regulatory-question
@@ -1057,7 +1107,7 @@ gaps:
     nodes: [S-ATLAS]
     sources: [espr, espr-plan]
     question: Does any ecodesign requirement under Regulation (EU) 2024/1781 apply to an aircraft or to an aircraft part?
-    exit: A delegated act or a working-plan entry that covers aircraft or aircraft parts, or an authoritative statement that excludes them.
+    exit: A delegated act under the Regulation whose scope covers aircraft or aircraft parts, for a product group or as a horizontal requirement (Article 5(7)), recorded with its scope and dates of application; or an authoritative statement that excludes them. The working plan (Article 18(3)) sets priorities and estimated timelines; it directs the search and does not close the finding.
     home: Environmental dossier and legal review of the programme
   G13:
     type: regulatory-question

@@ -1,9 +1,9 @@
 <!-- SToST generated decision views | SATLAS-STOST-BND-001 -->
 # SToST decision views
 
-Document ID `SATLAS-STOST-BND-001` · Version `0.4.0` · Generated views · Draft
+Document ID `SATLAS-STOST-BND-001` · Version `0.5.0` · Generated views · Draft
 Method `STOST-SPEC-001` v0.2.1 · Snapshot 2026-12-09
-Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `3d337ccd9e108a5f99fac061fa4ff6ba49615e1220f3021dd199115777610b6b`
+Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `70b1d3f2c38538e91a3bdab56fdc1442fab24841a976e2b88240ebe5dca48aea`
 Taxonomy S-ATLAS at `5246b891c6e7367fe83a1c7177d5f29faecd2edf`
 
 Use the reference in the last column to find the source edition, its scope, the limit of the evidence and any open finding.
@@ -170,7 +170,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
 - **Use at 032-310, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
 - **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
-- **G11 · open** An FAA or EASA acceptable means of compliance or advisory circular that cites revision B, or an authority statement that revision A remains the recognised baseline.
+- **G11 · open** For each category frame of the band, an authority document that recognises revision B, with its scope, or that keeps revision A as the baseline. Recorded so far are SC-VTOL, through MOC-5 SC-VTOL Issue 2 (the aircraft and systems of FDAL A to D, with early concurrence), and 14 CFR Part 25 in part, through item T-0321 of the FAA issues list (AC 20-174 addresses required aspects of ARP4754B). Still to verify are CS-23, CS-25 (the AMC 25.1309 of Amendment 28), CS-27, CS-29, 14 CFR Parts 23, 27 and 29, and Part 25 beyond item T-0321.
 
 ### B04
 
@@ -185,7 +185,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at S-ATLAS, LC-B** direct. FAA recognition of an industry development assurance document.
 - **Use at 028-110, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
 - **Use at 032-310, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
-- **G11 · open** An FAA or EASA acceptable means of compliance or advisory circular that cites revision B, or an authority statement that revision A remains the recognised baseline.
+- **G11 · open** For each category frame of the band, an authority document that recognises revision B, with its scope, or that keeps revision A as the baseline. Recorded so far are SC-VTOL, through MOC-5 SC-VTOL Issue 2 (the aircraft and systems of FDAL A to D, with early concurrence), and 14 CFR Part 25 in part, through item T-0321 of the FAA issues list (AC 20-174 addresses required aspects of ARP4754B). Still to verify are CS-23, CS-25 (the AMC 25.1309 of Amendment 28), CS-27, CS-29, 14 CFR Parts 23, 27 and 29, and Part 25 beyond item T-0321.
 
 ### B05
 
@@ -200,7 +200,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at S-ATLAS, LC-B** direct. EASA guidance on structured development assurance in product certification.
 - **Use at 028-110, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
 - **Use at 032-310, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
-- **G11 · open** An FAA or EASA acceptable means of compliance or advisory circular that cites revision B, or an authority statement that revision A remains the recognised baseline.
+- **G11 · open** For each category frame of the band, an authority document that recognises revision B, with its scope, or that keeps revision A as the baseline. Recorded so far are SC-VTOL, through MOC-5 SC-VTOL Issue 2 (the aircraft and systems of FDAL A to D, with early concurrence), and 14 CFR Part 25 in part, through item T-0321 of the FAA issues list (AC 20-174 addresses required aspects of ARP4754B). Still to verify are CS-23, CS-25 (the AMC 25.1309 of Amendment 28), CS-27, CS-29, 14 CFR Parts 23, 27 and 29, and Part 25 beyond item T-0321.
 
 ### B06
 
@@ -272,13 +272,14 @@ Use the reference in the last column to find the source edition, its scope, the 
 
 ### B11
 
-- **Source** [NASA-STD-7009B](<https://standards.nasa.gov/standard/nasa/nasa-std-7009>) · Revision B with Change 1; the NASA page shows document date 03/05/2024.
+- **Source** [NASA-STD-7009B](<https://standards.nasa.gov/standard/nasa/nasa-std-7009>) · Revision B, 2024-03-05.
 - **Owner** Modelling and simulation credibility lead.
 - **Coverage** A method for assessing and reporting the credibility of models and simulations used for decisions.
 - **Limit** Published for NASA programmes. This source does not establish acceptance of simulation results as evidence for civil certification.
 - **Evidence needed** Credibility assessment of each model whose results are used as evidence, with its intended use.
-- **Source locator** NASA Technical Standards System page, status active. The same page shows a change date of 12/07/2016, earlier than the document date; read the document history before citing the change.
+- **Source locator** NASA Technical Standards System page, status active. The cover of the PDF, read on a stored copy of 2026-12-08, gives Revision B approved on 2024-03-05, superseding NASA-STD-7009A with Change 1. Its document history dates Change 1 2016-12-07 and assigns it to Revision A. The catalogue page shows that change date beside the date of Revision B; the change does not belong to Revision B.
 - **Repeat the check** Read the NASA standards page and the document history of revision B.
+- [Supporting text or excerpt](<https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7009B-Final-3-5-2024.pdf>)
 - **Use at S-ATLAS, LC-D** direct. Credibility of models and simulations whose results support decisions.
 - **Use at 028-110, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
 - **Use at 032-110, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
@@ -384,13 +385,14 @@ Use the reference in the last column to find the source edition, its scope, the 
 
 ### B19
 
-- **Source** [ICAO Annex 19](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>) · Second edition (July 2016), with Amendment 2 applicable from 2026-11-26.
+- **Source** [ICAO Annex 19](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>) · Third edition, November 2025.
 - **Owner** Safety management lead.
 - **Coverage** The international frame for state safety programmes and service-provider safety management systems.
 - **Limit** Applies through national and EU rules. Amendment 2 is now applicable; its effect on this reference is not yet reviewed.
 - **Evidence needed** Hazard and occurrence data of the item in the safety management system of the organisations concerned.
-- **Source locator** ICAO safety management page. Amendment 2 was adopted on 23 June 2025 (State letter AN 25/64 of 18 July 2025), effective on 4 November 2025 and applicable on 26 November 2026. The second edition superseded earlier editions on 7 November 2019.
-- **Repeat the check** Read the ICAO safety management page and the State letter on Amendment 2.
+- **Source locator** ICAO catalogue, Supplement No. 11 of November 2025, read on a stored copy, lists Annex 19 in its third edition of November 2025. Amendment 2 was adopted on 23 June 2025 (State letter AN 25/64 of 18 July 2025), effective on 4 November 2025 and applicable on 26 November 2026. Whether the third edition consolidates Amendment 2 is not stated in what was read.
+- **Repeat the check** Read the ICAO catalogue for the current edition, the ICAO safety management page and the State letter on Amendment 2.
+- [Supporting text or excerpt](<https://www.icao.int/sites/default/files/publications/catalogue/cat_2025_sup11_en.pdf>)
 - **Use at S-ATLAS, LC-L** direct. State safety programme and the safety management systems of service providers.
 - **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
 - **Use at 028-110, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
@@ -431,17 +433,21 @@ Use the reference in the last column to find the source edition, its scope, the 
 
 ### B22
 
-- **Source** [S1000D](<https://s-series.org/s1000d>) · Issue 6, the latest issue listed on 2026-12-08.
+- **Source** [S1000D](<https://s-series.org/s1000d>) · Issue 6.
 - **Owner** Technical publications lead.
 - **Coverage** Data modules, a common source database and business rules from which the programme's publications are produced.
-- **Limit** The issue adopted and the business rules belong to the programme. Issue 6 is the latest found; a later issue was not found.
+- **Limit** The issue adopted and the business rules belong to the programme. This reference names Issue 6; Issue 7 is out (event s1000d-issue7) and the review of this reference against it is open.
 - **Evidence needed** Programme business rules, data module requirements list and the issue adopted.
-- **Source locator** s-series.org states that the latest released issue is Issue 6. users.s1000d.org lists no later issue (stored copy, retrieval date unknown). A search for a later issue on 2026-12-08 found none.
-- **Repeat the check** Read s-series.org and the S1000D user site. Confirm the latest released issue.
+- **Source locator** s-series.org still states that the latest released issue is Issue 6, and users.s1000d.org listed no later issue on a stored copy of unknown date. Both pages are behind the S-Series news of the release of Issue 7 (event s1000d-issue7, source s1000d-7).
+- **Repeat the check** Read the S-Series news, s1000d.org and its data dictionaries page. Confirm the latest released issue.
 - **Use at S-ATLAS, LC-A** direct. Data modules, common source database and business rules for technical publications.
+- **Review open** `s1000d-issue7` · The S1000D Steering Committee released Issue 7 of S1000D, announced in the S-Series news and free to download from s1000d.org. Issue 6, the edition of this reference, is no longer the latest issue; the issue a programme adopts stays a programme choice. [Event source](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>)
 - **Use at 028-110, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Review open** `s1000d-issue7` · The S1000D Steering Committee released Issue 7 of S1000D, announced in the S-Series news and free to download from s1000d.org. Issue 6, the edition of this reference, is no longer the latest issue; the issue a programme adopts stays a programme choice. [Event source](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>)
 - **Use at 032-110, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Review open** `s1000d-issue7` · The S1000D Steering Committee released Issue 7 of S1000D, announced in the S-Series news and free to download from s1000d.org. Issue 6, the edition of this reference, is no longer the latest issue; the issue a programme adopts stays a programme choice. [Event source](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>)
 - **Use at 032-310, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Review open** `s1000d-issue7` · The S1000D Steering Committee released Issue 7 of S1000D, announced in the S-Series news and free to download from s1000d.org. Issue 6, the edition of this reference, is no longer the latest issue; the issue a programme adopts stays a programme choice. [Event source](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>)
 
 ### B23
 
@@ -484,15 +490,15 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Source** [Regulation (EU) 2024/1781](<https://eur-lex.europa.eu/eli/reg/2024/1781/2024-06-28/eng>) · Text published in the Official Journal on 2024-06-28.
 - **Owner** Environmental analysis lead.
 - **Coverage** The EU framework for ecodesign requirements and the digital product passport.
-- **Limit** Obligations arise only from product-specific delegated acts. The working plan 2025–2030 names no aircraft or aircraft part; whether a delegated act reaches aircraft parts stays open (G12).
+- **Limit** Ecodesign requirements arise only from delegated acts, for a product group or as horizontal requirements (Article 5(7)). The working plan 2025–2030 names no aircraft or aircraft part; whether a delegated act reaches aircraft parts stays open (G12).
 - **Evidence needed** Legal review of whether any delegated act applies to the item or its parts.
-- **Source locator** EUR-Lex text. Obligations arise only from product-specific delegated acts. The working plan 2025–2030 names no aircraft or aircraft part (source espr-plan).
-- **Repeat the check** Read the EUR-Lex text and the current working plan. Search for delegated acts that name aircraft parts.
+- **Source locator** EUR-Lex text. Ecodesign requirements arise only from delegated acts, for a product group or, under Article 5(7), as horizontal requirements common to several product groups. Under Article 18(3) the Commission adopts a working plan that lists the product groups to be prioritised and the estimated timelines, for at least three years. Article 1(2) excludes, among others, vehicles for the aspects covered by sector-specific Union vehicle legislation; aircraft are not named. The working plan 2025–2030 names no aircraft or aircraft part (source espr-plan).
+- **Repeat the check** Read the EUR-Lex text and the current working plan. Search for delegated acts, for a product group or horizontal, whose scope covers aircraft parts.
 - **Use at S-ATLAS, LC-C** direct. Framework for ecodesign requirements and the digital product passport.
 - **Use at 028-110, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
 - **Use at 032-110, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
 - **Use at 032-310, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
-- **G12 · open** A delegated act or a working-plan entry that covers aircraft or aircraft parts, or an authoritative statement that excludes them.
+- **G12 · open** A delegated act under the Regulation whose scope covers aircraft or aircraft parts, for a product group or as a horizontal requirement (Article 5(7)), recorded with its scope and dates of application; or an authoritative statement that excludes them. The working plan (Article 18(3)) sets priorities and estimated timelines; it directs the search and does not close the finding.
 
 ### B27
 
