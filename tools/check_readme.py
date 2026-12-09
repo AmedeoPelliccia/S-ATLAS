@@ -19,8 +19,9 @@ Checks on a README that declares a role (a draft or a reviewed README), and on e
   C5  no placeholder outside code spans, no Title in the title, no question in italics of a template, no other
       question in italics and no whole line in italics: AGENTS.md step 7 deletes each once it is answered
 Check on every README.md
-  C6  every comment that names SToST, in any letter case, is the begin marker, the end marker or the note that
-      studies/stost/stost_check.py writes
+  C6  every comment that looks like a marker is the begin marker, the end marker or the note that
+      studies/stost/stost_check.py writes. A comment looks like a marker when it names SToST in any letter case,
+      when its first word is one edit away from SToST, or when it carries node=, register= or views=
 Limit: an edited question or instruction of a template that is neither a question nor a whole line goes unseen.
 Exit status 0 when every file passes.
 """
@@ -46,6 +47,7 @@ CODE_SPAN = re.compile(r"`[^`\n]*`")
 STAR = re.compile(r"(?<!\*)\*([^*\n]+)\*(?!\*)")  # the italics of draft_readme.prompts()
 UNDERSCORE = re.compile(r"(?<![_\w])_([^_\n]+)_(?![_\w])")
 WHOLE_ITALIC = re.compile(r"\*(?!\*)[^*\n]+\*|_(?!_)[^_\n]+_")
+MARKER_KEYS = re.compile(r"\b(?:node|register|views)=")
 
 
 _MARKERS = []
@@ -78,11 +80,36 @@ def unquote(value):
     return value[1:-1] if len(value) >= 2 and value[0] == value[-1] == '"' else value
 
 
+def near(word, target="stost"):
+    """True when WORD is TARGET or one edit away: a letter inserted, deleted or changed, or two neighbours swapped."""
+    if word == target:
+        return True
+    if len(word) == len(target):
+        diff = [i for i, (a, b) in enumerate(zip(word, target)) if a != b]
+        return len(diff) == 1 or (len(diff) == 2 and diff[1] == diff[0] + 1 and word[diff[0]] == target[diff[1]]
+                                  and word[diff[1]] == target[diff[0]])
+    if abs(len(word) - len(target)) != 1:
+        return False
+    short, longer = sorted((word, target), key=len)
+    return any(longer[:i] + longer[i + 1:] == short for i in range(len(longer)))
+
+
+def marker_like(line):
+    """A comment of LINE names SToST in any letter case, starts one edit away from it, or carries a marker's keys."""
+    for m in re.finditer(r"<!--(.*?)(?:-->|$)", line):
+        inner = m.group(1)
+        first = re.match(r"\s*([A-Za-z][A-Za-z_-]*)", inner)
+        if "stost" in inner.casefold() or MARKER_KEYS.search(inner) or (
+                first and near(re.sub(r"[^a-z]", "", first.group(1).casefold()))):
+            return True
+    return False
+
+
 def check_markers(lines):
-    """C6: any comment that names SToST, in any letter case, is the begin marker, the end marker or the note."""
+    """C6: a comment that looks like a marker is the begin marker, the end marker or the note."""
     out = []
     for n, line in enumerate(lines, 1):
-        if "<!--" in line and "stost" in line.casefold():
+        if "<!--" in line and marker_like(line):
             body = line[:-1] if line.endswith("\r") else line
             begin, end, note = stost_markers()
             if not (begin.fullmatch(body) or body in (end, note)):

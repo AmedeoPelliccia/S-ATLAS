@@ -260,6 +260,17 @@ class CheckerFindings(unittest.TestCase):
         note = check_readme.stost_markers()[2]
         self.assertEqual(check_readme.check(f"{note}\n", full=False), [])
 
+    def test_a_misspelt_marker_is_found(self):
+        for line in ("<!-- SToTS:end -->", "<!-- S-ToST:begin node=028-110 register=r.yaml views=v.md -->",
+                     "<!-- STOS:end -->", "<!-- SToSTT:end -->", "<!-- Stoast:end -->",
+                     "<!-- begin node=028-110 register=r.yaml views=v.md -->", "Text <!-- SToST:end -->"):
+            with self.subTest(line=line):
+                self.assertEqual(codes(check_readme.check(line + "\n", full=False)), {"C6"})
+        for line in ("<!-- TODO: check the table -->", "<!-- start of the table -->", "<!-- stats -->",
+                     "<!-- host list -->", "<!-- SToST:end -->"):
+            with self.subTest(line=line):
+                self.assertEqual(check_readme.check(line + "\n", full=False), [])
+
     def test_the_checker_needs_pyyaml_only_for_a_marker(self):
         code = ("import sys; sys.modules['yaml'] = None; sys.path.insert(0, 'tools'); import check_readme; "
                 "print(len(check_readme.check('# Title\\n\\nText.\\n', full=False)))")
