@@ -1,10 +1,10 @@
 <!-- SToST generated decision views | SATLAS-STOST-BND-001 -->
 # SToST decision views
 
-Document ID `SATLAS-STOST-BND-001` · Version `0.7.0` · Generated views · Draft
+Document ID `SATLAS-STOST-BND-001` · Version `0.8.0` · Generated views · Draft
 Method `STOST-SPEC-001` v0.2.1 · Snapshot 2026-12-09
-Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `a6260547485085c5faa278f7a751273fe0538cfebb0ff0a9fac1c8a466e88f5d`
-Taxonomy S-ATLAS at `ed436a3c7f2880196cef98847cb026a21fc3f81a`
+Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `9db406cb5a30c99dd343a0813843e7e2e9eb83a8c9a4db5f9db6b3eaf25a2266`
+Taxonomy S-ATLAS at `ec49915f2e759d96e6d54544da5e4e5b2069899e`
 
 Use the reference in the last column to find the source edition, its scope, the limit of the evidence and any open finding.
 
@@ -409,6 +409,52 @@ Use the reference in the last column to find the source edition, its scope, the 
 | LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
 | LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
 
+## 032 · Landing Gear
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+
+## 032-000 · General Landing Gear
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Integration designer | Which installation envelope do the gear, its doors and their motions share, with the largest tyre expected in service? | Common installation envelope of gear, doors and their motions; each door verifies its own clearance at its node. | Programme design definition · [B95 · CS-25](#b95) |
+| LC-B | Integration designer | Which installation envelope do the gear, its doors and their motions share, with the largest tyre expected in service? | Common installation envelope of gear, doors and their motions; each door verifies its own clearance at its node. | Programme design definition · [B94 · 14 CFR Part 25](#b94) |
+| LC-B | Safety integration lead | How does the gear fail in overload, and which consequences does the failure have on adjacent structure and systems? | Overload failure modes of the gear, with their consequences on adjacent structure, systems and energy stores. | Programme safety assessment · [B97 · CS-25](#b97) |
+| LC-B | Safety integration lead | How does the gear fail in overload, and which consequences does the failure have on adjacent structure and systems? | Overload failure modes of the gear, with their consequences on adjacent structure, systems and energy stores. | Programme safety assessment · [B96 · 14 CFR Part 25](#b96) |
+| LC-B | Systems engineering lead | Which configurations, operating modes and failure assumptions do all the gear analyses share? | Register of configurations, modes and failure assumptions, shared by the loads and safety analyses. | Programme design definition · [B93 · CS-25](#b93) |
+| LC-B | Systems engineering lead | Which configurations, operating modes and failure assumptions do all the gear analyses share? | Register of configurations, modes and failure assumptions, shared by the loads and safety analyses. | Programme design definition · [B92 · 14 CFR Part 25](#b92) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-100 · Main Landing Gear and Doors
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+
 ## 032-110 · Main Landing Gear Structure
 
 | Stage | Reader | Decision | Evidence needed | Home and reference |
@@ -421,6 +467,745 @@ Use the reference in the last column to find the source edition, its scope, the 
 | LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
 | LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
 | LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Loads analyst | Which landing, braking and side loads govern the main leg and its attachments? | Loads analysis of the main leg, with the cases that govern. | Programme loads analysis · [B99 · CS-25](#b99) |
+| LC-D | Loads analyst | Which landing, braking and side loads govern the main leg and its attachments? | Loads analysis of the main leg, with the cases that govern. | Programme loads analysis · [B98 · 14 CFR Part 25](#b98) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-G | Equipment qualification lead | Do the measured reactions and stroke validate the landing-load model? | Drop and shock-absorption test records against the load model. | Programme qualification records · [B102 · FAA AC 25.723-1](#b102) |
+| LC-G | Equipment qualification lead | Do the measured reactions and stroke validate the landing-load model? | Drop and shock-absorption test records against the load model. | Programme qualification records · [B101 · CS-25](#b101) |
+| LC-G | Equipment qualification lead | Do the measured reactions and stroke validate the landing-load model? | Drop and shock-absorption test records against the load model. | Programme qualification records · [B100 · 14 CFR Part 25](#b100) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-120 · Main Landing Gear Doors
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Structural designer | Which hinges, latches and supporting structure carry the loads of the main-gear doors? | Design of hinges, latches and supporting structure, with their load cases. | Programme design definition · [B105 · FAA AC 25.729-1](#b105) |
+| LC-C | Structural designer | Which hinges, latches and supporting structure carry the loads of the main-gear doors? | Design of hinges, latches and supporting structure, with their load cases. | Programme design definition · [B104 · CS-25](#b104) |
+| LC-C | Structural designer | Which hinges, latches and supporting structure carry the loads of the main-gear doors? | Design of hinges, latches and supporting structure, with their load cases. | Programme design definition · [B103 · 14 CFR Part 25](#b103) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Does the installed door clear the tyre and the gear through travel and deflection? | Installation clearance and operating-test records of the door, with the largest tyre expected in service. | Programme verification records · [B107 · CS-25](#b107) |
+| LC-I | Integration verifier | Does the installed door clear the tyre and the gear through travel and deflection? | Installation clearance and operating-test records of the door, with the largest tyre expected in service. | Programme verification records · [B106 · 14 CFR Part 25](#b106) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-200 · Nose Landing Gear and Doors
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+
+## 032-210 · Nose Landing Gear Structure
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Loads analyst | Which landing, yaw, steering and towing cases govern the nose leg and its attachments? | Loads analysis of the nose leg, with the load split that the installation sets. | Programme loads analysis · [B109 · CS-25](#b109) |
+| LC-D | Loads analyst | Which landing, yaw, steering and towing cases govern the nose leg and its attachments? | Loads analysis of the nose leg, with the load split that the installation sets. | Programme loads analysis · [B108 · 14 CFR Part 25](#b108) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-G | Equipment qualification lead | Which reaction and deflection measurements substantiate the analysis? | Measured reactions and deflections against the analysis. | Programme qualification records · [B111 · CS-25](#b111) |
+| LC-G | Equipment qualification lead | Which reaction and deflection measurements substantiate the analysis? | Measured reactions and deflections against the analysis. | Programme qualification records · [B110 · 14 CFR Part 25](#b110) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-220 · Nose Landing Gear Doors
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Structural designer | Which door envelope is required with the nose wheels centred? | Door envelope, with the centring arrangement of the installation. | Programme design definition · [B113 · CS-25](#b113) |
+| LC-C | Structural designer | Which door envelope is required with the nose wheels centred? | Door envelope, with the centring arrangement of the installation. | Programme design definition · [B112 · 14 CFR Part 25](#b112) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Which installation tests cover off-centre conditions and the actual door sequence? | Installation tests off centre and in the actual door sequence. | Programme verification records · [B115 · CS-25](#b115) |
+| LC-I | Integration verifier | Which installation tests cover off-centre conditions and the actual door sequence? | Installation tests off centre and in the actual door sequence. | Programme verification records · [B114 · 14 CFR Part 25](#b114) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-300 · Extension and Retraction
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | Which events and interlocks govern extension, locking and retraction? | Sequence and interlock definition, normal and alternate. | Programme design definition · [B117 · CS-25](#b117) |
+| LC-B | Systems engineering lead | Which events and interlocks govern extension, locking and retraction? | Sequence and interlock definition, normal and alternate. | Programme design definition · [B116 · 14 CFR Part 25](#b116) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Which end-to-end trials demonstrate normal operation and the alternate path after loss of normal power? | Operation tests of the installed system; component tests are their inputs. | Programme verification records · [B120 · FAA AC 25.729-1](#b120) |
+| LC-I | Integration verifier | Which end-to-end trials demonstrate normal operation and the alternate path after loss of normal power? | Operation tests of the installed system; component tests are their inputs. | Programme verification records · [B119 · CS-25](#b119) |
+| LC-I | Integration verifier | Which end-to-end trials demonstrate normal operation and the alternate path after loss of normal power? | Operation tests of the installed system; component tests are their inputs. | Programme verification records · [B118 · 14 CFR Part 25](#b118) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-310 · Main Gear Extension Retraction Electric EMA
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Systems engineering lead | Which load, stroke and speed envelope must the main-gear electromechanical actuator deliver? | Actuator specification: load, stroke and speed. | Programme design definition · [B122 · CS-25](#b122) |
+| LC-D | Systems engineering lead | Which load, stroke and speed envelope must the main-gear electromechanical actuator deliver? | Actuator specification: load, stroke and speed. | Programme design definition · [B121 · 14 CFR Part 25](#b121) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-G | Equipment qualification lead | Does the bench test cover peak load, duty cycle and stall? | Bench test records of the actuator; control electronics and emergency extension have their own evidence. | Programme qualification records · [B123 · SAE ARP5724A](#b123) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-320 · Nose Gear Extension Retraction Electric EMA
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Systems engineering lead | How does the nose-gear actuator interface with centring and door sequencing? | Interface definition of the actuator with centring and the door sequence. | Programme design definition · [B124 · CS-25](#b124) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Can the installed leg cycle and reach its lock at the bounding alignment and supply conditions? | Installed cycling tests at the bounding conditions. | Programme verification records · [B127 · SAE ARP5724A](#b127) |
+| LC-I | Integration verifier | Can the installed leg cycle and reach its lock at the bounding alignment and supply conditions? | Installed cycling tests at the bounding conditions. | Programme verification records · [B126 · CS-25](#b126) |
+| LC-I | Integration verifier | Can the installed leg cycle and reach its lock at the bounding alignment and supply conditions? | Installed cycling tests at the bounding conditions. | Programme verification records · [B125 · 14 CFR Part 25](#b125) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-330 · Gear Extension Retraction Control
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Safety assessment lead | Which command, sensor or power failures could unlock the gear or inhibit its extension? | Failure analysis of the control, with the classification of each failure condition. | Programme safety assessment · [B129 · CS-25](#b129) |
+| LC-D | Safety assessment lead | Which command, sensor or power failures could unlock the gear or inhibit its extension? | Failure analysis of the control, with the classification of each failure condition. | Programme safety assessment · [B128 · 14 CFR Part 25](#b128) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Do fault-injection tests confirm the commanded sequence and the safe response? | Fault-injection records that compare the command history with the actual lock and door states. | Programme verification records · [B131 · CS-25](#b131) |
+| LC-I | Integration verifier | Do fault-injection tests confirm the commanded sequence and the safe response? | Fault-injection records that compare the command history with the actual lock and door states. | Programme verification records · [B130 · 14 CFR Part 25](#b130) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-340 · Emergency Free Fall Extension
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Systems engineering lead | Where gravity extension is used, which attitudes, air loads and friction cases bound successful travel? | Free-fall analysis with its bounding cases. | Programme design definition · [B134 · FAA AC 25.729-1](#b134) |
+| LC-D | Systems engineering lead | Where gravity extension is used, which attitudes, air loads and friction cases bound successful travel? | Free-fall analysis with its bounding cases. | Programme design definition · [B133 · CS-25](#b133) |
+| LC-D | Systems engineering lead | Where gravity extension is used, which attitudes, air loads and friction cases bound successful travel? | Free-fall analysis with its bounding cases. | Programme design definition · [B132 · 14 CFR Part 25](#b132) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Does each unit extend and lock in the limiting installed cases? | Free-fall extension tests in the limiting cases. | Programme verification records · [B136 · CS-25](#b136) |
+| LC-I | Integration verifier | Does each unit extend and lock in the limiting installed cases? | Free-fall extension tests in the limiting cases. | Programme verification records · [B135 · 14 CFR Part 25](#b135) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-350 · Emergency Electrical Release
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | What can energise the emergency release after loss of a normal supply, and what can still prevent unlocking? | Release architecture, its supply and the failures that could prevent unlocking. | Programme design definition · [B138 · CS-25](#b138) |
+| LC-B | Systems engineering lead | What can energise the emergency release after loss of a normal supply, and what can still prevent unlocking? | Release architecture, its supply and the failures that could prevent unlocking. | Programme design definition · [B137 · 14 CFR Part 25](#b137) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Does the complete sequence reach the down lock with that supply isolated? | Sequence tests with the normal supply isolated. | Programme verification records · [B140 · CS-25](#b140) |
+| LC-I | Integration verifier | Does the complete sequence reach the down lock with that supply isolated? | Sequence tests with the normal supply isolated. | Programme verification records · [B139 · 14 CFR Part 25](#b139) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-400 · Wheels and Brakes
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | How are stopping, holding, thermal capacity and wheel loads allocated? | Allocation of stopping, holding, heat and wheel loads. | Programme design definition · [B142 · CS-25](#b142) |
+| LC-B | Systems engineering lead | How are stopping, holding, thermal capacity and wheel loads allocated? | Allocation of stopping, holding, heat and wheel loads. | Programme design definition · [B141 · 14 CFR Part 25](#b141) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Safety integration lead | Which equipment and structure near the wheels must be protected from tyre burst, loose tread and wheel failure, and under which threat model? | Threat model of wheel and tyre failures, and the protection of each item. | Programme safety assessment · [B143 · CS-25](#b143) |
+| LC-C | Safety integration lead | Which equipment and structure near the wheels must be protected from tyre burst, loose tread and wheel failure, and under which threat model? | Threat model of wheel and tyre failures, and the protection of each item. | Programme safety assessment · [B144 · 14 CFR Part 25](#b144) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-G | Equipment qualification lead | Which wheel, brake and tyre combination represents the limiting energy case of the aircraft? | Dynamometer test conditions traceable to the stopping case of the aircraft. | Programme qualification records · [B146 · CS-25](#b146) |
+| LC-G | Equipment qualification lead | Which wheel, brake and tyre combination represents the limiting energy case of the aircraft? | Dynamometer test conditions traceable to the stopping case of the aircraft. | Programme qualification records · [B145 · 14 CFR Part 25](#b145) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-410 · Main Brake Electric Brake by Wire
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Systems engineering lead | How are pedal, automatic and antiskid commands prioritised? | Priority logic of pedal, automatic and antiskid commands. | Programme design definition · [B149 · SAE AIR5372A](#b149) |
+| LC-D | Systems engineering lead | How are pedal, automatic and antiskid commands prioritised? | Priority logic of pedal, automatic and antiskid commands. | Programme design definition · [B148 · CS-25](#b148) |
+| LC-D | Systems engineering lead | How are pedal, automatic and antiskid commands prioritised? | Priority logic of pedal, automatic and antiskid commands. | Programme design definition · [B147 · 14 CFR Part 25](#b147) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Are the commanded brake torque and the remaining stopping capability demonstrated after a control or supply failure? | Installed braking tests after control and supply failures. | Programme verification records · [B151 · CS-25](#b151) |
+| LC-I | Integration verifier | Are the commanded brake torque and the remaining stopping capability demonstrated after a control or supply failure? | Installed braking tests after control and supply failures. | Programme verification records · [B150 · 14 CFR Part 25](#b150) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-440 · Emergency Parking Brake Electric
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-G | Equipment qualification lead | Can the emergency path stop the aircraft after the specified failure? | Stopping results of the emergency path, kept apart from holding. | Programme qualification records · [B153 · CS-25](#b153) |
+| LC-G | Equipment qualification lead | Can the emergency path stop the aircraft after the specified failure? | Stopping results of the emergency path, kept apart from holding. | Programme qualification records · [B152 · 14 CFR Part 25](#b152) |
+| LC-G | Equipment qualification lead | Can the parking brake hold the aircraft in the declared condition? | Holding results of the parking brake, kept apart from stopping. | Programme qualification records · [B155 · CS-25](#b155) |
+| LC-G | Equipment qualification lead | Can the parking brake hold the aircraft in the declared condition? | Holding results of the parking brake, kept apart from stopping. | Programme qualification records · [B154 · 14 CFR Part 25](#b154) |
+| LC-I | Integration verifier | What demonstrates the usable stored energy, where that credit is sought? | Indication and demonstration of the usable stored energy. | Programme verification records · [B157 · CS-25](#b157) |
+| LC-I | Integration verifier | What demonstrates the usable stored energy, where that credit is sought? | Indication and demonstration of the usable stored energy. | Programme verification records · [B156 · 14 CFR Part 25](#b156) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-470 · Brake Temperature Monitoring
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Systems engineering lead | Which thermal hazard can the measurement detect, allowing for lag and sensor location? | Thermal hazard analysis, with sensor lag and location. | Programme design definition · [B159 · CS-25](#b159) |
+| LC-D | Systems engineering lead | Which thermal hazard can the measurement detect, allowing for lag and sensor location? | Thermal hazard analysis, with sensor lag and location. | Programme design definition · [B158 · 14 CFR Part 25](#b158) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Does the indication support timely action in the limiting heat-soak case? | Indication tests in the limiting heat-soak case; threshold and warning time are demonstrated on the installation. | Programme verification records · [B161 · FAA AC 25.729-1](#b161) |
+| LC-I | Integration verifier | Does the indication support timely action in the limiting heat-soak case? | Indication tests in the limiting heat-soak case; threshold and warning time are demonstrated on the installation. | Programme verification records · [B160 · CS-25](#b160) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-490 · Wheels Brakes and Tyres
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Systems engineering lead | Which wheel, tyre and brake ratings are compatible with load, speed, clearance and heat? | Ratings of wheels, tyres and brakes against the cases of the aircraft. | Programme design definition · [B163 · CS-25](#b163) |
+| LC-C | Systems engineering lead | Which wheel, tyre and brake ratings are compatible with load, speed, clearance and heat? | Ratings of wheels, tyres and brakes against the cases of the aircraft. | Programme design definition · [B162 · 14 CFR Part 25](#b162) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-M | Continuing airworthiness lead | Which wear and configuration records support continued use? | Wear and configuration records; service limits come from the applicable component data. | Continuing airworthiness records · [B165 · CS-25](#b165) |
+| LC-M | Continuing airworthiness lead | Which wear and configuration records support continued use? | Wear and configuration records; service limits come from the applicable component data. | Continuing airworthiness records · [B164 · 14 CFR Part 25](#b164) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-500 · Steering
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | Which steering authority and ground-handling envelope are required? | Steering authority and ground-handling envelope. | Programme design definition · [B167 · CS-25](#b167) |
+| LC-B | Systems engineering lead | Which steering authority and ground-handling envelope are required? | Steering authority and ground-handling envelope. | Programme design definition · [B166 · 14 CFR Part 25](#b166) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Does steering remain controllable in the relevant failure and towing cases? | Tests and analyses of steering in failure and towing cases; tow procedures and limits belong to the installation. | Programme verification records · [B168 · CS-25](#b168) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-520 · Steering Hydraulic System Electric
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | Which power path supplies steering, and which state follows the loss of that path? | Power path of steering and the state after its loss. | Programme design definition · [B170 · CS-25](#b170) |
+| LC-B | Systems engineering lead | Which power path supplies steering, and which state follows the loss of that path? | Power path of steering and the state after its loss. | Programme design definition · [B169 · 14 CFR Part 25](#b169) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Does the actuator reach the required authority and rate under the limiting supply condition? | Installed tests of authority and rate at the limiting supply. | Programme verification records · [B171 · CS-25](#b171) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-530 · Electric Nose Wheel Steering Control
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Safety assessment lead | Which command limits and monitors guard against uncommanded electric steering? | Failure analysis, with its command limits and monitors. | Programme safety assessment · [B173 · CS-25](#b173) |
+| LC-D | Safety assessment lead | Which command limits and monitors guard against uncommanded electric steering? | Failure analysis, with its command limits and monitors. | Programme safety assessment · [B172 · 14 CFR Part 25](#b172) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Does the system tolerate a feedback disagreement and pass to its declared degraded state? | Tests of feedback disagreement and of the passage to the degraded state. | Programme verification records · [B175 · CS-25](#b175) |
+| LC-I | Integration verifier | Does the system tolerate a feedback disagreement and pass to its declared degraded state? | Tests of feedback disagreement and of the passage to the degraded state. | Programme verification records · [B174 · 14 CFR Part 25](#b174) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-600 · Position and Warning
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | Which gear, lock and door states must the crew distinguish? | State model of gear, locks and doors for the crew. | Programme design definition · [B177 · CS-25](#b177) |
+| LC-B | Systems engineering lead | Which gear, lock and door states must the crew distinguish? | State model of gear, locks and doors for the crew. | Programme design definition · [B176 · 14 CFR Part 25](#b176) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Is the displayed state unambiguous in transit, in disagreement and after failures? | Display tests in transit, in disagreement and after failures. | Programme verification records · [B179 · CS-25](#b179) |
+| LC-I | Integration verifier | Is the displayed state unambiguous in transit, in disagreement and after failures? | Display tests in transit, in disagreement and after failures. | Programme verification records · [B178 · 14 CFR Part 25](#b178) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-610 · Landing Gear Indicating
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Systems engineering lead | Which physical condition proves each indicated lock state? | Definition of lock sensing against the mechanical engagement. | Programme design definition · [B181 · CS-25](#b181) |
+| LC-C | Systems engineering lead | Which physical condition proves each indicated lock state? | Definition of lock sensing against the mechanical engagement. | Programme design definition · [B180 · 14 CFR Part 25](#b180) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Can a displaced sensor or an incomplete engagement produce a false locked indication? | Indication verified against the mechanical engagement, selector disagreement included. | Programme verification records · [B183 · CS-25](#b183) |
+| LC-I | Integration verifier | Can a displaced sensor or an incomplete engagement produce a false locked indication? | Indication verified against the mechanical engagement, selector disagreement included. | Programme verification records · [B182 · 14 CFR Part 25](#b182) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-620 · Air Ground Weight on Wheels
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | Which systems consume the air/ground status, and which response does each need when it is invalid? | Signal definition, with each consumer and its response to an invalid status. | Programme design definition · [B185 · CS-25](#b185) |
+| LC-B | Systems engineering lead | Which systems consume the air/ground status, and which response does each need when it is invalid? | Signal definition, with each consumer and its response to an invalid status. | Programme design definition · [B184 · 14 CFR Part 25](#b184) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Do touchdown, bounce and sensor-disagreement tests demonstrate the response of each consumer? | Matrix of air/ground state, consuming system, expected response and test evidence. | Programme verification records · [B187 · CS-25](#b187) |
+| LC-I | Integration verifier | Do touchdown, bounce and sensor-disagreement tests demonstrate the response of each consumer? | Matrix of air/ground state, consuming system, expected response and test evidence. | Programme verification records · [B186 · 14 CFR Part 25](#b186) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-630 · Warning
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Systems engineering lead | What triggers or inhibits a gear warning in time for crew action? | Warning and inhibit logic, with its timing. | Programme design definition · [B189 · CS-25](#b189) |
+| LC-D | Systems engineering lead | What triggers or inhibits a gear warning in time for crew action? | Warning and inhibit logic, with its timing. | Programme design definition · [B188 · 14 CFR Part 25](#b188) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Do representative approaches demonstrate the timing and audibility of the warning, and its response to a sensor or inhibit failure? | Approach tests of timing, audibility and failure response. | Programme verification records · [B191 · CS-25](#b191) |
+| LC-I | Integration verifier | Do representative approaches demonstrate the timing and audibility of the warning, and its response to a sensor or inhibit failure? | Approach tests of timing, audibility and failure response. | Programme verification records · [B190 · 14 CFR Part 25](#b190) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-700 · Supplementary Gear
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Does ground stability or load sharing require supplementary gear, and in which configurations? | Study of ground stability and load sharing; geometry and load model from the programme. | Programme design definition · [B193 · CS-25](#b193) |
+| LC-A | Systems engineering lead | Does ground stability or load sharing require supplementary gear, and in which configurations? | Study of ground stability and load sharing; geometry and load model from the programme. | Programme design definition · [B192 · 14 CFR Part 25](#b192) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Loads analyst | Which contact sequence or uneven-surface case sets the reactions of the supplementary gear? | Loads analysis of the supplementary gear. | Programme loads analysis · [B195 · CS-25](#b195) |
+| LC-D | Loads analyst | Which contact sequence or uneven-surface case sets the reactions of the supplementary gear? | Loads analysis of the supplementary gear. | Programme loads analysis · [B194 · 14 CFR Part 25](#b194) |
 | LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
 | LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
 | LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
@@ -433,7 +1218,140 @@ Use the reference in the last column to find the source edition, its scope, the 
 | LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
 | LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
 
-## 032-310 · Main Gear Extension Retraction Electric EMA
+## 032-900 · Chapter Closure Evidence Glossary and Register
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+
+## 032-910 · Electric Gear Actuation Architecture
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | How are power and independence allocated across normal actuation and alternate release? | Allocation of power and independence between actuation and release. | Programme design definition · [B197 · CS-25](#b197) |
+| LC-B | Systems engineering lead | How are power and independence allocated across normal actuation and alternate release? | Allocation of power and independence between actuation and release. | Programme design definition · [B196 · 14 CFR Part 25](#b196) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Does the loss of a shared feeder leave the credited extension path available? | Tests or analyses of the loss of each shared feeder. | Programme verification records · [B199 · CS-25](#b199) |
+| LC-I | Integration verifier | Does the loss of a shared feeder leave the credited extension path available? | Tests or analyses of the loss of each shared feeder. | Programme verification records · [B198 · 14 CFR Part 25](#b198) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-920 · Electric Landing Gear Actuation Braking and Taxi
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | Which shared electrical resources serve actuation, braking and taxiing, and which functions take priority? | Allocation of shared resources and the priority rules. | Programme design definition · [B201 · CS-25](#b201) |
+| LC-B | Systems engineering lead | Which shared electrical resources serve actuation, braking and taxiing, and which functions take priority? | Allocation of shared resources and the priority rules. | Programme design definition · [B200 · 14 CFR Part 25](#b200) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-I | Integration verifier | Do overlapping demands and a shared-source failure preserve the credited functions? | One integration test across the local homes. | Programme verification records · [B203 · CS-25](#b203) |
+| LC-I | Integration verifier | Do overlapping demands and a shared-source failure preserve the credited functions? | One integration test across the local homes. | Programme verification records · [B202 · 14 CFR Part 25](#b202) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-930 · Electric Braking
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Systems engineering lead | Which clamp force and response must the electric actuator deliver across wear and temperature? | Actuator specification across wear and temperature. | Programme design definition · [B205 · CS-25](#b205) |
+| LC-D | Systems engineering lead | Which clamp force and response must the electric actuator deliver across wear and temperature? | Actuator specification across wear and temperature. | Programme design definition · [B204 · 14 CFR Part 25](#b204) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-G | Equipment qualification lead | Can the friction brake absorb the limiting energy with the actuator and supply configuration tested? | Dynamometer results with the tested actuator and supply; a regenerative energy path needs its own evidence. | Programme qualification records · [B207 · CS-25](#b207) |
+| LC-G | Equipment qualification lead | Can the friction brake absorb the limiting energy with the actuator and supply configuration tested? | Dynamometer results with the tested actuator and supply; a regenerative energy path needs its own evidence. | Programme qualification records · [B206 · 14 CFR Part 25](#b206) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-950 · Electric Nose Wheel Steering Integration
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-I | Integration verifier | Does electric nose-wheel steering coexist with towing, retraction, gear centring and the power and control systems of the aircraft, and which installed test closes each handover? | Installed test of each handover. | Programme verification records · [B209 · CS-25](#b209) |
+| LC-I | Integration verifier | Does electric nose-wheel steering coexist with towing, retraction, gear centring and the power and control systems of the aircraft, and which installed test closes each handover? | Installed test of each handover. | Programme verification records · [B208 · 14 CFR Part 25](#b208) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+
+## 032-970 · Gear and Brake Health Monitoring
 
 | Stage | Reader | Decision | Evidence needed | Home and reference |
 |---|---|---|---|---|
@@ -461,6 +1379,45 @@ Use the reference in the last column to find the source edition, its scope, the 
 | LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
 | LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
 | LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
+| LC-M | Continuing airworthiness lead | Which evidence supports maintenance credit? | Operational authorisation of the health-monitoring programme. | Continuing airworthiness records · [B210 · FAA AC 43-218](#b210) |
+| LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 032-980 · Delta
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+
+## 032-990 · Electric Taxi Drive
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Requirements engineering lead | How are the requirements of this item elicited, written, validated and traced? | Requirements specification and traceability records of the item, with validation status. | Programme requirements baseline (ReqBS) · [B02 · ISO/IEC/IEEE 29148:2018](#b02) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Statement in the certification plan of the revision used and the recognition relied on. | Programme certification plan · [B04 · FAA AC 20-174](#b04) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Development assurance plan with function and item assurance levels and their justification. | Programme development assurance plan · [B03 · SAE ARP4754B / EUROCAE ED-79B](#b03) |
+| LC-B | Development assurance lead | Which development assurance process allocates and justifies the assurance of this function or system? | Mapping of the development assurance plan to the memorandum, where the programme uses it. | Programme certification plan · [B05 · EASA CM-DASA-002](#b05) |
+| LC-B | Systems engineering lead | When may the wheel drive engage and disengage? | Engagement and disengagement logic, with its operating concept. | Programme design definition · [B211 · EASA SC E-19](#b211) |
+| LC-B | Systems engineering lead | When may the wheel drive engage and disengage? | Engagement and disengagement logic, with its operating concept. | Programme design definition · [B212 · EUROCONTROL / ACI EUROPE Sustainable Taxi Operations](#b212) |
+| LC-B | Safety assessment lead | Which safety assessment process identifies the failure conditions of this function or system and derives its safety requirements? | Functional hazard assessment and preliminary safety assessment with the derived safety requirements. | Programme safety assessment · [B06 · SAE ARP4761A / EUROCAE ED-135](#b06) |
+| LC-C | Environmental analysis lead | Which legal frame sets circularity and product-information requirements for this item? | Legal review of whether any delegated act applies to the item or its parts. | Programme environmental dossier · [B26 · Regulation (EU) 2024/1781](#b26) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-C | Product data lead | In which neutral format is the product definition of this item exchanged and archived? | Data exchange agreement naming the edition, conformance classes and validation properties. | Programme product data management plan · [B10 · ISO 10303-242:2025](#b10) |
+| LC-D | Modelling and simulation credibility lead | How is the credibility of a model or simulation that produces evidence about this item established? | Credibility assessment of each model whose results are used as evidence, with its intended use. | Programme verification plan · [B11 · NASA-STD-7009B](#b11) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Certification lead | Which safety assessment evidence shows that the failure conditions of this function or system meet their objectives? | System safety assessment and its traceability to the functional hazard assessment. | Programme compliance record · [B07 · SAE ARP4761A / EUROCAE ED-135](#b07) |
+| LC-J | Maintenance programme lead | Which logic derives the scheduled maintenance tasks and intervals of this item? | Maintenance review board report or equivalent analysis covering the item. | Programme maintenance review board report · [B21 · A4A MSG-3](#b21) |
+| LC-K | Production quality lead | How is the first production article of this item verified against its design definition? | First article inspection reports for the production configuration. | Production quality records · [B17 · SAE AS9102C / EN 9102:2024](#b17) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Quality management system certificate and its scope. | Supplier and production quality records · [B16 · SAE AS9100D / EN 9100:2018 / JIS Q 9100:2016](#b16) |
+| LC-K | Production quality lead | Under which production approval and quality management system is this item produced and released? | Production organisation approval and release documentation. | Programme production plan · [B15 · Regulation (EU) No 748/2012](#b15) |
+| LC-L | Environmental comparison lead | On comparable duty cycles, does the energy or emissions benefit survive supply losses and the mass carried in flight? | Comparison on comparable duty cycles, with its comparator and mission boundary; any whole-mission benefit claim is the programme's. | Programme environmental dossier · [B213 · EUROCONTROL / ACI EUROPE Sustainable Taxi Operations](#b213) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
+| LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
 | LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
 
 ## Decision references
@@ -480,8 +1437,36 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-300, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
 - **Use at 001-980, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
 - **Use at 028-110, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-000, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
 - **Use at 032-110, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-120, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-210, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-220, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-300, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
 - **Use at 032-310, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-320, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-330, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-340, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-350, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-400, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-410, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-440, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-470, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-490, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-500, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-520, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-530, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-600, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-610, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-620, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-630, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-700, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-910, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-920, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-930, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-950, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-970, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 032-990, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
 
 ### B02
 
@@ -494,8 +1479,36 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the ISO catalogue page and the status of DIS 29148 (catalogue number 94091). Record the edition used.
 - **Use at S-ATLAS, LC-A** direct. Requirements engineering processes and their information items for systems and software.
 - **Use at 028-110, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-000, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
 - **Use at 032-110, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-120, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-210, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-220, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-300, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
 - **Use at 032-310, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-320, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-330, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-340, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-350, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-400, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-410, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-440, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-470, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-490, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-500, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-520, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-530, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-600, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-610, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-620, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-630, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-700, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-910, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-920, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-930, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-950, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-970, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
+- **Use at 032-990, LC-A** inherited, candidate. Requirements engineering processes and their information items for systems and software.
 
 ### B03
 
@@ -511,7 +1524,55 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
 - **Use at 028-110, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
 - **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-000, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-300, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
 - **Use at 032-310, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-320, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-330, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-340, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-350, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-400, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-410, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-440, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-470, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-490, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-500, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-520, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-530, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-600, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-610, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-620, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-630, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-910, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-920, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-930, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-950, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-970, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
+- **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
+- **Use at 032-990, LC-B** inherited, candidate. Development of civil aircraft and systems, including development assurance and requirements validation.
 - **Review open** `air4757` · SAE issued AIR4757, ARP4754B Clarification Notice, an information report to be used in conjunction with ARP4754B/ED-79B. The SAE page shows the issue date 6/11/2026. [Event source](<https://saemobilus.sae.org/standards/air4757-arp4754b-clarification-notice>)
 - **G11 · open** For each category frame of the band, an authority document that recognises revision B, with its scope, or that keeps revision A as the baseline. Recorded so far are SC-VTOL, through MOC-5 SC-VTOL Issue 2 (the aircraft and systems of FDAL A to D, with early concurrence), and 14 CFR Part 25 in part, through item T-0321 of the FAA issues list (AC 20-174 addresses required aspects of ARP4754B). Still to verify are CS-23, CS-25 (the AMC 25.1309 of Amendment 28), CS-27, CS-29, 14 CFR Parts 23, 27 and 29, and Part 25 beyond item T-0321.
 
@@ -527,7 +1588,31 @@ Use the reference in the last column to find the source edition, its scope, the 
 - [Supporting text or excerpt](<https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-174.pdf>)
 - **Use at S-ATLAS, LC-B** direct. FAA recognition of an industry development assurance document.
 - **Use at 028-110, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-000, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-300, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
 - **Use at 032-310, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-320, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-330, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-340, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-350, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-400, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-410, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-440, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-470, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-490, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-500, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-520, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-530, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-600, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-610, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-620, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-630, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-910, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-920, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-930, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-950, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-970, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
+- **Use at 032-990, LC-B** inherited, candidate. FAA recognition of an industry development assurance document.
 - **G11 · open** For each category frame of the band, an authority document that recognises revision B, with its scope, or that keeps revision A as the baseline. Recorded so far are SC-VTOL, through MOC-5 SC-VTOL Issue 2 (the aircraft and systems of FDAL A to D, with early concurrence), and 14 CFR Part 25 in part, through item T-0321 of the FAA issues list (AC 20-174 addresses required aspects of ARP4754B). Still to verify are CS-23, CS-25 (the AMC 25.1309 of Amendment 28), CS-27, CS-29, 14 CFR Parts 23, 27 and 29, and Part 25 beyond item T-0321.
 
 ### B05
@@ -542,7 +1627,31 @@ Use the reference in the last column to find the source edition, its scope, the 
 - [Supporting text or excerpt](<https://www.easa.europa.eu/en/node/139382>)
 - **Use at S-ATLAS, LC-B** direct. EASA guidance on structured development assurance in product certification.
 - **Use at 028-110, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-000, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-300, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
 - **Use at 032-310, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-320, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-330, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-340, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-350, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-400, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-410, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-440, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-470, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-490, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-500, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-520, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-530, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-600, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-610, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-620, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-630, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-910, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-920, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-930, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-950, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-970, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
+- **Use at 032-990, LC-B** inherited, candidate. EASA guidance on structured development assurance in product certification.
 - **G11 · open** For each category frame of the band, an authority document that recognises revision B, with its scope, or that keeps revision A as the baseline. Recorded so far are SC-VTOL, through MOC-5 SC-VTOL Issue 2 (the aircraft and systems of FDAL A to D, with early concurrence), and 14 CFR Part 25 in part, through item T-0321 of the FAA issues list (AC 20-174 addresses required aspects of ARP4754B). Still to verify are CS-23, CS-25 (the AMC 25.1309 of Amendment 28), CS-27, CS-29, 14 CFR Parts 23, 27 and 29, and Part 25 beyond item T-0321.
 
 ### B06
@@ -556,7 +1665,31 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the SAE scope. Confirm the joint ED-135 identity and the edition used.
 - **Use at S-ATLAS, LC-B** direct. Safety assessment of civil aircraft, systems and equipment during development.
 - **Use at 028-110, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-000, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-300, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
 - **Use at 032-310, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-320, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-330, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-340, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-350, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-400, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-410, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-440, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-470, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-490, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-500, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-520, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-530, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-600, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-610, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-620, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-630, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-910, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-920, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-930, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-950, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-970, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-990, LC-B** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
 
 ### B07
 
@@ -569,7 +1702,31 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the SAE scope. Confirm the edition accepted in the certification basis.
 - **Use at S-ATLAS, LC-J** direct. Safety assessment of civil aircraft, systems and equipment during development.
 - **Use at 028-110, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-000, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-300, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
 - **Use at 032-310, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-320, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-330, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-340, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-350, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-400, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-410, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-440, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-470, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-490, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-500, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-520, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-530, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-600, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-610, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-620, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-630, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-910, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-920, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-930, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-950, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-970, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
+- **Use at 032-990, LC-J** inherited, candidate. Safety assessment of civil aircraft, systems and equipment during development.
 
 ### B08
 
@@ -596,8 +1753,36 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-300, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 - **Use at 001-980, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 - **Use at 028-110, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-000, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 - **Use at 032-110, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-120, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-210, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-220, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-300, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 - **Use at 032-310, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-320, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-330, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-340, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-350, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-400, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-410, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-440, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-470, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-490, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-500, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-520, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-530, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-600, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-610, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-620, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-630, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-700, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-910, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-920, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-930, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-950, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-970, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 032-990, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 
 ### B09
 
@@ -624,8 +1809,36 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-300, LC-C** inherited, candidate. Configuration management functions and principles.
 - **Use at 001-980, LC-C** inherited, candidate. Configuration management functions and principles.
 - **Use at 028-110, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-000, LC-C** inherited, candidate. Configuration management functions and principles.
 - **Use at 032-110, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-120, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-210, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-220, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-300, LC-C** inherited, candidate. Configuration management functions and principles.
 - **Use at 032-310, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-320, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-330, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-340, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-350, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-400, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-410, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-440, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-470, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-490, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-500, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-520, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-530, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-600, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-610, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-620, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-630, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-700, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-910, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-920, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-930, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-950, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-970, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 032-990, LC-C** inherited, candidate. Configuration management functions and principles.
 
 ### B10
 
@@ -638,8 +1851,149 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the ISO catalogue page. Confirm edition 4 and the conformance classes used.
 - **Use at S-ATLAS, LC-C** direct. Exchange and long-term archiving of model-based 3D product definitions.
 - **Use at 028-110, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-000, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
 - **Use at 032-110, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-120, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-210, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-220, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-300, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
 - **Use at 032-310, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-320, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-330, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-340, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-350, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-400, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-410, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-440, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-470, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-490, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-500, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-520, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-530, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-600, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-610, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-620, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-630, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-700, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-910, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-920, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-930, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-970, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+- **Use at 032-990, LC-C** inherited, candidate. Exchange and long-term archiving of model-based 3D product definitions.
+
+### B100
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Equipment qualification lead.
+- **Coverage** 25.723(a): the landing-load model is validated by energy-absorption tests; 25.723(b): the gear does not fail in a reserve-energy test.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Drop and shock-absorption test records against the load model.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-110, LC-G** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B101
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Equipment qualification lead.
+- **Coverage** CS 25.723(a): the dynamic model of the gear is validated by energy-absorption tests; CS 25.723(b): the gear does not fail in a reserve-energy test.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Drop and shock-absorption test records against the load model.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-110, LC-G** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B102
+
+- **Source** [FAA AC 25.723-1](<https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/22663>) · 2001-05-25, active.
+- **Owner** Equipment qualification lead.
+- **Coverage** Shock absorption tests and analyses of landing gear.
+- **Limit** Guidance.
+- **Evidence needed** Drop and shock-absorption test records against the load model.
+- **Source locator** FAA page of the circular: its title, date and status.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 032-110, LC-G** direct. Landing gear shock absorption tests and analyses.
+
+### B103
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Structural designer.
+- **Coverage** 25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Design of hinges, latches and supporting structure, with their load cases.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-120, LC-C** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B104
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Structural designer.
+- **Coverage** CS 25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Design of hinges, latches and supporting structure, with their load cases.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-120, LC-C** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B105
+
+- **Source** [FAA AC 25.729-1](<https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_729-1.pdf>) · 2011-12-28.
+- **Owner** Structural designer.
+- **Coverage** Guidance on section 25.729, retracting mechanism, (a) to (f).
+- **Limit** Guidance.
+- **Evidence needed** Design of hinges, latches and supporting structure, with their load cases.
+- **Source locator** FAA PDF, stored copy of 2026-12-03: the guidance on section 25.729 (a) to (f); paragraph 6.d(2), page 7, on the indication of brake temperature.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 032-120, LC-C** direct. Section 25.729, retracting mechanism, (a) to (f).
+
+### B106
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(d): operation tests show that the mechanism works; 25.733(d): on retractable gear, the tyre at the largest size expected in service clears surrounding structure and systems.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Installation clearance and operating-test records of the door, with the largest tyre expected in service.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-120, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B107
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(d): operation tests show that the mechanism works; CS 25.733(d): on retractable gear, the tyre at the largest size expected in service clears surrounding structure and systems.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Installation clearance and operating-test records of the door, with the largest tyre expected in service.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-120, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B108
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Loads analyst.
+- **Coverage** 25.479: level landing, with drag and drift side loads; 25.499: loads on the nose gear, its attachments and the forward fuselage in yaw and steering; 25.509: towing loads and their directions at the towing fittings.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Loads analysis of the nose leg, with the load split that the installation sets.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-210, LC-D** direct. Subpart C, ground loads: sections 25.471 to 25.511.
+
+### B109
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Loads analyst.
+- **Coverage** CS 25.479, level landing (title only); CS 25.499, nose-wheel yaw and steering (title only); CS 25.509, towing loads (title only).
+- **Limit** EU, large aeroplanes. CS 25.479, CS 25.499 and CS 25.509 read in the table of contents only.
+- **Evidence needed** Loads analysis of the nose leg, with the load split that the installation sets.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-210, LC-D** direct. Book 1 Subpart C, ground loads: CS 25.471 to 25.511.
 
 ### B11
 
@@ -653,8 +2007,150 @@ Use the reference in the last column to find the source edition, its scope, the 
 - [Supporting text or excerpt](<https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7009B-Final-3-5-2024.pdf>)
 - **Use at S-ATLAS, LC-D** direct. Credibility of models and simulations whose results support decisions.
 - **Use at 028-110, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
-- **Use at 032-110, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-000, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-110, LC-D** inherited, reviewed. Credibility of models and simulations whose results support decisions.
+- **Use at 032-120, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-210, LC-D** inherited, reviewed. Credibility of models and simulations whose results support decisions.
+- **Use at 032-220, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-300, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
 - **Use at 032-310, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-320, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-330, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-340, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-350, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-400, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-410, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-440, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-470, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-490, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-500, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-520, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-530, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-600, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-610, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-620, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-630, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-700, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-910, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-920, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-930, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-970, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+- **Use at 032-990, LC-D** inherited, candidate. Credibility of models and simulations whose results support decisions.
+
+### B110
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Equipment qualification lead.
+- **Coverage** 25.723(a): the landing-load model is validated by energy-absorption tests.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Measured reactions and deflections against the analysis.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-210, LC-G** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B111
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Equipment qualification lead.
+- **Coverage** CS 25.723(a): the dynamic model of the gear is validated by energy-absorption tests.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Measured reactions and deflections against the analysis.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-210, LC-G** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B112
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Structural designer.
+- **Coverage** 25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Door envelope, with the centring arrangement of the installation.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-220, LC-C** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B113
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Structural designer.
+- **Coverage** CS 25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Door envelope, with the centring arrangement of the installation.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-220, LC-C** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B114
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(d): operation tests show that the mechanism works.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Installation tests off centre and in the actual door sequence.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-220, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B115
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(d): operation tests show that the mechanism works; CS 25.745(b): movement of the steering control cannot interfere with retraction or extension.
+- **Limit** EU, large aeroplanes. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+- **Evidence needed** Installation tests off centre and in the actual door sequence.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-220, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B116
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.729(e): a position indicator and an aural warning.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Sequence and interlock definition, normal and alternate.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-300, LC-B** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B117
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits; AMC 25.729, extending and retracting mechanisms (title only).
+- **Limit** EU, large aeroplanes. AMC 25.729 read in the table of contents only.
+- **Evidence needed** Sequence and interlock definition, normal and alternate.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-300, LC-B** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B118
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.729(d): operation tests show that the mechanism works.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Operation tests of the installed system; component tests are their inputs.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-300, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B119
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.729(d): operation tests show that the mechanism works.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Operation tests of the installed system; component tests are their inputs.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-300, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
 
 ### B12
 
@@ -681,8 +2177,150 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-300, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
 - **Use at 001-980, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
 - **Use at 028-110, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-000, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
 - **Use at 032-110, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-120, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-210, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-220, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-300, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
 - **Use at 032-310, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-320, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-330, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-340, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-350, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-400, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-410, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-440, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-470, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-490, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-500, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-520, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-530, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-600, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-610, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-620, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-630, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-700, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-910, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-920, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-930, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-950, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-970, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 032-990, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+
+### B120
+
+- **Source** [FAA AC 25.729-1](<https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_729-1.pdf>) · 2011-12-28.
+- **Owner** Integration verifier.
+- **Coverage** Guidance on section 25.729, retracting mechanism, (a) to (f).
+- **Limit** Guidance.
+- **Evidence needed** Operation tests of the installed system; component tests are their inputs.
+- **Source locator** FAA PDF, stored copy of 2026-12-03: the guidance on section 25.729 (a) to (f); paragraph 6.d(2), page 7, on the indication of brake temperature.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 032-300, LC-I** direct. Section 25.729, retracting mechanism, (a) to (f).
+
+### B121
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Actuator specification: load, stroke and speed.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-310, LC-D** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B122
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Actuator specification: load, stroke and speed.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-310, LC-D** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B123
+
+- **Source** [SAE ARP5724A](<https://saemobilus.sae.org/standards/arp5724a-recommended-test-requirements-electromechanical-actuators>) · Revised 2025-07-22; first issued in October 2013 as ARP5724.
+- **Owner** Equipment qualification lead.
+- **Coverage** Test requirements for electromechanical actuators; electronic hardware, software and firmware tests are outside its scope.
+- **Limit** Guidance.
+- **Evidence needed** Bench test records of the actuator; control electronics and emergency extension have their own evidence.
+- **Source locator** SAE Mobilus page: the scope and the history of revisions.
+- **Repeat the check** Read the SAE Mobilus page. Confirm the revision in force.
+- **Use at 032-310, LC-G** direct. Test requirements for electromechanical actuators.
+
+### B124
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.745(b): movement of the steering control cannot interfere with retraction or extension.
+- **Limit** EU, large aeroplanes. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+- **Evidence needed** Interface definition of the actuator with centring and the door sequence.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-320, LC-C** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B125
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(d): operation tests show that the mechanism works.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Installed cycling tests at the bounding conditions.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-320, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B126
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(d): operation tests show that the mechanism works.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Installed cycling tests at the bounding conditions.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-320, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B127
+
+- **Source** [SAE ARP5724A](<https://saemobilus.sae.org/standards/arp5724a-recommended-test-requirements-electromechanical-actuators>) · Revised 2025-07-22; first issued in October 2013 as ARP5724.
+- **Owner** Integration verifier.
+- **Coverage** Test requirements for electromechanical actuators; electronic hardware, software and firmware tests are outside its scope.
+- **Limit** Guidance.
+- **Evidence needed** Installed cycling tests at the bounding conditions.
+- **Source locator** SAE Mobilus page: the scope and the history of revisions.
+- **Repeat the check** Read the SAE Mobilus page. Confirm the revision in force.
+- **Use at 032-320, LC-I** direct. Test requirements for electromechanical actuators.
+
+### B128
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Safety assessment lead.
+- **Coverage** 25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Failure analysis of the control, with the classification of each failure condition.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-330, LC-D** direct. Subpart D, landing gear: sections 25.721 to 25.737, Section 25.1309, equipment, systems and installations.
+
+### B129
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Safety assessment lead.
+- **Coverage** CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.1309, equipment, systems and installations (title only).
+- **Limit** EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+- **Evidence needed** Failure analysis of the control, with the classification of each failure condition.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-330, LC-D** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC, CS 25.1309, equipment, systems and installations.
 
 ### B13
 
@@ -709,8 +2347,150 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-300, LC-J** inherited, candidate. Type certification and design organisation approval.
 - **Use at 001-980, LC-J** inherited, candidate. Type certification and design organisation approval.
 - **Use at 028-110, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-000, LC-J** inherited, candidate. Type certification and design organisation approval.
 - **Use at 032-110, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-120, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-210, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-220, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-300, LC-J** inherited, candidate. Type certification and design organisation approval.
 - **Use at 032-310, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-320, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-330, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-340, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-350, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-400, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-410, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-440, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-470, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-490, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-500, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-520, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-530, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-600, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-610, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-620, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-630, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-700, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-910, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-920, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-930, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-950, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-970, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 032-990, LC-J** inherited, candidate. Type certification and design organisation approval.
+
+### B130
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(d): operation tests show that the mechanism works; 25.729(e): a position indicator and an aural warning.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Fault-injection records that compare the command history with the actual lock and door states.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-330, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B131
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(d): operation tests show that the mechanism works; CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Fault-injection records that compare the command history with the actual lock and door states.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-330, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B132
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Free-fall analysis with its bounding cases.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-340, LC-D** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B133
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Free-fall analysis with its bounding cases.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-340, LC-D** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B134
+
+- **Source** [FAA AC 25.729-1](<https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_729-1.pdf>) · 2011-12-28.
+- **Owner** Systems engineering lead.
+- **Coverage** Guidance on section 25.729, retracting mechanism, (a) to (f).
+- **Limit** Emergency extension in general; a free-fall method was not found in it.
+- **Evidence needed** Free-fall analysis with its bounding cases.
+- **Source locator** FAA PDF, stored copy of 2026-12-03: the guidance on section 25.729 (a) to (f); paragraph 6.d(2), page 7, on the indication of brake temperature.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 032-340, LC-D** direct. Section 25.729, retracting mechanism, (a) to (f).
+
+### B135
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(d): operation tests show that the mechanism works.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Free-fall extension tests in the limiting cases.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-340, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B136
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(d): operation tests show that the mechanism works.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Free-fall extension tests in the limiting cases.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-340, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B137
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Release architecture, its supply and the failures that could prevent unlocking.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-350, LC-B** direct. Subpart D, landing gear: sections 25.721 to 25.737, Section 25.1309, equipment, systems and installations.
+
+### B138
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.1309, equipment, systems and installations (title only).
+- **Limit** EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+- **Evidence needed** Release architecture, its supply and the failures that could prevent unlocking.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-350, LC-B** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC, CS 25.1309, equipment, systems and installations.
+
+### B139
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(d): operation tests show that the mechanism works.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Sequence tests with the normal supply isolated.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-350, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
 
 ### B14
 
@@ -737,8 +2517,151 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-300, LC-J** inherited, candidate. Design approvals.
 - **Use at 001-980, LC-J** inherited, candidate. Design approvals.
 - **Use at 028-110, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-000, LC-J** inherited, candidate. Design approvals.
 - **Use at 032-110, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-120, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-210, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-220, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-300, LC-J** inherited, candidate. Design approvals.
 - **Use at 032-310, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-320, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-330, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-340, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-350, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-400, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-410, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-440, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-470, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-490, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-500, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-520, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-530, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-600, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-610, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-620, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-630, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-700, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-910, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-920, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-930, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-950, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-970, LC-J** inherited, candidate. Design approvals.
+- **Use at 032-990, LC-J** inherited, candidate. Design approvals.
+
+### B140
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(d): operation tests show that the mechanism works.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Sequence tests with the normal supply isolated.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-350, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B141
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.731: wheels approved, rated for static and limit loads, protected against overpressure; 25.733: tyre speed and load ratings, nose-tyre cases, multiple-wheel factor, clearance and inflation gas; 25.735: approval, capability after failures, controls, parking brake, antiskid, energy capacity, condition after the stop, stored energy, wear, overtemperature and compatibility.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Allocation of stopping, holding, heat and wheel loads.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-400, LC-B** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B142
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.731: wheels approved, rated for static and limit loads, protected against overpressure; CS 25.733: tyre speed and load ratings, nose-tyre cases, multiple-wheel factor, clearance, inflation gas, and a means to minimise the risk of a tyre below its minimum serviceable inflation pressure; CS 25.735: approval, capability after failures, controls, parking brake, antiskid, energy capacity, condition after the stop, stored energy, wear, overtemperature and compatibility, and brake temperature.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Allocation of stopping, holding, heat and wheel loads.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-400, LC-B** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B143
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Safety integration lead.
+- **Coverage** CS 25.734: safe operation preserved against tyre debris, burst pressure, flailing tyre strips and wheel flange debris; AMC 25.734, protection against wheel and tyre failures (title only).
+- **Limit** EU, large aeroplanes. AMC 25.734 read in the table of contents only. EASA lists CS 25.734 as not included in 14 CFR Part 25; section 25.729(f)(1) and (2) protect equipment on the gear and in the wheel wells.
+- **Evidence needed** Threat model of wheel and tyre failures, and the protection of each item.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-400, LC-C** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B144
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Safety integration lead.
+- **Coverage** 25.729(f)(1): essential equipment on the gear and in the wheel wells protected from a bursting tyre; 25.729(f)(2): essential equipment on the gear and in the wheel wells protected from a loose tread.
+- **Limit** US, transport category airplanes. EASA lists CS 25.734 as not included in 14 CFR Part 25; section 25.729(f)(1) and (2) protect equipment on the gear and in the wheel wells.
+- **Evidence needed** Threat model of wheel and tyre failures, and the protection of each item.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-400, LC-C** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B145
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Equipment qualification lead.
+- **Coverage** 25.735(f): design landing, accelerate-stop and most severe landing energies shown on a dynamometer; 25.735(g): after high-energy stops, no condition prejudices evacuation for five minutes.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Dynamometer test conditions traceable to the stopping case of the aircraft.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-400, LC-G** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B146
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Equipment qualification lead.
+- **Coverage** CS 25.735(f): design landing, accelerate-stop and most severe landing energies shown on a dynamometer; CS 25.735(g): after high-energy stops, no condition prejudices evacuation for five minutes; AMC 25.735, brakes and braking systems certification tests and analysis (title only).
+- **Limit** EU, large aeroplanes. AMC 25.735 read in the table of contents only.
+- **Evidence needed** Dynamometer test conditions traceable to the stopping case of the aircraft.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-400, LC-G** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B147
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.735(c): control forces; an automatic system can be armed, disarmed and overridden; 25.735(e): antiskid works without adjustment and has priority over automatic braking.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Priority logic of pedal, automatic and antiskid commands.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-410, LC-D** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B148
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.735(c): control forces; an automatic system can be armed, disarmed and overridden; CS 25.735(e): antiskid works without adjustment and has priority over automatic braking.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Priority logic of pedal, automatic and antiskid commands.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-410, LC-D** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B149
+
+- **Source** [SAE AIR5372A](<https://saemobilus.sae.org/standards/air5372a-information-brake-wire-bbw-brake-control-systems>) · Reaffirmed 2024-05-14; revised July 2014; first issued March 2003.
+- **Owner** Systems engineering lead.
+- **Coverage** Design approaches of brake-by-wire control systems, from service experience.
+- **Limit** Guidance.
+- **Evidence needed** Priority logic of pedal, automatic and antiskid commands.
+- **Source locator** SAE Mobilus page: the scope and the history of revisions.
+- **Repeat the check** Read the SAE Mobilus page. Confirm the revision in force.
+- **Use at 032-410, LC-D** direct. Design approaches of brake-by-wire control systems.
 
 ### B15
 
@@ -751,8 +2674,151 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the EASA Easy Access Rules page and the EUR-Lex consolidated text.
 - **Use at S-ATLAS, LC-K** direct. Production organisation approval and release of products and parts.
 - **Use at 028-110, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-000, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
 - **Use at 032-110, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-120, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-210, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-220, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-300, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
 - **Use at 032-310, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-320, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-330, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-340, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-350, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-400, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-410, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-440, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-470, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-490, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-500, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-520, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-530, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-600, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-610, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-620, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-630, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-700, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-910, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-920, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-930, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-950, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-970, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+- **Use at 032-990, LC-K** inherited, candidate. Production organisation approval and release of products and parts.
+
+### B150
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Installed braking tests after control and supply failures.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-410, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B151
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Installed braking tests after control and supply failures.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-410, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B152
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Equipment qualification lead.
+- **Coverage** 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Stopping results of the emergency path, kept apart from holding.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-440, LC-G** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B153
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Equipment qualification lead.
+- **Coverage** CS 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Stopping results of the emergency path, kept apart from holding.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-440, LC-G** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B154
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Equipment qualification lead.
+- **Coverage** 25.735(d): the parking brake holds at the most adverse thrust, with an indication when not released.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Holding results of the parking brake, kept apart from stopping.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-440, LC-G** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B155
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Equipment qualification lead.
+- **Coverage** CS 25.735(d): the parking brake holds at the most adverse thrust, with an indication when not released.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Holding results of the parking brake, kept apart from stopping.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-440, LC-G** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B156
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.735(h): usable stored energy indicated to the crew and sufficient.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Indication and demonstration of the usable stored energy.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-440, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B157
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.735(h): usable stored energy indicated to the crew and sufficient.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Indication and demonstration of the usable stored energy.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-440, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B158
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.729(f)(3): essential equipment on the gear and in the wheel wells protected from possible wheel brake temperatures.
+- **Limit** US, transport category airplanes. Covers only part of CS 25.735(l), as EASA's list of significant standards differences says; it protects equipment, not structure.
+- **Evidence needed** Thermal hazard analysis, with sensor lag and location.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-470, LC-D** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B159
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.735(l): equipment and structure essential to safe operation, in the gear and the wheel wells, protected from possible wheel brake temperatures.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Thermal hazard analysis, with sensor lag and location.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-470, LC-D** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
 
 ### B16
 
@@ -765,8 +2831,151 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the IAQG Standards Register and check for IA9100 publication.
 - **Use at S-ATLAS, LC-K** direct. Quality management system of organisations that design, produce or maintain aviation products.
 - **Use at 028-110, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-000, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
 - **Use at 032-110, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-120, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-210, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-220, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-300, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
 - **Use at 032-310, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-320, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-330, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-340, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-350, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-400, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-410, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-440, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-470, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-490, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-500, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-520, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-530, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-600, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-610, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-620, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-630, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-700, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-910, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-920, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-930, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-950, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-970, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+- **Use at 032-990, LC-K** inherited, candidate. Quality management system of organisations that design, produce or maintain aviation products.
+
+### B160
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** AMC 25.735, paragraph 4.l: a brake-temperature indication to warn the pilot where overheating could damage structure or equipment in the wheel wells.
+- **Limit** EU, large aeroplanes. An acceptable means of compliance, not a requirement.
+- **Evidence needed** Indication tests in the limiting heat-soak case; threshold and warning time are demonstrated on the installation.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-470, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B161
+
+- **Source** [FAA AC 25.729-1](<https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_729-1.pdf>) · 2011-12-28.
+- **Owner** Integration verifier.
+- **Coverage** Paragraph 6.d(2), page 7: where brake overheating could damage equipment in the wheel wells, an indication of brake temperature should warn the pilot.
+- **Limit** US guidance, not binding. It names equipment in the wheel wells; AMC 25.735 4.l also names structure.
+- **Evidence needed** Indication tests in the limiting heat-soak case; threshold and warning time are demonstrated on the installation.
+- **Source locator** FAA PDF, stored copy of 2026-12-03: the guidance on section 25.729 (a) to (f); paragraph 6.d(2), page 7, on the indication of brake temperature.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 032-470, LC-I** direct. Section 25.729, retracting mechanism, (a) to (f).
+
+### B162
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.731: wheels approved, rated for static and limit loads, protected against overpressure; 25.733: tyre speed and load ratings, nose-tyre cases, multiple-wheel factor, clearance and inflation gas; 25.735(j): each braked wheel protected against failure or burst from high brake temperature; 25.735(k): compatibility of wheel and brake assemblies with the aeroplane and its systems substantiated.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Ratings of wheels, tyres and brakes against the cases of the aircraft.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-490, LC-C** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B163
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.731: wheels approved, rated for static and limit loads, protected against overpressure; CS 25.733: tyre speed and load ratings, nose-tyre cases, multiple-wheel factor, clearance, inflation gas, and a means to minimise the risk of a tyre below its minimum serviceable inflation pressure; CS 25.735(j): each braked wheel protected against failure or burst from high brake temperature; CS 25.735(k): compatibility of wheel and brake assemblies with the aeroplane and its systems substantiated.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Ratings of wheels, tyres and brakes against the cases of the aircraft.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-490, LC-C** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B164
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Continuing airworthiness lead.
+- **Coverage** 25.735(i): a wear indicator shows when the heat sink reaches its permissible limit.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Wear and configuration records; service limits come from the applicable component data.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-490, LC-M** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B165
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Continuing airworthiness lead.
+- **Coverage** CS 25.735(i): a wear indicator shows when the heat sink reaches its permissible limit.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Wear and configuration records; service limits come from the applicable component data.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-490, LC-M** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B166
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.499: loads on the nose gear, its attachments and the forward fuselage in yaw and steering; 25.509: towing loads and their directions at the towing fittings.
+- **Limit** US, transport category airplanes. Loads only: Part 25 has no counterpart of CS 25.745.
+- **Evidence needed** Steering authority and ground-handling envelope.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-500, LC-B** direct. Subpart C, ground loads: sections 25.471 to 25.511.
+
+### B167
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.745(a): steering needs no exceptional skill in take-off and landing, crosswind and power-unit failure included; AMC 25.745(a), nose-wheel steering (title only); CS 25.499, nose-wheel yaw and steering (title only); CS 25.509, towing loads (title only).
+- **Limit** EU, large aeroplanes. AMC 25.745, CS 25.499 and CS 25.509 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+- **Evidence needed** Steering authority and ground-handling envelope.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-500, LC-B** direct. Book 1 Subpart C, ground loads: CS 25.471 to 25.511, Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B168
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position; CS 25.745(d): damage from towing is precluded, or signalled to the crew before taxi; AMC 25.745(c), nose-wheel steering (title only); AMC 25.745(d), nose-wheel steering (title only).
+- **Limit** EU, large aeroplanes. AMC 25.745 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+- **Evidence needed** Tests and analyses of steering in failure and towing cases; tow procedures and limits belong to the installation.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-500, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B169
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Power path of steering and the state after its loss.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-520, LC-B** direct. Section 25.1309, equipment, systems and installations.
 
 ### B17
 
@@ -780,8 +2989,151 @@ Use the reference in the last column to find the source edition, its scope, the 
 - [Supporting text or excerpt](<https://ma.iaqg.org/wp-content/uploads/2019/10/9102_Changes_07112023.pdf>)
 - **Use at S-ATLAS, LC-K** direct. First article inspection of production parts and assemblies.
 - **Use at 028-110, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-000, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
 - **Use at 032-110, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-120, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-210, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-220, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-300, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
 - **Use at 032-310, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-320, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-330, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-340, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-350, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-400, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-410, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-440, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-470, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-490, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-500, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-520, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-530, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-600, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-610, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-620, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-630, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-700, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-910, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-920, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-930, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-970, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+- **Use at 032-990, LC-K** inherited, candidate. First article inspection of production parts and assemblies.
+
+### B170
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position; CS 25.1309, equipment, systems and installations (title only).
+- **Limit** EU, large aeroplanes. CS 25.1309 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+- **Evidence needed** Power path of steering and the state after its loss.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-520, LC-B** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC, CS 25.1309, equipment, systems and installations.
+
+### B171
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.745: steering without exceptional skill, no interference with retraction, failure conditions, towing damage, and landing with the nose wheel off centre.
+- **Limit** EU, large aeroplanes. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+- **Evidence needed** Installed tests of authority and rate at the limiting supply.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-520, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B172
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Safety assessment lead.
+- **Coverage** 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Failure analysis, with its command limits and monitors.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-530, LC-D** direct. Section 25.1309, equipment, systems and installations.
+
+### B173
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Safety assessment lead.
+- **Coverage** CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position; CS 25.1309, equipment, systems and installations (title only).
+- **Limit** EU, large aeroplanes. CS 25.1309 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+- **Evidence needed** Failure analysis, with its command limits and monitors.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-530, LC-D** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC, CS 25.1309, equipment, systems and installations.
+
+### B174
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Tests of feedback disagreement and of the passage to the degraded state.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-530, LC-I** direct. Section 25.1309, equipment, systems and installations.
+
+### B175
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position.
+- **Limit** EU, large aeroplanes. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+- **Evidence needed** Tests of feedback disagreement and of the passage to the degraded state.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-530, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B176
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.729(e): a position indicator and an aural warning.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** State model of gear, locks and doors for the crew.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-600, LC-B** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B177
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** State model of gear, locks and doors for the crew.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-600, LC-B** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B178
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(e)(1): switches cannot give a false down-and-locked or up-and-locked indication; 25.729(e)(7): an indication when gear position and selector disagree.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Display tests in transit, in disagreement and after failures.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-600, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B179
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Display tests in transit, in disagreement and after failures.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-600, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
 
 ### B18
 
@@ -808,7 +3160,146 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-300, LC-L** inherited, candidate. Requirements on air operations and operators.
 - **Use at 001-980, LC-L** inherited, candidate. Requirements on air operations and operators.
 - **Use at 028-110, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-000, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-300, LC-L** inherited, candidate. Requirements on air operations and operators.
 - **Use at 032-310, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-320, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-330, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-340, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-350, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-400, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-410, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-440, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-470, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-490, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-500, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-520, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-530, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-600, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-610, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-620, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-630, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-910, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-920, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-930, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-950, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-970, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 032-990, LC-L** inherited, candidate. Requirements on air operations and operators.
+
+### B180
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.729(e)(1): switches cannot give a false down-and-locked or up-and-locked indication.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Definition of lock sensing against the mechanical engagement.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-610, LC-C** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B181
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Definition of lock sensing against the mechanical engagement.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-610, LC-C** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B182
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(e)(1): switches cannot give a false down-and-locked or up-and-locked indication; 25.729(e)(7): an indication when gear position and selector disagree.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Indication verified against the mechanical engagement, selector disagreement included.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-610, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B183
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Indication verified against the mechanical engagement, selector disagreement included.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-610, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B184
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.1301: equipment suited to its function, labelled, and installed within its limitations; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Signal definition, with each consumer and its response to an invalid status.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-620, LC-B** direct. Subpart F: sections 25.1301, 25.1322 and 25.1351, Section 25.1309, equipment, systems and installations.
+
+### B185
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.1301, function and installation (title only); CS 25.1309, equipment, systems and installations (title only).
+- **Limit** EU, large aeroplanes. CS 25.1301 and CS 25.1309 read in the table of contents only.
+- **Evidence needed** Signal definition, with each consumer and its response to an invalid status.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-620, LC-B** direct. Book 1 Subpart F: CS 25.1301, 25.1322 and 25.1351, with AMC 25.1322, CS 25.1309, equipment, systems and installations.
+
+### B186
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.1309(a)(1): equipment and systems that are required, or whose improper functioning would reduce safety, perform as intended under the airplane operating and environmental conditions.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Matrix of air/ground state, consuming system, expected response and test evidence.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-620, LC-I** direct. Section 25.1309, equipment, systems and installations.
+
+### B187
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.1309, equipment, systems and installations (title only).
+- **Limit** EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+- **Evidence needed** Matrix of air/ground state, consuming system, expected response and test evidence.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-620, LC-I** direct. CS 25.1309, equipment, systems and installations.
+
+### B188
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.729(e)(2): an aural warning if a landing is attempted with the gear not locked down; 25.729(e)(3): the warning comes in time to lock the gear or go around; 25.729(e)(4): no manual shut-off at hand; 25.729(e)(5): false or inappropriate alerts minimised; 25.729(e)(6): failures that would inhibit the warning improbable; 25.729(e)(7): an indication when gear position and selector disagree; 25.1322(a): an alert gives the crew the condition and the action, and is noticeable; 25.1322(b): warning, caution and advisory, by urgency.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Warning and inhibit logic, with its timing.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-630, LC-D** direct. Subpart F: sections 25.1301, 25.1322 and 25.1351, Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B189
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits; CS 25.1322, flight crew alerting (title only); AMC 25.1322, alerting systems (title only).
+- **Limit** EU, large aeroplanes. CS 25.1322 and AMC 25.1322 read in the table of contents only.
+- **Evidence needed** Warning and inhibit logic, with its timing.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-630, LC-D** direct. Book 1 Subpart F: CS 25.1301, 25.1322 and 25.1351, with AMC 25.1322, Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
 
 ### B19
 
@@ -824,10 +3315,181 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
 - **Use at 028-110, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
 - **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-000, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
 - **Use at 032-110, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-120, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-210, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-220, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-300, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
 - **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
 - **Use at 032-310, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
 - **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-320, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-330, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-340, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-350, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-400, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-410, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-440, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-470, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-490, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-500, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-520, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-530, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-600, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-610, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-620, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-630, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-700, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-910, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-920, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-930, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-950, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-970, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+- **Use at 032-990, LC-L** inherited, candidate. State safety programme and the safety management systems of service providers.
+- **Review open** `annex19-amdt2` · Amendment 2 to Annex 19, adopted on 23 June 2025 and effective on 4 November 2025, became applicable on 26 November 2026. [Event source](<https://www.icao.int/safety/safetymanagement/Pages/default.aspx>)
+
+### B190
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(e)(3): the warning comes in time to lock the gear or go around; 25.729(e)(5): false or inappropriate alerts minimised; 25.729(e)(6): failures that would inhibit the warning improbable.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Approach tests of timing, audibility and failure response.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-630, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B191
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Approach tests of timing, audibility and failure response.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-630, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B192
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.477: sections 25.479 to 25.485 cover conventional arrangements of main and nose or tail gear.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Study of ground stability and load sharing; geometry and load model from the programme.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-700, LC-A** direct. Subpart C, ground loads: sections 25.471 to 25.511.
+
+### B193
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.477, landing gear arrangement (title only).
+- **Limit** EU, large aeroplanes. CS 25.477 read in the table of contents only.
+- **Evidence needed** Study of ground stability and load sharing; geometry and load model from the programme.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-700, LC-A** direct. Book 1 Subpart C, ground loads: CS 25.471 to 25.511.
+
+### B194
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Loads analyst.
+- **Coverage** 25.471: limit ground loads balanced by inertia, at the critical centres of gravity; 25.511: distribution of ground loads among the wheels of a multiple-wheel unit, deflated tyres included.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Loads analysis of the supplementary gear.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-700, LC-D** direct. Subpart C, ground loads: sections 25.471 to 25.511.
+
+### B195
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Loads analyst.
+- **Coverage** CS 25.471, ground loads, general (title only); CS 25.511, unsymmetrical loads on multiple-wheel units (title only).
+- **Limit** EU, large aeroplanes. CS 25.471 and CS 25.511 read in the table of contents only.
+- **Evidence needed** Loads analysis of the supplementary gear.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-700, LC-D** direct. Book 1 Subpart C, ground loads: CS 25.471 to 25.511.
+
+### B196
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Allocation of power and independence between actuation and release.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-910, LC-B** direct. Subpart D, landing gear: sections 25.721 to 25.737, Section 25.1309, equipment, systems and installations.
+
+### B197
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.1309, equipment, systems and installations (title only).
+- **Limit** EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+- **Evidence needed** Allocation of power and independence between actuation and release.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-910, LC-B** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC, CS 25.1309, equipment, systems and installations.
+
+### B198
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Tests or analyses of the loss of each shared feeder.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-910, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B199
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Tests or analyses of the loss of each shared feeder.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-910, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
 
 ### B20
 
@@ -840,8 +3502,151 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the EASA regulations page and the EUR-Lex consolidated text.
 - **Use at S-ATLAS, LC-M** direct. Continuing airworthiness, maintenance organisations and certifying staff.
 - **Use at 028-110, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-000, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
 - **Use at 032-110, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-120, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-210, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-220, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-300, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
 - **Use at 032-310, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-320, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-330, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-340, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-350, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-400, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-410, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-440, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-470, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-490, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-500, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-520, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-530, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-600, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-610, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-620, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-630, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-700, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-910, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-920, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-930, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-950, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-970, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+- **Use at 032-990, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
+
+### B200
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.1351(a): number and capacity of power sources set by an electrical load analysis; 25.1351(b): the generating system works alone or together; no source failure endangers essential loads.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Allocation of shared resources and the priority rules.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-920, LC-B** direct. Subpart F: sections 25.1301, 25.1322 and 25.1351.
+
+### B201
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.1351, electrical systems, general (title only).
+- **Limit** EU, large aeroplanes. CS 25.1351 read in the table of contents only.
+- **Evidence needed** Allocation of shared resources and the priority rules.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-920, LC-B** direct. Book 1 Subpart F: CS 25.1301, 25.1322 and 25.1351, with AMC 25.1322.
+
+### B202
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** One integration test across the local homes.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-920, LC-I** direct. Subpart D, landing gear: sections 25.721 to 25.737, Section 25.1309, equipment, systems and installations.
+
+### B203
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance; CS 25.1309, equipment, systems and installations (title only).
+- **Limit** EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+- **Evidence needed** One integration test across the local homes.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-920, LC-I** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC, CS 25.1309, equipment, systems and installations.
+
+### B204
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance; 25.735(i): a wear indicator shows when the heat sink reaches its permissible limit.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Actuator specification across wear and temperature.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-930, LC-D** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B205
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance; CS 25.735(i): a wear indicator shows when the heat sink reaches its permissible limit.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Actuator specification across wear and temperature.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-930, LC-D** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B206
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Equipment qualification lead.
+- **Coverage** 25.735(f): design landing, accelerate-stop and most severe landing energies shown on a dynamometer; 25.735(g): after high-energy stops, no condition prejudices evacuation for five minutes.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Dynamometer results with the tested actuator and supply; a regenerative energy path needs its own evidence.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-930, LC-G** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B207
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Equipment qualification lead.
+- **Coverage** CS 25.735(f): design landing, accelerate-stop and most severe landing energies shown on a dynamometer; CS 25.735(g): after high-energy stops, no condition prejudices evacuation for five minutes; AMC 25.735, brakes and braking systems certification tests and analysis (title only).
+- **Limit** EU, large aeroplanes. AMC 25.735 read in the table of contents only.
+- **Evidence needed** Dynamometer results with the tested actuator and supply; a regenerative energy path needs its own evidence.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-930, LC-G** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B208
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration verifier.
+- **Coverage** 25.509: towing loads and their directions at the towing fittings.
+- **Limit** US, transport category airplanes. Towing loads only: Part 25 has no counterpart of CS 25.745.
+- **Evidence needed** Installed test of each handover.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-950, LC-I** direct. Subpart C, ground loads: sections 25.471 to 25.511.
+
+### B209
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration verifier.
+- **Coverage** CS 25.745(b): movement of the steering control cannot interfere with retraction or extension; CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position; CS 25.745(d): damage from towing is precluded, or signalled to the crew before taxi; CS 25.745(e): unless the nose wheel aligns itself when lowered, landings are shown with it off centre; CS 25.509, towing loads (title only).
+- **Limit** EU, large aeroplanes. CS 25.509 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+- **Evidence needed** Installed test of each handover.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-950, LC-I** direct. Book 1 Subpart C, ground loads: CS 25.471 to 25.511, Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
 
 ### B21
 
@@ -855,8 +3660,79 @@ Use the reference in the last column to find the source edition, its scope, the 
 - [Supporting text or excerpt](<https://www.easa.europa.eu/et/downloads/139644/en>)
 - **Use at S-ATLAS, LC-J** direct. Decision logic for initial scheduled maintenance tasks and intervals.
 - **Use at 028-110, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-000, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
 - **Use at 032-110, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-120, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-210, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-220, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-300, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
 - **Use at 032-310, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-320, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-330, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-340, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-350, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-400, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-410, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-440, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-470, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-490, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-500, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-520, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-530, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-600, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-610, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-620, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-630, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-700, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-910, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-920, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-930, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-970, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+- **Use at 032-990, LC-J** inherited, candidate. Decision logic for initial scheduled maintenance tasks and intervals.
+
+### B210
+
+- **Source** [FAA AC 43-218](<https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1035729>) · 2022-07-08, active (AFS-300).
+- **Owner** Continuing airworthiness lead.
+- **Coverage** Operational authorisation of an integrated aircraft health management programme.
+- **Limit** US guidance; the EU side was not screened.
+- **Evidence needed** Operational authorisation of the health-monitoring programme.
+- **Source locator** FAA page of the circular, stored copy of 2026-12-05: its title, date, office and status.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 032-970, LC-M** direct. Operator programme of integrated aircraft health management.
+
+### B211
+
+- **Source** [EASA SC E-19](<https://www.easa.europa.eu/en/downloads/126470/en>) · Issue 1, 2021-04-07.
+- **Owner** Systems engineering lead.
+- **Coverage** EHPS.10, page 5: scope of the special condition: electric motors that drive wheels for taxiing are outside it, as part of the landing gear system.
+- **Limit** A boundary, not a requirement: it places taxi wheel motors in the landing gear system.
+- **Evidence needed** Engagement and disengagement logic, with its operating concept.
+- **Source locator** EASA PDF: EHPS.10, page 5, the scope of the special condition.
+- **Repeat the check** Read the EASA page of the special condition. Confirm the issue in force.
+- **Use at 032-990, LC-B** direct. Scope of the special condition, EHPS.10.
+
+### B212
+
+- **Source** [EUROCONTROL / ACI EUROPE Sustainable Taxi Operations](<https://www.eurocontrol.int/sites/default/files/2024-07/eurocontrol-sustainable-taxi-operations-conops.pdf>) · Edition 1.0, 2024-03-29.
+- **Owner** Systems engineering lead.
+- **Coverage** Section 5.2, on-board solutions: on-board electric taxi systems in the nose or main gear: operational concept and roles.
+- **Limit** Operational concept, not a requirement.
+- **Evidence needed** Engagement and disengagement logic, with its operating concept.
+- **Source locator** EUROCONTROL PDF: section 5.2, on-board solutions; the executive summary and the taxi-in and taxi-out comparisons.
+- **Repeat the check** Read the EUROCONTROL page of the document. Confirm the edition in force.
+- **Use at 032-990, LC-B** direct. Sustainable taxi operations, on-board taxi systems included.
+
+### B213
+
+- **Source** [EUROCONTROL / ACI EUROPE Sustainable Taxi Operations](<https://www.eurocontrol.int/sites/default/files/2024-07/eurocontrol-sustainable-taxi-operations-conops.pdf>) · Edition 1.0, 2024-03-29.
+- **Owner** Environmental comparison lead.
+- **Coverage** Executive summary and the taxi-in and taxi-out comparisons: indicative comparison of taxi solutions, by an expert panel.
+- **Limit** Its figures are expert estimates for a typical aircraft, not a saving for a named one; local assessment is needed.
+- **Evidence needed** Comparison on comparable duty cycles, with its comparator and mission boundary; any whole-mission benefit claim is the programme's.
+- **Source locator** EUROCONTROL PDF: section 5.2, on-board solutions; the executive summary and the taxi-in and taxi-out comparisons.
+- **Repeat the check** Read the EUROCONTROL page of the document. Confirm the edition in force.
+- **Use at 032-990, LC-L** direct. Sustainable taxi operations, on-board taxi systems included.
 
 ### B22
 
@@ -874,8 +3750,36 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-300, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
 - **Use at 001-980, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
 - **Use at 028-110, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-000, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
 - **Use at 032-110, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-120, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-210, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-220, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-300, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
 - **Use at 032-310, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-320, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-330, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-340, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-350, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-400, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-410, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-440, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-470, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-490, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-500, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-520, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-530, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-600, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-610, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-620, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-630, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-700, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-910, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-920, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-930, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-950, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-970, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 032-990, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
 
 ### B23
 
@@ -892,8 +3796,36 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-300, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
 - **Use at 001-980, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
 - **Use at 028-110, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-000, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
 - **Use at 032-110, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-120, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-210, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-220, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-300, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
 - **Use at 032-310, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-320, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-330, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-340, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-350, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-400, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-410, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-440, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-470, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-490, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-500, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-520, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-530, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-600, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-610, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-620, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-630, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-700, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-910, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-920, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-930, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-950, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-970, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 032-990, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
 
 ### B24
 
@@ -942,8 +3874,35 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the EUR-Lex text and the current working plan. Search for delegated acts, for a product group or horizontal, whose scope covers aircraft parts.
 - **Use at S-ATLAS, LC-C** direct. Framework for ecodesign requirements and the digital product passport.
 - **Use at 028-110, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-000, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
 - **Use at 032-110, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-120, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-210, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-220, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-300, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
 - **Use at 032-310, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-320, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-330, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-340, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-350, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-400, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-410, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-440, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-470, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-490, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-500, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-520, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-530, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-600, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-610, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-620, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-630, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-700, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-910, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-920, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-930, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-970, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
+- **Use at 032-990, LC-C** inherited, candidate. Framework for ecodesign requirements and the digital product passport.
 - **G12 · open** A delegated act under the Regulation whose scope covers aircraft or aircraft parts, for a product group or as a horizontal requirement (Article 5(7)), recorded with its scope and dates of application; or an authoritative statement that excludes them. The working plan (Article 18(3)) sets priorities and estimated timelines; it directs the search and does not close the finding.
 
 ### B27
@@ -957,8 +3916,35 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the AFRA page. Confirm the revision in force.
 - **Use at S-ATLAS, LC-N** direct. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
 - **Use at 028-110, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-000, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
 - **Use at 032-110, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-120, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-210, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-220, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-300, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
 - **Use at 032-310, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-320, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-330, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-340, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-350, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-400, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-410, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-440, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-470, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-490, LC-N** inherited, reviewed. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-500, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-520, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-530, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-600, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-610, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-620, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-630, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-700, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-910, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-920, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-930, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-970, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **Use at 032-990, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
 - **G13 · open** An aircraft-specific end-of-life instrument, or an authority position that general waste law and industry practice suffice.
 
 ### B28
@@ -1238,7 +4224,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Coverage** CS 25.1309, equipment, systems and installations, for large aeroplanes certified by EASA.
 - **Limit** EU, large aeroplanes; it applies where the certification basis decided at 000-480 names it.
 - **Evidence needed** Compliance with CS 25.1309, recorded under the certification basis.
-- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
 - **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
 - [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
 - **Use at 000-410, LC-J** direct. CS 25.1309, equipment, systems and installations.
@@ -1250,7 +4236,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Coverage** Section 25.1309, equipment, systems and installations, for transport category airplanes certified by the FAA.
 - **Limit** US, transport category; it applies where the certification basis decided at 000-480 names it.
 - **Evidence needed** Compliance with section 25.1309, recorded under the certification basis.
-- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
 - **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
 - **Use at 000-410, LC-J** direct. Section 25.1309, equipment, systems and installations.
 
@@ -1353,7 +4339,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Coverage** CS 25.105, 25.113 and 25.125: take-off, take-off distance and take-off run, and landing.
 - **Limit** EU, large aeroplanes. The demonstration follows the certification basis decided at 000-480.
 - **Evidence needed** Take-off and landing distances at the stated mass, temperature and altitude.
-- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
 - **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
 - [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
 - **Use at 000-450, LC-D** direct. Book 1, Subpart B, take-off and landing: CS 25.105, 25.113 and 25.125.
@@ -1365,7 +4351,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Coverage** Sections 25.105, 25.113 and 25.125: takeoff, takeoff distance and takeoff run, and landing.
 - **Limit** US, transport category. The demonstration follows the certification basis decided at 000-480.
 - **Evidence needed** Take-off and landing distances at the stated mass, temperature and altitude.
-- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
 - **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
 - **Use at 000-450, LC-D** direct. Subpart B, take-off and landing performance: sections 25.105, 25.113 and 25.125.
 
@@ -1682,6 +4668,98 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 001-980, LC-N** direct. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
 - **G13 · open** An aircraft-specific end-of-life instrument, or an authority position that general waste law and industry practice suffice.
 
+### B92
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Systems engineering lead.
+- **Coverage** 25.471: limit ground loads balanced by inertia, at the critical centres of gravity; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Register of configurations, modes and failure assumptions, shared by the loads and safety analyses.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-000, LC-B** direct. Subpart C, ground loads: sections 25.471 to 25.511, Section 25.1309, equipment, systems and installations.
+
+### B93
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Systems engineering lead.
+- **Coverage** CS 25.471, ground loads, general (title only); CS 25.1309, equipment, systems and installations (title only).
+- **Limit** EU, large aeroplanes. CS 25.471 and CS 25.1309 read in the table of contents only.
+- **Evidence needed** Register of configurations, modes and failure assumptions, shared by the loads and safety analyses.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-000, LC-B** direct. Book 1 Subpart C, ground loads: CS 25.471 to 25.511, CS 25.1309, equipment, systems and installations.
+
+### B94
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Integration designer.
+- **Coverage** 25.733(d): on retractable gear, the tyre at the largest size expected in service clears surrounding structure and systems.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Common installation envelope of gear, doors and their motions; each door verifies its own clearance at its node.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-000, LC-B** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B95
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Integration designer.
+- **Coverage** CS 25.733(d): on retractable gear, the tyre at the largest size expected in service clears surrounding structure and systems.
+- **Limit** EU, large aeroplanes.
+- **Evidence needed** Common installation envelope of gear, doors and their motions; each door verifies its own clearance at its node.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-000, LC-B** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B96
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Safety integration lead.
+- **Coverage** 25.721(a): an overload failure of the gear in take-off or landing must not be likely to spill enough fuel to be a fire hazard.
+- **Limit** US, transport category airplanes. The rule names fuel spillage and fire; for another energy carrier, the programme assesses the equivalent hazard.
+- **Evidence needed** Overload failure modes of the gear, with their consequences on adjacent structure, systems and energy stores.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-000, LC-B** direct. Subpart D, landing gear: sections 25.721 to 25.737.
+
+### B97
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Safety integration lead.
+- **Coverage** CS 25.721(a): an overload failure of the gear in take-off or landing must not be likely to spill enough fuel to be a fire hazard.
+- **Limit** EU, large aeroplanes. The rule names fuel spillage and fire; for another energy carrier, the programme assesses the equivalent hazard.
+- **Evidence needed** Overload failure modes of the gear, with their consequences on adjacent structure, systems and energy stores.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-000, LC-B** direct. Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC.
+
+### B98
+
+- **Source** [14 CFR Part 25](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25>) · Annual edition of 2025-01-01.
+- **Owner** Loads analyst.
+- **Coverage** 25.473: touchdown attitudes, descent velocities and tyre friction assumed; 25.479: level landing, with drag and drift side loads; 25.483: landing on one main gear; 25.485: inward and outward side loads on the main wheels; 25.493: braked roll: vertical load factors and a drag reaction of 0.8 times the vertical load.
+- **Limit** US, transport category airplanes.
+- **Evidence needed** Loads analysis of the main leg, with the cases that govern.
+- **Source locator** Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority's to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).
+- **Repeat the check** Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+- **Use at 032-110, LC-D** direct. Subpart C, ground loads: sections 25.471 to 25.511.
+
+### B99
+
+- **Source** [CS-25](<https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection>) · Amendment 28, 15 December 2023 (ED Decision 2023/021/R).
+- **Owner** Loads analyst.
+- **Coverage** CS 25.473, landing load conditions (title only); CS 25.479, level landing (title only); CS 25.483, one-gear landing (title only); CS 25.485, side loads (title only); CS 25.493, braked roll (title only).
+- **Limit** EU, large aeroplanes. CS 25.473, CS 25.479, CS 25.483, CS 25.485 and CS 25.493 read in the table of contents only.
+- **Evidence needed** Loads analysis of the main leg, with the cases that govern.
+- **Source locator** EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.
+- **Repeat the check** Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/mt/downloads/139073/en>)
+- **Use at 032-110, LC-D** direct. Book 1 Subpart C, ground loads: CS 25.471 to 25.511.
+
 ## Process sources by stage
 
 | Stage | Source | Pilot nodes |
@@ -1689,44 +4767,54 @@ Use the reference in the last column to find the source edition, its scope, the 
 | LC-A | EUROCONTROL-SPEC-175 | 000-440 |
 | LC-A | EUROCONTROL Standard Inputs for Economic Analyses | 000-490 |
 | LC-A | IEC 60300-3-14:2024 | 001-100 |
-| LC-A | ISO/IEC/IEEE 15288:2023 | 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
-| LC-A | ISO/IEC/IEEE 29148:2018 | 000-080, 000-400, 000-420, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-A | ISO/IEC/IEEE 15288:2023 | 001-100, 001-200, 001-300, 001-980, 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
+| LC-A | ISO/IEC/IEEE 29148:2018 | 000-080, 000-400, 000-420, 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
 | LC-A | ISO 704:2022 | 000-010 |
-| LC-A | ATA iSpec 2200 | 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-A | ATA iSpec 2200 | 001-100, 001-200, 001-300, 001-980, 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
 | LC-A | ISO 14040:2006 | 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 001-100, 001-200, 001-300, 001-980, S-ATLAS |
-| LC-A | S1000D | 000-060, 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-A | S1000D | 000-060, 001-100, 001-200, 001-300, 001-980, 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
 | LC-B | FAA AC 120-17B | 001-300 |
 | LC-B | AMC and GM to Part-M | 001-300 |
-| LC-B | SAE ARP4754B, EUROCAE ED-79B | 028-110, 032-310, S-ATLAS |
-| LC-B | SAE ARP4761A, EUROCAE ED-135 | 000-410, 028-110, 032-310, S-ATLAS |
+| LC-B | SAE ARP4754B, EUROCAE ED-79B | 028-110, 032-000, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
+| LC-B | SAE ARP4761A, EUROCAE ED-135 | 000-410, 028-110, 032-000, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
 | LC-B | IEC 60300-3-14:2024 | 001-100 |
 | LC-B | ISO 1151-1:1988 | 000-300 |
 | LC-B | A4A MSG-3 | 001-200 |
 | LC-B | S1000D | 000-100 |
 | LC-B | SI Brochure | 000-300 |
-| LC-C | SAE EIA-649C | 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
-| LC-C | ISO 10007:2017 | 000-070, 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-B | EUROCONTROL / ACI EUROPE Sustainable Taxi Operations | 032-990 |
+| LC-C | FAA AC 25.729-1 | 032-120 |
+| LC-C | SAE EIA-649C | 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 001-100, 001-200, 001-300, 001-980, 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
+| LC-C | ISO 10007:2017 | 000-070, 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 001-100, 001-200, 001-300, 001-980, 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
 | LC-C | ATA iSpec 2200 | 000-060 |
 | LC-C | S1000D | 000-060 |
-| LC-C | ISO 10303-242:2025 | 028-110, 032-110, 032-310, S-ATLAS |
+| LC-C | ISO 10303-242:2025 | 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-970, 032-990, S-ATLAS |
+| LC-D | FAA AC 25.729-1 | 032-340 |
+| LC-D | SAE AIR5372A | 032-410 |
 | LC-D | ISO 1151-1:1988 | 000-300 |
-| LC-D | NASA-STD-7009B | 028-110, 032-110, 032-310, S-ATLAS |
+| LC-D | NASA-STD-7009B | 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-970, 032-990, S-ATLAS |
 | LC-D | ASD S3000L | 001-100 |
 | LC-D | SI Brochure | 000-300 |
 | LC-E | ISO 10007:2017 | 000-070, 000-080, 000-400 |
+| LC-G | FAA AC 25.723-1 | 032-110 |
+| LC-G | SAE ARP5724A | 032-310 |
+| LC-I | FAA AC 25.729-1 | 032-300, 032-470 |
+| LC-I | SAE ARP5724A | 032-320 |
 | LC-J | FAA AC 121-22D | 001-200 |
-| LC-J | SAE ARP4761A, EUROCAE ED-135 | 000-410, 028-110, 032-310, S-ATLAS |
+| LC-J | SAE ARP4761A, EUROCAE ED-135 | 000-410, 028-110, 032-000, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
 | LC-J | EASA CM-MRB-001 | 001-200 |
 | LC-J | IMPS | 001-200 |
-| LC-J | A4A MSG-3 | 028-110, 032-110, 032-310, S-ATLAS |
-| LC-K | SAE AS9100D, EN 9100:2018, JIS Q 9100:2016 | 028-110, 032-110, 032-310, S-ATLAS |
-| LC-K | SAE AS9102C, EN 9102:2024 | 028-110, 032-110, 032-310, S-ATLAS |
+| LC-J | A4A MSG-3 | 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-970, 032-990, S-ATLAS |
+| LC-K | SAE AS9100D, EN 9100:2018, JIS Q 9100:2016 | 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-950, 032-970, 032-990, S-ATLAS |
+| LC-K | SAE AS9102C, EN 9102:2024 | 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-970, 032-990, S-ATLAS |
 | LC-L | FAA AC 120-17B | 001-300 |
 | LC-L | AMC and GM to Part-M | 001-300 |
 | LC-L | EUROCONTROL-SPEC-175 | 000-440 |
+| LC-L | EUROCONTROL / ACI EUROPE Sustainable Taxi Operations | 032-990 |
 | LC-M | FAA AC 120-17B | 001-300 |
 | LC-M | FAA AC 121-22D | 001-200 |
+| LC-M | FAA AC 43-218 | 032-970 |
 | LC-M | AMC and GM to Part-M | 001-300 |
 | LC-M | A4A MSG-3 | 000-490 |
 | LC-M | S1000D | 000-100 |
-| LC-N | AFRA BMP for Disassembly, AFRA BMP for Recycling | 000-980, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-N | AFRA BMP for Disassembly, AFRA BMP for Recycling | 000-980, 001-980, 028-110, 032-000, 032-110, 032-120, 032-210, 032-220, 032-300, 032-310, 032-320, 032-330, 032-340, 032-350, 032-400, 032-410, 032-440, 032-470, 032-490, 032-500, 032-520, 032-530, 032-600, 032-610, 032-620, 032-630, 032-700, 032-910, 032-920, 032-930, 032-970, 032-990, S-ATLAS |

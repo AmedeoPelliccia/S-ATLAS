@@ -3,20 +3,20 @@ method:
   id: STOST-SPEC-001
   version: 0.2.1
 snapshot: '2026-12-09'
-reviewer: W1 band research, SATLAS-RES-BAND-001 v0.5.0, 2026-12-09; chapter 000 research, SATLAS-RES-000-001 v0.2.0, 2026-12-09; chapter 001 research, SATLAS-RES-001-001 v0.3.0, 2026-12-09
+reviewer: W1 band research, SATLAS-RES-BAND-001 v0.5.0, 2026-12-09; chapter 000 research, SATLAS-RES-000-001 v0.2.0, 2026-12-09; chapter 001 research, SATLAS-RES-001-001 v0.3.0, 2026-12-09; chapter 032 research, SATLAS-RES-032-001 v0.3.0, 2026-12-09
 binding:
   document_id: SATLAS-STOST-BND-001
-  version: 0.7.0
+  version: 0.8.0
   taxonomy: S-ATLAS
-  revision: ed436a3c7f2880196cef98847cb026a21fc3f81a
-  index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/ed436a3c7f2880196cef98847cb026a21fc3f81a/INDEX.md
+  revision: ec49915f2e759d96e6d54544da5e4e5b2069899e
+  index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/ec49915f2e759d96e6d54544da5e4e5b2069899e/INDEX.md
   lifecycle: Q+ATLANTIDE
   lifecycle_revision: 4da4efdd4c93ce17c1077e63b512dda141aa0e87
   lifecycle_source: https://github.com/AmedeoPelliccia/Q-plus-A/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/README.md
   root: S-ATLAS
   stages: [LC-A, LC-B, LC-C, LC-D, LC-E, LC-F, LC-G, LC-H, LC-I, LC-J, LC-K, LC-L, LC-M, LC-N]
   profiles: [system, structure, function, interface, activity, information, governance, architecture class, navigation]
-  trial: [S-ATLAS, '000', '000-000', '000-010', '000-020', '000-030', '000-040', '000-050', '000-060', '000-070', '000-080', '000-090', '000-100', '000-200', '000-300', '000-400', '000-410', '000-420', '000-430', '000-440', '000-450', '000-460', '000-470', '000-480', '000-490', '000-900', '000-980', '001', '001-000', '001-100', '001-200', '001-300', '001-900', '001-980', '028-110', '032-110', '032-310']
+  trial: [S-ATLAS, '000', '000-000', '000-010', '000-020', '000-030', '000-040', '000-050', '000-060', '000-070', '000-080', '000-090', '000-100', '000-200', '000-300', '000-400', '000-410', '000-420', '000-430', '000-440', '000-450', '000-460', '000-470', '000-480', '000-490', '000-900', '000-980', '001', '001-000', '001-100', '001-200', '001-300', '001-900', '001-980', '028-110', '032', '032-000', '032-100', '032-110', '032-120', '032-200', '032-210', '032-220', '032-300', '032-310', '032-320', '032-330', '032-340', '032-350', '032-400', '032-410', '032-440', '032-470', '032-490', '032-500', '032-520', '032-530', '032-600', '032-610', '032-620', '032-630', '032-700', '032-900', '032-910', '032-920', '032-930', '032-950', '032-970', '032-980', '032-990']
   readme_blocks: [S-ATLAS, '000-060']
   nodes:
     S-ATLAS:
@@ -224,6 +224,11 @@ binding:
       title: Landing Gear
       path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/README.md
       profiles: [navigation]
+    '032-000':
+      parent: '032'
+      title: General Landing Gear
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-000_General-Landing-Gear/README.md
+      profiles: [system]
     '032-100':
       parent: '032'
       title: Main Landing Gear and Doors
@@ -234,15 +239,160 @@ binding:
       title: Main Landing Gear Structure
       path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-100_Main-Landing-Gear-and-Doors/032-110_Main-Landing-Gear-Structure/README.md
       profiles: [structure]
+    '032-120':
+      parent: '032-100'
+      title: Main Landing Gear Doors
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-100_Main-Landing-Gear-and-Doors/032-120_Main-Landing-Gear-Doors/README.md
+      profiles: [structure]
+    '032-200':
+      parent: '032'
+      title: Nose Landing Gear and Doors
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-200_Nose-Landing-Gear-and-Doors/README.md
+      profiles: [navigation]
+    '032-210':
+      parent: '032-200'
+      title: Nose Landing Gear Structure
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-200_Nose-Landing-Gear-and-Doors/032-210_Nose-Landing-Gear-Structure/README.md
+      profiles: [structure]
+    '032-220':
+      parent: '032-200'
+      title: Nose Landing Gear Doors
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-200_Nose-Landing-Gear-and-Doors/032-220_Nose-Landing-Gear-Doors/README.md
+      profiles: [structure]
     '032-300':
       parent: '032'
       title: Extension and Retraction
       path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-300_Extension-and-Retraction/README.md
-      profiles: [navigation]
+      profiles: [system]
     '032-310':
       parent: '032-300'
       title: Main Gear Extension Retraction Electric EMA
       path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-300_Extension-and-Retraction/032-310_Main-Gear-Extension-Retraction-Electric-EMA/README.md
+      profiles: [system]
+    '032-320':
+      parent: '032-300'
+      title: Nose Gear Extension Retraction Electric EMA
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-300_Extension-and-Retraction/032-320_Nose-Gear-Extension-Retraction-Electric-EMA/README.md
+      profiles: [system]
+    '032-330':
+      parent: '032-300'
+      title: Gear Extension Retraction Control
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-300_Extension-and-Retraction/032-330_Gear-Extension-Retraction-Control/README.md
+      profiles: [system]
+    '032-340':
+      parent: '032-300'
+      title: Emergency Free Fall Extension
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-300_Extension-and-Retraction/032-340_Emergency-Free-Fall-Extension/README.md
+      profiles: [system]
+    '032-350':
+      parent: '032-300'
+      title: Emergency Electrical Release
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-300_Extension-and-Retraction/032-350_Emergency-Electrical-Release/README.md
+      profiles: [system]
+    '032-400':
+      parent: '032'
+      title: Wheels and Brakes
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-400_Wheels-and-Brakes/README.md
+      profiles: [system]
+    '032-410':
+      parent: '032-400'
+      title: Main Brake Electric Brake by Wire
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-400_Wheels-and-Brakes/032-410_Main-Brake-Electric-Brake-by-Wire/README.md
+      profiles: [system]
+    '032-440':
+      parent: '032-400'
+      title: Emergency Parking Brake Electric
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-400_Wheels-and-Brakes/032-440_Emergency-Parking-Brake-Electric/README.md
+      profiles: [system]
+    '032-470':
+      parent: '032-400'
+      title: Brake Temperature Monitoring
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-400_Wheels-and-Brakes/032-470_Brake-Temperature-Monitoring/README.md
+      profiles: [system]
+    '032-490':
+      parent: '032-400'
+      title: Wheels Brakes and Tyres
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-400_Wheels-and-Brakes/032-490_Wheels-Brakes-and-Tyres/README.md
+      profiles: [system]
+    '032-500':
+      parent: '032'
+      title: Steering
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-500_Steering/README.md
+      profiles: [system]
+    '032-520':
+      parent: '032-500'
+      title: Steering Hydraulic System Electric
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-500_Steering/032-520_Steering-Hydraulic-System-Electric/README.md
+      profiles: [system]
+    '032-530':
+      parent: '032-500'
+      title: Electric Nose Wheel Steering Control
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-500_Steering/032-530_Electric-Nose-Wheel-Steering-Control/README.md
+      profiles: [system]
+    '032-600':
+      parent: '032'
+      title: Position and Warning
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-600_Position-and-Warning/README.md
+      profiles: [system]
+    '032-610':
+      parent: '032-600'
+      title: Landing Gear Indicating
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-600_Position-and-Warning/032-610_Landing-Gear-Indicating/README.md
+      profiles: [system]
+    '032-620':
+      parent: '032-600'
+      title: Air Ground Weight on Wheels
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-600_Position-and-Warning/032-620_Air-Ground-Weight-on-Wheels/README.md
+      profiles: [system]
+    '032-630':
+      parent: '032-600'
+      title: Warning
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-600_Position-and-Warning/032-630_Warning/README.md
+      profiles: [system]
+    '032-700':
+      parent: '032'
+      title: Supplementary Gear
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-700_Supplementary-Gear/README.md
+      profiles: [structure]
+    '032-900':
+      parent: '032'
+      title: Chapter Closure Evidence Glossary and Register
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/README.md
+      profiles: [navigation]
+    '032-910':
+      parent: '032-900'
+      title: Electric Gear Actuation Architecture
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-910_Electric-Gear-Actuation-Architecture/README.md
+      profiles: [system]
+    '032-920':
+      parent: '032-900'
+      title: Electric Landing Gear Actuation Braking and Taxi
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-920_Electric-Landing-Gear-Actuation-Braking-and-Taxi/README.md
+      profiles: [system]
+    '032-930':
+      parent: '032-900'
+      title: Electric Braking
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-930_Electric-Braking/README.md
+      profiles: [system]
+    '032-950':
+      parent: '032-900'
+      title: Electric Nose Wheel Steering Integration
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-950_Electric-Nose-Wheel-Steering-Integration/README.md
+      profiles: [interface]
+    '032-970':
+      parent: '032-900'
+      title: Gear and Brake Health Monitoring
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-970_Gear-and-Brake-Health-Monitoring/README.md
+      profiles: [system]
+    '032-980':
+      parent: '032-900'
+      title: Delta
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-980_Delta/README.md
+      profiles: [governance]
+    '032-990':
+      parent: '032-900'
+      title: Electric Taxi Drive
+      path: 030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-990_Electric-Taxi-Drive/README.md
       profiles: [system]
   roles:
     integration-designer: Integration designer
@@ -294,6 +444,8 @@ binding:
     economics-analyst: Economics analyst
     support-engineering-lead: Support engineering lead
     reliability-programme-lead: Reliability programme lead
+    loads-analyst: Loads analyst
+    structural-designer: Structural designer
   node_pattern: S-ATLAS|0[0-9]{2}(?:-0[0-9]9|-[0-9]{2}0)?
 sources:
   iso15288:
@@ -779,11 +931,14 @@ sources:
     edition: Annual edition of 2025-01-01
     access: official_text
     url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25
-    locator: 'Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked.'
+    locator: 'Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked. Chapter 032: the paragraphs cited in Subparts C, D and F were read in the annual edition of 2026-01-01 on govinfo (stored copy of 2026-12-09); the edition pinned here, 2025-01-01, is the authority''s to move. In the edition of 2026, section 25.1301 has three paragraphs, and the functioning of installed equipment is in section 25.1309(a)(1).'
     checked_on: '2026-12-09'
     scopes:
       field-performance: 'Subpart B, take-off and landing performance: sections 25.105, 25.113 and 25.125'
       systems-safety: Section 25.1309, equipment, systems and installations
+      ground-loads: 'Subpart C, ground loads: sections 25.471 to 25.511'
+      landing-gear: 'Subpart D, landing gear: sections 25.721 to 25.737'
+      equipment: 'Subpart F: sections 25.1301, 25.1322 and 25.1351'
   cs25:
     identifiers: [CS-25]
     title: Certification Specifications and Acceptable Means of Compliance for Large Aeroplanes
@@ -793,11 +948,14 @@ sources:
     edition: Amendment 28, 15 December 2023 (ED Decision 2023/021/R)
     access: official_text
     url: https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection
-    locator: 'EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal.'
+    locator: 'EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal. Chapter 032: the text of CS 25.721, 25.723, 25.729, 25.731, 25.733, 25.734, 25.735 and 25.745 and of AMC 25.735 4.l was read in Amendment 28; Subpart C, CS 25.1301, 25.1309, 25.1322 and 25.1351 and the other AMC in its table of contents only.'
     checked_on: '2026-12-09'
     scopes:
       field-performance: 'Book 1, Subpart B, take-off and landing: CS 25.105, 25.113 and 25.125'
       systems-safety: CS 25.1309, equipment, systems and installations
+      ground-loads: 'Book 1 Subpart C, ground loads: CS 25.471 to 25.511'
+      landing-gear: 'Book 1 Subpart D, landing gear: CS 25.721 to 25.745, with their AMC'
+      equipment: 'Book 1 Subpart F: CS 25.1301, 25.1322 and 25.1351, with AMC 25.1322'
     excerpt: https://www.easa.europa.eu/mt/downloads/139073/en
   reg1107:
     identifiers: [Regulation (EC) No 1107/2006]
@@ -984,6 +1142,97 @@ sources:
     checked_on: '2026-12-09'
     scopes:
       batteries: Sustainability, repurposing, remanufacturing and end of life of batteries
+  ac25-723-1:
+    identifiers: [FAA AC 25.723-1]
+    title: Shock Absorption Tests
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Advisory circular
+    edition: 2001-05-25, active
+    access: publisher_scope
+    url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/22663
+    locator: 'FAA page of the circular: its title, date and status.'
+    checked_on: '2026-12-09'
+    scopes:
+      shock-absorption: Landing gear shock absorption tests and analyses
+  ac25-729-1:
+    identifiers: [FAA AC 25.729-1]
+    title: Transport Airplane Landing Gear Retracting Mechanism
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Advisory circular
+    edition: '2011-12-28'
+    access: official_text
+    url: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_729-1.pdf
+    locator: 'FAA PDF, stored copy of 2026-12-03: the guidance on section 25.729 (a) to (f); paragraph 6.d(2), page 7, on the indication of brake temperature.'
+    checked_on: '2026-12-09'
+    scopes:
+      retracting-mechanism: Section 25.729, retracting mechanism, (a) to (f)
+  ac43-218:
+    identifiers: [FAA AC 43-218]
+    title: Operational Authorization of Integrated Aircraft Health Management System
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Advisory circular
+    edition: 2022-07-08, active (AFS-300)
+    access: publisher_scope
+    url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1035729
+    locator: 'FAA page of the circular, stored copy of 2026-12-05: its title, date, office and status.'
+    checked_on: '2026-12-09'
+    scopes:
+      health-management: Operator programme of integrated aircraft health management
+  arp5724a:
+    identifiers: [SAE ARP5724A]
+    title: Recommended Test Requirements for Electromechanical Actuators
+    publisher: SAE International
+    jurisdiction: International (industry)
+    type: Recommended practice
+    edition: Revised 2025-07-22; first issued in October 2013 as ARP5724
+    access: publisher_scope
+    url: https://saemobilus.sae.org/standards/arp5724a-recommended-test-requirements-electromechanical-actuators
+    locator: 'SAE Mobilus page: the scope and the history of revisions.'
+    checked_on: '2026-12-09'
+    scopes:
+      ema-testing: Test requirements for electromechanical actuators
+  air5372a:
+    identifiers: [SAE AIR5372A]
+    title: Information on Brake-By-Wire (BBW) Brake Control Systems
+    publisher: SAE International
+    jurisdiction: International (industry)
+    type: Information report
+    edition: Reaffirmed 2024-05-14; revised July 2014; first issued March 2003
+    access: publisher_scope
+    url: https://saemobilus.sae.org/standards/air5372a-information-brake-wire-bbw-brake-control-systems
+    locator: 'SAE Mobilus page: the scope and the history of revisions.'
+    checked_on: '2026-12-09'
+    scopes:
+      brake-by-wire: Design approaches of brake-by-wire control systems
+  taxi-conops:
+    identifiers: [EUROCONTROL / ACI EUROPE Sustainable Taxi Operations]
+    title: 'Sustainable Taxi Operations: Concept of Operations & Industry Guidance'
+    publisher: EUROCONTROL and ACI EUROPE
+    jurisdiction: Europe (guidance, not regulation)
+    type: Concept of operations
+    edition: Edition 1.0, 2024-03-29
+    access: official_text
+    url: https://www.eurocontrol.int/sites/default/files/2024-07/eurocontrol-sustainable-taxi-operations-conops.pdf
+    locator: 'EUROCONTROL PDF: section 5.2, on-board solutions; the executive summary and the taxi-in and taxi-out comparisons.'
+    checked_on: '2026-12-09'
+    scopes:
+      taxi-operations: Sustainable taxi operations, on-board taxi systems included
+  sc-e19:
+    identifiers: [EASA SC E-19]
+    title: Electric / Hybrid Propulsion System (EHPS)
+    publisher: European Union Aviation Safety Agency
+    jurisdiction: European Union
+    type: Special condition
+    edition: Issue 1, 2021-04-07
+    access: official_text
+    url: https://www.easa.europa.eu/en/downloads/126470/en
+    locator: 'EASA PDF: EHPS.10, page 5, the scope of the special condition.'
+    checked_on: '2026-12-09'
+    scopes:
+      ehps-scope: Scope of the special condition, EHPS.10
 events:
   air4757:
     source: arp4754b
@@ -1197,6 +1446,189 @@ questions:
   recovery-transfer:
     text: Which identity, status, destination and custody evidence goes with a unit transferred to recovery or recycling?
     reader: end-of-life-practitioner
+  lg-shared-assumptions:
+    text: Which configurations, operating modes and failure assumptions do all the gear analyses share?
+    reader: systems-engineering-lead
+  lg-installation-envelope:
+    text: Which installation envelope do the gear, its doors and their motions share, with the largest tyre expected in service?
+    reader: integration-designer
+  lg-overload-failure:
+    text: How does the gear fail in overload, and which consequences does the failure have on adjacent structure and systems?
+    reader: safety-integration-lead
+  lg-main-leg-loads:
+    text: Which landing, braking and side loads govern the main leg and its attachments?
+    reader: loads-analyst
+  lg-main-load-model:
+    text: Do the measured reactions and stroke validate the landing-load model?
+    reader: qualification-lead
+  lg-main-door-structure:
+    text: Which hinges, latches and supporting structure carry the loads of the main-gear doors?
+    reader: structural-designer
+  lg-main-door-clearance:
+    text: Does the installed door clear the tyre and the gear through travel and deflection?
+    reader: integration-verifier
+  lg-nose-leg-loads:
+    text: Which landing, yaw, steering and towing cases govern the nose leg and its attachments?
+    reader: loads-analyst
+  lg-nose-load-evidence:
+    text: Which reaction and deflection measurements substantiate the analysis?
+    reader: qualification-lead
+  lg-nose-door-envelope:
+    text: Which door envelope is required with the nose wheels centred?
+    reader: structural-designer
+  lg-nose-door-tests:
+    text: Which installation tests cover off-centre conditions and the actual door sequence?
+    reader: integration-verifier
+  lg-sequence-interlocks:
+    text: Which events and interlocks govern extension, locking and retraction?
+    reader: systems-engineering-lead
+  lg-end-to-end-trials:
+    text: Which end-to-end trials demonstrate normal operation and the alternate path after loss of normal power?
+    reader: integration-verifier
+  lg-main-ema-envelope:
+    text: Which load, stroke and speed envelope must the main-gear electromechanical actuator deliver?
+    reader: systems-engineering-lead
+  lg-main-ema-bench:
+    text: Does the bench test cover peak load, duty cycle and stall?
+    reader: qualification-lead
+  lg-nose-ema-interface:
+    text: How does the nose-gear actuator interface with centring and door sequencing?
+    reader: systems-engineering-lead
+  lg-nose-ema-installed:
+    text: Can the installed leg cycle and reach its lock at the bounding alignment and supply conditions?
+    reader: integration-verifier
+  lg-control-failures:
+    text: Which command, sensor or power failures could unlock the gear or inhibit its extension?
+    reader: safety-assessment-lead
+  lg-control-fault-tests:
+    text: Do fault-injection tests confirm the commanded sequence and the safe response?
+    reader: integration-verifier
+  lg-free-fall-cases:
+    text: Where gravity extension is used, which attitudes, air loads and friction cases bound successful travel?
+    reader: systems-engineering-lead
+  lg-free-fall-tests:
+    text: Does each unit extend and lock in the limiting installed cases?
+    reader: integration-verifier
+  lg-release-supply:
+    text: What can energise the emergency release after loss of a normal supply, and what can still prevent unlocking?
+    reader: systems-engineering-lead
+  lg-release-sequence:
+    text: Does the complete sequence reach the down lock with that supply isolated?
+    reader: integration-verifier
+  lg-braking-allocation:
+    text: How are stopping, holding, thermal capacity and wheel loads allocated?
+    reader: systems-engineering-lead
+  lg-wheel-tyre-failure:
+    text: Which equipment and structure near the wheels must be protected from tyre burst, loose tread and wheel failure, and under which threat model?
+    reader: safety-integration-lead
+  lg-limiting-energy:
+    text: Which wheel, brake and tyre combination represents the limiting energy case of the aircraft?
+    reader: qualification-lead
+  lg-brake-command-priority:
+    text: How are pedal, automatic and antiskid commands prioritised?
+    reader: systems-engineering-lead
+  lg-brake-failure-capability:
+    text: Are the commanded brake torque and the remaining stopping capability demonstrated after a control or supply failure?
+    reader: integration-verifier
+  lg-emergency-stop:
+    text: Can the emergency path stop the aircraft after the specified failure?
+    reader: qualification-lead
+  lg-parking-hold:
+    text: Can the parking brake hold the aircraft in the declared condition?
+    reader: qualification-lead
+  lg-stored-energy:
+    text: What demonstrates the usable stored energy, where that credit is sought?
+    reader: integration-verifier
+  lg-brake-thermal-hazard:
+    text: Which thermal hazard can the measurement detect, allowing for lag and sensor location?
+    reader: systems-engineering-lead
+  lg-brake-temperature-indication:
+    text: Does the indication support timely action in the limiting heat-soak case?
+    reader: integration-verifier
+  lg-ratings-compatibility:
+    text: Which wheel, tyre and brake ratings are compatible with load, speed, clearance and heat?
+    reader: systems-engineering-lead
+  lg-wear-records:
+    text: Which wear and configuration records support continued use?
+    reader: continuing-airworthiness-lead
+  lg-steering-envelope:
+    text: Which steering authority and ground-handling envelope are required?
+    reader: systems-engineering-lead
+  lg-steering-failures:
+    text: Does steering remain controllable in the relevant failure and towing cases?
+    reader: integration-verifier
+  lg-steering-power:
+    text: Which power path supplies steering, and which state follows the loss of that path?
+    reader: systems-engineering-lead
+  lg-steering-rate:
+    text: Does the actuator reach the required authority and rate under the limiting supply condition?
+    reader: integration-verifier
+  lg-uncommanded-steering:
+    text: Which command limits and monitors guard against uncommanded electric steering?
+    reader: safety-assessment-lead
+  lg-steering-degraded:
+    text: Does the system tolerate a feedback disagreement and pass to its declared degraded state?
+    reader: integration-verifier
+  lg-crew-states:
+    text: Which gear, lock and door states must the crew distinguish?
+    reader: systems-engineering-lead
+  lg-display-unambiguous:
+    text: Is the displayed state unambiguous in transit, in disagreement and after failures?
+    reader: integration-verifier
+  lg-lock-proof:
+    text: Which physical condition proves each indicated lock state?
+    reader: systems-engineering-lead
+  lg-false-locked:
+    text: Can a displaced sensor or an incomplete engagement produce a false locked indication?
+    reader: integration-verifier
+  lg-air-ground-consumers:
+    text: Which systems consume the air/ground status, and which response does each need when it is invalid?
+    reader: systems-engineering-lead
+  lg-air-ground-tests:
+    text: Do touchdown, bounce and sensor-disagreement tests demonstrate the response of each consumer?
+    reader: integration-verifier
+  lg-warning-logic:
+    text: What triggers or inhibits a gear warning in time for crew action?
+    reader: systems-engineering-lead
+  lg-warning-tests:
+    text: Do representative approaches demonstrate the timing and audibility of the warning, and its response to a sensor or inhibit failure?
+    reader: integration-verifier
+  lg-supplementary-need:
+    text: Does ground stability or load sharing require supplementary gear, and in which configurations?
+    reader: systems-engineering-lead
+  lg-supplementary-reactions:
+    text: Which contact sequence or uneven-surface case sets the reactions of the supplementary gear?
+    reader: loads-analyst
+  lg-actuation-power-independence:
+    text: How are power and independence allocated across normal actuation and alternate release?
+    reader: systems-engineering-lead
+  lg-shared-feeder-loss:
+    text: Does the loss of a shared feeder leave the credited extension path available?
+    reader: integration-verifier
+  lg-shared-electrical-priority:
+    text: Which shared electrical resources serve actuation, braking and taxiing, and which functions take priority?
+    reader: systems-engineering-lead
+  lg-shared-source-failure:
+    text: Do overlapping demands and a shared-source failure preserve the credited functions?
+    reader: integration-verifier
+  lg-clamp-force:
+    text: Which clamp force and response must the electric actuator deliver across wear and temperature?
+    reader: systems-engineering-lead
+  lg-electric-brake-energy:
+    text: Can the friction brake absorb the limiting energy with the actuator and supply configuration tested?
+    reader: qualification-lead
+  lg-steering-integration:
+    text: Does electric nose-wheel steering coexist with towing, retraction, gear centring and the power and control systems of the aircraft, and which installed test closes each handover?
+    reader: integration-verifier
+  lg-maintenance-credit:
+    text: Which evidence supports maintenance credit?
+    reader: continuing-airworthiness-lead
+  lg-taxi-drive-engagement:
+    text: When may the wheel drive engage and disengage?
+    reader: systems-engineering-lead
+  lg-taxi-benefit:
+    text: On comparable duty cycles, does the energy or emissions benefit survive supply losses and the mass carried in flight?
+    reader: environmental-comparison-lead
 links:
   B01:
     node: S-ATLAS
@@ -2771,6 +3203,2080 @@ links:
     seen: []
     gaps: [G13]
     reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B92:
+    node: '032-000'
+    stage: LC-B
+    decision: lg-shared-assumptions
+    source: part25-us
+    kind: product-class
+    scope: [ground-loads, systems-safety]
+    owner: [systems-engineering-lead]
+    covers: '25.471: limit ground loads balanced by inertia, at the critical centres of gravity; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.'
+    stops_at: US, transport category airplanes.
+    evidence: Register of configurations, modes and failure assumptions, shared by the loads and safety analyses.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B93:
+    node: '032-000'
+    stage: LC-B
+    decision: lg-shared-assumptions
+    source: cs25
+    kind: product-class
+    scope: [ground-loads, systems-safety]
+    owner: [systems-engineering-lead]
+    covers: CS 25.471, ground loads, general (title only); CS 25.1309, equipment, systems and installations (title only).
+    stops_at: EU, large aeroplanes. CS 25.471 and CS 25.1309 read in the table of contents only.
+    evidence: Register of configurations, modes and failure assumptions, shared by the loads and safety analyses.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B94:
+    node: '032-000'
+    stage: LC-B
+    decision: lg-installation-envelope
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-designer]
+    covers: '25.733(d): on retractable gear, the tyre at the largest size expected in service clears surrounding structure and systems.'
+    stops_at: US, transport category airplanes.
+    evidence: Common installation envelope of gear, doors and their motions; each door verifies its own clearance at its node.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B95:
+    node: '032-000'
+    stage: LC-B
+    decision: lg-installation-envelope
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-designer]
+    covers: 'CS 25.733(d): on retractable gear, the tyre at the largest size expected in service clears surrounding structure and systems.'
+    stops_at: EU, large aeroplanes.
+    evidence: Common installation envelope of gear, doors and their motions; each door verifies its own clearance at its node.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B96:
+    node: '032-000'
+    stage: LC-B
+    decision: lg-overload-failure
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [safety-integration-lead]
+    covers: '25.721(a): an overload failure of the gear in take-off or landing must not be likely to spill enough fuel to be a fire hazard.'
+    stops_at: US, transport category airplanes. The rule names fuel spillage and fire; for another energy carrier, the programme assesses the equivalent hazard.
+    evidence: Overload failure modes of the gear, with their consequences on adjacent structure, systems and energy stores.
+    home: Programme safety assessment
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B97:
+    node: '032-000'
+    stage: LC-B
+    decision: lg-overload-failure
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [safety-integration-lead]
+    covers: 'CS 25.721(a): an overload failure of the gear in take-off or landing must not be likely to spill enough fuel to be a fire hazard.'
+    stops_at: EU, large aeroplanes. The rule names fuel spillage and fire; for another energy carrier, the programme assesses the equivalent hazard.
+    evidence: Overload failure modes of the gear, with their consequences on adjacent structure, systems and energy stores.
+    home: Programme safety assessment
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B98:
+    node: '032-110'
+    stage: LC-D
+    decision: lg-main-leg-loads
+    source: part25-us
+    kind: product-class
+    scope: [ground-loads]
+    owner: [loads-analyst]
+    covers: '25.473: touchdown attitudes, descent velocities and tyre friction assumed; 25.479: level landing, with drag and drift side loads; 25.483: landing on one main gear; 25.485: inward and outward side loads on the main wheels; 25.493: braked roll: vertical load factors and a drag reaction of 0.8 times the vertical load.'
+    stops_at: US, transport category airplanes.
+    evidence: Loads analysis of the main leg, with the cases that govern.
+    home: Programme loads analysis
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B99:
+    node: '032-110'
+    stage: LC-D
+    decision: lg-main-leg-loads
+    source: cs25
+    kind: product-class
+    scope: [ground-loads]
+    owner: [loads-analyst]
+    covers: CS 25.473, landing load conditions (title only); CS 25.479, level landing (title only); CS 25.483, one-gear landing (title only); CS 25.485, side loads (title only); CS 25.493, braked roll (title only).
+    stops_at: EU, large aeroplanes. CS 25.473, CS 25.479, CS 25.483, CS 25.485 and CS 25.493 read in the table of contents only.
+    evidence: Loads analysis of the main leg, with the cases that govern.
+    home: Programme loads analysis
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B100:
+    node: '032-110'
+    stage: LC-G
+    decision: lg-main-load-model
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: '25.723(a): the landing-load model is validated by energy-absorption tests; 25.723(b): the gear does not fail in a reserve-energy test.'
+    stops_at: US, transport category airplanes.
+    evidence: Drop and shock-absorption test records against the load model.
+    home: Programme qualification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B101:
+    node: '032-110'
+    stage: LC-G
+    decision: lg-main-load-model
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: 'CS 25.723(a): the dynamic model of the gear is validated by energy-absorption tests; CS 25.723(b): the gear does not fail in a reserve-energy test.'
+    stops_at: EU, large aeroplanes.
+    evidence: Drop and shock-absorption test records against the load model.
+    home: Programme qualification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B102:
+    node: '032-110'
+    stage: LC-G
+    decision: lg-main-load-model
+    source: ac25-723-1
+    kind: process
+    scope: [shock-absorption]
+    owner: [qualification-lead]
+    covers: Shock absorption tests and analyses of landing gear.
+    stops_at: Guidance.
+    evidence: Drop and shock-absorption test records against the load model.
+    home: Programme qualification records
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B103:
+    node: '032-120'
+    stage: LC-C
+    decision: lg-main-door-structure
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [structural-designer]
+    covers: '25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.'
+    stops_at: US, transport category airplanes.
+    evidence: Design of hinges, latches and supporting structure, with their load cases.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B104:
+    node: '032-120'
+    stage: LC-C
+    decision: lg-main-door-structure
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [structural-designer]
+    covers: 'CS 25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.'
+    stops_at: EU, large aeroplanes.
+    evidence: Design of hinges, latches and supporting structure, with their load cases.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B105:
+    node: '032-120'
+    stage: LC-C
+    decision: lg-main-door-structure
+    source: ac25-729-1
+    kind: process
+    scope: [retracting-mechanism]
+    owner: [structural-designer]
+    covers: Guidance on section 25.729, retracting mechanism, (a) to (f).
+    stops_at: Guidance.
+    evidence: Design of hinges, latches and supporting structure, with their load cases.
+    home: Programme design definition
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B106:
+    node: '032-120'
+    stage: LC-I
+    decision: lg-main-door-clearance
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(d): operation tests show that the mechanism works; 25.733(d): on retractable gear, the tyre at the largest size expected in service clears surrounding structure and systems.'
+    stops_at: US, transport category airplanes.
+    evidence: Installation clearance and operating-test records of the door, with the largest tyre expected in service.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B107:
+    node: '032-120'
+    stage: LC-I
+    decision: lg-main-door-clearance
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(d): operation tests show that the mechanism works; CS 25.733(d): on retractable gear, the tyre at the largest size expected in service clears surrounding structure and systems.'
+    stops_at: EU, large aeroplanes.
+    evidence: Installation clearance and operating-test records of the door, with the largest tyre expected in service.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B108:
+    node: '032-210'
+    stage: LC-D
+    decision: lg-nose-leg-loads
+    source: part25-us
+    kind: product-class
+    scope: [ground-loads]
+    owner: [loads-analyst]
+    covers: '25.479: level landing, with drag and drift side loads; 25.499: loads on the nose gear, its attachments and the forward fuselage in yaw and steering; 25.509: towing loads and their directions at the towing fittings.'
+    stops_at: US, transport category airplanes.
+    evidence: Loads analysis of the nose leg, with the load split that the installation sets.
+    home: Programme loads analysis
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B109:
+    node: '032-210'
+    stage: LC-D
+    decision: lg-nose-leg-loads
+    source: cs25
+    kind: product-class
+    scope: [ground-loads]
+    owner: [loads-analyst]
+    covers: CS 25.479, level landing (title only); CS 25.499, nose-wheel yaw and steering (title only); CS 25.509, towing loads (title only).
+    stops_at: EU, large aeroplanes. CS 25.479, CS 25.499 and CS 25.509 read in the table of contents only.
+    evidence: Loads analysis of the nose leg, with the load split that the installation sets.
+    home: Programme loads analysis
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B110:
+    node: '032-210'
+    stage: LC-G
+    decision: lg-nose-load-evidence
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: '25.723(a): the landing-load model is validated by energy-absorption tests.'
+    stops_at: US, transport category airplanes.
+    evidence: Measured reactions and deflections against the analysis.
+    home: Programme qualification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B111:
+    node: '032-210'
+    stage: LC-G
+    decision: lg-nose-load-evidence
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: 'CS 25.723(a): the dynamic model of the gear is validated by energy-absorption tests.'
+    stops_at: EU, large aeroplanes.
+    evidence: Measured reactions and deflections against the analysis.
+    home: Programme qualification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B112:
+    node: '032-220'
+    stage: LC-C
+    decision: lg-nose-door-envelope
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [structural-designer]
+    covers: '25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.'
+    stops_at: US, transport category airplanes.
+    evidence: Door envelope, with the centring arrangement of the installation.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B113:
+    node: '032-220'
+    stage: LC-C
+    decision: lg-nose-door-envelope
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [structural-designer]
+    covers: 'CS 25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.'
+    stops_at: EU, large aeroplanes.
+    evidence: Door envelope, with the centring arrangement of the installation.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B114:
+    node: '032-220'
+    stage: LC-I
+    decision: lg-nose-door-tests
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(d): operation tests show that the mechanism works.'
+    stops_at: US, transport category airplanes.
+    evidence: Installation tests off centre and in the actual door sequence.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B115:
+    node: '032-220'
+    stage: LC-I
+    decision: lg-nose-door-tests
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(d): operation tests show that the mechanism works; CS 25.745(b): movement of the steering control cannot interfere with retraction or extension.'
+    stops_at: EU, large aeroplanes. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+    evidence: Installation tests off centre and in the actual door sequence.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B116:
+    node: '032-300'
+    stage: LC-B
+    decision: lg-sequence-interlocks
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.729(e): a position indicator and an aural warning.'
+    stops_at: US, transport category airplanes.
+    evidence: Sequence and interlock definition, normal and alternate.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B117:
+    node: '032-300'
+    stage: LC-B
+    decision: lg-sequence-interlocks
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits; AMC 25.729, extending and retracting mechanisms (title only).'
+    stops_at: EU, large aeroplanes. AMC 25.729 read in the table of contents only.
+    evidence: Sequence and interlock definition, normal and alternate.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B118:
+    node: '032-300'
+    stage: LC-I
+    decision: lg-end-to-end-trials
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.729(d): operation tests show that the mechanism works.'
+    stops_at: US, transport category airplanes.
+    evidence: Operation tests of the installed system; component tests are their inputs.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B119:
+    node: '032-300'
+    stage: LC-I
+    decision: lg-end-to-end-trials
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.729(d): operation tests show that the mechanism works.'
+    stops_at: EU, large aeroplanes.
+    evidence: Operation tests of the installed system; component tests are their inputs.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B120:
+    node: '032-300'
+    stage: LC-I
+    decision: lg-end-to-end-trials
+    source: ac25-729-1
+    kind: process
+    scope: [retracting-mechanism]
+    owner: [integration-verifier]
+    covers: Guidance on section 25.729, retracting mechanism, (a) to (f).
+    stops_at: Guidance.
+    evidence: Operation tests of the installed system; component tests are their inputs.
+    home: Programme verification records
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B121:
+    node: '032-310'
+    stage: LC-D
+    decision: lg-main-ema-envelope
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.'
+    stops_at: US, transport category airplanes.
+    evidence: 'Actuator specification: load, stroke and speed.'
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B122:
+    node: '032-310'
+    stage: LC-D
+    decision: lg-main-ema-envelope
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.729(a): mechanism, doors and supporting structure carry retracted, transit, extended-flight and yawing loads.'
+    stops_at: EU, large aeroplanes.
+    evidence: 'Actuator specification: load, stroke and speed.'
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B123:
+    node: '032-310'
+    stage: LC-G
+    decision: lg-main-ema-bench
+    source: arp5724a
+    kind: process
+    scope: [ema-testing]
+    owner: [qualification-lead]
+    covers: Test requirements for electromechanical actuators; electronic hardware, software and firmware tests are outside its scope.
+    stops_at: Guidance.
+    evidence: Bench test records of the actuator; control electronics and emergency extension have their own evidence.
+    home: Programme qualification records
+    check: Read the SAE Mobilus page. Confirm the revision in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B124:
+    node: '032-320'
+    stage: LC-C
+    decision: lg-nose-ema-interface
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.745(b): movement of the steering control cannot interfere with retraction or extension.'
+    stops_at: EU, large aeroplanes. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+    evidence: Interface definition of the actuator with centring and the door sequence.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B125:
+    node: '032-320'
+    stage: LC-I
+    decision: lg-nose-ema-installed
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(d): operation tests show that the mechanism works.'
+    stops_at: US, transport category airplanes.
+    evidence: Installed cycling tests at the bounding conditions.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B126:
+    node: '032-320'
+    stage: LC-I
+    decision: lg-nose-ema-installed
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(d): operation tests show that the mechanism works.'
+    stops_at: EU, large aeroplanes.
+    evidence: Installed cycling tests at the bounding conditions.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B127:
+    node: '032-320'
+    stage: LC-I
+    decision: lg-nose-ema-installed
+    source: arp5724a
+    kind: process
+    scope: [ema-testing]
+    owner: [integration-verifier]
+    covers: Test requirements for electromechanical actuators; electronic hardware, software and firmware tests are outside its scope.
+    stops_at: Guidance.
+    evidence: Installed cycling tests at the bounding conditions.
+    home: Programme verification records
+    check: Read the SAE Mobilus page. Confirm the revision in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B128:
+    node: '032-330'
+    stage: LC-D
+    decision: lg-control-failures
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [safety-assessment-lead]
+    covers: '25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.'
+    stops_at: US, transport category airplanes.
+    evidence: Failure analysis of the control, with the classification of each failure condition.
+    home: Programme safety assessment
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B129:
+    node: '032-330'
+    stage: LC-D
+    decision: lg-control-failures
+    source: cs25
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [safety-assessment-lead]
+    covers: 'CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.1309, equipment, systems and installations (title only).'
+    stops_at: EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+    evidence: Failure analysis of the control, with the classification of each failure condition.
+    home: Programme safety assessment
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B130:
+    node: '032-330'
+    stage: LC-I
+    decision: lg-control-fault-tests
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(d): operation tests show that the mechanism works; 25.729(e): a position indicator and an aural warning.'
+    stops_at: US, transport category airplanes.
+    evidence: Fault-injection records that compare the command history with the actual lock and door states.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B131:
+    node: '032-330'
+    stage: LC-I
+    decision: lg-control-fault-tests
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(d): operation tests show that the mechanism works; CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.'
+    stops_at: EU, large aeroplanes.
+    evidence: Fault-injection records that compare the command history with the actual lock and door states.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B132:
+    node: '032-340'
+    stage: LC-D
+    decision: lg-free-fall-cases
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source.'
+    stops_at: US, transport category airplanes.
+    evidence: Free-fall analysis with its bounding cases.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B133:
+    node: '032-340'
+    stage: LC-D
+    decision: lg-free-fall-cases
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source.'
+    stops_at: EU, large aeroplanes.
+    evidence: Free-fall analysis with its bounding cases.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B134:
+    node: '032-340'
+    stage: LC-D
+    decision: lg-free-fall-cases
+    source: ac25-729-1
+    kind: process
+    scope: [retracting-mechanism]
+    owner: [systems-engineering-lead]
+    covers: Guidance on section 25.729, retracting mechanism, (a) to (f).
+    stops_at: Emergency extension in general; a free-fall method was not found in it.
+    evidence: Free-fall analysis with its bounding cases.
+    home: Programme design definition
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B135:
+    node: '032-340'
+    stage: LC-I
+    decision: lg-free-fall-tests
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(b): positive locks keep the gear extended, and gear and doors retracted; 25.729(d): operation tests show that the mechanism works.'
+    stops_at: US, transport category airplanes.
+    evidence: Free-fall extension tests in the limiting cases.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B136:
+    node: '032-340'
+    stage: LC-I
+    decision: lg-free-fall-tests
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(b): positive locks keep the gear extended, and gear and doors retracted; CS 25.729(d): operation tests show that the mechanism works.'
+    stops_at: EU, large aeroplanes.
+    evidence: Free-fall extension tests in the limiting cases.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B137:
+    node: '032-350'
+    stage: LC-B
+    decision: lg-release-supply
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [systems-engineering-lead]
+    covers: '25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.'
+    stops_at: US, transport category airplanes.
+    evidence: Release architecture, its supply and the failures that could prevent unlocking.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B138:
+    node: '032-350'
+    stage: LC-B
+    decision: lg-release-supply
+    source: cs25
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.1309, equipment, systems and installations (title only).'
+    stops_at: EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+    evidence: Release architecture, its supply and the failures that could prevent unlocking.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B139:
+    node: '032-350'
+    stage: LC-I
+    decision: lg-release-sequence
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(d): operation tests show that the mechanism works.'
+    stops_at: US, transport category airplanes.
+    evidence: Sequence tests with the normal supply isolated.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B140:
+    node: '032-350'
+    stage: LC-I
+    decision: lg-release-sequence
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(d): operation tests show that the mechanism works.'
+    stops_at: EU, large aeroplanes.
+    evidence: Sequence tests with the normal supply isolated.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B141:
+    node: '032-400'
+    stage: LC-B
+    decision: lg-braking-allocation
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.731: wheels approved, rated for static and limit loads, protected against overpressure; 25.733: tyre speed and load ratings, nose-tyre cases, multiple-wheel factor, clearance and inflation gas; 25.735: approval, capability after failures, controls, parking brake, antiskid, energy capacity, condition after the stop, stored energy, wear, overtemperature and compatibility.'
+    stops_at: US, transport category airplanes.
+    evidence: Allocation of stopping, holding, heat and wheel loads.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B142:
+    node: '032-400'
+    stage: LC-B
+    decision: lg-braking-allocation
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.731: wheels approved, rated for static and limit loads, protected against overpressure; CS 25.733: tyre speed and load ratings, nose-tyre cases, multiple-wheel factor, clearance, inflation gas, and a means to minimise the risk of a tyre below its minimum serviceable inflation pressure; CS 25.735: approval, capability after failures, controls, parking brake, antiskid, energy capacity, condition after the stop, stored energy, wear, overtemperature and compatibility, and brake temperature.'
+    stops_at: EU, large aeroplanes.
+    evidence: Allocation of stopping, holding, heat and wheel loads.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B143:
+    node: '032-400'
+    stage: LC-C
+    decision: lg-wheel-tyre-failure
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [safety-integration-lead]
+    covers: 'CS 25.734: safe operation preserved against tyre debris, burst pressure, flailing tyre strips and wheel flange debris; AMC 25.734, protection against wheel and tyre failures (title only).'
+    stops_at: EU, large aeroplanes. AMC 25.734 read in the table of contents only. EASA lists CS 25.734 as not included in 14 CFR Part 25; section 25.729(f)(1) and (2) protect equipment on the gear and in the wheel wells.
+    evidence: Threat model of wheel and tyre failures, and the protection of each item.
+    home: Programme safety assessment
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B144:
+    node: '032-400'
+    stage: LC-C
+    decision: lg-wheel-tyre-failure
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [safety-integration-lead]
+    covers: '25.729(f)(1): essential equipment on the gear and in the wheel wells protected from a bursting tyre; 25.729(f)(2): essential equipment on the gear and in the wheel wells protected from a loose tread.'
+    stops_at: US, transport category airplanes. EASA lists CS 25.734 as not included in 14 CFR Part 25; section 25.729(f)(1) and (2) protect equipment on the gear and in the wheel wells.
+    evidence: Threat model of wheel and tyre failures, and the protection of each item.
+    home: Programme safety assessment
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B145:
+    node: '032-400'
+    stage: LC-G
+    decision: lg-limiting-energy
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: '25.735(f): design landing, accelerate-stop and most severe landing energies shown on a dynamometer; 25.735(g): after high-energy stops, no condition prejudices evacuation for five minutes.'
+    stops_at: US, transport category airplanes.
+    evidence: Dynamometer test conditions traceable to the stopping case of the aircraft.
+    home: Programme qualification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B146:
+    node: '032-400'
+    stage: LC-G
+    decision: lg-limiting-energy
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: 'CS 25.735(f): design landing, accelerate-stop and most severe landing energies shown on a dynamometer; CS 25.735(g): after high-energy stops, no condition prejudices evacuation for five minutes; AMC 25.735, brakes and braking systems certification tests and analysis (title only).'
+    stops_at: EU, large aeroplanes. AMC 25.735 read in the table of contents only.
+    evidence: Dynamometer test conditions traceable to the stopping case of the aircraft.
+    home: Programme qualification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B147:
+    node: '032-410'
+    stage: LC-D
+    decision: lg-brake-command-priority
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.735(c): control forces; an automatic system can be armed, disarmed and overridden; 25.735(e): antiskid works without adjustment and has priority over automatic braking.'
+    stops_at: US, transport category airplanes.
+    evidence: Priority logic of pedal, automatic and antiskid commands.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B148:
+    node: '032-410'
+    stage: LC-D
+    decision: lg-brake-command-priority
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.735(c): control forces; an automatic system can be armed, disarmed and overridden; CS 25.735(e): antiskid works without adjustment and has priority over automatic braking.'
+    stops_at: EU, large aeroplanes.
+    evidence: Priority logic of pedal, automatic and antiskid commands.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B149:
+    node: '032-410'
+    stage: LC-D
+    decision: lg-brake-command-priority
+    source: air5372a
+    kind: process
+    scope: [brake-by-wire]
+    owner: [systems-engineering-lead]
+    covers: Design approaches of brake-by-wire control systems, from service experience.
+    stops_at: Guidance.
+    evidence: Priority logic of pedal, automatic and antiskid commands.
+    home: Programme design definition
+    check: Read the SAE Mobilus page. Confirm the revision in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B150:
+    node: '032-410'
+    stage: LC-I
+    decision: lg-brake-failure-capability
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance.'
+    stops_at: US, transport category airplanes.
+    evidence: Installed braking tests after control and supply failures.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B151:
+    node: '032-410'
+    stage: LC-I
+    decision: lg-brake-failure-capability
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance.'
+    stops_at: EU, large aeroplanes.
+    evidence: Installed braking tests after control and supply failures.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B152:
+    node: '032-440'
+    stage: LC-G
+    decision: lg-emergency-stop
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: '25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance.'
+    stops_at: US, transport category airplanes.
+    evidence: Stopping results of the emergency path, kept apart from holding.
+    home: Programme qualification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B153:
+    node: '032-440'
+    stage: LC-G
+    decision: lg-emergency-stop
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: 'CS 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance.'
+    stops_at: EU, large aeroplanes.
+    evidence: Stopping results of the emergency path, kept apart from holding.
+    home: Programme qualification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B154:
+    node: '032-440'
+    stage: LC-G
+    decision: lg-parking-hold
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: '25.735(d): the parking brake holds at the most adverse thrust, with an indication when not released.'
+    stops_at: US, transport category airplanes.
+    evidence: Holding results of the parking brake, kept apart from stopping.
+    home: Programme qualification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B155:
+    node: '032-440'
+    stage: LC-G
+    decision: lg-parking-hold
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: 'CS 25.735(d): the parking brake holds at the most adverse thrust, with an indication when not released.'
+    stops_at: EU, large aeroplanes.
+    evidence: Holding results of the parking brake, kept apart from stopping.
+    home: Programme qualification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B156:
+    node: '032-440'
+    stage: LC-I
+    decision: lg-stored-energy
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.735(h): usable stored energy indicated to the crew and sufficient.'
+    stops_at: US, transport category airplanes.
+    evidence: Indication and demonstration of the usable stored energy.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B157:
+    node: '032-440'
+    stage: LC-I
+    decision: lg-stored-energy
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.735(h): usable stored energy indicated to the crew and sufficient.'
+    stops_at: EU, large aeroplanes.
+    evidence: Indication and demonstration of the usable stored energy.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B158:
+    node: '032-470'
+    stage: LC-D
+    decision: lg-brake-thermal-hazard
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.729(f)(3): essential equipment on the gear and in the wheel wells protected from possible wheel brake temperatures.'
+    stops_at: US, transport category airplanes. Covers only part of CS 25.735(l), as EASA's list of significant standards differences says; it protects equipment, not structure.
+    evidence: Thermal hazard analysis, with sensor lag and location.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B159:
+    node: '032-470'
+    stage: LC-D
+    decision: lg-brake-thermal-hazard
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.735(l): equipment and structure essential to safe operation, in the gear and the wheel wells, protected from possible wheel brake temperatures.'
+    stops_at: EU, large aeroplanes.
+    evidence: Thermal hazard analysis, with sensor lag and location.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B160:
+    node: '032-470'
+    stage: LC-I
+    decision: lg-brake-temperature-indication
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'AMC 25.735, paragraph 4.l: a brake-temperature indication to warn the pilot where overheating could damage structure or equipment in the wheel wells.'
+    stops_at: EU, large aeroplanes. An acceptable means of compliance, not a requirement.
+    evidence: Indication tests in the limiting heat-soak case; threshold and warning time are demonstrated on the installation.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B161:
+    node: '032-470'
+    stage: LC-I
+    decision: lg-brake-temperature-indication
+    source: ac25-729-1
+    kind: process
+    scope: [retracting-mechanism]
+    owner: [integration-verifier]
+    covers: 'Paragraph 6.d(2), page 7: where brake overheating could damage equipment in the wheel wells, an indication of brake temperature should warn the pilot.'
+    stops_at: US guidance, not binding. It names equipment in the wheel wells; AMC 25.735 4.l also names structure.
+    evidence: Indication tests in the limiting heat-soak case; threshold and warning time are demonstrated on the installation.
+    home: Programme verification records
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B162:
+    node: '032-490'
+    stage: LC-C
+    decision: lg-ratings-compatibility
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.731: wheels approved, rated for static and limit loads, protected against overpressure; 25.733: tyre speed and load ratings, nose-tyre cases, multiple-wheel factor, clearance and inflation gas; 25.735(j): each braked wheel protected against failure or burst from high brake temperature; 25.735(k): compatibility of wheel and brake assemblies with the aeroplane and its systems substantiated.'
+    stops_at: US, transport category airplanes.
+    evidence: Ratings of wheels, tyres and brakes against the cases of the aircraft.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B163:
+    node: '032-490'
+    stage: LC-C
+    decision: lg-ratings-compatibility
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.731: wheels approved, rated for static and limit loads, protected against overpressure; CS 25.733: tyre speed and load ratings, nose-tyre cases, multiple-wheel factor, clearance, inflation gas, and a means to minimise the risk of a tyre below its minimum serviceable inflation pressure; CS 25.735(j): each braked wheel protected against failure or burst from high brake temperature; CS 25.735(k): compatibility of wheel and brake assemblies with the aeroplane and its systems substantiated.'
+    stops_at: EU, large aeroplanes.
+    evidence: Ratings of wheels, tyres and brakes against the cases of the aircraft.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B164:
+    node: '032-490'
+    stage: LC-M
+    decision: lg-wear-records
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [continuing-airworthiness-lead]
+    covers: '25.735(i): a wear indicator shows when the heat sink reaches its permissible limit.'
+    stops_at: US, transport category airplanes.
+    evidence: Wear and configuration records; service limits come from the applicable component data.
+    home: Continuing airworthiness records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B165:
+    node: '032-490'
+    stage: LC-M
+    decision: lg-wear-records
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [continuing-airworthiness-lead]
+    covers: 'CS 25.735(i): a wear indicator shows when the heat sink reaches its permissible limit.'
+    stops_at: EU, large aeroplanes.
+    evidence: Wear and configuration records; service limits come from the applicable component data.
+    home: Continuing airworthiness records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B166:
+    node: '032-500'
+    stage: LC-B
+    decision: lg-steering-envelope
+    source: part25-us
+    kind: product-class
+    scope: [ground-loads]
+    owner: [systems-engineering-lead]
+    covers: '25.499: loads on the nose gear, its attachments and the forward fuselage in yaw and steering; 25.509: towing loads and their directions at the towing fittings.'
+    stops_at: 'US, transport category airplanes. Loads only: Part 25 has no counterpart of CS 25.745.'
+    evidence: Steering authority and ground-handling envelope.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B167:
+    node: '032-500'
+    stage: LC-B
+    decision: lg-steering-envelope
+    source: cs25
+    kind: product-class
+    scope: [ground-loads, landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.745(a): steering needs no exceptional skill in take-off and landing, crosswind and power-unit failure included; AMC 25.745(a), nose-wheel steering (title only); CS 25.499, nose-wheel yaw and steering (title only); CS 25.509, towing loads (title only).'
+    stops_at: EU, large aeroplanes. AMC 25.745, CS 25.499 and CS 25.509 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+    evidence: Steering authority and ground-handling envelope.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B168:
+    node: '032-500'
+    stage: LC-I
+    decision: lg-steering-failures
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position; CS 25.745(d): damage from towing is precluded, or signalled to the crew before taxi; AMC 25.745(c), nose-wheel steering (title only); AMC 25.745(d), nose-wheel steering (title only).'
+    stops_at: EU, large aeroplanes. AMC 25.745 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+    evidence: Tests and analyses of steering in failure and towing cases; tow procedures and limits belong to the installation.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B169:
+    node: '032-520'
+    stage: LC-B
+    decision: lg-steering-power
+    source: part25-us
+    kind: product-class
+    scope: [systems-safety]
+    owner: [systems-engineering-lead]
+    covers: '25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.'
+    stops_at: US, transport category airplanes.
+    evidence: Power path of steering and the state after its loss.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B170:
+    node: '032-520'
+    stage: LC-B
+    decision: lg-steering-power
+    source: cs25
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position; CS 25.1309, equipment, systems and installations (title only).'
+    stops_at: EU, large aeroplanes. CS 25.1309 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+    evidence: Power path of steering and the state after its loss.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B171:
+    node: '032-520'
+    stage: LC-I
+    decision: lg-steering-rate
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.745: steering without exceptional skill, no interference with retraction, failure conditions, towing damage, and landing with the nose wheel off centre.'
+    stops_at: EU, large aeroplanes. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+    evidence: Installed tests of authority and rate at the limiting supply.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B172:
+    node: '032-530'
+    stage: LC-D
+    decision: lg-uncommanded-steering
+    source: part25-us
+    kind: product-class
+    scope: [systems-safety]
+    owner: [safety-assessment-lead]
+    covers: '25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.'
+    stops_at: US, transport category airplanes.
+    evidence: Failure analysis, with its command limits and monitors.
+    home: Programme safety assessment
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B173:
+    node: '032-530'
+    stage: LC-D
+    decision: lg-uncommanded-steering
+    source: cs25
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [safety-assessment-lead]
+    covers: 'CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position; CS 25.1309, equipment, systems and installations (title only).'
+    stops_at: EU, large aeroplanes. CS 25.1309 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+    evidence: Failure analysis, with its command limits and monitors.
+    home: Programme safety assessment
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B174:
+    node: '032-530'
+    stage: LC-I
+    decision: lg-steering-degraded
+    source: part25-us
+    kind: product-class
+    scope: [systems-safety]
+    owner: [integration-verifier]
+    covers: '25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.'
+    stops_at: US, transport category airplanes.
+    evidence: Tests of feedback disagreement and of the passage to the degraded state.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B175:
+    node: '032-530'
+    stage: LC-I
+    decision: lg-steering-degraded
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position.'
+    stops_at: EU, large aeroplanes. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+    evidence: Tests of feedback disagreement and of the passage to the degraded state.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B176:
+    node: '032-600'
+    stage: LC-B
+    decision: lg-crew-states
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.729(e): a position indicator and an aural warning.'
+    stops_at: US, transport category airplanes.
+    evidence: State model of gear, locks and doors for the crew.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B177:
+    node: '032-600'
+    stage: LC-B
+    decision: lg-crew-states
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.'
+    stops_at: EU, large aeroplanes.
+    evidence: State model of gear, locks and doors for the crew.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B178:
+    node: '032-600'
+    stage: LC-I
+    decision: lg-display-unambiguous
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(e)(1): switches cannot give a false down-and-locked or up-and-locked indication; 25.729(e)(7): an indication when gear position and selector disagree.'
+    stops_at: US, transport category airplanes.
+    evidence: Display tests in transit, in disagreement and after failures.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B179:
+    node: '032-600'
+    stage: LC-I
+    decision: lg-display-unambiguous
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.'
+    stops_at: EU, large aeroplanes.
+    evidence: Display tests in transit, in disagreement and after failures.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B180:
+    node: '032-610'
+    stage: LC-C
+    decision: lg-lock-proof
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.729(e)(1): switches cannot give a false down-and-locked or up-and-locked indication.'
+    stops_at: US, transport category airplanes.
+    evidence: Definition of lock sensing against the mechanical engagement.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B181:
+    node: '032-610'
+    stage: LC-C
+    decision: lg-lock-proof
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.'
+    stops_at: EU, large aeroplanes.
+    evidence: Definition of lock sensing against the mechanical engagement.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B182:
+    node: '032-610'
+    stage: LC-I
+    decision: lg-false-locked
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(e)(1): switches cannot give a false down-and-locked or up-and-locked indication; 25.729(e)(7): an indication when gear position and selector disagree.'
+    stops_at: US, transport category airplanes.
+    evidence: Indication verified against the mechanical engagement, selector disagreement included.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B183:
+    node: '032-610'
+    stage: LC-I
+    decision: lg-false-locked
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.'
+    stops_at: EU, large aeroplanes.
+    evidence: Indication verified against the mechanical engagement, selector disagreement included.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B184:
+    node: '032-620'
+    stage: LC-B
+    decision: lg-air-ground-consumers
+    source: part25-us
+    kind: product-class
+    scope: [equipment, systems-safety]
+    owner: [systems-engineering-lead]
+    covers: '25.1301: equipment suited to its function, labelled, and installed within its limitations; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.'
+    stops_at: US, transport category airplanes.
+    evidence: Signal definition, with each consumer and its response to an invalid status.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B185:
+    node: '032-620'
+    stage: LC-B
+    decision: lg-air-ground-consumers
+    source: cs25
+    kind: product-class
+    scope: [equipment, systems-safety]
+    owner: [systems-engineering-lead]
+    covers: CS 25.1301, function and installation (title only); CS 25.1309, equipment, systems and installations (title only).
+    stops_at: EU, large aeroplanes. CS 25.1301 and CS 25.1309 read in the table of contents only.
+    evidence: Signal definition, with each consumer and its response to an invalid status.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B186:
+    node: '032-620'
+    stage: LC-I
+    decision: lg-air-ground-tests
+    source: part25-us
+    kind: product-class
+    scope: [systems-safety]
+    owner: [integration-verifier]
+    covers: '25.1309(a)(1): equipment and systems that are required, or whose improper functioning would reduce safety, perform as intended under the airplane operating and environmental conditions.'
+    stops_at: US, transport category airplanes.
+    evidence: Matrix of air/ground state, consuming system, expected response and test evidence.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B187:
+    node: '032-620'
+    stage: LC-I
+    decision: lg-air-ground-tests
+    source: cs25
+    kind: product-class
+    scope: [systems-safety]
+    owner: [integration-verifier]
+    covers: CS 25.1309, equipment, systems and installations (title only).
+    stops_at: EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+    evidence: Matrix of air/ground state, consuming system, expected response and test evidence.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B188:
+    node: '032-630'
+    stage: LC-D
+    decision: lg-warning-logic
+    source: part25-us
+    kind: product-class
+    scope: [equipment, landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.729(e)(2): an aural warning if a landing is attempted with the gear not locked down; 25.729(e)(3): the warning comes in time to lock the gear or go around; 25.729(e)(4): no manual shut-off at hand; 25.729(e)(5): false or inappropriate alerts minimised; 25.729(e)(6): failures that would inhibit the warning improbable; 25.729(e)(7): an indication when gear position and selector disagree; 25.1322(a): an alert gives the crew the condition and the action, and is noticeable; 25.1322(b): warning, caution and advisory, by urgency.'
+    stops_at: US, transport category airplanes.
+    evidence: Warning and inhibit logic, with its timing.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B189:
+    node: '032-630'
+    stage: LC-D
+    decision: lg-warning-logic
+    source: cs25
+    kind: product-class
+    scope: [equipment, landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits; CS 25.1322, flight crew alerting (title only); AMC 25.1322, alerting systems (title only).'
+    stops_at: EU, large aeroplanes. CS 25.1322 and AMC 25.1322 read in the table of contents only.
+    evidence: Warning and inhibit logic, with its timing.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B190:
+    node: '032-630'
+    stage: LC-I
+    decision: lg-warning-tests
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(e)(3): the warning comes in time to lock the gear or go around; 25.729(e)(5): false or inappropriate alerts minimised; 25.729(e)(6): failures that would inhibit the warning improbable.'
+    stops_at: US, transport category airplanes.
+    evidence: Approach tests of timing, audibility and failure response.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B191:
+    node: '032-630'
+    stage: LC-I
+    decision: lg-warning-tests
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(e): a position indicator and a continuous or repeated aural warning, with detailed design limits.'
+    stops_at: EU, large aeroplanes.
+    evidence: Approach tests of timing, audibility and failure response.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B192:
+    node: '032-700'
+    stage: LC-A
+    decision: lg-supplementary-need
+    source: part25-us
+    kind: product-class
+    scope: [ground-loads]
+    owner: [systems-engineering-lead]
+    covers: '25.477: sections 25.479 to 25.485 cover conventional arrangements of main and nose or tail gear.'
+    stops_at: US, transport category airplanes.
+    evidence: Study of ground stability and load sharing; geometry and load model from the programme.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B193:
+    node: '032-700'
+    stage: LC-A
+    decision: lg-supplementary-need
+    source: cs25
+    kind: product-class
+    scope: [ground-loads]
+    owner: [systems-engineering-lead]
+    covers: CS 25.477, landing gear arrangement (title only).
+    stops_at: EU, large aeroplanes. CS 25.477 read in the table of contents only.
+    evidence: Study of ground stability and load sharing; geometry and load model from the programme.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B194:
+    node: '032-700'
+    stage: LC-D
+    decision: lg-supplementary-reactions
+    source: part25-us
+    kind: product-class
+    scope: [ground-loads]
+    owner: [loads-analyst]
+    covers: '25.471: limit ground loads balanced by inertia, at the critical centres of gravity; 25.511: distribution of ground loads among the wheels of a multiple-wheel unit, deflated tyres included.'
+    stops_at: US, transport category airplanes.
+    evidence: Loads analysis of the supplementary gear.
+    home: Programme loads analysis
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B195:
+    node: '032-700'
+    stage: LC-D
+    decision: lg-supplementary-reactions
+    source: cs25
+    kind: product-class
+    scope: [ground-loads]
+    owner: [loads-analyst]
+    covers: CS 25.471, ground loads, general (title only); CS 25.511, unsymmetrical loads on multiple-wheel units (title only).
+    stops_at: EU, large aeroplanes. CS 25.471 and CS 25.511 read in the table of contents only.
+    evidence: Loads analysis of the supplementary gear.
+    home: Programme loads analysis
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B196:
+    node: '032-910'
+    stage: LC-B
+    decision: lg-actuation-power-independence
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [systems-engineering-lead]
+    covers: '25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.'
+    stops_at: US, transport category airplanes.
+    evidence: Allocation of power and independence between actuation and release.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B197:
+    node: '032-910'
+    stage: LC-B
+    decision: lg-actuation-power-independence
+    source: cs25
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.1309, equipment, systems and installations (title only).'
+    stops_at: EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+    evidence: Allocation of power and independence between actuation and release.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B198:
+    node: '032-910'
+    stage: LC-I
+    decision: lg-shared-feeder-loss
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: '25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source.'
+    stops_at: US, transport category airplanes.
+    evidence: Tests or analyses of the loss of each shared feeder.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B199:
+    node: '032-910'
+    stage: LC-I
+    decision: lg-shared-feeder-loss
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source.'
+    stops_at: EU, large aeroplanes.
+    evidence: Tests or analyses of the loss of each shared feeder.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B200:
+    node: '032-920'
+    stage: LC-B
+    decision: lg-shared-electrical-priority
+    source: part25-us
+    kind: product-class
+    scope: [equipment]
+    owner: [systems-engineering-lead]
+    covers: '25.1351(a): number and capacity of power sources set by an electrical load analysis; 25.1351(b): the generating system works alone or together; no source failure endangers essential loads.'
+    stops_at: US, transport category airplanes.
+    evidence: Allocation of shared resources and the priority rules.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B201:
+    node: '032-920'
+    stage: LC-B
+    decision: lg-shared-electrical-priority
+    source: cs25
+    kind: product-class
+    scope: [equipment]
+    owner: [systems-engineering-lead]
+    covers: CS 25.1351, electrical systems, general (title only).
+    stops_at: EU, large aeroplanes. CS 25.1351 read in the table of contents only.
+    evidence: Allocation of shared resources and the priority rules.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B202:
+    node: '032-920'
+    stage: LC-I
+    decision: lg-shared-source-failure
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [integration-verifier]
+    covers: '25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance; 25.1309(b): failure conditions classified by severity, each with a probability limit; no catastrophic condition from a single failure.'
+    stops_at: US, transport category airplanes.
+    evidence: One integration test across the local homes.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B203:
+    node: '032-920'
+    stage: LC-I
+    decision: lg-shared-source-failure
+    source: cs25
+    kind: product-class
+    scope: [landing-gear, systems-safety]
+    owner: [integration-verifier]
+    covers: 'CS 25.729(c): an emergency means extends the gear after a probable failure or the loss of any single energy source; CS 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance; CS 25.1309, equipment, systems and installations (title only).'
+    stops_at: EU, large aeroplanes. CS 25.1309 read in the table of contents only.
+    evidence: One integration test across the local homes.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B204:
+    node: '032-930'
+    stage: LC-D
+    decision: lg-clamp-force
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: '25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance; 25.735(i): a wear indicator shows when the heat sink reaches its permissible limit.'
+    stops_at: US, transport category airplanes.
+    evidence: Actuator specification across wear and temperature.
+    home: Programme design definition
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B205:
+    node: '032-930'
+    stage: LC-D
+    decision: lg-clamp-force
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [systems-engineering-lead]
+    covers: 'CS 25.735(b): after a single failure or the loss of one energy source, the aeroplane stops within twice the braked roll of the landing distance; CS 25.735(i): a wear indicator shows when the heat sink reaches its permissible limit.'
+    stops_at: EU, large aeroplanes.
+    evidence: Actuator specification across wear and temperature.
+    home: Programme design definition
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B206:
+    node: '032-930'
+    stage: LC-G
+    decision: lg-electric-brake-energy
+    source: part25-us
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: '25.735(f): design landing, accelerate-stop and most severe landing energies shown on a dynamometer; 25.735(g): after high-energy stops, no condition prejudices evacuation for five minutes.'
+    stops_at: US, transport category airplanes.
+    evidence: Dynamometer results with the tested actuator and supply; a regenerative energy path needs its own evidence.
+    home: Programme qualification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B207:
+    node: '032-930'
+    stage: LC-G
+    decision: lg-electric-brake-energy
+    source: cs25
+    kind: product-class
+    scope: [landing-gear]
+    owner: [qualification-lead]
+    covers: 'CS 25.735(f): design landing, accelerate-stop and most severe landing energies shown on a dynamometer; CS 25.735(g): after high-energy stops, no condition prejudices evacuation for five minutes; AMC 25.735, brakes and braking systems certification tests and analysis (title only).'
+    stops_at: EU, large aeroplanes. AMC 25.735 read in the table of contents only.
+    evidence: Dynamometer results with the tested actuator and supply; a regenerative energy path needs its own evidence.
+    home: Programme qualification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B208:
+    node: '032-950'
+    stage: LC-I
+    decision: lg-steering-integration
+    source: part25-us
+    kind: product-class
+    scope: [ground-loads]
+    owner: [integration-verifier]
+    covers: '25.509: towing loads and their directions at the towing fittings.'
+    stops_at: 'US, transport category airplanes. Towing loads only: Part 25 has no counterpart of CS 25.745.'
+    evidence: Installed test of each handover.
+    home: Programme verification records
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B209:
+    node: '032-950'
+    stage: LC-I
+    decision: lg-steering-integration
+    source: cs25
+    kind: product-class
+    scope: [ground-loads, landing-gear]
+    owner: [integration-verifier]
+    covers: 'CS 25.745(b): movement of the steering control cannot interfere with retraction or extension; CS 25.745(c): failure conditions meet CS 25.1309(b) and (c); no single failure leads to a hazardous nose-wheel position; CS 25.745(d): damage from towing is precluded, or signalled to the crew before taxi; CS 25.745(e): unless the nose wheel aligns itself when lowered, landings are shown with it off centre; CS 25.509, towing loads (title only).'
+    stops_at: EU, large aeroplanes. CS 25.509 read in the table of contents only. CS 25.745 has no counterpart in 14 CFR Part 25, as EASA's list of significant standards differences says.
+    evidence: Installed test of each handover.
+    home: Programme verification records
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B210:
+    node: '032-970'
+    stage: LC-M
+    decision: lg-maintenance-credit
+    source: ac43-218
+    kind: process
+    scope: [health-management]
+    owner: [continuing-airworthiness-lead]
+    covers: Operational authorisation of an integrated aircraft health management programme.
+    stops_at: US guidance; the EU side was not screened.
+    evidence: Operational authorisation of the health-monitoring programme.
+    home: Continuing airworthiness records
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B211:
+    node: '032-990'
+    stage: LC-B
+    decision: lg-taxi-drive-engagement
+    source: sc-e19
+    kind: frame
+    scope: [ehps-scope]
+    owner: [systems-engineering-lead]
+    covers: 'EHPS.10, page 5: scope of the special condition: electric motors that drive wheels for taxiing are outside it, as part of the landing gear system.'
+    stops_at: 'A boundary, not a requirement: it places taxi wheel motors in the landing gear system.'
+    evidence: Engagement and disengagement logic, with its operating concept.
+    home: Programme design definition
+    check: Read the EASA page of the special condition. Confirm the issue in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B212:
+    node: '032-990'
+    stage: LC-B
+    decision: lg-taxi-drive-engagement
+    source: taxi-conops
+    kind: process
+    scope: [taxi-operations]
+    owner: [systems-engineering-lead]
+    covers: 'Section 5.2, on-board solutions: on-board electric taxi systems in the nose or main gear: operational concept and roles.'
+    stops_at: Operational concept, not a requirement.
+    evidence: Engagement and disengagement logic, with its operating concept.
+    home: Programme design definition
+    check: Read the EUROCONTROL page of the document. Confirm the edition in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
+  B213:
+    node: '032-990'
+    stage: LC-L
+    decision: lg-taxi-benefit
+    source: taxi-conops
+    kind: process
+    scope: [taxi-operations]
+    owner: [environmental-comparison-lead]
+    covers: 'Executive summary and the taxi-in and taxi-out comparisons: indicative comparison of taxi solutions, by an expert panel.'
+    stops_at: Its figures are expert estimates for a typical aircraft, not a saving for a named one; local assessment is needed.
+    evidence: Comparison on comparable duty cycles, with its comparator and mission boundary; any whole-mission benefit claim is the programme's.
+    home: Programme environmental dossier
+    check: Read the EUROCONTROL page of the document. Confirm the edition in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 032 research, SATLAS-RES-032-001 v0.3.0
 overrides:
   - node: '000-400'
     link: B01
@@ -2854,6 +5360,24 @@ overrides:
     link: B14
     scope: [type-certification]
     reason: US design approval, where the FAA certifies or validates (B65, B67).
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '032-110'
+    link: B11
+    scope: [credibility]
+    reason: The landing-load model is validated by measured reactions and stroke (LC-G); the credibility of that model is the question of B11, as the proposal says.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '032-210'
+    link: B11
+    scope: [credibility]
+    reason: The nose-leg analysis is substantiated by measured reactions and deflections, as at `032-110`; the credibility of that model is the question of B11.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '032-490'
+    link: B27
+    scope: [disassembly, recycling]
+    reason: The disposition of wheels, brakes and tyres at retirement is the question of B27, which the proposal cites; its LC-N question matches that of the card.
     checked_on: '2026-12-09'
     seen: []
 gaps:

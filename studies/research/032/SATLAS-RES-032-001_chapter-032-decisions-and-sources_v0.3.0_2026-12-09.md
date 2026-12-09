@@ -3,11 +3,11 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-RES-032-001` |
-| Version | 0.2.0 |
+| Version | 0.3.0 |
 | Date | 2026-12-09 |
 | Author | Claude, at the request of the architecture authority |
 | Base | The editorial proposal of 2026-12-09 for chapter 032, 35 rows written on DEFINITIONS.md, Table 29, at `ed436a3`. S-ATLAS `main` at `ed436a3`. The record of chapter 000, [SATLAS-RES-000-001 v0.2.0](https://github.com/AmedeoPelliccia/S-ATLAS/blob/c4e965eadbc70c456841c4cc58a6a359b1948b19/studies/research/000/SATLAS-RES-000-001_chapter-000-decisions-and-sources_v0.2.0_2026-12-09.md), on pull request 10, for CS-25, 14 CFR Part 25 and the route kinds. Brief [SATLAS-RES-BRF-001](../../../studies/research/SATLAS-RES-BRF-001_chapter-research-brief_v0.4.0_2026-12-09.md) 0.4.0 and README model [PRP-002](../../../studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md) 0.3.0. The review of version 0.1.0 by the authority, of 2026-12-09 |
-| Status | Structure adopted by the authority on 2026-12-09, with a targeted revision before registration, applied in this version. Nothing is registered: the registration waits for pull requests 10 and 11. The only change outside `studies/` is the title of `032-530`, moved in a commit of its own |
+| Status | Structure adopted by the authority on 2026-12-09, with a targeted revision before registration, applied in version 0.2.0. Registered in this version: binding 0.8.0, references B92 to B213, three confirmations and the columns of chapter 032 in DEFINITIONS.md 0.7.0 (section 9). The title of `032-530` moved in a commit of its own |
 
 > **Planes.** The sources, their editions and what each covers are plane 1, each with its verification status (section 6). The decisions, stages, routes, roles, profiles, readers, the limits of the references and the verdicts on the proposal are plane 2, positions of this record. Nothing is plane 3.
 
@@ -23,7 +23,7 @@ The authority adopted the structure of the chapter and asked for a targeted revi
 - **Decisions of the authority.** `032-300` becomes a home with the profile `system`. `032-100` stays an index, because `032-000` takes the common installation envelope and `032-120` keeps the clearance of each door. The boundaries between `032-410` and `032-930`, `032-910` and `032-920`, and `032-520`, `032-530` and `032-950` are confirmed. `032-530` is titled *Electric Nose-Wheel Steering Control*. `032-000` receives a decision on how the gear fails in overload and what the failure does to adjacent structure and systems, with section 25.721(a) and CS 25.721(a) and a pointer to `032-110`; the rule names fuel spillage and fire, and the card asks the equivalent question for another energy carrier.
 - **DEFINITIONS.md.** It keeps the short view, stage · question · relevant source; the detail of each reference is in SToST. The glossary of the lifecycle stages that the authority asked for goes to DEFINITIONS.md on a pull request of its own, on top of pull request 10.
 
-The count, as kept from chapter 001: 61 decisions with sources, 122 planned references and 23 routes, 11 of which complete a decision that has sources; 3 band references are confirmed at their nodes. The reader finds 76 distinct questions.
+The count, as kept from chapter 001: 61 decisions with sources, 122 references and 23 routes, 11 of which complete a decision that has sources; 3 band references are confirmed at their nodes. The reader finds 76 distinct questions.
 
 ## 1. Verdict on the proposal
 
@@ -121,7 +121,7 @@ The binding already declares five of these nodes. The record keeps four and chan
 
 ## 3. Decisions and sources
 
-Each row as DEFINITIONS.md would show it after the registration: the short view, stage · question · relevant source, as the authority keeps it; the detail of each reference is in SToST (section 4). A decision gives its stage, its question and the IDs of its references; *route* marks a route of section 8. *From `S-ATLAS`* marks a band reference that the node confirms (section 5). The IDs are planned: B92 to B213 follow B91, the last reference planned by pull request 11, and change with the order in which pull requests 10 and 11 merge.
+Each row as DEFINITIONS.md 0.7.0 shows it: the short view, stage · question · relevant source, as the authority keeps it; the detail of each reference is in SToST (section 4). A decision gives its stage, its question and the IDs of its references; *route* marks a route of section 8. *From `S-ATLAS`* marks a band reference that the node confirms (section 5). The IDs are registered: B92 to B213 follow B91, the last reference of chapter 001.
 
 ### System and landing gear structures
 
@@ -183,9 +183,9 @@ Each row as DEFINITIONS.md would show it after the registration: the short view,
 | [032-980 · Delta](../../../030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-980_Delta/README.md) | **LC-A** — Which proposed extension lacks an adequate existing home or external equivalent? (route)<br>**LC-E** — Are the scope, owner and cross-reference of each entry recorded without duplicating a functional node? (route) | Route · rule · the Delta is governed by [`000-050`](../../../000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md); it lists the `[G]` subdivisions [`032-910`](../../../030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-910_Electric-Gear-Actuation-Architecture/README.md), [`032-920`](../../../030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-920_Electric-Landing-Gear-Actuation-Braking-and-Taxi/README.md), [`032-930`](../../../030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-930_Electric-Braking/README.md), [`032-950`](../../../030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-950_Electric-Nose-Wheel-Steering-Integration/README.md), [`032-970`](../../../030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-970_Gear-and-Brake-Health-Monitoring/README.md) and [`032-990`](../../../030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-990_Electric-Taxi-Drive/README.md)<br>Route · rule · entry-by-entry alignment follows [`000-060`](../../../000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-060_Standards-Alignment-ATA-iSpec-2200/README.md); each comparison records its edition and locator |
 | [032-990 · Electric Taxi Drive](../../../030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-990_Electric-Taxi-Drive/README.md) | **LC-B** — When may the wheel drive engage and disengage? (B211, B212)<br>**LC-I** — Is the drive isolated during braking, towing and take-off, as the design requires? (route)<br>**LC-L** — On comparable duty cycles, does the energy or emissions benefit survive supply losses and the mass carried in flight? (B213) | **Special condition** · European Union Aviation Safety Agency · EASA SC E-19 · B211<br>**Concept of operations** · EUROCONTROL and ACI EUROPE · EUROCONTROL / ACI EUROPE Sustainable Taxi Operations · B212<br>**Concept of operations** · EUROCONTROL and ACI EUROPE · EUROCONTROL / ACI EUROPE Sustainable Taxi Operations · B213<br>Route · pointer · one integration test spans the electric homes, at [`032-920`](../../../030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-900_Chapter-Closure-Evidence-Glossary-and-Register/032-920_Electric-Landing-Gear-Actuation-Braking-and-Taxi/README.md) |
 
-## 4. The planned references
+## 4. The references
 
-What the registration would record for each reference. The kind is `product-class` for the airworthiness codes, `process` for a method and `frame` for a boundary of jurisdiction (STOST-SPEC-001). The evidence is held by the programme. A reference to 14 CFR Part 25 or CS-25 applies only where the certification basis decided at `000-480` names it; the limit of each states the rest. *Covers* names each paragraph cited and what its text establishes. **V** and **V(c)** mean that each paragraph cited was read; a section read only in the table of contents appears with its title, *title only*, and makes the card **P**. A reference to a whole document covers its scope, as read where section 6 says.
+What the registration recorded for each reference. The kind is `product-class` for the airworthiness codes, `process` for a method and `frame` for a boundary of jurisdiction (STOST-SPEC-001). The evidence is held by the programme. A reference to 14 CFR Part 25 or CS-25 applies only where the certification basis decided at `000-480` names it; the limit of each states the rest. *Covers* names each paragraph cited and what its text establishes. **V** and **V(c)** mean that each paragraph cited was read; a section read only in the table of contents appears with its title, *title only*, and makes the card **P**. A reference to a whole document covers its scope, as read where section 6 says.
 
 | ID | Decision | Source and locator | Kind | Covers | Stops at | Evidence | Status |
 |---|---|---|---|---|---|---|---|
@@ -457,17 +457,51 @@ The kinds of route are those of [SATLAS-RES-000-001 v0.2.0, section 7](https://g
 | `032-980` | rule | LC-E | Are the scope, owner and cross-reference of each entry recorded without duplicating a functional node? | entry-by-entry alignment follows `000-060`; each comparison records its edition and locator |
 | `032-990` | pointer | LC-I | Is the drive isolated during braking, towing and take-off, as the design requires? | one integration test spans the electric homes, at `032-920` |
 
-## 9. Registration plan
+## 9. Registration of 2026-12-09
 
-After pull requests 10 and 11 merge, one run on the band register, as the brief requires (R4):
+One run on the band register, as the brief requires (R4), from the data of this record, after the registrations of chapters 000 and 001 (pull requests 10 and 11):
 
-- **Binding.** The next version, with the 35 nodes of section 2 as trial nodes and their profiles; `032-300` changes from `navigation` to `system`, as adopted.
+- **Binding 0.8.0** ([SATLAS-STOST-BND-001](../../../studies/stost/SATLAS-STOST-BND-001.md) 0.8.0), with the 35 nodes of section 2 as trial nodes and their profiles; `032-300` changes from `navigation` to `system`, as adopted. The pin of S-ATLAS moves from `ed436a3` to `ec49915`, the move that gives `032-530` its title, where every node of the register resolves; it holds when the pull requests merge with merge commits. No rule changes.
 - **Readers.** 2 new roles: loads analyst, structural designer.
-- **Sources.** 7 new sources, each with one scope; 6 new scopes on CS-25 and 14 CFR Part 25; the edition of 14 CFR Part 25 as the authority decides.
-- **Questions and references.** 61 questions; references B92 to B213 (section 4).
+- **Sources.** 7 new sources, each with one scope; 6 new scopes on CS-25 and 14 CFR Part 25, whose locators record what this record read. The edition pinned for 14 CFR Part 25 stays 2025-01-01 until the authority moves it.
+- **Questions and references.** 61 questions; references [B92](../band/stost_band_views.md#b92) to [B213](../band/stost_band_views.md#b213) (section 4).
 - **Overrides.** 3 confirmations (section 5); none at `032`.
 - **Routes.** The 23 rows of section 8, in section 5 of DEFINITIONS.md.
-- **Generated.** The views of the band register and the columns of chapter 032 in DEFINITIONS.md. Each node with references joins `readme_blocks` when its README is built from the ratified text (AGENTS.md section 2, step 8); a stub takes no block.
+- **Cards.** Coverage and limit as section 4: a card that cites a section read only in the table of contents names it in its limit, since the register has no status field. Two fields of a card are not in the tables of this record and were set by rule, for the authority to confirm: the home of the evidence, by reader, and the check of each source.
+- **Generated.** The views of the band register, and the columns of chapter 032 in DEFINITIONS.md 0.7.0, with its routes; the change log of 0.7.0 also records the title and the definition of `032-530`.
+- **README blocks.** `readme_blocks` is unchanged: each node with references joins it when its README is built from the ratified text (AGENTS.md section 2, step 8); a stub takes no block.
+
+| Home of the evidence | Readers |
+|---|---|
+| Programme design definition | systems engineering lead, integration designer, structural designer |
+| Programme safety assessment | safety integration lead, safety assessment lead |
+| Programme loads analysis | loads analyst |
+| Programme qualification records | equipment qualification lead |
+| Programme verification records | integration verifier |
+| Continuing airworthiness records | continuing airworthiness lead |
+| Programme environmental dossier | environmental comparison lead |
+
+| Source | Check |
+|---|---|
+| 14 CFR Part 25 | Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named. |
+| CS-25 | Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis. |
+| FAA AC 25.723-1 | Read the FAA page of the circular. Confirm that it is active and not superseded. |
+| FAA AC 25.729-1 | Read the FAA page of the circular. Confirm that it is active and not superseded. |
+| FAA AC 43-218 | Read the FAA page of the circular. Confirm that it is active and not superseded. |
+| SAE ARP5724A | Read the SAE Mobilus page. Confirm the revision in force. |
+| SAE AIR5372A | Read the SAE Mobilus page. Confirm the revision in force. |
+| EUROCONTROL / ACI EUROPE Sustainable Taxi Operations | Read the EUROCONTROL page of the document. Confirm the edition in force. |
+| EASA SC E-19 | Read the EASA page of the special condition. Confirm the issue in force. |
+
+Replay from the root of the repository:
+
+```sh
+python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml
+python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml --check-view studies/research/band/stost_band_views.md
+python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml --check-project .
+python3 -B tools/build_definitions.py .
+python3 -B tools/satlas_lint.py .
+```
 
 ## 10. Readers
 
@@ -516,13 +550,16 @@ The authority also confirmed the boundaries of the first two points.
 
 ## 12. What changed and what stays open
 
+**Changed in 0.3.0.** The registration of section 9: binding 0.8.0, references B92 to B213, 3 confirmations, the routes and the columns of chapter 032 in DEFINITIONS.md 0.7.0, with the home and the check of each card set by rule.
+
 **Changed in 0.2.0.** The revision of the authority (section *Adoption*): AC 25.729-1 paragraph 6.d(2) and AMC 25.735 4.l at `032-470` LC-I; section 25.733(d) at `032-120`; section 25.735(k) at `032-490`; the LC-I decision of `032-620`; the envelope and overload decisions of `032-000`, with its pointer to `032-110`; the routes of `032-100` and `032-200` to the envelope; `032-300` home and `system`; the title of `032-530`. Each reference to Part 25 or CS-25 now names the paragraphs read and what each establishes, or its title where only the table of contents was read; the statuses follow (section 4).
 
 **Open.**
-- The registration of section 9, after pull requests 10 and 11.
+- The merge order: pull requests 10, 13, 11, then 12.
+- The homes and checks set at registration (section 9), for the authority to confirm.
 - The edition of 14 CFR Part 25: the annual edition of 2026-01-01, read here, or that of 2025-01-01, pinned on pull request 10.
 - Partly verified: the references that cite Subpart C of CS-25, CS 25.1301, 25.1309, 25.1322 and 25.1351 or an AMC other than AMC 25.735 4.l, read in the table of contents of Amendment 28 only.
-- The version and change log of DEFINITIONS.md for the title and definition of `032-530`, set at the rebase after pull requests 10 and 11. The definition of `054-960` still says *green-native*; it is not changed here.
+- The definition of `054-960` still says *green-native*; it is not changed here.
 - Not screened: DO-178C / ED-12C and DO-254 / ED-80, which the electronic controls of `032-330`, `032-410`, `032-530` and `032-620` will need and which the band register does not hold; the minimum performance standards of wheels, brakes and tyres, the technical standard orders of the FAA and EASA (the C135 and C62 series, as far as known; neither checked); FAA AC 25.735-1, found and not checked for status; what the FAA applies to nose-wheel steering; the EU side of AC 43-218.
 - The READMEs of chapter 032, to build from the ratified text.
 
@@ -530,5 +567,6 @@ The authority also confirmed the boundaries of the first two points.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.3.0 | 2026-12-09 | Registration: binding 0.8.0, references B92 to B213, 3 confirmations, 23 routes, DEFINITIONS.md 0.7.0; home and check of each card by rule |
 | 0.2.0 | 2026-12-09 | Revision of the authority applied: `032-470`, `032-120`, `032-490`, `032-620`, `032-000`, `032-300`, `032-530`; V and V(c) by paragraph read |
 | 0.1.0 | 2026-12-09 | First issue: counter-proposal to the editorial proposal of 2026-12-09 |
