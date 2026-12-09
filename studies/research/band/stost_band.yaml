@@ -3,7 +3,7 @@ method:
   id: STOST-SPEC-001
   version: 0.2.1
 snapshot: '2026-12-09'
-reviewer: W1 band research, SATLAS-RES-BAND-001 v0.3.0, 2026-12-09
+reviewer: W1 band research, SATLAS-RES-BAND-001 v0.4.0, 2026-12-09
 binding:
   document_id: SATLAS-STOST-BND-001
   version: 0.5.0
@@ -350,13 +350,13 @@ sources:
   s1000d-7:
     identifiers: [S1000D]
     title: International specification for technical publications
-    publisher: S1000D Steering Committee
+    publisher: ASD, AIA and the ATA e-Business Program
     jurisdiction: International (industry)
     type: Information specification
     edition: Issue 7
     access: publisher_scope
     url: https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/
-    locator: S-Series news item dated 10 September 2026 in the search index; the stored copy read shows no date. The S1000D Steering Committee released Issue 7, free to download from s1000d.org, with changes to the standard numbering system, the XML schemas, the data dictionary and the default BREX. The s1000d.org data dictionaries page lists the S1000D 7 Data Dictionary dated 2026-8-27. A change of the first digit marks a major revision (users.s1000d.org). The catalogue entry cited by the re-audit of PR 5 could not be read from this session.
+    locator: The title page of the specification, read on the copy supplied by the authority on 2026-12-09, gives S1000D-B6865-01000-00, Issue No. 7, dated 2026-07-16, with ASD, AIA and the ATA e-Business Program as publishers. S-Series news item dated 10 September 2026 in the search index; the stored copy read shows no date. The S1000D Steering Committee released Issue 7, free to download from s1000d.org, with changes to the standard numbering system, the XML schemas, the data dictionary and the default BREX. The s1000d.org data dictionaries page lists the S1000D 7 Data Dictionary dated 2026-8-27. A change of the first digit marks a major revision (users.s1000d.org). The catalogue entry cited by the re-audit of PR 5 could not be read from this session.
     checked_on: '2026-12-09'
     scopes:
       data-modules: Data modules, common source database and business rules for technical publications

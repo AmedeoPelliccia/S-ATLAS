@@ -2,7 +2,7 @@
 
 | Document ID | Version | Date | Status | Language |
 |---|---|---|---|---|
-| `STOST-SPEC-001` | 0.2.1 | 2026-12-08 | Candidate for review | English |
+| `STOST-SPEC-001` | 0.2.2 | 2026-12-09 | Ratified on 2026-12-09 for the first release (D-S1–D-S8) | English |
 
 ## 0. What SToST is
 
@@ -88,5 +88,6 @@ The validator tests structure, referential integrity, role membership, scope pro
 
 | Version | Change |
 |---|---|
+| 0.2.2 | Status: the architecture authority ratified D-S1–D-S8 on 2026-12-09 (SATLAS-RVW-PRP-003 v0.4.0 §10). No rule changes: a register built on 0.2.0 or 0.2.1 remains valid. |
 | 0.2.1 | Section 0 states what SToST is, why it exists and what it is not, at the request of the architecture authority. No rule changes: a register built on 0.2.0 remains valid. |
 | 0.2.0 | Separately identified neutral method. Decision-level reader, controlled roles, explicit source-edition references and traceable generated views. The 0.1.0 trial combined method and binding in one Italian document. |

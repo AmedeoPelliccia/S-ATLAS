@@ -7,7 +7,7 @@ group: "000-000"
 role: pointer
 agnostic: true
 status: draft
-version: "0.2.1"
+version: "0.2.2"
 date: "2026-12-09"
 ---
 
@@ -15,7 +15,7 @@ date: "2026-12-09"
 
 **Subdivision** of group [`000-000`](../README.md) · **Role:** pointer · **Status:** draft
 
-The SToST method and the README templates live in `studies/`, as proposals not yet ratified. This page says what SToST is and which template to take. Agents and scripts follow [AGENTS.md](../../../../AGENTS.md).
+The SToST method and the README model, ratified by the authority on 2026-12-09, live in `studies/`, with the README templates. This page says what SToST is and which template to take. Agents and scripts follow [AGENTS.md](../../../../AGENTS.md).
 
 ## What SToST is
 
@@ -39,7 +39,7 @@ Example: the root README lists the [references common to the whole band](../../.
 
 ## Profiles and templates
 
-A home README answers the question of its profile. Take the template of the node's primary profile. A mixed node with children gives each profile to the child that is its home and keeps scope, boundaries and the shared core; a mixed leaf adds the minimal sections of its secondary profile, or a pointer to their home.
+A home README answers the question of its profile. Take the template of the node's primary profile. A mixed node with children gives each profile to the child that is its home and keeps scope, boundaries and the shared core; a mixed leaf takes a secondary profile only when it brings a question that the primary does not answer, and then adds its minimal sections or a pointer to their home.
 
 | Profile | Question the README answers | Node of this profile | Template |
 |---|---|---|---|
@@ -54,7 +54,7 @@ A home README answers the question of its profile. Take the template of the node
 
 The nodes of the table are still stubs. Two worked examples show finished READMEs: [`008-200`, activity](../../../../studies/stost/templates/examples/008-200_Levelling.md) and [`028-150`, system and interface](../../../../studies/stost/templates/examples/028-150_Energy-Carrier-Terminal-Vent-Path.md).
 
-The other roles have a template of their own:
+The other roles have a template of their own; an index, a pointer or a closure may stay short:
 
 | Role | When | Template |
 |---|---|---|
@@ -70,4 +70,4 @@ The other roles have a template of their own:
 3. Record each external source in a SToST register. The skeleton's `--register` and `--views` set the begin marker; `python3 -B studies/stost/stost_check.py <register> --project-apply .` writes the block.
 4. Check with `python3 -B tools/check_readme.py <README>`; rebuild the index with `python3 -B tools/build_stubs.py . --index --apply`, because the node leaves the stub status; then run `python3 -B tools/satlas_lint.py .`.
 
-Sources of this page, all plane 2 and not ratified: [method](../../../../studies/stost/STOST-SPEC-001.md) · [S-ATLAS binding](../../../../studies/stost/SATLAS-STOST-BND-001.md) · [README model](../../../../studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.2.0_2026-12-08.md) · [research brief](../../../../studies/research/SATLAS-RES-BRF-001_chapter-research-brief_v0.3.0_2026-12-09.md) · [agent rules](../../../../AGENTS.md)
+Sources of this page, all plane 2, ratified by the authority on 2026-12-09: [method](../../../../studies/stost/STOST-SPEC-001.md) · [S-ATLAS binding](../../../../studies/stost/SATLAS-STOST-BND-001.md) · [README model](../../../../studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md) · [research brief](../../../../studies/research/SATLAS-RES-BRF-001_chapter-research-brief_v0.4.0_2026-12-09.md) · [agent rules](../../../../AGENTS.md)
