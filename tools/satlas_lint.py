@@ -17,6 +17,10 @@ Checks
   T7  INDEX.md equals the index that tools/build_stubs.py writes from the folders
   T8  a children table of a README written by hand lists every child folder, with the title of the folder,
       and a row that links points at the folder of its own code
+  T9  every README block between SToST markers equals what studies/stost/stost_check.py --project-apply writes
+      from the register it names, and the views it links to are current (added 2026-12-09); every register of the
+      repository (a .yaml file opening with format: and holding a binding:) is checked, so a block that its binding
+      lists in readme_blocks cannot go missing; marker paths are written from the root; register names are unique
 Exit status 0 when every check passes.
 """
 import os
@@ -68,12 +72,65 @@ def front(text):
     return dict(l.split(":", 1) for l in m.group(1).split("\n") if ":" in l and not l.startswith(" ")) if m else {}
 
 
+STOST = "studies/stost/stost_check.py"
+
+
+def stost_registers(root):
+    """Repository paths of the SToST registers: .yaml files whose first line opens with format: and with a binding:."""
+    found = []
+    for p in sorted(root.rglob("*.yaml")):
+        if ".git" in p.relative_to(root).parts:
+            continue
+        text = p.read_text(encoding="utf-8", errors="replace")
+        if text.startswith("format:") and re.search(r"(?m)^binding:", text):
+            found.append(p.relative_to(root).as_posix())
+    return found
+
+
+def stost_blocks(root):
+    """T9: README blocks between SToST markers equal their generated form, and every block a register requires exists.
+    Loads the checker when the repository holds a register or a README opts in."""
+    registers = stost_registers(root)
+    marked = any("<!-- SToST:" in p.read_text(encoding="utf-8") for p in root.rglob("README.md")
+                 if ".git" not in p.relative_to(root).parts)
+    if not registers and not marked:
+        return []
+    if not (root / STOST).is_file():
+        return [f"{STOST} is missing"]
+    import importlib.util
+    sys.dont_write_bytecode = True
+    spec = importlib.util.spec_from_file_location("stost_check", root / STOST)
+    st = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(st)
+    out = []
+    names = [pathlib.PurePosixPath(r).name for r in registers]
+    out += [f"register file name {n} is used twice; a view names its register by file name"
+            for n in sorted({n for n in names if names.count(n) > 1})]
+    try:
+        named = {register for _, _, register, _ in st.find_blocks(root)}
+    except st.RegisterError as exc:
+        return out + [str(exc)]
+    for register in sorted(set(registers) | named):
+        if not (root / register).is_file():
+            out.append(f"{register}: the register named by a README is missing")
+            continue
+        try:
+            problems, changes = st.project(root / register, root)
+        except (OSError, UnicodeError, st.yaml.YAMLError, st.RegisterError) as exc:
+            out.append(f"{register}: {exc}")
+            continue
+        out += problems
+        out += [f"{c[0].relative_to(root).as_posix()}: block differs; run {STOST} {register} --project-apply ."
+                for c in changes]
+    return out
+
+
 def main(argv):
     root = pathlib.Path(argv[1]).resolve()
     deny = []
     if "--deny" in argv:
         deny = [w.strip() for w in pathlib.Path(argv[argv.index("--deny") + 1]).read_text(encoding="utf-8").splitlines() if w.strip()]
-    bad = {k: [] for k in ("T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8")}
+    bad = {k: [] for k in ("T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9")}
     coded = 0
     for d in sorted(p for p in root.rglob("*") if p.is_dir()):
         rel = d.relative_to(root)
@@ -159,7 +216,9 @@ def main(argv):
                     bad["T5"].append(f"{md.relative_to(root)}: {w}")
     names = {"T1": "grammar of coded folders", "T2": "one README per coded folder", "T3": "identity in the front matter",
              "T4": "relative links resolve", "T5": "no retired or denied word", "T6": "stubs match the folders",
-             "T7": "the index matches the folders", "T8": "children tables match the folders"}
+             "T7": "the index matches the folders", "T8": "children tables match the folders",
+             "T9": "generated SToST blocks match their register"}
+    bad["T9"] = stost_blocks(root)
     for k, v in bad.items():
         print(f"{'PASS' if not v else 'FAIL'} {k} {names[k]}" + (f": {len(v)}" if v else ""))
         for line in v[:20]:
