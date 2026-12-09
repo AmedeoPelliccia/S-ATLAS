@@ -6,7 +6,7 @@ Follow these rules step by step whenever you read, draft or change anything in S
 
 1. [README.md](README.md): what S-ATLAS is and what it is not.
 2. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md): numbering, levels, closure groups and the Delta.
-3. Proposals, not ratified: the README model [SATLAS-RVW-PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md), the [templates](studies/stost/templates/), the SToST method [STOST-SPEC-001](studies/stost/STOST-SPEC-001.md) and its binding [SATLAS-STOST-BND-001](studies/stost/SATLAS-STOST-BND-001.md). Their entry page is [`000-090`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-090_SToST-and-Node-README-Templates/README.md).
+3. Ratified by the authority on 2026-12-09: the README model [SATLAS-RVW-PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md), decisions D1–D7, and the SToST method [STOST-SPEC-001](studies/stost/STOST-SPEC-001.md) with its binding [SATLAS-STOST-BND-001](studies/stost/SATLAS-STOST-BND-001.md), decisions D-S1–D-S8. The [templates](studies/stost/templates/) apply them. Their entry page is [`000-090`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-090_SToST-and-Node-README-Templates/README.md).
 4. The doctrine of each node: its text in Q-plus-A, at the commit that its stub names.
 
 Keep three planes apart and say which one each statement belongs to: (1) published standards and established engineering; (2) the authority's doctrine and frameworks, everything in `studies/` included; (3) hypotheses. Never present plane 2 or 3 as plane 1.
@@ -27,7 +27,7 @@ Keep three planes apart and say which one each statement belongs to: (1) publish
    | pointer | The subject lives elsewhere, under a condition that the README states |
    | closure | The group `NNN-900` of a chapter: its evidence classes, glossary and register |
 
-   A mixed node with children gives each profile to the child that is its home. A mixed leaf takes its primary profile and adds the section of its secondary profile.
+   A mixed node with children gives each profile to the child that is its home. A mixed leaf takes its primary profile, and a secondary profile only when it brings a question that the primary does not answer; it then adds that profile's section. An index, a pointer or a closure may stay short.
 6. **Write the skeleton.** `python3 -B tools/draft_readme.py skeleton CODE --role ROLE [--profile PRIMARY SECONDARY]` prints it from the stub; `--apply` writes it over the stub. Without a shell, copy the template of the role or of the primary profile from [studies/stost/templates](studies/stost/templates/).
 7. **Answer every line in italics**, then delete it. Answer from the doctrine; where it is silent, write `Not verified: ` and what is missing. The [worked examples](studies/stost/templates/examples/) show finished READMEs.
 8. **Cite external sources only through SToST.** A standard, a regulation or a guide enters as a reference of a SToST register, with its edition, locator, coverage and limit. Once the node has references, add it to the `trial` and `readme_blocks` of the register's binding and give the skeleton `--register` and `--views`. `python3 -B studies/stost/stost_check.py REGISTER --project-apply .` writes the block between the markers; never write inside it.
@@ -54,6 +54,7 @@ The stage names are those of the lifecycle model in Q-plus-A at `4da4efd`, as PR
 - Edit by hand a generated block, a stub, `INDEX.md` or a template: their generators are in `tools/` and `studies/stost/`.
 - Overwrite text written by hand: report it instead.
 - Claim that a README conforms without the checks of step 9.
+- Set `status: reviewed` on a green lint alone. `reviewed` needs a review documented as the role requires: for an index, a reader who finds the right child; for a home, the technical answer (PRP-002 §6.2).
 
 ## 5. What to deliver
 
