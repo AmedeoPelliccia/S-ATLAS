@@ -1,9 +1,9 @@
 <!-- SToST generated decision views | SATLAS-STOST-BND-001 -->
 # SToST decision views
 
-Document ID `SATLAS-STOST-BND-001` · Version `0.6.0` · Generated views · Draft
+Document ID `SATLAS-STOST-BND-001` · Version `0.7.0` · Generated views · Draft
 Method `STOST-SPEC-001` v0.2.1 · Snapshot 2026-12-09
-Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `e4c2fd934c49d3af461027f2c1526b1527b72fdbad19d53750082da9caacaaa3`
+Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `a6260547485085c5faa278f7a751273fe0538cfebb0ff0a9fac1c8a466e88f5d`
 Taxonomy S-ATLAS at `ed436a3c7f2880196cef98847cb026a21fc3f81a`
 
 Use the reference in the last column to find the source edition, its scope, the limit of the evidence and any open finding.
@@ -284,6 +284,101 @@ Use the reference in the last column to find the source edition, its scope, the 
 | LC-C | Environmental analysis lead | Which product information could a digital product passport require, and does an ecodesign act reach aircraft items? | Legal review of whether a delegated act or a product passport reaches the item. | Programme environmental dossier · [B70 · Regulation (EU) 2024/1781](#b70) |
 | LC-N | End-of-life practitioner | Which end-of-life records must remain retrievable? | The end-of-life records that the programme keeps retrievable. | Programme end-of-life plan · [B71 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b71) |
 
+## 001 · Maintenance Policy
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+
+## 001-000 · Maintenance Policy General
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+
+## 001-100 · Maintenance Concept and Philosophy
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Environmental objective author | Which functional unit and system boundary define the environmental objective? | Documented functional unit, boundary and comparison basis for the objective. | Programme TLAR and environmental dossier · [B25 · ISO 14040:2006](#b25) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-A | Support engineering lead | Which availability and support assumptions drive the maintenance concept? | Support scenario with its availability and utilisation assumptions. | Programme support analysis · [B72 · IEC 60300-3-14:2024](#b72) |
+| LC-B | Support engineering lead | Which work is feasible on the line, and which needs a base or a shop? | Allocation of work to maintenance levels, with its rationale. | Programme support analysis · [B73 · IEC 60300-3-14:2024](#b73) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-D | Support engineering lead | Which access, tooling, skills and task-time evidence validates that allocation? | Task analysis records that validate the allocation. | Programme support analysis · [B74 · ASD S3000L](#b74) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+
+## 001-200 · Maintenance Programme Structure MSG 3
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Environmental objective author | Which functional unit and system boundary define the environmental objective? | Documented functional unit, boundary and comparison basis for the objective. | Programme TLAR and environmental dossier · [B25 · ISO 14040:2006](#b25) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-B | Maintenance programme lead | Which failures, structural concerns or zonal concerns warrant scheduled-task analysis? | MSG-3 analysis: the items selected and the analysis of each. | Programme maintenance review board report · [B75 · A4A MSG-3](#b75) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-J | Maintenance programme lead | Which initial tasks and intervals can be substantiated through the review-board process, and which authority approves the report? | MRB or MTB report accepted in the US system. | Programme maintenance review board report · [B77 · FAA AC 121-22D](#b77) |
+| LC-J | Maintenance programme lead | Which initial tasks and intervals can be substantiated through the review-board process, and which authority approves the report? | EASA approval letter where EASA is the certifying authority (section 7.1); where EASA validates, approval or recognition as the technical implementation procedures between the authorities set (sections 1.4 and 6.1.2). | Programme maintenance review board report · [B78 · EASA CM-MRB-001](#b78) |
+| LC-J | Maintenance programme lead | Which initial tasks and intervals can be substantiated through the review-board process, and which authority approves the report? | MRB or MTB report, with the records of its working groups. | Programme maintenance review board report · [B76 · IMPS](#b76) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-M | Continuing airworthiness lead | How does the operator bring the approved baseline and the mandatory instructions into its controlled maintenance programme? | Operator programme that references the report. | Operator maintenance programme · [B80 · FAA AC 121-22D](#b80) |
+| LC-M | Continuing airworthiness lead | How does the operator bring the approved baseline and the mandatory instructions into its controlled maintenance programme? | Approved aircraft maintenance programme, with its sources. | Operator maintenance programme · [B79 · Regulation (EU) No 1321/2014](#b79) |
+
+## 001-300 · Reliability and Condition Monitoring Policy
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Environmental objective author | Which functional unit and system boundary define the environmental objective? | Documented functional unit, boundary and comparison basis for the objective. | Programme TLAR and environmental dossier · [B25 · ISO 14040:2006](#b25) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-B | Reliability programme lead | Which failure mode or degradation trend needs observation, by which indicator and against which exposure denominator? | Reliability programme: indicators, exposure denominators and alert levels. | Operator reliability programme · [B82 · FAA AC 120-17B](#b82) |
+| LC-B | Reliability programme lead | Which failure mode or degradation trend needs observation, by which indicator and against which exposure denominator? | Reliability programme: indicators, exposure denominators and alert levels. | Operator reliability programme · [B81 · AMC and GM to Part-M](#b81) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-L | Reliability programme lead | Are removals, defects, hours or cycles and configuration comparable across the fleet sample? | Fleet data set and the rules that make it comparable. | Operator reliability programme · [B84 · FAA AC 120-17B](#b84) |
+| LC-L | Reliability programme lead | Are removals, defects, hours or cycles and configuration comparable across the fleet sample? | Fleet data set and the rules that make it comparable. | Operator reliability programme · [B83 · AMC and GM to Part-M](#b83) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-M | Continuing airworthiness lead | Does the trend justify an investigation or a controlled change of the maintenance programme, and how is its effectiveness checked? | Analysis, corrective action and the check of its effectiveness. | Operator maintenance programme · [B87 · FAA AC 120-17B](#b87) |
+| LC-M | Continuing airworthiness lead | Does the trend justify an investigation or a controlled change of the maintenance programme, and how is its effectiveness checked? | Analysis, corrective action and the check of its effectiveness. | Operator maintenance programme · [B86 · AMC and GM to Part-M](#b86) |
+| LC-M | Continuing airworthiness lead | Does the trend justify an investigation or a controlled change of the maintenance programme, and how is its effectiveness checked? | Investigation record and the controlled change of the programme. | Operator maintenance programme · [B85 · Regulation (EU) No 1321/2014](#b85) |
+
+## 001-900 · Chapter Closure Evidence Glossary and Register
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+
+## 001-980 · Delta
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme statement of the standard and revision used for maintenance information. | Programme publication architecture · [B23 · ATA iSpec 2200](#b23) |
+| LC-A | Technical publications lead | Which specifications structure the technical information that will describe this item? | Programme business rules, data module requirements list and the issue adopted. | Programme publication architecture · [B22 · S1000D](#b22) |
+| LC-A | Environmental objective author | Which functional unit and system boundary define the environmental objective? | Documented functional unit, boundary and comparison basis for the objective. | Programme TLAR and environmental dossier · [B25 · ISO 14040:2006](#b25) |
+| LC-A | Systems engineering lead | Which life-cycle processes frame the engineering of this item, and how are they tailored? | Tailored process set and life-cycle model of the programme, with the rationale of the tailoring. | Programme systems engineering management plan · [B01 · ISO/IEC/IEEE 15288:2023](#b01) |
+| LC-B | Storage systems designer | Which storage or conversion components need a repair, reuse or recovery route designed in? | Repair, reuse and recovery routes designed in, per technology. | Programme design definition · [B88 · Regulation (EU) 2023/1542](#b88) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan mapped to the five functions. | Programme configuration management plan · [B09 · SAE EIA-649C](#b09) |
+| LC-C | Configuration manager | How is the configuration of this item identified, changed, accounted for and audited? | Configuration management plan, baselines and change records of the item. | Programme configuration management plan · [B08 · ISO 10007:2017](#b08) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Certification basis and compliance programme agreed with the competent authority. | Programme certification plan · [B12 · Regulation (EU) 2018/1139](#b12) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application, certification basis and compliance documentation of the type design. | Programme certification plan · [B13 · Regulation (EU) No 748/2012](#b13) |
+| LC-J | Certification lead | Within which legal frame, and by which approval route, is the design of this item certified? | Application and certification basis agreed with the FAA, where it applies. | Programme certification plan · [B14 · 14 CFR Part 21](#b14) |
+| LC-L | Operator or handler procedures lead | Which operating rules frame the use of this item in service? | Operational documentation and procedures that use the item. | Operator documentation · [B18 · Regulation (EU) No 965/2012](#b18) |
+| LC-M | Component disposition lead | Which condition, configuration and approved maintenance data govern the disposition of a removed unit? | Disposition record of the removed unit. | Continuing airworthiness records · [B89 · Regulation (EU) No 1321/2014](#b89) |
+| LC-M | Component disposition lead | Which condition, configuration and approved maintenance data govern the disposition of a removed unit? | Status and disposition records of removed life-limited parts. | Continuing airworthiness records · [B90 · 14 CFR Part 43](#b90) |
+| LC-N | End-of-life practitioner | Which identity, status, destination and custody evidence goes with a unit transferred to recovery or recycling? | Transfer record: identity, status, destination and custody. | Programme end-of-life plan · [B91 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b91) |
+
 ## 028-110 · Primary Storage Unit
 
 | Stage | Reader | Decision | Evidence needed | Home and reference |
@@ -380,6 +475,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Source locator** ISO catalogue page and abstract. The processes cover conception, development, production, utilization, support and retirement. Clause-level use needs the text.
 - **Repeat the check** Read the ISO catalogue page. Confirm the edition and obtain the text for clause-level tailoring.
 - **Use at S-ATLAS, LC-A** direct. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 001-100, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 001-200, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 001-300, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
+- **Use at 001-980, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
 - **Use at 028-110, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
 - **Use at 032-110, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
 - **Use at 032-310, LC-A** inherited, candidate. Life cycle processes for a system of interest and its elements, from conception to retirement.
@@ -492,6 +591,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 000-470, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 - **Use at 000-480, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 - **Use at 000-490, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 001-100, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 001-200, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 001-300, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
+- **Use at 001-980, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 - **Use at 028-110, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 - **Use at 032-110, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
 - **Use at 032-310, LC-C** inherited, candidate. Configuration management planning, identification, change control, status accounting and audit.
@@ -516,6 +619,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 000-470, LC-C** inherited, candidate. Configuration management functions and principles.
 - **Use at 000-480, LC-C** inherited, candidate. Configuration management functions and principles.
 - **Use at 000-490, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 001-100, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 001-200, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 001-300, LC-C** inherited, candidate. Configuration management functions and principles.
+- **Use at 001-980, LC-C** inherited, candidate. Configuration management functions and principles.
 - **Use at 028-110, LC-C** inherited, candidate. Configuration management functions and principles.
 - **Use at 032-110, LC-C** inherited, candidate. Configuration management functions and principles.
 - **Use at 032-310, LC-C** inherited, candidate. Configuration management functions and principles.
@@ -569,6 +676,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 000-470, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
 - **Use at 000-480, LC-J** inherited, reviewed. Framework and essential requirements for the airworthiness and environmental protection of products.
 - **Use at 000-490, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 001-100, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 001-200, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 001-300, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
+- **Use at 001-980, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
 - **Use at 028-110, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
 - **Use at 032-110, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
 - **Use at 032-310, LC-J** inherited, candidate. Framework and essential requirements for the airworthiness and environmental protection of products.
@@ -593,6 +704,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 000-470, LC-J** inherited, candidate. Type certification and design organisation approval.
 - **Use at 000-480, LC-J** inherited, reviewed. Type certification and design organisation approval.
 - **Use at 000-490, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 001-100, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 001-200, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 001-300, LC-J** inherited, candidate. Type certification and design organisation approval.
+- **Use at 001-980, LC-J** inherited, candidate. Type certification and design organisation approval.
 - **Use at 028-110, LC-J** inherited, candidate. Type certification and design organisation approval.
 - **Use at 032-110, LC-J** inherited, candidate. Type certification and design organisation approval.
 - **Use at 032-310, LC-J** inherited, candidate. Type certification and design organisation approval.
@@ -617,6 +732,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 000-470, LC-J** inherited, candidate. Design approvals.
 - **Use at 000-480, LC-J** inherited, reviewed. Design approvals.
 - **Use at 000-490, LC-J** inherited, candidate. Design approvals.
+- **Use at 001-100, LC-J** inherited, candidate. Design approvals.
+- **Use at 001-200, LC-J** inherited, candidate. Design approvals.
+- **Use at 001-300, LC-J** inherited, candidate. Design approvals.
+- **Use at 001-980, LC-J** inherited, candidate. Design approvals.
 - **Use at 028-110, LC-J** inherited, candidate. Design approvals.
 - **Use at 032-110, LC-J** inherited, candidate. Design approvals.
 - **Use at 032-310, LC-J** inherited, candidate. Design approvals.
@@ -684,6 +803,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 000-470, LC-L** inherited, candidate. Requirements on air operations and operators.
 - **Use at 000-480, LC-L** inherited, candidate. Requirements on air operations and operators.
 - **Use at 000-490, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 001-100, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 001-200, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 001-300, LC-L** inherited, candidate. Requirements on air operations and operators.
+- **Use at 001-980, LC-L** inherited, candidate. Requirements on air operations and operators.
 - **Use at 028-110, LC-L** inherited, candidate. Requirements on air operations and operators.
 - **Use at 032-310, LC-L** inherited, candidate. Requirements on air operations and operators.
 
@@ -713,7 +836,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Coverage** EU rules for continuing airworthiness, maintenance organisations and certifying staff.
 - **Limit** The Easy Access Rules lag behind Regulation (EU) 2025/111; the text in force must be read on EUR-Lex.
 - **Evidence needed** Maintenance programme and continuing airworthiness records of the item.
-- **Source locator** EASA regulations page. EASA states that Regulation (EU) 2025/111 is not incorporated in the September 2025 revision and will be in the next. Annexes Part-M, Part-145, Part-66, Part-147 and Part-T.
+- **Source locator** EASA regulations page. EASA states that Regulation (EU) 2025/111 is not incorporated in the September 2025 revision and will be in the next. Annexes Part-M, Part-145, Part-66, Part-147 and Part-T. Chapter 001: M.A.302 (h) read on the EASA FAQ 47406, (g) in the UK CAA's reproduction of the regulation, which may differ from the EU text; M.A.504 is titled Segregation of components on EASA pages, read through excerpts.
 - **Repeat the check** Read the EASA regulations page and the EUR-Lex consolidated text.
 - **Use at S-ATLAS, LC-M** direct. Continuing airworthiness, maintenance organisations and certifying staff.
 - **Use at 028-110, LC-M** inherited, candidate. Continuing airworthiness, maintenance organisations and certifying staff.
@@ -727,7 +850,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Coverage** Decision logic for initial scheduled maintenance tasks and intervals, used in the maintenance review board process.
 - **Limit** Revision read from an authority document, not from the publisher. A revision 2025 was announced and not verified.
 - **Evidence needed** Maintenance review board report or equivalent analysis covering the item.
-- **Source locator** Revision read from IMRBPB issue paper CIP CASA 2024-01. Minutes on the EASA site state that an MSG-3 revision 2025 was expected; its publication and the A4A catalogue were not checked. Volume 1 covers fixed-wing aircraft, Volume 2 rotorcraft.
+- **Source locator** Revision read from IMRBPB issue paper CIP CASA 2024-01. Minutes on the EASA site state that an MSG-3 revision 2025 was expected; its publication and the A4A catalogue were not checked. Volume 1 covers fixed-wing aircraft, Volume 2 rotorcraft. Chapter 001: the A4A catalogue lists Revision 2022.1 for both volumes, with a revision history that ends at 2022.1 (stored copy, 2026-12-09).
 - **Repeat the check** Read the IMRBPB issue papers page and check the A4A catalogue for the current revision.
 - [Supporting text or excerpt](<https://www.easa.europa.eu/et/downloads/139644/en>)
 - **Use at S-ATLAS, LC-J** direct. Decision logic for initial scheduled maintenance tasks and intervals.
@@ -746,6 +869,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Repeat the check** Read the S-Series news, s1000d.org and its data dictionaries page. Confirm the latest released issue.
 - [Supporting text or excerpt](<https://s1000d.org/?page_id=1003>)
 - **Use at S-ATLAS, LC-A** direct. Data modules, common source database and business rules for technical publications.
+- **Use at 001-100, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 001-200, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 001-300, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
+- **Use at 001-980, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
 - **Use at 028-110, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
 - **Use at 032-110, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
 - **Use at 032-310, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
@@ -760,6 +887,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Source locator** A4A catalogue page. It includes the industry numbering of aircraft systems (chapter numbers). A later revision was not found on 2026-12-08.
 - **Repeat the check** Read the A4A catalogue page. Confirm the revision.
 - **Use at S-ATLAS, LC-A** direct. Content, structure and exchange of aircraft maintenance information.
+- **Use at 001-100, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 001-200, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 001-300, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
+- **Use at 001-980, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
 - **Use at 028-110, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
 - **Use at 032-110, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
 - **Use at 032-310, LC-A** inherited, candidate. Content, structure and exchange of aircraft maintenance information.
@@ -795,6 +926,10 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 000-470, LC-A** inherited, reviewed. Goal, system boundary and comparability of an LCA study.
 - **Use at 000-480, LC-A** inherited, candidate. Goal, system boundary and comparability of an LCA study.
 - **Use at 000-490, LC-A** inherited, candidate. Goal, system boundary and comparability of an LCA study.
+- **Use at 001-100, LC-A** inherited, candidate. Goal, system boundary and comparability of an LCA study.
+- **Use at 001-200, LC-A** inherited, candidate. Goal, system boundary and comparability of an LCA study.
+- **Use at 001-300, LC-A** inherited, candidate. Goal, system boundary and comparability of an LCA study.
+- **Use at 001-980, LC-A** inherited, candidate. Goal, system boundary and comparability of an LCA study.
 
 ### B26
 
@@ -1296,7 +1431,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Coverage** The decision logic that derives scheduled maintenance tasks and intervals.
 - **Limit** It develops the initial programme; observed removals and labour come from operator data.
 - **Evidence needed** The scheduled tasks and intervals that explain maintenance cost and dispatch.
-- **Source locator** Revision read from IMRBPB issue paper CIP CASA 2024-01. Minutes on the EASA site state that an MSG-3 revision 2025 was expected; its publication and the A4A catalogue were not checked. Volume 1 covers fixed-wing aircraft, Volume 2 rotorcraft.
+- **Source locator** Revision read from IMRBPB issue paper CIP CASA 2024-01. Minutes on the EASA site state that an MSG-3 revision 2025 was expected; its publication and the A4A catalogue were not checked. Volume 1 covers fixed-wing aircraft, Volume 2 rotorcraft. Chapter 001: the A4A catalogue lists Revision 2022.1 for both volumes, with a revision history that ends at 2022.1 (stored copy, 2026-12-09).
 - **Repeat the check** Read the IMRBPB issue papers page and check the A4A catalogue for the current revision.
 - [Supporting text or excerpt](<https://www.easa.europa.eu/et/downloads/139644/en>)
 - **Use at 000-490, LC-M** direct. Decision logic for initial scheduled maintenance tasks and intervals.
@@ -1325,37 +1460,273 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 000-980, LC-N** direct. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
 - **G13 · open** An aircraft-specific end-of-life instrument, or an authority position that general waste law and industry practice suffice.
 
+### B72
+
+- **Source** [IEC 60300-3-14:2024](<https://webstore.iec.ch/en/publication/68532>) · Edition 2.0, 2024-08-09, stability date 2029; replaces the edition of 2004.
+- **Owner** Support engineering lead.
+- **Coverage** Supportability and support planning across the life cycle, as the IEC catalogue states the scope.
+- **Limit** A general dependability guide that sets no aircraft value: availability, utilisation and the support scenario are the programme's.
+- **Evidence needed** Support scenario with its availability and utilisation assumptions.
+- **Source locator** IEC webstore page of the publication: its scope, edition and stability date.
+- **Repeat the check** Read the IEC webstore page. Confirm the edition in force and its stability date.
+- **Use at 001-100, LC-A** direct. Supportability and support planning over the life cycle.
+
+### B73
+
+- **Source** [IEC 60300-3-14:2024](<https://webstore.iec.ch/en/publication/68532>) · Edition 2.0, 2024-08-09, stability date 2029; replaces the edition of 2004.
+- **Owner** Support engineering lead.
+- **Coverage** Support planning, the frame in which work is allocated between line, base and shop.
+- **Limit** Gives no allocation: the capabilities, facilities and access are the programme's.
+- **Evidence needed** Allocation of work to maintenance levels, with its rationale.
+- **Source locator** IEC webstore page of the publication: its scope, edition and stability date.
+- **Repeat the check** Read the IEC webstore page. Confirm the edition in force and its stability date.
+- **Use at 001-100, LC-B** direct. Supportability and support planning over the life cycle.
+
+### B74
+
+- **Source** [ASD S3000L](<https://s-series.org/s3000l/about-s3000l>) · Issue 2.0, as the S-Series page announces it; its date was not read.
+- **Owner** Support engineering lead.
+- **Coverage** Issue 2.0, maintenance task analysis: logistic support analysis, whose maintenance task analysis records access, tooling, skills and task times.
+- **Limit** A process and data specification; the values are the programme's. The date of the issue was not read.
+- **Evidence needed** Task analysis records that validate the allocation.
+- **Source locator** S-Series page of S3000L (stored copy): the issue it announces and the scope of the specification, maintenance task analysis included. The date of the issue was not read.
+- **Repeat the check** Read the S-Series page of S3000L. Confirm the issue in force and its date.
+- **Use at 001-100, LC-D** direct. Logistic support analysis, maintenance task analysis included.
+
+### B75
+
+- **Source** [A4A MSG-3](<https://easa.europa.eu/en/document-library/imrbpb-issue-papers>) · Revision 2022.1 of Volumes 1 and 2, as cited by an EASA IMRBPB issue paper of March 2024.
+- **Owner** Maintenance programme lead.
+- **Coverage** Revision 2022.1, Volume 1 or 2: decision logic that selects systems, structures and zones for analysis and derives initial scheduled tasks.
+- **Limit** Industry logic, used through the review-board process (LC-J); a later revision may exist.
+- **Evidence needed** MSG-3 analysis: the items selected and the analysis of each.
+- **Source locator** Revision read from IMRBPB issue paper CIP CASA 2024-01. Minutes on the EASA site state that an MSG-3 revision 2025 was expected; its publication and the A4A catalogue were not checked. Volume 1 covers fixed-wing aircraft, Volume 2 rotorcraft. Chapter 001: the A4A catalogue lists Revision 2022.1 for both volumes, with a revision history that ends at 2022.1 (stored copy, 2026-12-09).
+- **Repeat the check** Read the IMRBPB issue papers page and check the A4A catalogue for the current revision.
+- [Supporting text or excerpt](<https://www.easa.europa.eu/et/downloads/139644/en>)
+- **Use at 001-200, LC-B** direct. Decision logic for initial scheduled maintenance tasks and intervals.
+
+### B76
+
+- **Source** [IMPS](<https://www.easa.europa.eu/en/downloads/20998/en>) · Issue 02, 2022-10-01, the latest found. The minutes of the IMRBPB annual meeting of May 2025 announced Issue 03 for 2025; its publication was not found.
+- **Owner** Maintenance programme lead.
+- **Coverage** Issue 02: the MRB and MTB process harmonised by the IMRBPB authorities, up to the report.
+- **Limit** Guidance that each authority adopts or references; Issue 03 announced, not found.
+- **Evidence needed** MRB or MTB report, with the records of its working groups.
+- **Source locator** EASA download of Issue 02: the MRB and MTB process up to the report. The minutes of the IMRBPB annual meeting of May 2025 announced Issue 03; its publication was not found.
+- **Repeat the check** Read the EASA page of the IMPS. Check whether Issue 03, announced by the IMRBPB, is published.
+- **Use at 001-200, LC-J** direct. Harmonised MRB and MTB process, up to the report.
+
+### B77
+
+- **Source** [FAA AC 121-22D](<https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_121-22D.pdf>) · 2024-05-31; cancels AC 121-22C of 2012.
+- **Owner** Maintenance programme lead.
+- **Coverage** The MRB and MTB process in the US system.
+- **Limit** US system; an advisory circular.
+- **Evidence needed** MRB or MTB report accepted in the US system.
+- **Source locator** FAA PDF: paragraph 1.1 and the process of maintenance review boards and maintenance type boards.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 001-200, LC-J** direct. MRB and MTB process in the US system, and the report as basis of the operator programme.
+
+### B78
+
+- **Source** [EASA CM-MRB-001](<https://www.easa.europa.eu/en/downloads/140360/en>) · Issue 03, 2024-09-09, not superseded; its log of issues records the implementation of IMPS Issue 02 of 2022-10-01.
+- **Owner** Maintenance programme lead.
+- **Coverage** Issue 03, sections 1.4, 6.1 and 7: EASA's process for MRB and MTB reports, which implements IMPS Issue 02.
+- **Limit** EU. The outcome follows EASA's role: it approves where it is the certifying authority, and validates where another authority certifies.
+- **Evidence needed** EASA approval letter where EASA is the certifying authority (section 7.1); where EASA validates, approval or recognition as the technical implementation procedures between the authorities set (sections 1.4 and 6.1.2).
+- **Source locator** EASA PDF of Issue 03 and the EASA page of the memorandum: sections 1.4, 6.1 and 7, and the log of issues.
+- **Repeat the check** Read the EASA page of the certification memorandum. Confirm the issue in force.
+- **Use at 001-200, LC-J** direct. Development of MRB and MTB reports with EASA.
+
+### B79
+
+- **Source** [Regulation (EU) No 1321/2014](<https://easa.europa.eu/en/regulations/continuing-airworthiness>) · As amended; EASA Easy Access Rules published on 2025-09-10.
+- **Owner** Continuing airworthiness lead.
+- **Coverage** Annex I (Part-M), point M.A.302: the aircraft maintenance programme: its approval and the instructions it must take in.
+- **Limit** EU scope; Part-ML for the aircraft it covers. Read through excerpts.
+- **Evidence needed** Approved aircraft maintenance programme, with its sources.
+- **Source locator** EASA regulations page. EASA states that Regulation (EU) 2025/111 is not incorporated in the September 2025 revision and will be in the next. Annexes Part-M, Part-145, Part-66, Part-147 and Part-T. Chapter 001: M.A.302 (h) read on the EASA FAQ 47406, (g) in the UK CAA's reproduction of the regulation, which may differ from the EU text; M.A.504 is titled Segregation of components on EASA pages, read through excerpts.
+- **Repeat the check** Read the EASA regulations page and the EUR-Lex consolidated text.
+- **Use at 001-200, LC-M** direct. Aircraft maintenance programme (M.A.302).
+
+### B80
+
+- **Source** [FAA AC 121-22D](<https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_121-22D.pdf>) · 2024-05-31; cancels AC 121-22C of 2012.
+- **Owner** Continuing airworthiness lead.
+- **Coverage** Paragraph 1.1: the report as basis of the operator's programme.
+- **Limit** US system; an advisory circular.
+- **Evidence needed** Operator programme that references the report.
+- **Source locator** FAA PDF: paragraph 1.1 and the process of maintenance review boards and maintenance type boards.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 001-200, LC-M** direct. MRB and MTB process in the US system, and the report as basis of the operator programme.
+
+### B81
+
+- **Source** [AMC and GM to Part-M](<https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026005r>) · Issue 2, Amendment 10 (ED Decision 2026/005/R of 2026-07-03; file replaced on 2026-09-22), the latest found. The amending annexes of Amendments 9 and 10 leave Appendix I unchanged: Amendment 9 amends AMC1 to Appendix VIII, Amendment 10 the AMC and GM of M.A.202 to M.A.907 and of Section B. Section 6.5 was read through excerpts of earlier consolidations.
+- **Owner** Reliability programme lead.
+- **Coverage** Appendix I to AMC M.A.302 and AMC M.B.301(b), section 6.5: reliability programmes: the items monitored, their terms, information sources and display.
+- **Limit** EU acceptable means; read through excerpts. Alert levels are the operator's.
+- **Evidence needed** Reliability programme: indicators, exposure denominators and alert levels.
+- **Source locator** Appendix I to AMC M.A.302 and AMC M.B.301(b), section 6.5, through excerpts of the Easy Access Rules and of the UK CAA regulatory library; the EASA pages of ED Decisions 2026/002/R and 2026/005/R and their amending annexes for Part-M (stored copies), which leave Appendix I unchanged.
+- **Repeat the check** Read the EASA page of the AMC and GM to Part-M and the latest amending ED Decision. Confirm Appendix I to AMC M.A.302.
+- **Use at 001-300, LC-B** direct. Reliability programmes of an aircraft maintenance programme.
+
+### B82
+
+- **Source** [FAA AC 120-17B](<https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/1035253>) · 2018-12-19, active; an editorially updated PDF is dated 2026-07-09.
+- **Owner** Reliability programme lead.
+- **Coverage** Reliability program methods: data collection and performance standards.
+- **Limit** US system; an advisory circular.
+- **Evidence needed** Reliability programme: indicators, exposure denominators and alert levels.
+- **Source locator** FAA page and PDF of the circular.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 001-300, LC-B** direct. Reliability program methods for time limitations.
+
+### B83
+
+- **Source** [AMC and GM to Part-M](<https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026005r>) · Issue 2, Amendment 10 (ED Decision 2026/005/R of 2026-07-03; file replaced on 2026-09-22), the latest found. The amending annexes of Amendments 9 and 10 leave Appendix I unchanged: Amendment 9 amends AMC1 to Appendix VIII, Amendment 10 the AMC and GM of M.A.202 to M.A.907 and of Section B. Section 6.5 was read through excerpts of earlier consolidations.
+- **Owner** Reliability programme lead.
+- **Coverage** Appendix I, section 6.5, information sources and their collection: the sources of reliability data and how they are collected.
+- **Limit** EU acceptable means; read through excerpts.
+- **Evidence needed** Fleet data set and the rules that make it comparable.
+- **Source locator** Appendix I to AMC M.A.302 and AMC M.B.301(b), section 6.5, through excerpts of the Easy Access Rules and of the UK CAA regulatory library; the EASA pages of ED Decisions 2026/002/R and 2026/005/R and their amending annexes for Part-M (stored copies), which leave Appendix I unchanged.
+- **Repeat the check** Read the EASA page of the AMC and GM to Part-M and the latest amending ED Decision. Confirm Appendix I to AMC M.A.302.
+- **Use at 001-300, LC-L** direct. Reliability programmes of an aircraft maintenance programme.
+
+### B84
+
+- **Source** [FAA AC 120-17B](<https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/1035253>) · 2018-12-19, active; an editorially updated PDF is dated 2026-07-09.
+- **Owner** Reliability programme lead.
+- **Coverage** Collection and analysis of operational data.
+- **Limit** US system; an advisory circular.
+- **Evidence needed** Fleet data set and the rules that make it comparable.
+- **Source locator** FAA page and PDF of the circular.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 001-300, LC-L** direct. Reliability program methods for time limitations.
+
+### B85
+
+- **Source** [Regulation (EU) No 1321/2014](<https://easa.europa.eu/en/regulations/continuing-airworthiness>) · As amended; EASA Easy Access Rules published on 2025-09-10.
+- **Owner** Continuing airworthiness lead.
+- **Coverage** Point M.A.302 (g) and (h). (g): for complex motor-powered aircraft whose maintenance programme is based on maintenance steering group logic or on condition monitoring, the programme includes a reliability programme. (h): the whole aircraft maintenance programme is reviewed periodically and amended when necessary.
+- **Limit** EU. (g) applies only to complex motor-powered aircraft with such a programme; (h) concerns the whole programme, not the reliability programme alone. (g) read in the UK CAA reproduction, (h) on the EASA FAQ 47406. One card holds both points, because the checker refuses two references with one source for one decision; the approval of the change is in B79.
+- **Evidence needed** Investigation record and the controlled change of the programme.
+- **Source locator** EASA regulations page. EASA states that Regulation (EU) 2025/111 is not incorporated in the September 2025 revision and will be in the next. Annexes Part-M, Part-145, Part-66, Part-147 and Part-T. Chapter 001: M.A.302 (h) read on the EASA FAQ 47406, (g) in the UK CAA's reproduction of the regulation, which may differ from the EU text; M.A.504 is titled Segregation of components on EASA pages, read through excerpts.
+- **Repeat the check** Read the EASA regulations page and the EUR-Lex consolidated text.
+- **Use at 001-300, LC-M** direct. Aircraft maintenance programme (M.A.302).
+
+### B86
+
+- **Source** [AMC and GM to Part-M](<https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026005r>) · Issue 2, Amendment 10 (ED Decision 2026/005/R of 2026-07-03; file replaced on 2026-09-22), the latest found. The amending annexes of Amendments 9 and 10 leave Appendix I unchanged: Amendment 9 amends AMC1 to Appendix VIII, Amendment 10 the AMC and GM of M.A.202 to M.A.907 and of Section B. Section 6.5 was read through excerpts of earlier consolidations.
+- **Owner** Continuing airworthiness lead.
+- **Coverage** Appendix I, sections 6.5.6 and 6.5.7: examination, analysis and interpretation of the data, and corrective actions.
+- **Limit** EU acceptable means; read through excerpts.
+- **Evidence needed** Analysis, corrective action and the check of its effectiveness.
+- **Source locator** Appendix I to AMC M.A.302 and AMC M.B.301(b), section 6.5, through excerpts of the Easy Access Rules and of the UK CAA regulatory library; the EASA pages of ED Decisions 2026/002/R and 2026/005/R and their amending annexes for Part-M (stored copies), which leave Appendix I unchanged.
+- **Repeat the check** Read the EASA page of the AMC and GM to Part-M and the latest amending ED Decision. Confirm Appendix I to AMC M.A.302.
+- **Use at 001-300, LC-M** direct. Reliability programmes of an aircraft maintenance programme.
+
+### B87
+
+- **Source** [FAA AC 120-17B](<https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/1035253>) · 2018-12-19, active; an editorially updated PDF is dated 2026-07-09.
+- **Owner** Continuing airworthiness lead.
+- **Coverage** Adjustment of tasks and intervals from reliability data.
+- **Limit** US system; an advisory circular.
+- **Evidence needed** Analysis, corrective action and the check of its effectiveness.
+- **Source locator** FAA page and PDF of the circular.
+- **Repeat the check** Read the FAA page of the circular. Confirm that it is active and not superseded.
+- **Use at 001-300, LC-M** direct. Reliability program methods for time limitations.
+
+### B88
+
+- **Source** [Regulation (EU) 2023/1542](<https://eur-lex.europa.eu/eli/reg/2023/1542>) · As amended, last by Regulation (EU) 2026/1738; consolidated text of 2026-08-13.
+- **Owner** Storage systems designer.
+- **Coverage** Consolidated text of 2026-08-13; recital 15: batteries placed on the EU market: sustainability, repurposing, remanufacturing and end-of-life obligations. Recital 15 keeps batteries for traction in rail, waterborne and aviation transport in the category of industrial batteries.
+- **Limit** Batteries only; other storage and conversion technologies not screened. A traction battery of an aircraft is an industrial battery; for a starting battery, another on-board function or a module considered on its own, the function and the product decide the category.
+- **Evidence needed** Repair, reuse and recovery routes designed in, per technology.
+- **Source locator** EUR-Lex consolidated text of 2026-08-13 and amending acts, through search excerpts; recital 15 on the text of the Official Journal (stored copy).
+- **Repeat the check** Read the EUR-Lex consolidated text and its amending acts. Check the delegated and implementing acts.
+- **Use at 001-980, LC-B** direct. Sustainability, repurposing, remanufacturing and end of life of batteries.
+
+### B89
+
+- **Source** [Regulation (EU) No 1321/2014](<https://easa.europa.eu/en/regulations/continuing-airworthiness>) · As amended; EASA Easy Access Rules published on 2025-09-10.
+- **Owner** Component disposition lead.
+- **Coverage** Annex I (Part-M), point M.A.504: segregation of unserviceable and unsalvageable components from serviceable ones.
+- **Limit** EU scope; ML.A.504 under Part-ML. Read through excerpts.
+- **Evidence needed** Disposition record of the removed unit.
+- **Source locator** EASA regulations page. EASA states that Regulation (EU) 2025/111 is not incorporated in the September 2025 revision and will be in the next. Annexes Part-M, Part-145, Part-66, Part-147 and Part-T. Chapter 001: M.A.302 (h) read on the EASA FAQ 47406, (g) in the UK CAA's reproduction of the regulation, which may differ from the EU text; M.A.504 is titled Segregation of components on EASA pages, read through excerpts.
+- **Repeat the check** Read the EASA regulations page and the EUR-Lex consolidated text.
+- **Use at 001-980, LC-M** direct. Segregation of unserviceable components (M.A.504).
+
+### B90
+
+- **Source** [14 CFR Part 43](<https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-43/section-43.10>) · Current text in the eCFR, up to date as of 2026-07-16.
+- **Owner** Component disposition lead.
+- **Coverage** Section 43.10: disposition of life-limited parts removed from a type-certificated product.
+- **Limit** US; life-limited parts only.
+- **Evidence needed** Status and disposition records of removed life-limited parts.
+- **Source locator** Section 43.10 in the eCFR.
+- **Repeat the check** Read Part 43 in the eCFR. Check the Federal Register for amendments to section 43.10.
+- **Use at 001-980, LC-M** direct. Section 43.10, disposition of life-limited aircraft parts.
+
+### B91
+
+- **Source** [AFRA BMP for Disassembly / AFRA BMP for Recycling](<https://afraassociation.org/afra-best-management-practice-bmp/>) · Revision 5.2, effective 2026-01-01.
+- **Owner** End-of-life practitioner.
+- **Coverage** Revision 5.2: disassembly and recycling practice, management of the removed parts included.
+- **Limit** Industry practice, not a regulation (G13).
+- **Evidence needed** Transfer record: identity, status, destination and custody.
+- **Source locator** AFRA page. Revision 5.2 of the disassembly and recycling guides and a new dismantling guide took effect on 1 January 2026 and serve accreditation audits.
+- **Repeat the check** Read the AFRA page. Confirm the revision in force.
+- **Use at 001-980, LC-N** direct. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
+- **G13 · open** An aircraft-specific end-of-life instrument, or an authority position that general waste law and industry practice suffice.
+
 ## Process sources by stage
 
 | Stage | Source | Pilot nodes |
 |---|---|---|
 | LC-A | EUROCONTROL-SPEC-175 | 000-440 |
 | LC-A | EUROCONTROL Standard Inputs for Economic Analyses | 000-490 |
-| LC-A | ISO/IEC/IEEE 15288:2023 | 028-110, 032-110, 032-310, S-ATLAS |
+| LC-A | IEC 60300-3-14:2024 | 001-100 |
+| LC-A | ISO/IEC/IEEE 15288:2023 | 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
 | LC-A | ISO/IEC/IEEE 29148:2018 | 000-080, 000-400, 000-420, 028-110, 032-110, 032-310, S-ATLAS |
 | LC-A | ISO 704:2022 | 000-010 |
-| LC-A | ATA iSpec 2200 | 028-110, 032-110, 032-310, S-ATLAS |
-| LC-A | ISO 14040:2006 | 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, S-ATLAS |
-| LC-A | S1000D | 000-060, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-A | ATA iSpec 2200 | 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-A | ISO 14040:2006 | 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 001-100, 001-200, 001-300, 001-980, S-ATLAS |
+| LC-A | S1000D | 000-060, 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-B | FAA AC 120-17B | 001-300 |
+| LC-B | AMC and GM to Part-M | 001-300 |
 | LC-B | SAE ARP4754B, EUROCAE ED-79B | 028-110, 032-310, S-ATLAS |
 | LC-B | SAE ARP4761A, EUROCAE ED-135 | 000-410, 028-110, 032-310, S-ATLAS |
+| LC-B | IEC 60300-3-14:2024 | 001-100 |
 | LC-B | ISO 1151-1:1988 | 000-300 |
+| LC-B | A4A MSG-3 | 001-200 |
 | LC-B | S1000D | 000-100 |
 | LC-B | SI Brochure | 000-300 |
-| LC-C | SAE EIA-649C | 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 028-110, 032-110, 032-310, S-ATLAS |
-| LC-C | ISO 10007:2017 | 000-070, 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-C | SAE EIA-649C | 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-C | ISO 10007:2017 | 000-070, 000-400, 000-410, 000-420, 000-430, 000-440, 000-450, 000-460, 000-470, 000-480, 000-490, 001-100, 001-200, 001-300, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
 | LC-C | ATA iSpec 2200 | 000-060 |
 | LC-C | S1000D | 000-060 |
 | LC-C | ISO 10303-242:2025 | 028-110, 032-110, 032-310, S-ATLAS |
 | LC-D | ISO 1151-1:1988 | 000-300 |
 | LC-D | NASA-STD-7009B | 028-110, 032-110, 032-310, S-ATLAS |
+| LC-D | ASD S3000L | 001-100 |
 | LC-D | SI Brochure | 000-300 |
 | LC-E | ISO 10007:2017 | 000-070, 000-080, 000-400 |
+| LC-J | FAA AC 121-22D | 001-200 |
 | LC-J | SAE ARP4761A, EUROCAE ED-135 | 000-410, 028-110, 032-310, S-ATLAS |
+| LC-J | EASA CM-MRB-001 | 001-200 |
+| LC-J | IMPS | 001-200 |
 | LC-J | A4A MSG-3 | 028-110, 032-110, 032-310, S-ATLAS |
 | LC-K | SAE AS9100D, EN 9100:2018, JIS Q 9100:2016 | 028-110, 032-110, 032-310, S-ATLAS |
 | LC-K | SAE AS9102C, EN 9102:2024 | 028-110, 032-110, 032-310, S-ATLAS |
+| LC-L | FAA AC 120-17B | 001-300 |
+| LC-L | AMC and GM to Part-M | 001-300 |
 | LC-L | EUROCONTROL-SPEC-175 | 000-440 |
+| LC-M | FAA AC 120-17B | 001-300 |
+| LC-M | FAA AC 121-22D | 001-200 |
+| LC-M | AMC and GM to Part-M | 001-300 |
 | LC-M | A4A MSG-3 | 000-490 |
 | LC-M | S1000D | 000-100 |
-| LC-N | AFRA BMP for Disassembly, AFRA BMP for Recycling | 000-980, 028-110, 032-110, 032-310, S-ATLAS |
+| LC-N | AFRA BMP for Disassembly, AFRA BMP for Recycling | 000-980, 001-980, 028-110, 032-110, 032-310, S-ATLAS |
