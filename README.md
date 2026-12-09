@@ -121,7 +121,6 @@ Every chapter shares a set of external sources: the life-cycle and development p
 
 **Open**
 
-- `B22` · review open: `s1000d-issue7`
 - `B04` · G11 open
 - `B03` · review open: `air4757` · G11 open
 - `B05` · G11 open

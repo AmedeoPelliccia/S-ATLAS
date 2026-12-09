@@ -3,7 +3,7 @@
 
 Document ID `SATLAS-STOST-BND-001` · Version `0.5.0` · Generated views · Draft
 Method `STOST-SPEC-001` v0.2.1 · Snapshot 2026-12-09
-Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `6303afcba2442cfccb165e22e14208c619eb48d1984703814d88dd1b710735be`
+Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `b7550c6ea6077f8604d13ae61f29a95c38d872f51747a5797a2a1033d0666f15`
 Taxonomy S-ATLAS at `5246b891c6e7367fe83a1c7177d5f29faecd2edf`
 
 Use the reference in the last column to find the source edition, its scope, the limit of the evidence and any open finding.
@@ -433,21 +433,18 @@ Use the reference in the last column to find the source edition, its scope, the 
 
 ### B22
 
-- **Source** [S1000D](<https://s-series.org/s1000d>) · Issue 6.
+- **Source** [S1000D](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>) · Issue 7.
 - **Owner** Technical publications lead.
 - **Coverage** Data modules, a common source database and business rules from which the programme's publications are produced.
-- **Limit** The issue adopted and the business rules belong to the programme. This reference names Issue 6; Issue 7 is out (event s1000d-issue7) and the review of this reference against it is open.
+- **Limit** The issue adopted and the business rules belong to the programme. This reference names Issue 7, to which the authority moved it from Issue 6 on 2026-12-09; that closed the review of event s1000d-issue7.
 - **Evidence needed** Programme business rules, data module requirements list and the issue adopted.
-- **Source locator** s-series.org still states that the latest released issue is Issue 6, and users.s1000d.org listed no later issue on a stored copy of unknown date. Both pages are behind the S-Series news of the release of Issue 7 (event s1000d-issue7, source s1000d-7).
+- **Source locator** The title page of the specification, read on the copy supplied by the authority on 2026-12-09, gives S1000D-B6865-01000-00, Issue No. 7, dated 2026-07-16, with ASD, AIA and the ATA e-Business Program as publishers. S-Series news item dated 10 September 2026 in the search index; the stored copy read shows no date. The S1000D Steering Committee released Issue 7, free to download from s1000d.org, with changes to the standard numbering system, the XML schemas, the data dictionary and the default BREX. The s1000d.org data dictionaries page lists the S1000D 7 Data Dictionary dated 2026-8-27. A change of the first digit marks a major revision (users.s1000d.org). The catalogue entry cited by the re-audit of PR 5 could not be read from this session.
 - **Repeat the check** Read the S-Series news, s1000d.org and its data dictionaries page. Confirm the latest released issue.
+- [Supporting text or excerpt](<https://s1000d.org/?page_id=1003>)
 - **Use at S-ATLAS, LC-A** direct. Data modules, common source database and business rules for technical publications.
-- **Review open** `s1000d-issue7` · The S1000D Steering Committee released Issue 7 of S1000D, announced in the S-Series news and free to download from s1000d.org. Issue 6, the edition of this reference, is no longer the latest issue; the issue a programme adopts stays a programme choice. [Event source](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>)
 - **Use at 028-110, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
-- **Review open** `s1000d-issue7` · The S1000D Steering Committee released Issue 7 of S1000D, announced in the S-Series news and free to download from s1000d.org. Issue 6, the edition of this reference, is no longer the latest issue; the issue a programme adopts stays a programme choice. [Event source](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>)
 - **Use at 032-110, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
-- **Review open** `s1000d-issue7` · The S1000D Steering Committee released Issue 7 of S1000D, announced in the S-Series news and free to download from s1000d.org. Issue 6, the edition of this reference, is no longer the latest issue; the issue a programme adopts stays a programme choice. [Event source](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>)
 - **Use at 032-310, LC-A** inherited, candidate. Data modules, common source database and business rules for technical publications.
-- **Review open** `s1000d-issue7` · The S1000D Steering Committee released Issue 7 of S1000D, announced in the S-Series news and free to download from s1000d.org. Issue 6, the edition of this reference, is no longer the latest issue; the issue a programme adopts stays a programme choice. [Event source](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>)
 
 ### B23
 

@@ -3,7 +3,7 @@ method:
   id: STOST-SPEC-001
   version: 0.2.1
 snapshot: '2026-12-09'
-reviewer: W1 band research, SATLAS-RES-BAND-001 v0.4.0, 2026-12-09
+reviewer: W1 band research, SATLAS-RES-BAND-001 v0.5.0, 2026-12-09
 binding:
   document_id: SATLAS-STOST-BND-001
   version: 0.5.0
@@ -985,12 +985,12 @@ links:
     node: S-ATLAS
     stage: LC-A
     decision: information-architecture
-    source: s1000d
+    source: s1000d-7
     kind: process
     scope: [data-modules]
     owner: [technical-publications-lead]
     covers: Data modules, a common source database and business rules from which the programme's publications are produced.
-    stops_at: The issue adopted and the business rules belong to the programme. This reference names Issue 6; Issue 7 is out (event s1000d-issue7) and the review of this reference against it is open.
+    stops_at: The issue adopted and the business rules belong to the programme. This reference names Issue 7, to which the authority moved it from Issue 6 on 2026-12-09; that closed the review of event s1000d-issue7.
     evidence: Programme business rules, data module requirements list and the issue adopted.
     home: Programme publication architecture
     check: Read the S-Series news, s1000d.org and its data dictionaries page. Confirm the latest released issue.
