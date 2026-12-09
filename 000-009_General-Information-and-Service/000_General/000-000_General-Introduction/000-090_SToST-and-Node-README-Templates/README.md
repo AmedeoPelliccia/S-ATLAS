@@ -7,7 +7,7 @@ group: "000-000"
 role: pointer
 agnostic: true
 status: draft
-version: "0.2.0"
+version: "0.2.1"
 date: "2026-12-09"
 ---
 
@@ -65,9 +65,9 @@ The other roles have a template of their own:
 
 ## Using a template
 
-1. Generate the skeleton from the stub: `python3 -B tools/draft_readme.py skeleton CODE --role ROLE --profile PROFILE`. It keeps the stub's code, title, parent link, source and children. Without a shell, copy the template, keep those from the stub and replace `CODE` with the code of the folder.
+1. Generate the skeleton from the stub: `python3 -B tools/draft_readme.py skeleton CODE --role ROLE`; a home or a template adds `--profile PRIMARY`, then any secondary profile. It keeps the stub's code, title, parent link, source and children. Without a shell, copy the template, keep those from the stub and replace `CODE` with the code of the folder.
 2. Replace each line in italics with the answer, from the doctrine in Q-plus-A; where it is silent, write `Not verified`. State the need: values and applicability belong to the programme.
 3. Record each external source in a SToST register. The skeleton's `--register` and `--views` set the begin marker; `python3 -B studies/stost/stost_check.py <register> --project-apply .` writes the block.
-4. Check with `python3 -B tools/check_readme.py <README>`, then `python3 -B tools/satlas_lint.py .`.
+4. Check with `python3 -B tools/check_readme.py <README>`; rebuild the index with `python3 -B tools/build_stubs.py . --index --apply`, because the node leaves the stub status; then run `python3 -B tools/satlas_lint.py .`.
 
 Sources of this page, all plane 2 and not ratified: [method](../../../../studies/stost/STOST-SPEC-001.md) · [S-ATLAS binding](../../../../studies/stost/SATLAS-STOST-BND-001.md) · [README model](../../../../studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.2.0_2026-12-08.md) · [research brief](../../../../studies/research/SATLAS-RES-BRF-001_chapter-research-brief_v0.3.0_2026-12-09.md) · [agent rules](../../../../AGENTS.md)
