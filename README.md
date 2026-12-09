@@ -59,6 +59,8 @@ graph TD
 
 The full rules are in [`000-050` — Numbering and Structure Orientation](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md).
 
+To document a node, start from [`000-090` — SToST and Node README Templates](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-090_SToST-and-Node-README-Templates/README.md).
+
 ## Master ranges
 
 | Range | Name |
