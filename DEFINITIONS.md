@@ -2248,18 +2248,18 @@ Table 77. Chapter 080 — General Doctrine Maturity and Graduation
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 080 | | | General Doctrine Maturity and Graduation | |
-| | 080-000 | | General Information | |
-| | 080-100 | | Range Scope and Doctrine | |
-| | 080-200 | | Maturity Class Framework | |
-| | 080-300 | | Evidence Requirements per Class | |
-| | 080-400 | | Graduation Criteria and Process | |
-| | 080-500 | | Claims Discipline and Epistemic Guardrails | |
-| | 080-600 | | Safety and Certification Pathfinding | |
-| | 080-700 | | Interfaces to Established Ranges | |
-| | 080-800 | | Review and Reclassification Cycle | |
-| | 080-900 | | Glossary and Controlled Vocabulary | |
-| | | 080-980 | Delta | |
+| 080 | | | General Doctrine Maturity and Graduation | The general doctrine of master range 080–089: the framework of maturity classes M1 to M4, the evidence each class requires, graduation to the established ranges, the discipline of claims, pathfinding for certification, interfaces with the established ranges, and periodic reclassification. |
+| | 080-000 | | General Information | What applies to the chapter as a whole. |
+| | 080-100 | | Range Scope and Doctrine | The scope and doctrine of the master range of alternative and quantum propulsion. |
+| | 080-200 | | Maturity Class Framework | The framework of maturity classes into which every concept of the range falls. |
+| | 080-300 | | Evidence Requirements per Class | The evidence that each maturity class requires. |
+| | 080-400 | | Graduation Criteria and Process | The criteria and process by which a concept graduates to an established range. |
+| | 080-500 | | Claims Discipline and Epistemic Guardrails | The discipline of claims, and the guardrails that keep each statement on its plane. |
+| | 080-600 | | Safety and Certification Pathfinding | Pathfinding toward safety and certification for concepts of the range; it is not a certification basis. |
+| | 080-700 | | Interfaces to Established Ranges | The interfaces of the range with the established ranges of propulsion. |
+| | 080-800 | | Review and Reclassification Cycle | The cycle of review and reclassification of concepts. |
+| | 080-900 | | Glossary and Controlled Vocabulary | The closure group of the chapter: the glossary and controlled vocabulary of the range, with its glossary and register, as `000-050` defines the closure group. |
+| | | 080-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.9.2 Chapter [`081`](080-089_Alternative-and-Quantum-Propulsion/081_Pressure-Gain-and-Detonation-Combustion/README.md) — Pressure Gain and Detonation Combustion
 
@@ -2267,18 +2267,18 @@ Table 78. Chapter 081 — Pressure Gain and Detonation Combustion
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 081 | | | Pressure Gain and Detonation Combustion | |
-| | 081-000 | | General Information | |
-| | 081-100 | | Rotating Detonation Concepts | |
-| | 081-200 | | Pulse Detonation Concepts | |
-| | 081-300 | | Pressure Gain Cycle Analysis | |
-| | 081-400 | | Sustainable Carrier Detonation Behavior | |
-| | 081-500 | | Injection and Mixing at Detonation Timescales | |
-| | 081-600 | | Thermal and Structural Challenges | |
-| | 081-700 | | Instrumentation and Diagnostics | |
-| | 081-800 | | Integration Pathways to Turbomachinery | |
-| | 081-900 | | Evidence Status and Graduation Tracking | |
-| | | 081-980 | Delta | |
+| 081 | | | Pressure Gain and Detonation Combustion | Pressure-gain and detonation combustion, of maturity class M2, which graduates to `060`: rotating and pulse detonation, cycle analysis, behaviour of sustainable carriers, injection and mixing, thermal and structural challenges, diagnostics, integration with turbomachinery, and evidence status. |
+| | 081-000 | | General Information | What applies to the chapter as a whole. |
+| | 081-100 | | Rotating Detonation Concepts | Concepts of rotating detonation. |
+| | 081-200 | | Pulse Detonation Concepts | Concepts of pulse detonation. |
+| | 081-300 | | Pressure Gain Cycle Analysis | Analysis of pressure-gain cycles. |
+| | 081-400 | | Sustainable Carrier Detonation Behavior | The behaviour of sustainable carriers in detonation. |
+| | 081-500 | | Injection and Mixing at Detonation Timescales | Injection and mixing at the timescales of detonation. |
+| | 081-600 | | Thermal and Structural Challenges | The thermal and structural challenges of detonation. |
+| | 081-700 | | Instrumentation and Diagnostics | Instrumentation and diagnostics of detonation. |
+| | 081-800 | | Integration Pathways to Turbomachinery | The pathways that integrate pressure gain into turbomachinery. |
+| | 081-900 | | Evidence Status and Graduation Tracking | The closure group of the chapter: the evidence status of the concepts and the tracking of their graduation, with its glossary and register, as `000-050` defines the closure group. |
+| | | 081-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.9.3 Chapter [`082`](080-089_Alternative-and-Quantum-Propulsion/082_High-Speed-Airbreathing-Propulsion/README.md) — High Speed Airbreathing Propulsion
 
@@ -2286,18 +2286,18 @@ Table 79. Chapter 082 — High Speed Airbreathing Propulsion
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 082 | | | High Speed Airbreathing Propulsion | |
-| | 082-000 | | General Information | |
-| | 082-100 | | Ramjet Concepts for Sustainable Carriers | |
-| | 082-200 | | Scramjet Concepts | |
-| | 082-300 | | Combined Cycle Architectures | |
-| | 082-400 | | Carbon Free Carrier High Speed Combustion | |
-| | 082-500 | | Thermal Management at High Speed | |
-| | 082-600 | | Materials and Structures Interfaces | |
-| | 082-700 | | Vehicle Integration Considerations | |
-| | 082-800 | | Test Infrastructure and Evidence | |
-| | 082-900 | | Evidence Status and Graduation Tracking | |
-| | | 082-980 | Delta | |
+| 082 | | | High Speed Airbreathing Propulsion | High-speed airbreathing propulsion, of maturity class M2, which graduates to `060`: ramjets and scramjets, combined cycles, carbon-free carriers at high speed, thermal management, materials and structures, vehicle integration, test infrastructure, and evidence status. |
+| | 082-000 | | General Information | What applies to the chapter as a whole. |
+| | 082-100 | | Ramjet Concepts for Sustainable Carriers | Concepts of ramjets for sustainable carriers. |
+| | 082-200 | | Scramjet Concepts | Concepts of scramjets. |
+| | 082-300 | | Combined Cycle Architectures | Architectures of combined cycles. |
+| | 082-400 | | Carbon Free Carrier High Speed Combustion | Combustion of carbon-free carriers at high speed. |
+| | 082-500 | | Thermal Management at High Speed | Thermal management at high speed. |
+| | 082-600 | | Materials and Structures Interfaces | The interfaces of high-speed propulsion with materials and structures. |
+| | 082-700 | | Vehicle Integration Considerations | Considerations of integration with the vehicle. |
+| | 082-800 | | Test Infrastructure and Evidence | Test infrastructure and evidence of high-speed propulsion. |
+| | 082-900 | | Evidence Status and Graduation Tracking | The closure group of the chapter: the evidence status of the concepts and the tracking of their graduation, with its glossary and register, as `000-050` defines the closure group. |
+| | | 082-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.9.4 Chapter [`083`](080-089_Alternative-and-Quantum-Propulsion/083_Electroaerodynamic-and-Ionic-Propulsion/README.md) — Electroaerodynamic and Ionic Propulsion
 
@@ -2305,18 +2305,18 @@ Table 80. Chapter 083 — Electroaerodynamic and Ionic Propulsion
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 083 | | | Electroaerodynamic and Ionic Propulsion | |
-| | 083-000 | | General Information | |
-| | 083-100 | | EAD Physics and Thrust Generation | |
-| | 083-200 | | Electrode and Emitter Architectures | |
-| | 083-300 | | High Voltage Generation Interfaces | |
-| | 083-400 | | Atmospheric and Environmental Effects | |
-| | 083-500 | | Scaling Laws and Limits | |
-| | 083-600 | | Ozone and Emissions Considerations | |
-| | 083-700 | | Control and Modulation | |
-| | 083-800 | | Demonstrations and Flight Evidence | |
-| | 083-900 | | Evidence Status and Graduation Tracking | |
-| | | 083-980 | Delta | |
+| 083 | | | Electroaerodynamic and Ionic Propulsion | Electroaerodynamic and ionic propulsion, of maturity class M2: the physics of thrust, electrodes and emitters, high-voltage generation, atmospheric effects, scaling, ozone and emissions, control, demonstrations, and evidence status. |
+| | 083-000 | | General Information | What applies to the chapter as a whole. |
+| | 083-100 | | EAD Physics and Thrust Generation | The physics of electroaerodynamic thrust and its generation. |
+| | 083-200 | | Electrode and Emitter Architectures | Architectures of electrodes and emitters. |
+| | 083-300 | | High Voltage Generation Interfaces | The interfaces with the generation of high voltage. |
+| | 083-400 | | Atmospheric and Environmental Effects | Atmospheric and environmental effects on ionic thrust. |
+| | 083-500 | | Scaling Laws and Limits | Laws of scaling and their limits. |
+| | 083-600 | | Ozone and Emissions Considerations | Considerations of ozone and other emissions. |
+| | 083-700 | | Control and Modulation | Control and modulation of ionic thrust. |
+| | 083-800 | | Demonstrations and Flight Evidence | Demonstrations and flight evidence. |
+| | 083-900 | | Evidence Status and Graduation Tracking | The closure group of the chapter: the evidence status of the concepts and the tracking of their graduation, with its glossary and register, as `000-050` defines the closure group. |
+| | | 083-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.9.5 Chapter [`084`](080-089_Alternative-and-Quantum-Propulsion/084_Beamed-and-Remote-Energy-Propulsion/README.md) — Beamed and Remote Energy Propulsion
 
@@ -2324,19 +2324,19 @@ Table 81. Chapter 084 — Beamed and Remote Energy Propulsion
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 084 | | | Beamed and Remote Energy Propulsion | |
-| | 084-000 | | General Information | |
-| | 084-100 | | Laser Power Beaming Concepts | |
-| | 084-200 | | Microwave Power Beaming Concepts | |
-| | 084-300 | | Onboard Reception and Conversion | |
-| | | 084-310 | Photovoltaic and Ambient Energy Harvesting | |
-| | 084-400 | | Beam Safety and Airspace Considerations | |
-| | 084-500 | | Ground Infrastructure Interfaces | |
-| | 084-600 | | Pointing Tracking and Link Management | |
-| | 084-700 | | Atmospheric Propagation Effects | |
-| | 084-800 | | Demonstrations and Evidence | |
-| | 084-900 | | Evidence Status and Graduation Tracking | |
-| | | 084-980 | Delta | |
+| 084 | | | Beamed and Remote Energy Propulsion | Propulsion by beamed and remote energy, of maturity class M2: laser and microwave beaming, onboard reception and conversion, ambient harvesting, beam safety and airspace, ground infrastructure, pointing and tracking, propagation, demonstrations, and evidence status. |
+| | 084-000 | | General Information | What applies to the chapter as a whole. |
+| | 084-100 | | Laser Power Beaming Concepts | Concepts of power beaming by laser. |
+| | 084-200 | | Microwave Power Beaming Concepts | Concepts of power beaming by microwave. |
+| | 084-300 | | Onboard Reception and Conversion | Reception of beamed power on board, and its conversion. |
+| | | 084-310 | Photovoltaic and Ambient Energy Harvesting | Photovoltaic harvesting and the harvesting of ambient energy. |
+| | 084-400 | | Beam Safety and Airspace Considerations | The safety of beams, and considerations of airspace. |
+| | 084-500 | | Ground Infrastructure Interfaces | The interfaces with ground infrastructure. |
+| | 084-600 | | Pointing Tracking and Link Management | Pointing, tracking and management of the link. |
+| | 084-700 | | Atmospheric Propagation Effects | Effects of atmospheric propagation on the beam. |
+| | 084-800 | | Demonstrations and Evidence | Demonstrations and evidence. |
+| | 084-900 | | Evidence Status and Graduation Tracking | The closure group of the chapter: the evidence status of the concepts and the tracking of their graduation, with its glossary and register, as `000-050` defines the closure group. |
+| | | 084-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.9.6 Chapter [`085`](080-089_Alternative-and-Quantum-Propulsion/085_Superconducting-and-Cryo-Electric-Propulsion/README.md) — Superconducting and Cryo Electric Propulsion
 
@@ -2344,18 +2344,18 @@ Table 82. Chapter 085 — Superconducting and Cryo Electric Propulsion
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 085 | | | Superconducting and Cryo Electric Propulsion | |
-| | 085-000 | | General Information | |
-| | 085-100 | | Superconducting Machine Concepts | |
-| | 085-200 | | Cryogenic Power Transmission | |
-| | 085-300 | | Cryocooler and Thermal Architecture | |
-| | 085-400 | | Quench Detection and Protection | |
-| | 085-500 | | HTS Materials and Conductors | |
-| | 085-600 | | Weight and Efficiency Scaling | |
-| | 085-700 | | Integration with Cryogenic Carrier Systems | |
-| | 085-800 | | Demonstrators and Evidence | |
-| | 085-900 | | Evidence Status and Graduation Tracking | |
-| | | 085-980 | Delta | |
+| 085 | | | Superconducting and Cryo Electric Propulsion | Superconducting and cryo-electric propulsion, of maturity class M2, which graduates to `072` and `078`: superconducting machines, cryogenic transmission, cryocoolers, quench protection, superconducting materials, scaling, integration with cryogenic carriers, demonstrators, and evidence status. |
+| | 085-000 | | General Information | What applies to the chapter as a whole. |
+| | 085-100 | | Superconducting Machine Concepts | Concepts of superconducting machines. |
+| | 085-200 | | Cryogenic Power Transmission | Cryogenic transmission of power. |
+| | 085-300 | | Cryocooler and Thermal Architecture | Cryocoolers and the thermal architecture of cryogenic propulsion. |
+| | 085-400 | | Quench Detection and Protection | Detection of quench and protection against it. |
+| | 085-500 | | HTS Materials and Conductors | High-temperature superconducting materials and conductors. |
+| | 085-600 | | Weight and Efficiency Scaling | Scaling of weight and efficiency. |
+| | 085-700 | | Integration with Cryogenic Carrier Systems | Integration with the systems of a cryogenic carrier. |
+| | 085-800 | | Demonstrators and Evidence | Demonstrators and evidence. |
+| | 085-900 | | Evidence Status and Graduation Tracking | The closure group of the chapter: the evidence status of the concepts and the tracking of their graduation, with its glossary and register, as `000-050` defines the closure group. |
+| | | 085-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.9.7 Chapter [`086`](080-089_Alternative-and-Quantum-Propulsion/086_Quantum-Enabled-Propulsion-Analysis-and-Design/README.md) — Quantum Enabled Propulsion Analysis and Design
 
@@ -2363,18 +2363,18 @@ Table 83. Chapter 086 — Quantum Enabled Propulsion Analysis and Design
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 086 | | | Quantum Enabled Propulsion Analysis and Design | |
-| | 086-000 | | General Information | |
-| | 086-100 | | Quantum Chemistry for Combustion and Carriers | |
-| | 086-200 | | Quantum Approaches to Flow Simulation | |
-| | 086-300 | | Materials Discovery Support | |
-| | 086-400 | | Optimization of Propulsion Architectures | |
-| | 086-500 | | Hybrid Classical Quantum Workflows | |
-| | 086-600 | | Verification and Trust of Quantum Results | |
-| | 086-700 | | Toolchain and Access Models | |
-| | 086-800 | | Case Studies and Benchmarks | |
-| | 086-900 | | Evidence Status and Utility Assessment | |
-| | | 086-980 | Delta | |
+| 086 | | | Quantum Enabled Propulsion Analysis and Design | Analysis and design of propulsion with quantum computing, of maturity class M3: quantum chemistry, flow simulation, materials discovery, optimization of architectures, hybrid workflows, verification and trust of results, toolchains, case studies, and the assessment of utility. |
+| | 086-000 | | General Information | What applies to the chapter as a whole. |
+| | 086-100 | | Quantum Chemistry for Combustion and Carriers | Quantum chemistry for combustion and energy carriers. |
+| | 086-200 | | Quantum Approaches to Flow Simulation | Quantum approaches to the simulation of flow. |
+| | 086-300 | | Materials Discovery Support | Support to the discovery of materials. |
+| | 086-400 | | Optimization of Propulsion Architectures | Optimization of propulsion architectures. |
+| | 086-500 | | Hybrid Classical Quantum Workflows | Workflows that combine classical and quantum computing. |
+| | 086-600 | | Verification and Trust of Quantum Results | Verification of quantum results, and the trust they deserve. |
+| | 086-700 | | Toolchain and Access Models | Toolchains and models of access to quantum computing. |
+| | 086-800 | | Case Studies and Benchmarks | Case studies and benchmarks. |
+| | 086-900 | | Evidence Status and Utility Assessment | The closure group of the chapter: the evidence status and the assessment of utility, with its glossary and register, as `000-050` defines the closure group. |
+| | | 086-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.9.8 Chapter [`087`](080-089_Alternative-and-Quantum-Propulsion/087_Quantum-Sensing-and-Control-for-Propulsion/README.md) — Quantum Sensing and Control for Propulsion
 
@@ -2382,18 +2382,18 @@ Table 84. Chapter 087 — Quantum Sensing and Control for Propulsion
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 087 | | | Quantum Sensing and Control for Propulsion | |
-| | 087-000 | | General Information | |
-| | 087-100 | | Quantum Inertial and Timing for Propulsion Control | |
-| | 087-200 | | Quantum Magnetometry Applications | |
-| | 087-300 | | Quantum Enhanced Combustion Diagnostics | |
-| | 087-400 | | Cryogenic Co Location Synergies | |
-| | 087-500 | | Integration with Control Systems | |
-| | 087-600 | | Environmental Robustness | |
-| | 087-700 | | Certification Considerations for Quantum Sensors | |
-| | 087-800 | | Demonstrations and Evidence | |
-| | 087-900 | | Evidence Status and Utility Assessment | |
-| | | 087-980 | Delta | |
+| 087 | | | Quantum Sensing and Control for Propulsion | Quantum sensing and control for propulsion, of maturity class M3: inertial and timing sensing, magnetometry, combustion diagnostics, synergies with cryogenics, integration with control, environmental robustness, certification, demonstrations, and the assessment of utility. |
+| | 087-000 | | General Information | What applies to the chapter as a whole. |
+| | 087-100 | | Quantum Inertial and Timing for Propulsion Control | Quantum inertial and timing sensing for the control of propulsion. |
+| | 087-200 | | Quantum Magnetometry Applications | Applications of quantum magnetometry. |
+| | 087-300 | | Quantum Enhanced Combustion Diagnostics | Combustion diagnostics enhanced by quantum sensing. |
+| | 087-400 | | Cryogenic Co Location Synergies | Synergies of quantum sensors placed with cryogenic systems. |
+| | 087-500 | | Integration with Control Systems | Integration of quantum sensors with control systems. |
+| | 087-600 | | Environmental Robustness | Robustness of quantum sensors to the environment. |
+| | 087-700 | | Certification Considerations for Quantum Sensors | Considerations of certification for quantum sensors. |
+| | 087-800 | | Demonstrations and Evidence | Demonstrations and evidence. |
+| | 087-900 | | Evidence Status and Utility Assessment | The closure group of the chapter: the evidence status and the assessment of utility, with its glossary and register, as `000-050` defines the closure group. |
+| | | 087-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.9.9 Chapter [`088`](080-089_Alternative-and-Quantum-Propulsion/088_Quantum-Propulsion-Hypotheses/README.md) — Quantum Propulsion Hypotheses
 
@@ -2401,18 +2401,18 @@ Table 85. Chapter 088 — Quantum Propulsion Hypotheses
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 088 | | | Quantum Propulsion Hypotheses | |
-| | 088-000 | | General Information | |
-| | 088-100 | | Hypothesis Classes and Taxonomy | |
-| | 088-200 | | Physical Consistency Requirements | |
-| | 088-300 | | Falsifiability and Test Criteria | |
-| | 088-400 | | Known Claims Review Discipline | |
-| | 088-500 | | Energy and Momentum Accounting Requirements | |
-| | 088-600 | | Prohibited Claims and Guardrails | |
-| | 088-700 | | Literature and Watch Register | |
-| | 088-800 | | Evaluation Protocol | |
-| | 088-900 | | Status Register | |
-| | | 088-980 | Delta | |
+| 088 | | | Quantum Propulsion Hypotheses | An epistemic register of hypotheses of quantum propulsion, of maturity class M4, and nothing else: classes of hypothesis, requirements of physical consistency, falsifiability, review of known claims, accounting of energy and momentum, prohibited claims, a watch register, an evaluation protocol and status; no entry here is a technology. |
+| | 088-000 | | General Information | What applies to the chapter as a whole. |
+| | 088-100 | | Hypothesis Classes and Taxonomy | The classes and taxonomy of hypotheses. |
+| | 088-200 | | Physical Consistency Requirements | The requirements of physical consistency that a hypothesis must meet. |
+| | 088-300 | | Falsifiability and Test Criteria | The criteria of falsifiability and test of a hypothesis. |
+| | 088-400 | | Known Claims Review Discipline | The discipline of reviewing known claims. |
+| | 088-500 | | Energy and Momentum Accounting Requirements | The requirement that a hypothesis account for energy and momentum. |
+| | 088-600 | | Prohibited Claims and Guardrails | The claims that are prohibited, and the guardrails against them. |
+| | 088-700 | | Literature and Watch Register | The register of literature and watch. |
+| | 088-800 | | Evaluation Protocol | The protocol by which a hypothesis is evaluated. |
+| | 088-900 | | Status Register | The closure group of the chapter: the status register of the hypotheses, with its glossary and register, as `000-050` defines the closure group. |
+| | | 088-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.9.10 Chapter [`089`](080-089_Alternative-and-Quantum-Propulsion/089_Horizon-Scanning-and-Hypothesis-Register/README.md) — Horizon Scanning and Hypothesis Register
 
@@ -2420,18 +2420,18 @@ Table 86. Chapter 089 — Horizon Scanning and Hypothesis Register
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 089 | | | Horizon Scanning and Hypothesis Register | |
-| | 089-000 | | General Information | |
-| | 089-100 | | Intake and Screening Process | |
-| | 089-200 | | Classification into Maturity Classes | |
-| | 089-300 | | Registered Concepts Catalog | |
-| | 089-400 | | Nuclear Propulsion Considerations | |
-| | 089-500 | | Magnetohydrodynamic and Plasma Concepts | |
-| | 089-600 | | Bio Inspired and Unconventional Concepts | |
-| | 089-700 | | Cross Band Technology Watch | |
-| | 089-800 | | Periodic Review and Reporting | |
-| | 089-900 | | Register Evidence and Index | |
-| | | 089-980 | Delta | |
+| 089 | | | Horizon Scanning and Hypothesis Register | Horizon scanning and the register of hypotheses at intake: screening, classification into maturity classes M1 to M4, the catalogue of registered concepts, nuclear, magnetohydrodynamic, plasma, bio-inspired and other unconventional concepts, cross-band watch, and periodic review. |
+| | 089-000 | | General Information | What applies to the chapter as a whole. |
+| | 089-100 | | Intake and Screening Process | The process of intake and screening of concepts. |
+| | 089-200 | | Classification into Maturity Classes | Classification of concepts into maturity classes. |
+| | 089-300 | | Registered Concepts Catalog | The catalogue of registered concepts. |
+| | 089-400 | | Nuclear Propulsion Considerations | Considerations of nuclear propulsion. |
+| | 089-500 | | Magnetohydrodynamic and Plasma Concepts | Magnetohydrodynamic and plasma concepts. |
+| | 089-600 | | Bio Inspired and Unconventional Concepts | Bio-inspired and other unconventional concepts. |
+| | 089-700 | | Cross Band Technology Watch | Watch of technology across the bands. |
+| | 089-800 | | Periodic Review and Reporting | Periodic review and reporting. |
+| | 089-900 | | Register Evidence and Index | The closure group of the chapter: the evidence and index of the register, with its glossary and register, as `000-050` defines the closure group. |
+| | | 089-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 ### 3.10 Master range [`090–099`](090-099_Type-Specific-Architectures-and-Expansion/README.md) — Type Specific Architectures and Expansion
 
@@ -2441,22 +2441,22 @@ Table 87. Chapter 090 — General and Type Architecture Doctrine
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 090 | | | General and Type Architecture Doctrine | |
-| | 090-000 | | General Information | |
-| | 090-100 | | Range Scope and Non Duplication Doctrine | |
-| | 090-200 | | Type Chapter Structure and Uniform Template | |
-| | | 090-210 | Single Class Axis Rule | |
-| | | 090-220 | Energy Architecture Subdivision Grammar | |
-| | | 090-230 | Declared Attributes Crew and Autonomy | |
-| | | 090-240 | Plausibility Evidence Rule | |
-| | 090-300 | | Provisions and Constraints Grammar | |
-| | 090-400 | | Relationship to Functional Ranges | |
-| | 090-500 | | Relationship to Downstream Mapping Layers | |
-| | 090-600 | | Cross Class Comparison Framework | |
-| | 090-700 | | Safety and Certification Doctrine for Novel Types | |
-| | 090-800 | | Evidence Framework | |
-| | 090-900 | | Glossary and Controlled Vocabulary | |
-| | | 090-980 | Delta | |
+| 090 | | | General and Type Architecture Doctrine | The doctrine of master range 090–099 and of its type classes: scope and non-duplication, the uniform template of a type chapter, the grammar of provisions and constraints, the relationship with functional ranges and downstream layers, cross-class comparison, safety and certification of novel types, evidence, and the glossary. |
+| | 090-000 | | General Information | What applies to the chapter as a whole. |
+| | 090-100 | | Range Scope and Non Duplication Doctrine | The scope of the range, and the doctrine that a type chapter never duplicates a functional chapter. |
+| | 090-200 | | Type Chapter Structure and Uniform Template | The uniform template of a type chapter and its structure. |
+| | | 090-210 | Single Class Axis Rule | The rule that the type classes divide along a single axis. |
+| | | 090-220 | Energy Architecture Subdivision Grammar | The grammar of the subdivisions by energy architecture under the propulsion constraints of each class. |
+| | | 090-230 | Declared Attributes Crew and Autonomy | The attributes that a class declares, crew and autonomy included. |
+| | | 090-240 | Plausibility Evidence Rule | The rule for the plausibility evidence of a class. |
+| | 090-300 | | Provisions and Constraints Grammar | The grammar of the provisions and constraints that a class states. |
+| | 090-400 | | Relationship to Functional Ranges | The relationship of the type classes with the functional ranges. |
+| | 090-500 | | Relationship to Downstream Mapping Layers | The relationship of the type classes with the downstream mapping layers. |
+| | 090-600 | | Cross Class Comparison Framework | The framework of comparison across classes: criteria defined once for every class. |
+| | 090-700 | | Safety and Certification Doctrine for Novel Types | The doctrine of safety and certification for novel types. |
+| | 090-800 | | Evidence Framework | The framework of evidence of the type classes. |
+| | 090-900 | | Glossary and Controlled Vocabulary | The closure group of the chapter: the glossary and controlled vocabulary of the range, with its glossary and register, as `000-050` defines the closure group. |
+| | | 090-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.10.2 Chapter [`091`](090-099_Type-Specific-Architectures-and-Expansion/091_Blended-and-Hybrid-Wing-Body-Class/README.md) — Blended and Hybrid Wing Body Class
 
@@ -2464,25 +2464,25 @@ Table 88. Chapter 091 — Blended and Hybrid Wing Body Class
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 091 | | | Blended and Hybrid Wing Body Class | |
-| | 091-000 | | General Information | |
-| | 091-100 | | Class Definition and Variants | |
-| | 091-200 | | Configuration Geometry and Layout Provisions | |
-| | 091-300 | | Structural Integration Constraints | |
-| | 091-400 | | Propulsion Integration Constraints | |
-| | | 091-410 | Electrochemical Storage Electric | |
-| | | 091-420 | Electrochemical Conversion Electric | |
-| | | 091-430 | Hybrid Electric | |
-| | | 091-440 | Thermal Liquid Energy Carrier | |
-| | | 091-450 | Thermal Cryogenic Energy Carrier | |
-| | | 091-460 | Alternative and Emerging Propulsion | |
-| | 091-500 | | Systems Integration Constraints | |
-| | 091-600 | | Cabin Payload and Evacuation Provisions | |
-| | 091-700 | | Ground Operations and Airport Compatibility | |
-| | 091-800 | | Certification Basis Considerations | |
-| | 091-900 | | Class Evidence and Reference Configurations | |
-| | | 091-960 | Class Plausibility Evidence | |
-| | | 091-980 | Delta | |
+| 091 | | | Blended and Hybrid Wing Body Class | The type class of blended and hybrid wing bodies: its definition and variants, configuration provisions, constraints on structural, propulsion and systems integration, cabin and evacuation, ground operations, certification basis considerations and evidence; it references the functional chapters and never duplicates them. |
+| | 091-000 | | General Information | What applies to the chapter as a whole. |
+| | 091-100 | | Class Definition and Variants | The definition of the class and its variants. |
+| | 091-200 | | Configuration Geometry and Layout Provisions | The provisions of configuration geometry and layout of the class. |
+| | 091-300 | | Structural Integration Constraints | The constraints that the class places on structural integration, each pointing at the node it affects. |
+| | 091-400 | | Propulsion Integration Constraints | The constraints that the class places on propulsion integration, by energy architecture. |
+| | | 091-410 | Electrochemical Storage Electric | Propulsion integration of the class with electrochemical storage and electric drive. |
+| | | 091-420 | Electrochemical Conversion Electric | Propulsion integration of the class with electrochemical conversion and electric drive. |
+| | | 091-430 | Hybrid Electric | Propulsion integration of the class with hybrid-electric architectures. |
+| | | 091-440 | Thermal Liquid Energy Carrier | Propulsion integration of the class with a liquid energy carrier in thermal engines. |
+| | | 091-450 | Thermal Cryogenic Energy Carrier | Propulsion integration of the class with a cryogenic energy carrier in thermal engines. |
+| | | 091-460 | Alternative and Emerging Propulsion | Propulsion integration of the class with alternative and emerging propulsion. |
+| | 091-500 | | Systems Integration Constraints | The constraints that the class places on systems integration. |
+| | 091-600 | | Cabin Payload and Evacuation Provisions | The provisions of the class for cabin, payload and evacuation. |
+| | 091-700 | | Ground Operations and Airport Compatibility | Ground operations of the class and its compatibility with airports. |
+| | 091-800 | | Certification Basis Considerations | Considerations for the certification basis of the class. |
+| | 091-900 | | Class Evidence and Reference Configurations | The closure group of the chapter: the evidence of the class and its reference configurations, with its glossary and register, as `000-050` defines the closure group. |
+| | | 091-960 | Class Plausibility Evidence | The plausibility evidence of the class. |
+| | | 091-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.10.3 Chapter [`092`](090-099_Type-Specific-Architectures-and-Expansion/092_Advanced-Tube-and-Wing-Class/README.md) — Advanced Tube and Wing Class
 
@@ -2490,26 +2490,26 @@ Table 89. Chapter 092 — Advanced Tube and Wing Class
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 092 | | | Advanced Tube and Wing Class | |
-| | 092-000 | | General Information | |
-| | 092-100 | | Class Definition and Variants | |
-| | | 092-110 | Truss and Strut Braced Wing Variants | |
-| | 092-200 | | Configuration Geometry and Layout Provisions | |
-| | 092-300 | | Structural Integration Constraints | |
-| | 092-400 | | Propulsion Integration Constraints | |
-| | | 092-410 | Electrochemical Storage Electric | |
-| | | 092-420 | Electrochemical Conversion Electric | |
-| | | 092-430 | Hybrid Electric | |
-| | | 092-440 | Thermal Liquid Energy Carrier | |
-| | | 092-450 | Thermal Cryogenic Energy Carrier | |
-| | | 092-460 | Alternative and Emerging Propulsion | |
-| | 092-500 | | Systems Integration Constraints | |
-| | 092-600 | | Cabin Payload and Evacuation Provisions | |
-| | 092-700 | | Ground Operations and Airport Compatibility | |
-| | 092-800 | | Certification Basis Considerations | |
-| | 092-900 | | Class Evidence and Reference Configurations | |
-| | | 092-960 | Class Plausibility Evidence | |
-| | | 092-980 | Delta | |
+| 092 | | | Advanced Tube and Wing Class | The type class of advanced tubes and wings: its definition and variants, configuration provisions, constraints on structural, propulsion and systems integration, cabin and evacuation, ground operations, certification basis considerations and evidence; it references the functional chapters and never duplicates them. |
+| | 092-000 | | General Information | What applies to the chapter as a whole. |
+| | 092-100 | | Class Definition and Variants | The definition of the class and its variants. |
+| | | 092-110 | Truss and Strut Braced Wing Variants | Variants of the class with truss-braced or strut-braced wings. |
+| | 092-200 | | Configuration Geometry and Layout Provisions | The provisions of configuration geometry and layout of the class. |
+| | 092-300 | | Structural Integration Constraints | The constraints that the class places on structural integration, each pointing at the node it affects. |
+| | 092-400 | | Propulsion Integration Constraints | The constraints that the class places on propulsion integration, by energy architecture. |
+| | | 092-410 | Electrochemical Storage Electric | Propulsion integration of the class with electrochemical storage and electric drive. |
+| | | 092-420 | Electrochemical Conversion Electric | Propulsion integration of the class with electrochemical conversion and electric drive. |
+| | | 092-430 | Hybrid Electric | Propulsion integration of the class with hybrid-electric architectures. |
+| | | 092-440 | Thermal Liquid Energy Carrier | Propulsion integration of the class with a liquid energy carrier in thermal engines. |
+| | | 092-450 | Thermal Cryogenic Energy Carrier | Propulsion integration of the class with a cryogenic energy carrier in thermal engines. |
+| | | 092-460 | Alternative and Emerging Propulsion | Propulsion integration of the class with alternative and emerging propulsion. |
+| | 092-500 | | Systems Integration Constraints | The constraints that the class places on systems integration. |
+| | 092-600 | | Cabin Payload and Evacuation Provisions | The provisions of the class for cabin, payload and evacuation. |
+| | 092-700 | | Ground Operations and Airport Compatibility | Ground operations of the class and its compatibility with airports. |
+| | 092-800 | | Certification Basis Considerations | Considerations for the certification basis of the class. |
+| | 092-900 | | Class Evidence and Reference Configurations | The closure group of the chapter: the evidence of the class and its reference configurations, with its glossary and register, as `000-050` defines the closure group. |
+| | | 092-960 | Class Plausibility Evidence | The plausibility evidence of the class. |
+| | | 092-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.10.4 Chapter [`093`](090-099_Type-Specific-Architectures-and-Expansion/093_Regional-and-Commuter-Class/README.md) — Regional and Commuter Class
 
@@ -2517,25 +2517,25 @@ Table 90. Chapter 093 — Regional and Commuter Class
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 093 | | | Regional and Commuter Class | |
-| | 093-000 | | General Information | |
-| | 093-100 | | Class Definition and Variants | |
-| | 093-200 | | Configuration Geometry and Layout Provisions | |
-| | 093-300 | | Structural Integration Constraints | |
-| | 093-400 | | Propulsion Integration Constraints | |
-| | | 093-410 | Electrochemical Storage Electric | |
-| | | 093-420 | Electrochemical Conversion Electric | |
-| | | 093-430 | Hybrid Electric | |
-| | | 093-440 | Thermal Liquid Energy Carrier | |
-| | | 093-450 | Thermal Cryogenic Energy Carrier | |
-| | | 093-460 | Alternative and Emerging Propulsion | |
-| | 093-500 | | Systems Integration Constraints | |
-| | 093-600 | | Cabin Payload and Evacuation Provisions | |
-| | 093-700 | | Ground Operations and Airport Compatibility | |
-| | 093-800 | | Certification Basis Considerations | |
-| | 093-900 | | Class Evidence and Reference Configurations | |
-| | | 093-960 | Class Plausibility Evidence | |
-| | | 093-980 | Delta | |
+| 093 | | | Regional and Commuter Class | The type class of regional and commuter aircraft: its definition and variants, configuration provisions, constraints on structural, propulsion and systems integration, cabin and evacuation, ground operations, certification basis considerations and evidence; it references the functional chapters and never duplicates them. |
+| | 093-000 | | General Information | What applies to the chapter as a whole. |
+| | 093-100 | | Class Definition and Variants | The definition of the class and its variants. |
+| | 093-200 | | Configuration Geometry and Layout Provisions | The provisions of configuration geometry and layout of the class. |
+| | 093-300 | | Structural Integration Constraints | The constraints that the class places on structural integration, each pointing at the node it affects. |
+| | 093-400 | | Propulsion Integration Constraints | The constraints that the class places on propulsion integration, by energy architecture. |
+| | | 093-410 | Electrochemical Storage Electric | Propulsion integration of the class with electrochemical storage and electric drive. |
+| | | 093-420 | Electrochemical Conversion Electric | Propulsion integration of the class with electrochemical conversion and electric drive. |
+| | | 093-430 | Hybrid Electric | Propulsion integration of the class with hybrid-electric architectures. |
+| | | 093-440 | Thermal Liquid Energy Carrier | Propulsion integration of the class with a liquid energy carrier in thermal engines. |
+| | | 093-450 | Thermal Cryogenic Energy Carrier | Propulsion integration of the class with a cryogenic energy carrier in thermal engines. |
+| | | 093-460 | Alternative and Emerging Propulsion | Propulsion integration of the class with alternative and emerging propulsion. |
+| | 093-500 | | Systems Integration Constraints | The constraints that the class places on systems integration. |
+| | 093-600 | | Cabin Payload and Evacuation Provisions | The provisions of the class for cabin, payload and evacuation. |
+| | 093-700 | | Ground Operations and Airport Compatibility | Ground operations of the class and its compatibility with airports. |
+| | 093-800 | | Certification Basis Considerations | Considerations for the certification basis of the class. |
+| | 093-900 | | Class Evidence and Reference Configurations | The closure group of the chapter: the evidence of the class and its reference configurations, with its glossary and register, as `000-050` defines the closure group. |
+| | | 093-960 | Class Plausibility Evidence | The plausibility evidence of the class. |
+| | | 093-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.10.5 Chapter [`094`](090-099_Type-Specific-Architectures-and-Expansion/094_Rotorcraft-and-Powered-Lift-Class/README.md) — Rotorcraft and Powered Lift Class
 
@@ -2543,26 +2543,26 @@ Table 91. Chapter 094 — Rotorcraft and Powered Lift Class
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 094 | | | Rotorcraft and Powered Lift Class | |
-| | 094-000 | | General Information | |
-| | 094-100 | | Class Definition and Variants | |
-| | 094-200 | | Configuration Geometry and Layout Provisions | |
-| | 094-300 | | Structural Integration Constraints | |
-| | 094-400 | | Propulsion Integration Constraints | |
-| | | 094-410 | Electrochemical Storage Electric | |
-| | | 094-420 | Electrochemical Conversion Electric | |
-| | | 094-430 | Hybrid Electric | |
-| | | 094-440 | Thermal Liquid Energy Carrier | |
-| | | 094-450 | Thermal Cryogenic Energy Carrier | |
-| | | 094-460 | Alternative and Emerging Propulsion | |
-| | 094-500 | | Systems Integration Constraints | |
-| | 094-600 | | Cabin Payload and Evacuation Provisions | |
-| | 094-700 | | Ground Operations and Airport Compatibility | |
-| | | 094-710 | Vertiport and UAM Infrastructure Reference | |
-| | 094-800 | | Certification Basis Considerations | |
-| | 094-900 | | Class Evidence and Reference Configurations | |
-| | | 094-960 | Class Plausibility Evidence | |
-| | | 094-980 | Delta | |
+| 094 | | | Rotorcraft and Powered Lift Class | The type class of rotorcraft and powered lift: its definition and variants, configuration provisions, constraints on structural, propulsion and systems integration, cabin and evacuation, ground operations, certification basis considerations and evidence; it references the functional chapters and never duplicates them. |
+| | 094-000 | | General Information | What applies to the chapter as a whole. |
+| | 094-100 | | Class Definition and Variants | The definition of the class and its variants. |
+| | 094-200 | | Configuration Geometry and Layout Provisions | The provisions of configuration geometry and layout of the class. |
+| | 094-300 | | Structural Integration Constraints | The constraints that the class places on structural integration, each pointing at the node it affects. |
+| | 094-400 | | Propulsion Integration Constraints | The constraints that the class places on propulsion integration, by energy architecture. |
+| | | 094-410 | Electrochemical Storage Electric | Propulsion integration of the class with electrochemical storage and electric drive. |
+| | | 094-420 | Electrochemical Conversion Electric | Propulsion integration of the class with electrochemical conversion and electric drive. |
+| | | 094-430 | Hybrid Electric | Propulsion integration of the class with hybrid-electric architectures. |
+| | | 094-440 | Thermal Liquid Energy Carrier | Propulsion integration of the class with a liquid energy carrier in thermal engines. |
+| | | 094-450 | Thermal Cryogenic Energy Carrier | Propulsion integration of the class with a cryogenic energy carrier in thermal engines. |
+| | | 094-460 | Alternative and Emerging Propulsion | Propulsion integration of the class with alternative and emerging propulsion. |
+| | 094-500 | | Systems Integration Constraints | The constraints that the class places on systems integration. |
+| | 094-600 | | Cabin Payload and Evacuation Provisions | The provisions of the class for cabin, payload and evacuation. |
+| | 094-700 | | Ground Operations and Airport Compatibility | Ground operations of the class and its compatibility with airports. |
+| | | 094-710 | Vertiport and UAM Infrastructure Reference | The reference for the infrastructure of vertiports and urban air mobility. |
+| | 094-800 | | Certification Basis Considerations | Considerations for the certification basis of the class. |
+| | 094-900 | | Class Evidence and Reference Configurations | The closure group of the chapter: the evidence of the class and its reference configurations, with its glossary and register, as `000-050` defines the closure group. |
+| | | 094-960 | Class Plausibility Evidence | The plausibility evidence of the class. |
+| | | 094-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.10.6 Chapter [`095`](090-099_Type-Specific-Architectures-and-Expansion/095_Dedicated-Cargo-and-Logistics-Class/README.md) — Dedicated Cargo and Logistics Class
 
@@ -2570,25 +2570,25 @@ Table 92. Chapter 095 — Dedicated Cargo and Logistics Class
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 095 | | | Dedicated Cargo and Logistics Class | |
-| | 095-000 | | General Information | |
-| | 095-100 | | Class Definition and Variants | |
-| | 095-200 | | Configuration Geometry and Layout Provisions | |
-| | 095-300 | | Structural Integration Constraints | |
-| | 095-400 | | Propulsion Integration Constraints | |
-| | | 095-410 | Electrochemical Storage Electric | |
-| | | 095-420 | Electrochemical Conversion Electric | |
-| | | 095-430 | Hybrid Electric | |
-| | | 095-440 | Thermal Liquid Energy Carrier | |
-| | | 095-450 | Thermal Cryogenic Energy Carrier | |
-| | | 095-460 | Alternative and Emerging Propulsion | |
-| | 095-500 | | Systems Integration Constraints | |
-| | 095-600 | | Cabin Payload and Evacuation Provisions | |
-| | 095-700 | | Ground Operations and Airport Compatibility | |
-| | 095-800 | | Certification Basis Considerations | |
-| | 095-900 | | Class Evidence and Reference Configurations | |
-| | | 095-960 | Class Plausibility Evidence | |
-| | | 095-980 | Delta | |
+| 095 | | | Dedicated Cargo and Logistics Class | The type class of dedicated cargo and logistics aircraft: its definition and variants, configuration provisions, constraints on structural, propulsion and systems integration, cabin and evacuation, ground operations, certification basis considerations and evidence; it references the functional chapters and never duplicates them. |
+| | 095-000 | | General Information | What applies to the chapter as a whole. |
+| | 095-100 | | Class Definition and Variants | The definition of the class and its variants. |
+| | 095-200 | | Configuration Geometry and Layout Provisions | The provisions of configuration geometry and layout of the class. |
+| | 095-300 | | Structural Integration Constraints | The constraints that the class places on structural integration, each pointing at the node it affects. |
+| | 095-400 | | Propulsion Integration Constraints | The constraints that the class places on propulsion integration, by energy architecture. |
+| | | 095-410 | Electrochemical Storage Electric | Propulsion integration of the class with electrochemical storage and electric drive. |
+| | | 095-420 | Electrochemical Conversion Electric | Propulsion integration of the class with electrochemical conversion and electric drive. |
+| | | 095-430 | Hybrid Electric | Propulsion integration of the class with hybrid-electric architectures. |
+| | | 095-440 | Thermal Liquid Energy Carrier | Propulsion integration of the class with a liquid energy carrier in thermal engines. |
+| | | 095-450 | Thermal Cryogenic Energy Carrier | Propulsion integration of the class with a cryogenic energy carrier in thermal engines. |
+| | | 095-460 | Alternative and Emerging Propulsion | Propulsion integration of the class with alternative and emerging propulsion. |
+| | 095-500 | | Systems Integration Constraints | The constraints that the class places on systems integration. |
+| | 095-600 | | Cabin Payload and Evacuation Provisions | The provisions of the class for cabin, payload and evacuation. |
+| | 095-700 | | Ground Operations and Airport Compatibility | Ground operations of the class and its compatibility with airports. |
+| | 095-800 | | Certification Basis Considerations | Considerations for the certification basis of the class. |
+| | 095-900 | | Class Evidence and Reference Configurations | The closure group of the chapter: the evidence of the class and its reference configurations, with its glossary and register, as `000-050` defines the closure group. |
+| | | 095-960 | Class Plausibility Evidence | The plausibility evidence of the class. |
+| | | 095-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.10.7 Chapter [`096`](090-099_Type-Specific-Architectures-and-Expansion/096_High-Speed-and-Supersonic-Transport-Class/README.md) — High Speed and Supersonic Transport Class
 
@@ -2596,25 +2596,25 @@ Table 93. Chapter 096 — High Speed and Supersonic Transport Class
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 096 | | | High Speed and Supersonic Transport Class | |
-| | 096-000 | | General Information | |
-| | 096-100 | | Class Definition and Variants | |
-| | 096-200 | | Configuration Geometry and Layout Provisions | |
-| | 096-300 | | Structural Integration Constraints | |
-| | 096-400 | | Propulsion Integration Constraints | |
-| | | 096-410 | Electrochemical Storage Electric | |
-| | | 096-420 | Electrochemical Conversion Electric | |
-| | | 096-430 | Hybrid Electric | |
-| | | 096-440 | Thermal Liquid Energy Carrier | |
-| | | 096-450 | Thermal Cryogenic Energy Carrier | |
-| | | 096-460 | Alternative and Emerging Propulsion | |
-| | 096-500 | | Systems Integration Constraints | |
-| | 096-600 | | Cabin Payload and Evacuation Provisions | |
-| | 096-700 | | Ground Operations and Airport Compatibility | |
-| | 096-800 | | Certification Basis Considerations | |
-| | 096-900 | | Class Evidence and Reference Configurations | |
-| | | 096-960 | Class Plausibility Evidence | |
-| | | 096-980 | Delta | |
+| 096 | | | High Speed and Supersonic Transport Class | The type class of high-speed and supersonic transports: its definition and variants, configuration provisions, constraints on structural, propulsion and systems integration, cabin and evacuation, ground operations, certification basis considerations and evidence; it references the functional chapters and never duplicates them. |
+| | 096-000 | | General Information | What applies to the chapter as a whole. |
+| | 096-100 | | Class Definition and Variants | The definition of the class and its variants. |
+| | 096-200 | | Configuration Geometry and Layout Provisions | The provisions of configuration geometry and layout of the class. |
+| | 096-300 | | Structural Integration Constraints | The constraints that the class places on structural integration, each pointing at the node it affects. |
+| | 096-400 | | Propulsion Integration Constraints | The constraints that the class places on propulsion integration, by energy architecture. |
+| | | 096-410 | Electrochemical Storage Electric | Propulsion integration of the class with electrochemical storage and electric drive. |
+| | | 096-420 | Electrochemical Conversion Electric | Propulsion integration of the class with electrochemical conversion and electric drive. |
+| | | 096-430 | Hybrid Electric | Propulsion integration of the class with hybrid-electric architectures. |
+| | | 096-440 | Thermal Liquid Energy Carrier | Propulsion integration of the class with a liquid energy carrier in thermal engines. |
+| | | 096-450 | Thermal Cryogenic Energy Carrier | Propulsion integration of the class with a cryogenic energy carrier in thermal engines. |
+| | | 096-460 | Alternative and Emerging Propulsion | Propulsion integration of the class with alternative and emerging propulsion. |
+| | 096-500 | | Systems Integration Constraints | The constraints that the class places on systems integration. |
+| | 096-600 | | Cabin Payload and Evacuation Provisions | The provisions of the class for cabin, payload and evacuation. |
+| | 096-700 | | Ground Operations and Airport Compatibility | Ground operations of the class and its compatibility with airports. |
+| | 096-800 | | Certification Basis Considerations | Considerations for the certification basis of the class. |
+| | 096-900 | | Class Evidence and Reference Configurations | The closure group of the chapter: the evidence of the class and its reference configurations, with its glossary and register, as `000-050` defines the closure group. |
+| | | 096-960 | Class Plausibility Evidence | The plausibility evidence of the class. |
+| | | 096-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.10.8 Chapter [`097`](090-099_Type-Specific-Architectures-and-Expansion/097_Stratospheric-Platform-and-HAPS-Class/README.md) — Stratospheric Platform and HAPS Class
 
@@ -2622,25 +2622,25 @@ Table 94. Chapter 097 — Stratospheric Platform and HAPS Class
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 097 | | | Stratospheric Platform and HAPS Class | |
-| | 097-000 | | General Information | |
-| | 097-100 | | Class Definition and Variants | |
-| | 097-200 | | Configuration Geometry and Layout Provisions | |
-| | 097-300 | | Structural Integration Constraints | |
-| | 097-400 | | Propulsion Integration Constraints | |
-| | | 097-410 | Electrochemical Storage Electric | |
-| | | 097-420 | Electrochemical Conversion Electric | |
-| | | 097-430 | Hybrid Electric | |
-| | | 097-440 | Thermal Liquid Energy Carrier | |
-| | | 097-450 | Thermal Cryogenic Energy Carrier | |
-| | | 097-460 | Alternative and Emerging Propulsion | |
-| | 097-500 | | Systems Integration Constraints | |
-| | 097-600 | | Cabin Payload and Evacuation Provisions | |
-| | 097-700 | | Ground Operations and Airport Compatibility | |
-| | 097-800 | | Certification Basis Considerations | |
-| | 097-900 | | Class Evidence and Reference Configurations | |
-| | | 097-960 | Class Plausibility Evidence | |
-| | | 097-980 | Delta | |
+| 097 | | | Stratospheric Platform and HAPS Class | The type class of stratospheric platforms: its definition and variants, configuration provisions, constraints on structural, propulsion and systems integration, cabin and evacuation, ground operations, certification basis considerations and evidence; it references the functional chapters and never duplicates them. |
+| | 097-000 | | General Information | What applies to the chapter as a whole. |
+| | 097-100 | | Class Definition and Variants | The definition of the class and its variants. |
+| | 097-200 | | Configuration Geometry and Layout Provisions | The provisions of configuration geometry and layout of the class. |
+| | 097-300 | | Structural Integration Constraints | The constraints that the class places on structural integration, each pointing at the node it affects. |
+| | 097-400 | | Propulsion Integration Constraints | The constraints that the class places on propulsion integration, by energy architecture. |
+| | | 097-410 | Electrochemical Storage Electric | Propulsion integration of the class with electrochemical storage and electric drive. |
+| | | 097-420 | Electrochemical Conversion Electric | Propulsion integration of the class with electrochemical conversion and electric drive. |
+| | | 097-430 | Hybrid Electric | Propulsion integration of the class with hybrid-electric architectures. |
+| | | 097-440 | Thermal Liquid Energy Carrier | Propulsion integration of the class with a liquid energy carrier in thermal engines. |
+| | | 097-450 | Thermal Cryogenic Energy Carrier | Propulsion integration of the class with a cryogenic energy carrier in thermal engines. |
+| | | 097-460 | Alternative and Emerging Propulsion | Propulsion integration of the class with alternative and emerging propulsion. |
+| | 097-500 | | Systems Integration Constraints | The constraints that the class places on systems integration. |
+| | 097-600 | | Cabin Payload and Evacuation Provisions | The provisions of the class for cabin, payload and evacuation. |
+| | 097-700 | | Ground Operations and Airport Compatibility | Ground operations of the class and its compatibility with airports. |
+| | 097-800 | | Certification Basis Considerations | Considerations for the certification basis of the class. |
+| | 097-900 | | Class Evidence and Reference Configurations | The closure group of the chapter: the evidence of the class and its reference configurations, with its glossary and register, as `000-050` defines the closure group. |
+| | | 097-960 | Class Plausibility Evidence | The plausibility evidence of the class. |
+| | | 097-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.10.9 Chapter [`098`](090-099_Type-Specific-Architectures-and-Expansion/098_Family-Commonality-and-Derivative-Provisions/README.md) — Family Commonality and Derivative Provisions
 
@@ -2648,19 +2648,19 @@ Table 95. Chapter 098 — Family Commonality and Derivative Provisions
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 098 | | | Family Commonality and Derivative Provisions | |
-| | 098-000 | | General Information | |
-| | 098-100 | | Commonality Doctrine | |
-| | 098-200 | | Derivative Design Provisions | |
-| | 098-300 | | Shared Systems Strategies | |
-| | 098-400 | | Stretch and Shrink Provisions | |
-| | 098-500 | | Cross Class Family Considerations | |
-| | 098-600 | | Modular Cabin and Role Change Provisions | |
-| | 098-700 | | Certification of Derivatives | |
-| | 098-800 | | Family Evidence | |
-| | 098-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 098-910 | Family Reference Patterns | |
-| | | 098-980 | Delta | |
+| 098 | | | Family Commonality and Derivative Provisions | Commonality across a family and the provisions for derivatives: doctrine, derivative design, shared systems, stretch and shrink, families across classes, modular cabins and role change, certification of derivatives, and evidence. |
+| | 098-000 | | General Information | What applies to the chapter as a whole. |
+| | 098-100 | | Commonality Doctrine | The doctrine of commonality within a family. |
+| | 098-200 | | Derivative Design Provisions | Provisions in the design for derivatives. |
+| | 098-300 | | Shared Systems Strategies | Strategies for sharing systems within a family. |
+| | 098-400 | | Stretch and Shrink Provisions | Provisions for stretching and shrinking. |
+| | 098-500 | | Cross Class Family Considerations | Considerations of families across classes. |
+| | 098-600 | | Modular Cabin and Role Change Provisions | Provisions for a modular cabin and for changes of role. |
+| | 098-700 | | Certification of Derivatives | Certification of derivatives. |
+| | 098-800 | | Family Evidence | The evidence of families. |
+| | 098-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 098-910 | Family Reference Patterns | Reference patterns of families. |
+| | | 098-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.10.10 Chapter [`099`](090-099_Type-Specific-Architectures-and-Expansion/099_Expansion-Register-and-Class-Intake/README.md) — Expansion Register and Class Intake
 
@@ -2668,18 +2668,18 @@ Table 96. Chapter 099 — Expansion Register and Class Intake
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 099 | | | Expansion Register and Class Intake | |
-| | 099-000 | | General Information | |
-| | 099-100 | | Intake and Screening Process | |
-| | 099-200 | | Class Eligibility Criteria | |
-| | 099-300 | | Registered Candidate Classes | |
-| | 099-400 | | Reserved Class Slots | |
-| | 099-500 | | Cross Band Watch | |
-| | 099-600 | | Naming and Numbering Rules | |
-| | 099-700 | | Ratification Process | |
-| | 099-800 | | Periodic Review | |
-| | 099-900 | | Register Index | |
-| | | 099-980 | Delta | |
+| 099 | | | Expansion Register and Class Intake | The register of expansion and the intake of new type classes: screening, eligibility, registered candidates, reserved slots, cross-band watch, naming and numbering, ratification and periodic review. |
+| | 099-000 | | General Information | What applies to the chapter as a whole. |
+| | 099-100 | | Intake and Screening Process | The process of intake and screening of candidate classes. |
+| | 099-200 | | Class Eligibility Criteria | The criteria that make a class eligible. |
+| | 099-300 | | Registered Candidate Classes | The register of candidate classes. |
+| | 099-400 | | Reserved Class Slots | The slots reserved for future classes. |
+| | 099-500 | | Cross Band Watch | Watch across the bands. |
+| | 099-600 | | Naming and Numbering Rules | The rules for naming and numbering new classes. |
+| | 099-700 | | Ratification Process | The process by which a new class is ratified. |
+| | 099-800 | | Periodic Review | Periodic review of the register. |
+| | 099-900 | | Register Index | The closure group of the chapter: the index of the register, with its glossary and register, as `000-050` defines the closure group. |
+| | | 099-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 ## 4. Sources of the definitions
 
@@ -2700,8 +2700,8 @@ One row for each chapter that holds a definition: its state, the date of draftin
 | 010 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 010](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/010_Parking-Mooring-Storage-and-Return-to-Service) and the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `010-200` and `010-300`. |
 | 011 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 011](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/011_Placards-and-Markings) and the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `011-100`, `011-200`, `011-210`, `011-230`, `011-300`, `011-310`, `011-320`, `011-330` and `011-600`. |
 | 012 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 012](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/012_Servicing) and the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `012-100`, `012-120`, `012-140`, `012-150`, `012-200`, `012-210`, `012-220`, `012-240`, `012-250`, `012-300` and `012-310`. |
-| 017 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `017`, `017-100`, `017-200`, `017-300`, `017-400`, `017-500` and `017-600`. |
-| 018 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `018`, `018-100`, `018-200`, `018-300`, `018-400`, `018-500` and `018-600`. |
+| 017 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `017`, `017-100`, `017-200`, `017-300`, `017-400`, `017-500` and `017-600`. |
+| 018 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `018`, `018-100`, `018-200`, `018-300`, `018-400`, `018-500` and `018-600`. |
 | 020 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 020](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/020_Standard-Maintenance-Practices) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `020-200`, `020-300`, `020-400`, `020-500`, `020-510`, `020-520`, `020-600`, `020-670`, `020-700`, `020-800`, `020-810`, `020-850`, `020-860` and `020-870`. |
 | 021 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [README of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md) §1, §4 and notes c-2110, c-2150, c-2151 and c-2162; the [README of chapter 021](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/021_Air-Conditioning-Environmental-Control/README.md) and those of its nodes `021-100`, `021-510` and `021-900`, whose content the Delta `021-980` holds. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for `021-000`, `021-900` and `021-980`. Heritage names and configuration details of the source left out. |
 | 022 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 022](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/022_Auto-Flight) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `022-100`, `022-200`, `022-400` and `022-500`. |
@@ -2714,23 +2714,23 @@ One row for each chapter that holds a definition: its state, the date of draftin
 | 029 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 029](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/029_Actuation-and-Utility-Power) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 030 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 030](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/030_Ice-and-Rain-Protection) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `030-500` and `030-600`. |
 | 031 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 031](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/031_Indicating-and-Recording-Systems) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `031-120`, `031-130`, `031-140`, `031-150`, `031-160`, `031-170` and `031-700`. |
-| 032 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 032](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/032_Landing-Gear) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `032`, `032-100`, `032-110`, `032-120`, `032-200`, `032-210`, `032-220`, `032-300`, `032-310`, `032-320`, `032-330`, `032-340`, `032-350`, `032-400`, `032-410`, `032-440`, `032-470`, `032-490`, `032-500`, `032-520`, `032-530`, `032-600`, `032-610`, `032-620`, `032-630`, `032-700`, `032-910`, `032-920`, `032-930`, `032-950`, `032-970` and `032-990`. |
-| 033 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 033](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/033_Lights) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `033`, `033-100`, `033-110`, `033-120`, `033-150`, `033-200`, `033-210`, `033-220`, `033-230`, `033-240`, `033-250`, `033-260`, `033-270`, `033-280`, `033-290`, `033-300`, `033-310`, `033-320`, `033-330`, `033-400`, `033-410`, `033-420`, `033-430`, `033-440`, `033-450`, `033-460`, `033-470`, `033-500`, `033-510`, `033-910`, `033-920`, `033-930` and `033-950`. |
-| 034 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 034](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/034_Navigation) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `034`, `034-100`, `034-110`, `034-130`, `034-150`, `034-200`, `034-230`, `034-250`, `034-260`, `034-270`, `034-300`, `034-310`, `034-320`, `034-400`, `034-410`, `034-420`, `034-430`, `034-440`, `034-500`, `034-510`, `034-520`, `034-530`, `034-560`, `034-600`, `034-610`, `034-700`, `034-710`, `034-720`, `034-910`, `034-920`, `034-930` and `034-950`. |
-| 035 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 035](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/035_Oxygen) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `035`, `035-100`, `035-110`, `035-120`, `035-200`, `035-210`, `035-220`, `035-300`, `035-910` and `035-920`. |
-| 036 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 036](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/036_Pneumatic) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `036`, `036-100`, `036-110`, `036-120`, `036-130`, `036-140`, `036-150`, `036-200`, `036-300`, `036-910`, `036-920`, `036-930` and `036-950`. |
-| 037 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 037](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/037_Vacuum) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `037`, `037-100`, `037-200`, `037-300`, `037-910`, `037-920` and `037-930`. |
-| 038 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `038`, `038-100`, `038-200`, `038-300`, `038-400`, `038-500` and `038-600`. |
-| 039 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `039`, `039-200`, `039-300`, `039-400`, `039-500` and `039-600`. |
-| 040 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `040`, `040-100`, `040-200`, `040-300`, `040-400` and `040-500`. |
-| 041 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `041`, `041-100`, `041-200`, `041-300`, `041-400`, `041-500` and `041-600`. |
+| 032 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 032](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/032_Landing-Gear). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `032`, `032-100`, `032-110`, `032-120`, `032-200`, `032-210`, `032-220`, `032-300`, `032-310`, `032-320`, `032-330`, `032-340`, `032-350`, `032-400`, `032-410`, `032-440`, `032-470`, `032-490`, `032-500`, `032-520`, `032-530`, `032-600`, `032-610`, `032-620`, `032-630`, `032-700`, `032-910`, `032-920`, `032-930`, `032-950`, `032-970` and `032-990`. |
+| 033 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 033](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/033_Lights). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `033`, `033-100`, `033-110`, `033-120`, `033-150`, `033-200`, `033-210`, `033-220`, `033-230`, `033-240`, `033-250`, `033-260`, `033-270`, `033-280`, `033-290`, `033-300`, `033-310`, `033-320`, `033-330`, `033-400`, `033-410`, `033-420`, `033-430`, `033-440`, `033-450`, `033-460`, `033-470`, `033-500`, `033-510`, `033-910`, `033-920`, `033-930` and `033-950`. |
+| 034 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 034](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/034_Navigation). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `034`, `034-100`, `034-110`, `034-130`, `034-150`, `034-200`, `034-230`, `034-250`, `034-260`, `034-270`, `034-300`, `034-310`, `034-320`, `034-400`, `034-410`, `034-420`, `034-430`, `034-440`, `034-500`, `034-510`, `034-520`, `034-530`, `034-560`, `034-600`, `034-610`, `034-700`, `034-710`, `034-720`, `034-910`, `034-920`, `034-930` and `034-950`. |
+| 035 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 035](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/035_Oxygen). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `035`, `035-100`, `035-110`, `035-120`, `035-200`, `035-210`, `035-220`, `035-300`, `035-910` and `035-920`. |
+| 036 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 036](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/036_Pneumatic). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `036`, `036-100`, `036-110`, `036-120`, `036-130`, `036-140`, `036-150`, `036-200`, `036-300`, `036-910`, `036-920`, `036-930` and `036-950`. |
+| 037 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 037](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/037_Vacuum). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `037`, `037-100`, `037-200`, `037-300`, `037-910`, `037-920` and `037-930`. |
+| 038 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `038`, `038-100`, `038-200`, `038-300`, `038-400`, `038-500` and `038-600`. |
+| 039 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `039`, `039-200`, `039-300`, `039-400`, `039-500` and `039-600`. |
+| 040 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `040`, `040-100`, `040-200`, `040-300`, `040-400` and `040-500`. |
+| 041 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `041`, `041-100`, `041-200`, `041-300`, `041-400`, `041-500` and `041-600`. |
 | 042 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 042](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/042_Integrated-Modular-Avionics) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `042-500`. |
-| 043 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `043`, `043-100`, `043-200`, `043-300`, `043-400`, `043-500` and `043-600`. |
+| 043 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `043`, `043-100`, `043-200`, `043-300`, `043-400`, `043-500` and `043-600`. |
 | 044 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 044](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/044_Cabin-Systems) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 045 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 045](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/045_Onboard-Maintenance-Systems) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 046 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 046](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/046_Information-Systems) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 047 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 047](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/047_Inerting-and-Protective-Atmospheres) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
-| 048 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `048`, `048-100`, `048-200`, `048-500` and `048-600`. |
+| 048 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `048`, `048-100`, `048-200`, `048-500` and `048-600`. |
 | 049 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 049](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/049_Auxiliary-Power-Module) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 050 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 050](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/050_Cargo-and-Accessory-Compartments) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 051 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 051](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/051_Standard-Practices-Structures) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
@@ -2742,30 +2742,50 @@ One row for each chapter that holds a definition: its state, the date of draftin
 | 057 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 057](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/057_Wings) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 058 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 058](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/058_Advanced-and-Green-Structural-Systems) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 059 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 059](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/059_Programme-Structural-Interfaces) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
-| 060 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 060](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/060_General-and-Range-Doctrine) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `060`, `060-100`, `060-200`, `060-300`, `060-400`, `060-500`, `060-600`, `060-700`, `060-800` and `060-900`. |
-| 061 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 061](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/061_Powerplant-Installation-and-Nacelle-Integration) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `061`, `061-100`, `061-200`, `061-300`, `061-400`, `061-500`, `061-600`, `061-700`, `061-800` and `061-910`. |
-| 062 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 062](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/062_Combustion-Machinery) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `062`, `062-100`, `062-200`, `062-300`, `062-400`, `062-500`, `062-600`, `062-700`, `062-800` and `062-910`. |
-| 063 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 063](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/063_Combustion-Systems-for-Sustainable-Carriers) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `063`, `063-100`, `063-200`, `063-300`, `063-400`, `063-500`, `063-600`, `063-700`, `063-800` and `063-900`. |
-| 064 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 064](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/064_Carrier-Delivery-Metering-and-Conditioning) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `064`, `064-100`, `064-200`, `064-300`, `064-400`, `064-500`, `064-600`, `064-700`, `064-800` and `064-910`. |
-| 065 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 065](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/065_Engine-Air-and-Thermal-Management) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `065`, `065-100`, `065-200`, `065-300`, `065-400`, `065-500`, `065-600`, `065-700`, `065-800` and `065-900`. |
-| 066 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 066](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/066_Control-Monitoring-and-Indicating) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `066`, `066-100`, `066-200`, `066-300`, `066-400`, `066-500`, `066-600`, `066-700`, `066-800` and `066-900`. |
-| 067 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 067](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/067_Exhaust-Emissions-and-Contrail-Management) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `067`, `067-100`, `067-200`, `067-300`, `067-400`, `067-500`, `067-600`, `067-700`, `067-800` and `067-900`. |
-| 068 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 068](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/068_Turbogenerators-and-Power-Offtakes) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `068`, `068-100`, `068-200`, `068-300`, `068-400`, `068-500`, `068-600`, `068-700`, `068-800` and `068-900`. |
-| 069 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 069](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/069_Lubrication-Ignition-Starting-and-Accessories) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `069`, `069-100`, `069-200`, `069-300`, `069-400`, `069-500`, `069-600`, `069-700`, `069-800` and `069-900`. |
-| 070 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 070](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/070_General-and-Range-Doctrine) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `070`, `070-100`, `070-200`, `070-300`, `070-400`, `070-500`, `070-600`, `070-700`, `070-800` and `070-900`. |
-| 071 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 071](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/071_Propulsion-Architectures-and-Energy-Management) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `071`, `071-100`, `071-200`, `071-300`, `071-400`, `071-500`, `071-600`, `071-700`, `071-800` and `071-900`. |
-| 072 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 072](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/072_Electric-Machines-for-Propulsion) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `072`, `072-100`, `072-200`, `072-300`, `072-400`, `072-500`, `072-600`, `072-700`, `072-800` and `072-900`. |
-| 073 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 073](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/073_Power-Electronics-and-Conversion) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `073`, `073-100`, `073-200`, `073-300`, `073-400`, `073-500`, `073-600`, `073-700`, `073-800` and `073-900`. |
-| 074 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 074](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/074_Propulsion-Energy-Storage-Systems) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `074`, `074-100`, `074-200`, `074-300`, `074-400`, `074-500`, `074-600`, `074-700`, `074-800` and `074-900`. |
-| 075 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 075](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/075_Fuel-Cell-Electric-Powertrains) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `075`, `075-100`, `075-200`, `075-300`, `075-400`, `075-500`, `075-600`, `075-700`, `075-800` and `075-900`. |
-| 076 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 076](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/076_Propulsion-Power-Distribution-and-Protection) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `076`, `076-100`, `076-200`, `076-300`, `076-400`, `076-500`, `076-600`, `076-700`, `076-800` and `076-900`. |
-| 077 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 077](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/077_Electric-Propulsors-Installation-and-Distributed-Integration) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `077`, `077-100`, `077-110`, `077-200`, `077-210`, `077-220`, `077-230`, `077-300`, `077-400`, `077-500`, `077-520`, `077-530`, `077-600`, `077-610`, `077-700`, `077-710`, `077-720`, `077-800` and `077-900`. |
-| 078 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 078](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/078_Thermal-Management-of-Electric-Propulsion) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `078`, `078-100`, `078-200`, `078-300`, `078-400`, `078-500`, `078-600`, `078-700`, `078-800` and `078-900`. |
-| 079 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 079](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/079_High-Voltage-Safety-and-System-Evidence) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `079`, `079-100`, `079-200`, `079-300`, `079-400`, `079-500`, `079-600`, `079-700`, `079-800` and `079-900`. |
+| 060 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 060](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/060_General-and-Range-Doctrine). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `060`, `060-100`, `060-200`, `060-300`, `060-400`, `060-500`, `060-600`, `060-700`, `060-800` and `060-900`. |
+| 061 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 061](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/061_Powerplant-Installation-and-Nacelle-Integration). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `061`, `061-100`, `061-200`, `061-300`, `061-400`, `061-500`, `061-600`, `061-700`, `061-800` and `061-910`. |
+| 062 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 062](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/062_Combustion-Machinery). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `062`, `062-100`, `062-200`, `062-300`, `062-400`, `062-500`, `062-600`, `062-700`, `062-800` and `062-910`. |
+| 063 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 063](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/063_Combustion-Systems-for-Sustainable-Carriers). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `063`, `063-100`, `063-200`, `063-300`, `063-400`, `063-500`, `063-600`, `063-700`, `063-800` and `063-900`. |
+| 064 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 064](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/064_Carrier-Delivery-Metering-and-Conditioning). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `064`, `064-100`, `064-200`, `064-300`, `064-400`, `064-500`, `064-600`, `064-700`, `064-800` and `064-910`. |
+| 065 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 065](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/065_Engine-Air-and-Thermal-Management). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `065`, `065-100`, `065-200`, `065-300`, `065-400`, `065-500`, `065-600`, `065-700`, `065-800` and `065-900`. |
+| 066 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 066](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/066_Control-Monitoring-and-Indicating). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `066`, `066-100`, `066-200`, `066-300`, `066-400`, `066-500`, `066-600`, `066-700`, `066-800` and `066-900`. |
+| 067 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 067](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/067_Exhaust-Emissions-and-Contrail-Management). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `067`, `067-100`, `067-200`, `067-300`, `067-400`, `067-500`, `067-600`, `067-700`, `067-800` and `067-900`. |
+| 068 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 068](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/068_Turbogenerators-and-Power-Offtakes). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `068`, `068-100`, `068-200`, `068-300`, `068-400`, `068-500`, `068-600`, `068-700`, `068-800` and `068-900`. |
+| 069 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 069](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/069_Lubrication-Ignition-Starting-and-Accessories). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `069`, `069-100`, `069-200`, `069-300`, `069-400`, `069-500`, `069-600`, `069-700`, `069-800` and `069-900`. |
+| 070 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 070](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/070_General-and-Range-Doctrine). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `070`, `070-100`, `070-200`, `070-300`, `070-400`, `070-500`, `070-600`, `070-700`, `070-800` and `070-900`. |
+| 071 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 071](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/071_Propulsion-Architectures-and-Energy-Management). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `071`, `071-100`, `071-200`, `071-300`, `071-400`, `071-500`, `071-600`, `071-700`, `071-800` and `071-900`. |
+| 072 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 072](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/072_Electric-Machines-for-Propulsion). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `072`, `072-100`, `072-200`, `072-300`, `072-400`, `072-500`, `072-600`, `072-700`, `072-800` and `072-900`. |
+| 073 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 073](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/073_Power-Electronics-and-Conversion). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `073`, `073-100`, `073-200`, `073-300`, `073-400`, `073-500`, `073-600`, `073-700`, `073-800` and `073-900`. |
+| 074 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 074](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/074_Propulsion-Energy-Storage-Systems). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `074`, `074-100`, `074-200`, `074-300`, `074-400`, `074-500`, `074-600`, `074-700`, `074-800` and `074-900`. |
+| 075 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 075](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/075_Fuel-Cell-Electric-Powertrains). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `075`, `075-100`, `075-200`, `075-300`, `075-400`, `075-500`, `075-600`, `075-700`, `075-800` and `075-900`. |
+| 076 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 076](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/076_Propulsion-Power-Distribution-and-Protection). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `076`, `076-100`, `076-200`, `076-300`, `076-400`, `076-500`, `076-600`, `076-700`, `076-800` and `076-900`. |
+| 077 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 077](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/077_Electric-Propulsors-Installation-and-Distributed-Integration). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `077`, `077-100`, `077-110`, `077-200`, `077-210`, `077-220`, `077-230`, `077-300`, `077-400`, `077-500`, `077-520`, `077-530`, `077-600`, `077-610`, `077-700`, `077-710`, `077-720`, `077-800` and `077-900`. |
+| 078 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 078](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/078_Thermal-Management-of-Electric-Propulsion). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `078`, `078-100`, `078-200`, `078-300`, `078-400`, `078-500`, `078-600`, `078-700`, `078-800` and `078-900`. |
+| 079 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd` holds no more than the titles of this chapter: the [doctrine of chapter 079](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/079_High-Voltage-Safety-and-System-Evidence). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `079`, `079-100`, `079-200`, `079-300`, `079-400`, `079-500`, `079-600`, `079-700`, `079-800` and `079-900`. |
+| 080 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 080](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/080_General-Doctrine-Maturity-and-Graduation) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `080-100`, `080-200`, `080-300`, `080-400`, `080-500`, `080-600`, `080-700`, `080-800` and `080-900`. |
+| 081 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 081](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/081_Pressure-Gain-and-Detonation-Combustion) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `081-100`, `081-200`, `081-300`, `081-400`, `081-500`, `081-600`, `081-700`, `081-800` and `081-900`. |
+| 082 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 082](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/082_High-Speed-Airbreathing-Propulsion) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `082-100`, `082-200`, `082-300`, `082-400`, `082-500`, `082-600`, `082-700`, `082-800` and `082-900`. |
+| 083 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 083](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/083_Electroaerodynamic-and-Ionic-Propulsion) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `083-100`, `083-200`, `083-300`, `083-400`, `083-500`, `083-600`, `083-700`, `083-800` and `083-900`. |
+| 084 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 084](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/084_Beamed-and-Remote-Energy-Propulsion) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `084-100`, `084-200`, `084-300`, `084-310`, `084-400`, `084-500`, `084-600`, `084-700`, `084-800` and `084-900`. |
+| 085 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 085](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/085_Superconducting-and-Cryo-Electric-Propulsion) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `085-100`, `085-200`, `085-300`, `085-400`, `085-500`, `085-600`, `085-700`, `085-800` and `085-900`. |
+| 086 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 086](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/086_Quantum-Enabled-Propulsion-Analysis-and-Design) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `086-100`, `086-200`, `086-300`, `086-400`, `086-500`, `086-600`, `086-700`, `086-800` and `086-900`. |
+| 087 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 087](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/087_Quantum-Sensing-and-Control-for-Propulsion) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `087-100`, `087-200`, `087-300`, `087-400`, `087-500`, `087-600`, `087-700`, `087-800` and `087-900`. |
+| 088 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 088](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/088_Quantum-Propulsion-Hypotheses) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `088-100`, `088-200`, `088-300`, `088-400`, `088-500`, `088-600`, `088-700`, `088-800` and `088-900`. |
+| 089 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 089](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/089_Horizon-Scanning-and-Hypothesis-Register) and the [register of master range 080–089](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/080-089_Alternative-and-Quantum-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `089-100`, `089-200`, `089-300`, `089-400`, `089-500`, `089-600`, `089-700`, `089-800` and `089-900`. |
+| 090 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 090](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/090_General-and-Type-Architecture-Doctrine) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `090-100`, `090-200`, `090-210`, `090-220`, `090-230`, `090-240`, `090-300`, `090-400`, `090-500`, `090-600`, `090-700`, `090-800` and `090-900`. |
+| 091 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 091](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/091_Blended-and-Hybrid-Wing-Body-Class) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `091-100`, `091-200`, `091-300`, `091-400`, `091-410`, `091-420`, `091-430`, `091-440`, `091-450`, `091-460`, `091-500`, `091-600`, `091-700`, `091-800`, `091-900` and `091-960`. |
+| 092 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 092](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/092_Advanced-Tube-and-Wing-Class) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `092-100`, `092-110`, `092-200`, `092-300`, `092-400`, `092-410`, `092-420`, `092-430`, `092-440`, `092-450`, `092-460`, `092-500`, `092-600`, `092-700`, `092-800`, `092-900` and `092-960`. |
+| 093 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 093](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/093_Regional-and-Commuter-Class) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `093-100`, `093-200`, `093-300`, `093-400`, `093-410`, `093-420`, `093-430`, `093-440`, `093-450`, `093-460`, `093-500`, `093-600`, `093-700`, `093-800`, `093-900` and `093-960`. |
+| 094 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 094](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/094_Rotorcraft-and-Powered-Lift-Class) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `094-100`, `094-200`, `094-300`, `094-400`, `094-410`, `094-420`, `094-430`, `094-440`, `094-450`, `094-460`, `094-500`, `094-600`, `094-700`, `094-710`, `094-800`, `094-900` and `094-960`. |
+| 095 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 095](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/095_Unmanned-and-Optionally-Piloted-Cargo-Class) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `095-100`, `095-200`, `095-300`, `095-400`, `095-410`, `095-420`, `095-430`, `095-440`, `095-450`, `095-460`, `095-500`, `095-600`, `095-700`, `095-800`, `095-900` and `095-960`. |
+| 096 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 096](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/096_High-Speed-and-Supersonic-Transport-Class) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `096-100`, `096-200`, `096-300`, `096-400`, `096-410`, `096-420`, `096-430`, `096-440`, `096-450`, `096-460`, `096-500`, `096-600`, `096-700`, `096-800`, `096-900` and `096-960`. |
+| 097 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 097](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/097_Stratospheric-Platform-and-HAPS-Class) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `097-100`, `097-200`, `097-300`, `097-400`, `097-410`, `097-420`, `097-430`, `097-440`, `097-450`, `097-460`, `097-500`, `097-600`, `097-700`, `097-800`, `097-900` and `097-960`. |
+| 098 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 098](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/098_Family-Commonality-and-Derivative-Provisions) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `098-100`, `098-200`, `098-300`, `098-400`, `098-500`, `098-600`, `098-700`, `098-800` and `098-910`. |
+| 099 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 099](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/099_Expansion-Register-and-Class-Intake) and the [register of master range 090–099](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/090-099_Type-Specific-Architectures-and-Expansion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `099-100`, `099-200`, `099-300`, `099-400`, `099-500`, `099-600`, `099-700`, `099-800` and `099-900`. |
 
 ## Change log
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-09 | First issue: the breakdown of the tree, and the definitions of chapter 021 as a pilot |
-| 0.2.0 | 2026-12-09 | Definitions drafted for 75 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
+| 0.2.0 | 2026-12-09 | Definitions drafted for 95 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
