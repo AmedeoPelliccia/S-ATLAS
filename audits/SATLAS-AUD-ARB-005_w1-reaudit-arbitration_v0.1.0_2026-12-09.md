@@ -9,7 +9,7 @@
 | Object | Re-audit of pull request 5 by another model, report `Ri-audit-S-ATLAS-PR5-4271877` v1.0 of 2026-12-09 on head `4271877`, relayed by the authority. It asks for changes before merge: four reproduced findings, a navigation point on `028-130`, five source checks and a note on ISO/IEC 17025 |
 | Status | Arbitration. Nothing here is ratified |
 
-> **Planes.** The verdicts, the fixes and the review order are plane 2. The facts behind the source verdicts are recorded with their sources in [SATLAS-RES-BAND-001](../studies/research/band/SATLAS-RES-BAND-001_common-sources_v0.5.0_2026-12-09.md) 0.3.0 and in the [band register](../studies/research/band/stost_band.yaml).
+> **Planes.** The verdicts, the fixes and the review order are plane 2. The facts behind the source verdicts are recorded with their sources in [SATLAS-RES-BAND-001](https://github.com/AmedeoPelliccia/S-ATLAS/blob/e8e2f6e23c58c175aa4688096185155fd1ca1a49/studies/research/band/SATLAS-RES-BAND-001_common-sources_v0.3.0_2026-12-09.md) 0.3.0 and in the [band register](https://github.com/AmedeoPelliccia/S-ATLAS/blob/e8e2f6e23c58c175aa4688096185155fd1ca1a49/studies/research/band/stost_band.yaml).
 
 ---
 

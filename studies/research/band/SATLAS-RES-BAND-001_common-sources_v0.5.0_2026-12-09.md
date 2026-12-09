@@ -18,9 +18,9 @@
 
 The band register holds the sources that give the same answer, at a given stage, for every node of a profile. A chapter research reuses them and looks only for the sources specific to its own functions.
 
-- **Register:** 30 sources, 20 questions, 27 references at the root `S-ATLAS`, 3 findings and 3 events. The validator accepts it, and the views are identical under four hash seeds. The root README shows the 27 references in its section "Common sources by stage", a block generated from the register (binding §6). The binding requires that block, so lint T9 fails if it goes missing.
+- **Register:** 30 sources, 21 questions, 28 references (27 at the root `S-ATLAS`, B28 at `000-060`), 3 findings and 3 events. The validator accepts it, and the views are identical under four hash seeds. The root README shows the 27 references in its section "Common sources by stage", a block generated from the register (binding §6). The binding requires that block, so lint T9 fails if it goes missing.
 - **Status of the sources:** 19 verified on the publisher's or authority's page, 6 on a stored copy, 4 partly verified, 1 carried from the pilot register (§3).
-- **Inheritance:** every reference is opt-in and filtered by profile, so index and governance nodes below the root receive none. The trial nodes receive 25 candidates at `028-110` and `032-310` (system) and 19 at `032-110` (structure).
+- **Inheritance:** every reference is opt-in and filtered by profile, so index and governance nodes below the root receive none. The trial nodes receive 25 candidates at `028-110` and `032-310` (system), 19 at `032-110` (structure) and none at `000-060` (governance).
 - **Findings:**
   - G11: EASA recognises industry revision B of the development-assurance guidelines under the Special Condition VTOL, and an FAA issues list refers to it for transport aeroplanes; the other category frames are still to verify.
   - G12: no ecodesign requirement covering aircraft was found, for a product group or horizontal; whether a delegated act reaches aircraft parts is open.
@@ -110,7 +110,7 @@ Each finding records the searches that could have disproved it (§5).
 | `iso15288` | ISO/IEC/IEEE 15288:2023, edition 2 | V | process | `LC-A` life-cycle processes | — |
 | `iso29148` | ISO/IEC/IEEE 29148:2018, edition 2, confirmed in 2024 | V | process | `LC-A` requirements | Edition 3 is at DIS stage |
 | `s1000d` | S1000D, Issue 6 | V | process | None since 2026-12-09 | No longer the latest issue: event `s1000d-issue7`. B22 moved to Issue 7 (§8) |
-| `s1000d-7` | S1000D, Issue 7, 2026-07-16 | V(c) | process | `LC-A` information architecture, B22 since 2026-12-09 | Issue date and publishers read on the title page of the specification (search log, row 20); the release rests on S-Series news on a stored copy; the issue a programme adopts is its own choice |
+| `s1000d-7` | S1000D, Issue 7, 2026-07-16 | V(c) | process | `LC-A` information architecture (B22) and SNS mapping at `000-060` (B28), since 2026-12-09 | Issue date, publishers, Chap 8.2.5 and its Table 51 read on the copy supplied by the authority (search log, rows 24 and 25); the release rests on S-Series news on a stored copy; the issue a programme adopts is its own choice |
 | `ispec2200` | ATA iSpec 2200, Revision 2025.1 | V | process | `LC-A` information architecture | S-ATLAS codes are not ATA chapters |
 | `lca` | ISO 14040:2006, base edition | C | process | `LC-A` LCA boundary | Carried from the pilot register |
 | `arp4754b` | SAE ARP4754B / EUROCAE ED-79B, 2023-12-20 | V | process | `LC-B` development assurance | Event `air4757` |
@@ -198,7 +198,7 @@ Each finding records the searches that could have disproved it (§5).
 
 ### Search log
 
-Searches 1 to 12 ran on 2026-12-08 and searches 13 to 23 on 2026-12-09, after the re-audit of PR 5, with the search and fetch tools of the session. A result is what the tool returned, not a full reading of the page.
+Searches 1 to 12 ran on 2026-12-08 and searches 13 to 23 on 2026-12-09, after the re-audit of PR 5, with the search and fetch tools of the session. Rows 24 to 26 record the copy of S1000D Issue 7 supplied by the authority and a check that the authority reported. A result is what the tool returned, not a full reading of the page.
 
 | # | Finding | Query or page | Result |
 |---|---|---|---|
@@ -221,11 +221,13 @@ Searches 1 to 12 ran on 2026-12-08 and searches 13 to 23 on 2026-12-09, after th
 | 17 | Annex 19 | Fetch: ICAO catalogue, Supplement No. 11, stored copy | Annex 19, third edition, November 2025 |
 | 18 | Annex 19 | Fetch: ICAO APAC presentation of 2025, page 33 | Amendment 2 adopted on 2025-06-23, applicable on 2026-11-26 |
 | 19 | NASA | Fetch: PDF of NASA-STD-7009B, stored copy of 2026-12-08 | Revision B of 2024-03-05; Change 1 of 2016-12-07 belongs to Revision A |
-| 20 | S1000D | Read: title page of the specification, on the copy supplied by the authority, 2026-12-09 | `S1000D-B6865-01000-00`, Issue No. 7, dated 2026-07-16. Publishers: ASD, AIA and the ATA e-Business Program |
 | 20 | G11 | Fetch: EASA MOC-5 SC-VTOL, Issue 2 | Section 10(b) recognises ED-79B/ARP4754B for the aircraft and systems of FDAL A to D |
 | 21 | G11 | Fetch: FAA Transport Airplane Issues List, first quarter of 2026, stored copy of 2026-12-07 | Item T-0321: AC 20-174 addresses required aspects of ARP4754B |
 | 22 | G12 | Fetch: EUR-Lex PDF of Regulation (EU) 2024/1781, from character 100,000 | Articles 1(2), 5(7) and 18(3); aircraft are not named among the exclusions |
 | 23 | LC-G | Search: `ISO/IEC 17025:2017 general requirements ... edition 3 confirmed` | ISO catalogue: edition 3, confirmed in 2023, current |
+| 24 | S1000D | Read: title page of the specification, on the copy supplied by the authority, 2026-12-09 | `S1000D-B6865-01000-00`, Issue No. 7, dated 2026-07-16. Publishers: ASD, AIA and the ATA e-Business Program |
+| 25 | S1000D | Read: Chap 8.2.5, `DMC-S1000D-A-50-50-0000-00A-017A-D`, on the same copy, 2026-12-09 | Maintained SNS for air vehicles, engines and equipment; Table 51 defines system 68, integrated flight and propulsion controls |
+| 26 | S1000D | Reported by the authority, 2026-12-09 | The official catalogue identifies Issue 7 as current. Not read in this session |
 
 Not searched: the delegated acts adopted under Regulation (EU) 2024/1781, for G12; EUR-Lex and ICAO directly, for G13; the catalogues of standards bodies, because G12 and G13 are regulatory questions.
 
@@ -247,9 +249,9 @@ The register embeds `SATLAS-STOST-BND-001` at 0.5.0. The pilot register stays at
 |---|---|
 | Profiles | The eight profiles of PRP-002 v0.3.0 (D1). `navigation` stays as the profile of index nodes until C12 is decided, because the validator requires one profile per node. It is a register value, not a README field |
 | Roles | Thirteen class-level roles for process and frame decisions. All thirty roles of 0.2.0 are kept with the same IDs and labels |
-| Nodes | Eleven nodes: the root, ranges `020-029` and `030-039`, the lineage of `028-110`, and the lineages of `032-110` and `032-310`. They resolve identically at `5246b89` and at `main` (`234445e`) |
-| Trial nodes | The root `S-ATLAS`, whose README carries the common sources, and `028-110` (system), `032-110` (structure) and `032-310` (system). The profiles of the last three are working assumptions for the view; W2 assigns profiles under PRP-002 |
-| README blocks | `readme_blocks` lists `S-ATLAS`, so lint T9 fails if the block of the root README goes missing. The other trial nodes join the list when W2 drafts their READMEs |
+| Nodes | Fifteen nodes: the root, ranges `000-009`, `020-029` and `030-039`, and the lineages of `000-060`, `028-110`, `032-110` and `032-310`. They resolve at `5246b89` and at `main`; the four nodes of the lineage of `000-060` joined on 2026-12-09 |
+| Trial nodes | The root `S-ATLAS`, whose README carries the common sources; `000-060` (governance), where B28 records the maintained SNS of S1000D Issue 7; and `028-110` (system), `032-110` (structure) and `032-310` (system). The profiles of the last four are working assumptions for the view; W2 assigns profiles under PRP-002 |
+| README blocks | `readme_blocks` lists `S-ATLAS` and `000-060`, so lint T9 fails if either block goes missing. The other trial nodes join the list when W2 drafts their READMEs |
 
 ## 8. Points for the authority
 
@@ -273,7 +275,7 @@ For each candidate, W2 records an override: keep, narrow or suppress. Then it ad
 
 ## 10. What changed and what stays open
 
-**Changed in 0.5.0.** By decision of the authority on 2026-12-09, B22 names S1000D Issue 7 (`s1000d-7`) instead of Issue 6, and the review of `s1000d-issue7` is closed (§3, §6, §8). The views and the block of the root README are generated again.
+**Changed in 0.5.0.** By decision of the authority on 2026-12-09, B22 names S1000D Issue 7 (`s1000d-7`) instead of Issue 6, and the review of `s1000d-issue7` is closed (§3, §6, §8). The views and the block of the root README are generated again. At the request of the authority, before the merge: B28 records at `000-060` the maintained SNS of Issue 7, Chap 8.2.5 and its Table 51, so that R12 of that README goes through SToST; the register gains question `sns-mapping`, scope `maintained-sns` of `s1000d-7` and the lineage of `000-060`, which is a trial node with a README block (§1, §3, §7). The S1000D row of the search log, added in 0.4.0 under the number 20 that another row already had, is now row 24; rows 25 and 26 are new.
 
 **Changed in 0.4.0.** Ratified with decisions R1–R7 of SATLAS-RES-BRF-001 (§8). S1000D Issue 7: the issue date, 2026-07-16, and the three publishers are read on the title page of the specification (search log, row 20). The profiles cite PRP-002 v0.3.0.
 
@@ -314,7 +316,7 @@ The register gives the URL of each source. Pages read only for the refutation se
 
 | Version | Date | Change |
 |---|---|---|
-| 0.5.0 | 2026-12-09 | B22 moves to S1000D Issue 7 by decision of the authority; the review of `s1000d-issue7` is closed (§3, §6, §8) |
+| 0.5.0 | 2026-12-09 | B22 moves to S1000D Issue 7 by decision of the authority; the review of `s1000d-issue7` is closed (§3, §6, §8); B28 at `000-060`, the maintained SNS of Issue 7 (§1, §3, §7); search log rows 24 to 26 |
 | 0.4.0 | 2026-12-09 | Ratified with decisions R1–R7 of SATLAS-RES-BRF-001 (§8); S1000D Issue 7: issue date and publishers read on the title page of the specification (§3, search log row 20); profiles cite PRP-002 v0.3.0 |
 | 0.3.0 | 2026-12-09 | Re-audit of pull request 5 arbitrated (SATLAS-AUD-ARB-005): source cards of NASA-STD-7009B, Annex 19 and S1000D corrected; S1000D Issue 7 and its event; G11 perimeters; G12 closure; ISO/IEC 17025 status; binding 0.5.0 |
 | 0.2.0 | 2026-12-09 | Review of pull request 5 arbitrated (SATLAS-AUD-ARB-004); search log; README projection of the root |

@@ -3,7 +3,7 @@
 
 Document ID `SATLAS-STOST-BND-001` · Version `0.5.0` · Generated views · Draft
 Method `STOST-SPEC-001` v0.2.1 · Snapshot 2026-12-09
-Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `b7550c6ea6077f8604d13ae61f29a95c38d872f51747a5797a2a1033d0666f15`
+Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `c8474adfd405d87d8dd701a81aa72d59d4de36f763d0006684cf39bf60952f32`
 Taxonomy S-ATLAS at `5246b891c6e7367fe83a1c7177d5f29faecd2edf`
 
 Use the reference in the last column to find the source edition, its scope, the limit of the evidence and any open finding.
@@ -39,6 +39,12 @@ Use the reference in the last column to find the source edition, its scope, the 
 | LC-L | Safety management lead | Into which safety management system do the hazards and occurrences of this item flow in service? | Hazard and occurrence data of the item in the safety management system of the organisations concerned. | Safety management records of the operator and of the design and production organisations · [B19 · ICAO Annex 19](#b19) |
 | LC-M | Continuing airworthiness lead | Which rules govern the continuing airworthiness and maintenance of this item? | Maintenance programme and continuing airworthiness records of the item. | Continuing airworthiness records · [B20 · Regulation (EU) No 1321/2014](#b20) |
 | LC-N | End-of-life practitioner | Which practices govern the disassembly, reuse and recycling of this item at retirement? | End-of-life plan of the item with disassembly, parts disposition and recycling routes. | Programme end-of-life plan · [B27 · AFRA BMP for Disassembly / AFRA BMP for Recycling](#b27) |
+
+## 000-060 · Standards Alignment ATA iSpec 2200
+
+| Stage | Reader | Decision | Evidence needed | Home and reference |
+|---|---|---|---|---|
+| LC-A | Technical publications lead | Which standard numbering system do the data modules of the programme use, and how are the S-ATLAS codes mapped to it? | Programme business rules that name the SNS used and map each S-ATLAS code that a data module carries. | Programme publication architecture · [B28 · S1000D](#b28) |
 
 ## 028-110 · Primary Storage Unit
 
@@ -438,7 +444,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Coverage** Data modules, a common source database and business rules from which the programme's publications are produced.
 - **Limit** The issue adopted and the business rules belong to the programme. This reference names Issue 7, to which the authority moved it from Issue 6 on 2026-12-09; that closed the review of event s1000d-issue7.
 - **Evidence needed** Programme business rules, data module requirements list and the issue adopted.
-- **Source locator** The title page of the specification, read on the copy supplied by the authority on 2026-12-09, gives S1000D-B6865-01000-00, Issue No. 7, dated 2026-07-16, with ASD, AIA and the ATA e-Business Program as publishers. S-Series news item dated 10 September 2026 in the search index; the stored copy read shows no date. The S1000D Steering Committee released Issue 7, free to download from s1000d.org, with changes to the standard numbering system, the XML schemas, the data dictionary and the default BREX. The s1000d.org data dictionaries page lists the S1000D 7 Data Dictionary dated 2026-8-27. A change of the first digit marks a major revision (users.s1000d.org). The catalogue entry cited by the re-audit of PR 5 could not be read from this session.
+- **Source locator** The title page of the specification, read on the copy supplied by the authority on 2026-12-09, gives S1000D-B6865-01000-00, Issue No. 7, dated 2026-07-16, with ASD, AIA and the ATA e-Business Program as publishers. On the same copy, Chap 8.2.5 (DMC-S1000D-A-50-50-0000-00A-017A-D) holds the maintained SNS for air vehicles, engines and equipment, and its Table 51 defines system 68, integrated flight and propulsion controls. On 2026-12-09 the authority reported that the official catalogue identifies Issue 7 as current; that catalogue was not read in this session. S-Series news item dated 10 September 2026 in the search index; the stored copy read shows no date. The S1000D Steering Committee released Issue 7, free to download from s1000d.org, with changes to the standard numbering system, the XML schemas, the data dictionary and the default BREX. The s1000d.org data dictionaries page lists the S1000D 7 Data Dictionary dated 2026-8-27. A change of the first digit marks a major revision (users.s1000d.org). The catalogue entry cited by the re-audit of PR 5 could not be read from this session.
 - **Repeat the check** Read the S-Series news, s1000d.org and its data dictionaries page. Confirm the latest released issue.
 - [Supporting text or excerpt](<https://s1000d.org/?page_id=1003>)
 - **Use at S-ATLAS, LC-A** direct. Data modules, common source database and business rules for technical publications.
@@ -512,6 +518,18 @@ Use the reference in the last column to find the source edition, its scope, the 
 - **Use at 032-310, LC-N** inherited, candidate. Disassembly of aircraft and engines and management of the removed parts, Recycling of aircraft materials at the end of service life.
 - **G13 · open** An aircraft-specific end-of-life instrument, or an authority position that general waste law and industry practice suffice.
 
+### B28
+
+- **Source** [S1000D](<https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/>) · Issue 7.
+- **Owner** Technical publications lead.
+- **Coverage** Chap 8.2.5, the maintained SNS for air vehicles, engines and equipment, with two-character system codes and their subsystems, titles and definitions. Table 51 defines system 68, integrated flight and propulsion controls.
+- **Limit** The SNS used and the mapping of each S-ATLAS code belong to the business rules of the programme. S-ATLAS codes are not S1000D system codes, and the fit is of form only (000-060, section 4.1).
+- **Evidence needed** Programme business rules that name the SNS used and map each S-ATLAS code that a data module carries.
+- **Source locator** The title page of the specification, read on the copy supplied by the authority on 2026-12-09, gives S1000D-B6865-01000-00, Issue No. 7, dated 2026-07-16, with ASD, AIA and the ATA e-Business Program as publishers. On the same copy, Chap 8.2.5 (DMC-S1000D-A-50-50-0000-00A-017A-D) holds the maintained SNS for air vehicles, engines and equipment, and its Table 51 defines system 68, integrated flight and propulsion controls. On 2026-12-09 the authority reported that the official catalogue identifies Issue 7 as current; that catalogue was not read in this session. S-Series news item dated 10 September 2026 in the search index; the stored copy read shows no date. The S1000D Steering Committee released Issue 7, free to download from s1000d.org, with changes to the standard numbering system, the XML schemas, the data dictionary and the default BREX. The s1000d.org data dictionaries page lists the S1000D 7 Data Dictionary dated 2026-8-27. A change of the first digit marks a major revision (users.s1000d.org). The catalogue entry cited by the re-audit of PR 5 could not be read from this session.
+- **Repeat the check** Read Chap 8.2.5 of the issue adopted, and the table of each system that the mapping uses, such as Table 51 for system 68.
+- [Supporting text or excerpt](<https://s1000d.org/?page_id=1003>)
+- **Use at 000-060, LC-A** direct. Maintained SNS for air vehicles, engines and equipment, Chap 8.2.5.
+
 ## Process sources by stage
 
 | Stage | Source | Pilot nodes |
@@ -520,7 +538,7 @@ Use the reference in the last column to find the source edition, its scope, the 
 | LC-A | ISO/IEC/IEEE 29148:2018 | 028-110, 032-110, 032-310, S-ATLAS |
 | LC-A | ATA iSpec 2200 | 028-110, 032-110, 032-310, S-ATLAS |
 | LC-A | ISO 14040:2006 | S-ATLAS |
-| LC-A | S1000D | 028-110, 032-110, 032-310, S-ATLAS |
+| LC-A | S1000D | 000-060, 028-110, 032-110, 032-310, S-ATLAS |
 | LC-B | SAE ARP4754B, EUROCAE ED-79B | 028-110, 032-310, S-ATLAS |
 | LC-B | SAE ARP4761A, EUROCAE ED-135 | 028-110, 032-310, S-ATLAS |
 | LC-C | SAE EIA-649C | 028-110, 032-110, 032-310, S-ATLAS |
