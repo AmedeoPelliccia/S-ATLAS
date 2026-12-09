@@ -1257,28 +1257,28 @@ Table 47. Chapter 050 — Cargo and Accessory Compartments
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 050 | | | Cargo and Accessory Compartments | |
-| | 050-000 | | General | |
-| | 050-100 | | Cargo Compartments | |
-| | | 050-110 | Forward Cargo Compartment | |
-| | | 050-120 | Aft Cargo Compartment | |
-| | | 050-130 | Bulk and Special Compartments | |
-| | 050-200 | | Cargo Loading and Restraint | |
-| | | 050-210 | Loading and Retrieval Provisions | |
-| | | 050-220 | Restraint Nets and Tie Downs | |
-| | 050-300 | | Cargo Compartment Fittings | |
-| | | 050-310 | Linings Ceilings and Floor Finishing | |
-| | | 050-320 | Partitions and Spill Barriers | |
-| | 050-500 | | Accessory Compartments | |
-| | | 050-510 | Equipment Compartment Provisions | |
-| | | 050-520 | APM Compartment Provisions | |
-| | | 050-530 | Energy Carrier Bay Provisions | |
-| | | 050-540 | Secure Stowage Provisions | |
-| | 050-600 | | Compartment Insulation | |
-| | | 050-610 | Thermal Acoustic Blankets | |
-| | | 050-620 | Cryogenic Zone Insulation Interfaces | |
-| | 050-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 050-980 | Delta | |
+| 050 | | | Cargo and Accessory Compartments | Cargo and accessory compartments as fitted volumes: their linings, barriers, partitions, nets, loading provisions and insulation; their structure, fire protection and ventilation belong to other chapters. |
+| | 050-000 | | General | What applies to the chapter as a whole: the register of compartments, the doctrine of fitted volumes, placarding and the classification of compartments. |
+| | 050-100 | | Cargo Compartments | The cargo compartments as fitted volumes: their classes and the provisions of each volume. |
+| | | 050-110 | Forward Cargo Compartment | The forward cargo compartment: its volume, class provisions and fittings. |
+| | | 050-120 | Aft Cargo Compartment | The aft cargo compartment: its volume, class provisions and fittings. |
+| | | 050-130 | Bulk and Special Compartments | The bulk compartment and the volumes for special stowage. |
+| | 050-200 | | Cargo Loading and Restraint | Loading of cargo and its restraint within the compartments. |
+| | | 050-210 | Loading and Retrieval Provisions | Provisions for loading and retrieving cargo, and the conveyance of unit loads where fitted. |
+| | | 050-220 | Restraint Nets and Tie Downs | Cargo nets, door nets, crew-luggage nets and tie-down fittings, with their attachment provisions. |
+| | 050-300 | | Cargo Compartment Fittings | The linings, barriers and partitions fitted to the cargo volumes. |
+| | | 050-310 | Linings Ceilings and Floor Finishing | Sidewall and door linings, ceilings, protective covers and floor finishing of the cargo compartments, the fire-barrier linings included. |
+| | | 050-320 | Partitions and Spill Barriers | Partitions, bulkhead closures and water-spill barriers of the compartments. |
+| | 050-500 | | Accessory Compartments | Fitted volumes other than cargo: equipment, module and secure stowage compartments. |
+| | | 050-510 | Equipment Compartment Provisions | The fitted provisions of the avionics and equipment compartments: linings, drip shields, access fittings and placards. |
+| | | 050-520 | APM Compartment Provisions | The fitted provisions of the compartment of the auxiliary power module. |
+| | | 050-530 | Energy Carrier Bay Provisions | The non-structural fitted provisions of the bay of the energy carrier: linings, drip and leak shields, and placarding. |
+| | | 050-540 | Secure Stowage Provisions | Secure stowage: safes and stowage volumes with controlled access. |
+| | 050-600 | | Compartment Insulation | Thermal and acoustic insulation of the compartments and of the areas next to them. |
+| | | 050-610 | Thermal Acoustic Blankets | Sets of thermal-acoustic insulation blankets, their retainers and the management of moisture. |
+| | | 050-620 | Cryogenic Zone Insulation Interfaces | The compartment-side insulation interfaces of cryogenic areas next to the storage of a cryogenic carrier. |
+| | 050-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 050-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: management of the compartments, namely provisions for monitoring their condition, sensing of load and occupancy, and records of their configuration that feed the digital product passport. |
 
 #### 3.6.2 Chapter [`051`](050-059_Primary-Structures-and-Programme-Interfaces/051_Standard-Practices-Structures/README.md) — Standard Practices Structures
 
@@ -1286,40 +1286,40 @@ Table 48. Chapter 051 — Standard Practices Structures
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 051 | | | Standard Practices Structures | |
-| | 051-000 | | General | |
-| | 051-100 | | Damage and Smoothness | |
-| | | 051-110 | Damage Assessment and Classification | |
-| | | 051-120 | Aerodynamic Smoothness | |
-| | | 051-130 | Corrosion and Environmental Degradation | |
-| | | 051-140 | Nondestructive Inspection Standards | |
-| | 051-200 | | Processes and Treatments | |
-| | | 051-210 | Surface Protection and Coatings | |
-| | | 051-220 | Sealing and Adhesive Bonding Processes | |
-| | | 051-230 | Additive and Advanced Manufacturing Processes | |
-| | 051-300 | | Materials Standards | |
-| | | 051-310 | Metallic Materials | |
-| | | 051-320 | Composite and Thermoplastic Materials | |
-| | | 051-330 | Cryogenic Compatible Materials and Sealants | |
-| | | 051-340 | Material Circularity and Traceability | |
-| | 051-400 | | Fastening and Joining Standards | |
-| | | 051-410 | Fastener Standards | |
-| | | 051-420 | Bonded Joint Standards | |
-| | | 051-430 | Welded Joint Standards | |
-| | 051-500 | | Standard Structural Design Elements | |
-| | | 051-510 | Splice and Butt Joint Standards | |
-| | | 051-520 | Cutout Reinforcement Standards | |
-| | | 051-530 | Shear Tie and Clip Standards | |
-| | | 051-540 | Lug and Fitting Standards | |
-| | 051-600 | | Control Surface Balancing | |
-| | 051-700 | | Standard Repairs | |
-| | | 051-710 | Metallic Repair Standards | |
-| | | 051-720 | Composite Repair Standards | |
-| | 051-800 | | Electrical Bonding and Protection | |
-| | | 051-810 | Bonding and Grounding Standards | |
-| | | 051-820 | Lightning and EMI Protection Standards | |
-| | 051-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 051-980 | Delta | |
+| 051 | | | Standard Practices Structures | Standard practices of structures: damage and smoothness, processes and treatments, materials, fastening and joining, standard design elements, balancing of control surfaces, standard repairs, and electrical bonding and protection. |
+| | 051-000 | | General | What applies to the chapter as a whole: classification of structure, categories of repair, inspection requirements of repairs, and the doctrine of environmental effects. |
+| | 051-100 | | Damage and Smoothness | Assessment of damage and degradation, and the requirements of aerodynamic smoothness. |
+| | | 051-110 | Damage Assessment and Classification | Investigation and classification of damage, allowable damage, blend-out and crack arrest. |
+| | | 051-120 | Aerodynamic Smoothness | Requirements of aerodynamic smoothness: limits of waviness and mismatch, and the doctrine of areas critical to laminar flow. |
+| | | 051-130 | Corrosion and Environmental Degradation | Corrosion and environmental degradation: identification, removal, inspection and protection. |
+| | | 051-140 | Nondestructive Inspection Standards | Standards of nondestructive inspection for metallic and composite structure. |
+| | 051-200 | | Processes and Treatments | Process standards: protection, sealing, bonding and advanced manufacturing. |
+| | | 051-210 | Surface Protection and Coatings | Standards of protective treatments and coating processes. |
+| | | 051-220 | Sealing and Adhesive Bonding Processes | Standards of sealing processes, and the control of structural adhesive bonding. |
+| | | 051-230 | Additive and Advanced Manufacturing Processes | Qualification of the processes of additive manufacturing and of advanced forming and joining. |
+| | 051-300 | | Materials Standards | Standards of materials and the governance of their allowables. |
+| | | 051-310 | Metallic Materials | Standards and allowables of metallic materials. |
+| | | 051-320 | Composite and Thermoplastic Materials | Standards of composite and thermoplastic materials, weldable and recyclable thermoplastics included. |
+| | | 051-330 | Cryogenic Compatible Materials and Sealants | Standards of materials and sealants for cryogenic and flammable-gas environments, resistance to embrittlement included. |
+| | | 051-340 | Material Circularity and Traceability | The doctrine of materials at end of life, standards of recycled content, and the traceability of materials. |
+| | 051-400 | | Fastening and Joining Standards | Standards of joining technology. |
+| | | 051-410 | Fastener Standards | Standards of structural fasteners, their installation and torque, and the preparation of holes. |
+| | | 051-420 | Bonded Joint Standards | Standards of design and acceptance of structural bonded joints. |
+| | | 051-430 | Welded Joint Standards | Standards of welded and friction-stir joints in metallic and thermoplastic structure. |
+| | 051-500 | | Standard Structural Design Elements | Families of standard design elements that the product chapters use; their instances live in the product structure of `053`. |
+| | | 051-510 | Splice and Butt Joint Standards | Standard families of longitudinal splice straps, circumferential butt plates, shims and fillers. |
+| | | 051-520 | Cutout Reinforcement Standards | Standard families of doublers for door, window and systems cutouts. |
+| | | 051-530 | Shear Tie and Clip Standards | Standard families of shear ties, stringer clips and brackets for systems. |
+| | | 051-540 | Lug and Fitting Standards | Standard families of machined lugs and tension-bolted fittings. |
+| | 051-600 | | Control Surface Balancing | Standards of static and dynamic balancing of control surfaces, and their rebalancing after repair. |
+| | 051-700 | | Standard Repairs | Families of standard repairs. |
+| | | 051-710 | Metallic Repair Standards | Standard schemes of metallic repair and their acceptance criteria. |
+| | | 051-720 | Composite Repair Standards | Standards of bonded and bolted composite repair: scarf and patch families, cure and verification. |
+| | 051-800 | | Electrical Bonding and Protection | Standards of electrical bonding, grounding and protection against atmospheric electricity on composite primary structure. |
+| | | 051-810 | Bonding and Grounding Standards | Standards of bonding and grounding on composite structure, high-voltage return and fault paths included. |
+| | | 051-820 | Lightning and EMI Protection Standards | Standards of lightning strike protection and of shielding against electromagnetic interference for composite structure. |
+| | 051-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 051-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: governance of structural standards, namely their life-cycle control, governance of the allowables database, and evidence and traceability of their application. |
 
 #### 3.6.3 Chapter [`052`](050-059_Primary-Structures-and-Programme-Interfaces/052_Doors/README.md) — Doors
 
@@ -1327,66 +1327,66 @@ Table 49. Chapter 052 — Doors
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 052 | | | Doors | |
-| | 052-000 | | General | |
-| | | 052-010 | Door Classes Zoning and Doctrine | |
-| | | 052-020 | Common Seals and Retainers | |
-| | | 052-030 | Common Locking Pins and Ground Security | |
-| | | 052-040 | Openability and Rescue Doctrine | |
-| | 052-100 | | Passenger and Crew Doors | |
-| | | 052-110 | Door Skin and Structure | |
-| | | 052-120 | Hinge Support Arm and Guidance | |
-| | | 052-130 | Latching Box Mechanisms and Fittings | |
-| | | 052-140 | Vent Flaps and Residual Pressure Provisions | |
-| | | 052-150 | Dampers Deflectors and Assist | |
-| | | 052-160 | Emergency Opening and Power Assist | |
-| | | 052-170 | Slide Interface Girt Bar and Evacuation Provisions | |
-| | | 052-180 | Flight Deck Security Door | |
-| | 052-200 | | Emergency Exits and Escape Hatches | |
-| | | 052-210 | Hatch Skin and Structure | |
-| | | 052-220 | Hatch Latching and Locks | |
-| | | 052-230 | Hatch Seals | |
-| | | 052-240 | Ice Breakers and Environmental Provisions | |
-| | | 052-250 | Egress Path Structural Provisions | |
-| | 052-300 | | Cargo Doors | |
-| | | 052-310 | Cargo Door Structure | |
-| | | 052-320 | Cargo Door Hinge and Support | |
-| | | 052-330 | Cargo Latching Locking and Indication Provisions | |
-| | | 052-340 | Cargo Door Actuation Provisions | |
-| | | 052-350 | Cargo Door Seals and Environmental | |
-| | 052-400 | | Service and Access Doors | |
-| | | 052-410 | Service Door Classes | |
-| | | 052-420 | Access Panel Doors and Quick Release | |
-| | | 052-430 | Energy Service Access Doors | |
-| | | 052-440 | Avionics and Equipment Bay Doors | |
-| | 052-500 | | Integral Stairs and Boarding Provisions | |
-| | | 052-510 | Airstair Structure | |
-| | | 052-520 | Airstair Mechanism and Actuation | |
-| | | 052-530 | Boarding Interface and Ground Autonomy Provisions | |
-| | 052-600 | | Door Mechanisms Latching and Locking | |
-| | | 052-610 | Latch and Lock Architectures | |
-| | | 052-620 | Interlock and Safety Logic Provisions | |
-| | | 052-630 | Manual and Powered Actuation Classes | |
-| | | 052-640 | Mechanism Health and Rigging Provisions | |
-| | 052-700 | | Door State Sensing Monitoring and Alerting Interfaces | |
-| | | 052-710 | Position and Lock Sensing Provisions | |
-| | | 052-720 | Warning Interface Provisions | |
-| | | 052-730 | Cabin Pressure Interlock Interfaces | |
-| | | 052-740 | Data and Maintenance Interfaces | |
-| | 052-800 | | Door Seals Pressure Boundary and Environmental Interfaces | |
-| | | 052-810 | Primary Pressure Seals | |
-| | | 052-820 | Environmental Seals and Drainage | |
-| | | 052-830 | Acoustic and Thermal Sealing | |
-| | | 052-840 | Door Heating Interfaces | |
-| | 052-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 052-910 | More Electric Door Actuation | |
-| | | 052-920 | Lightweight and Thermoplastic Door Structures | |
-| | | 052-930 | Energy Carrier Bay Door Systems | |
-| | | 052-940 | Novel Egress Architectures for New Types | |
-| | | 052-950 | Smart Door Sensing and Health | |
-| | | 052-960 | Door Circularity and Disassembly | |
-| | | 052-970 | Advanced and Sustainable Door Architectures | |
-| | | 052-980 | Delta | |
+| 052 | | | Doors | Doors and their mechanisms as classes: passenger and crew doors, emergency exits and hatches, cargo, service and access doors, integral stairs, latching and locking, sensing and alerting interfaces, and seals. |
+| | 052-000 | | General | What applies to the chapter as a whole: door classes, plug and non-plug principles, common hardware, and the doctrine of opening and rescue. |
+| | | 052-010 | Door Classes Zoning and Doctrine | The doctrine of doors: plug and non-plug principles, the taxonomy of classes and its conventions. |
+| | | 052-020 | Common Seals and Retainers | Classes of seal and retainer hardware shared across door types. |
+| | | 052-030 | Common Locking Pins and Ground Security | Key locks, strap locks, pins and other hardware that secures doors on the ground. |
+| | | 052-040 | Openability and Rescue Doctrine | The doctrine of opening from outside, access for rescue, and marking. |
+| | 052-100 | | Passenger and Crew Doors | The class of passenger and crew doors: structure, guidance, mechanisms, residual-pressure provisions, assist and emergency opening. |
+| | | 052-110 | Door Skin and Structure | The skins, internal structure and fittings of doors, as a class. |
+| | | 052-120 | Hinge Support Arm and Guidance | Support arms, hinges and the structure of guidance kinematics. |
+| | | 052-130 | Latching Box Mechanisms and Fittings | Latch box mechanisms, shafts and their fittings. |
+| | | 052-140 | Vent Flaps and Residual Pressure Provisions | The structure of vent flaps and the protection against residual pressure. |
+| | | 052-150 | Dampers Deflectors and Assist | Dampers, airstream deflectors and elements that assist opening. |
+| | | 052-160 | Emergency Opening and Power Assist | Emergency opening systems as a class, with stored-energy and powered assist. |
+| | | 052-170 | Slide Interface Girt Bar and Evacuation Provisions | The girt bar, the attachment of the slide and the evacuation provisions of doors. |
+| | | 052-180 | Flight Deck Security Door | The class of reinforced flight deck doors: structure, locking and access control. |
+| | 052-200 | | Emergency Exits and Escape Hatches | Classes of escape hatches and emergency exits: structure, latching, seals and environmental provisions. |
+| | | 052-210 | Hatch Skin and Structure | The structural class of hatches, overwing types included. |
+| | | 052-220 | Hatch Latching and Locks | Latch and lock mechanisms of hatches. |
+| | | 052-230 | Hatch Seals | Sealing systems of hatches. |
+| | | 052-240 | Ice Breakers and Environmental Provisions | Ice breakers and environmental hardware of exits and hatches. |
+| | | 052-250 | Egress Path Structural Provisions | The structural provisions of egress paths on the side of doors and hatches. |
+| | 052-300 | | Cargo Doors | The class of cargo doors: structure, support, latching with indication, actuation provisions and sealing. |
+| | | 052-310 | Cargo Door Structure | The structural class of cargo doors. |
+| | | 052-320 | Cargo Door Hinge and Support | Hinges, supports and hold-open provisions of cargo doors. |
+| | | 052-330 | Cargo Latching Locking and Indication Provisions | Latch and lock trains of cargo doors, and the provisions for lock indication. |
+| | | 052-340 | Cargo Door Actuation Provisions | Provisions for powered actuation of cargo doors, of the more-electric class of `052-910`. |
+| | | 052-350 | Cargo Door Seals and Environmental | Sealing and drainage of cargo doors. |
+| | 052-400 | | Service and Access Doors | Service, access and equipment-bay doors as classes, access for servicing the energy carrier included. |
+| | | 052-410 | Service Door Classes | General classes of service doors and their hardware. |
+| | | 052-420 | Access Panel Doors and Quick Release | Classes of access doors with quick-release fasteners. |
+| | | 052-430 | Energy Service Access Doors | Access doors of the points where the energy carrier is received. |
+| | | 052-440 | Avionics and Equipment Bay Doors | Classes of doors of avionics and equipment bays. |
+| | 052-500 | | Integral Stairs and Boarding Provisions | Integral boarding stairs and the provisions for boarding without ground equipment. |
+| | | 052-510 | Airstair Structure | The structural class of integral stairs. |
+| | | 052-520 | Airstair Mechanism and Actuation | The mechanisms that deploy the stairs, and the provisions for their powered actuation. |
+| | | 052-530 | Boarding Interface and Ground Autonomy Provisions | Boarding interfaces that support an autonomous turnaround. |
+| | 052-600 | | Door Mechanisms Latching and Locking | Mechanism technology common to door classes: architectures of latches and locks, interlocks, actuation and rigging. |
+| | | 052-610 | Latch and Lock Architectures | Classes of latching and locking architecture, and the order in which they fail. |
+| | | 052-620 | Interlock and Safety Logic Provisions | Provisions of interlocks against residual pressure and against opening in flight. |
+| | | 052-630 | Manual and Powered Actuation Classes | Classes of manual, assisted and powered actuation. |
+| | | 052-640 | Mechanism Health and Rigging Provisions | Provisions for the rigging, wear and health of door mechanisms. |
+| | 052-700 | | Door State Sensing Monitoring and Alerting Interfaces | Sensing of the state of doors, and the interfaces for monitoring and alerting. |
+| | | 052-710 | Position and Lock Sensing Provisions | Provisions for sensing the position and lock state of doors, as classes. |
+| | | 052-720 | Warning Interface Provisions | The door-side interfaces to central warning; the function belongs to `031-500`. |
+| | | 052-730 | Cabin Pressure Interlock Interfaces | The interfaces to the pressurization interlocks of `021-320`. |
+| | | 052-740 | Data and Maintenance Interfaces | Door data sent to onboard maintenance in `045`. |
+| | 052-800 | | Door Seals Pressure Boundary and Environmental Interfaces | Sealing systems and environmental interfaces of doors: pressure seals, drainage, acoustic and thermal sealing, and heating interfaces. |
+| | | 052-810 | Primary Pressure Seals | Pressure seal systems of doors and their landings. |
+| | | 052-820 | Environmental Seals and Drainage | Weather sealing and drainage of doors. |
+| | | 052-830 | Acoustic and Thermal Sealing | Acoustic and thermal sealing of doors, interfacing the insulation of `025-800`. |
+| | | 052-840 | Door Heating Interfaces | The structural provisions of door heating; the function belongs to `030`. |
+| | 052-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 052-910 | More Electric Door Actuation | Electric actuation of doors, replacing stored-gas and pneumatic assist. |
+| | | 052-920 | Lightweight and Thermoplastic Door Structures | Door structures in thermoplastics and advanced composites. |
+| | | 052-930 | Energy Carrier Bay Door Systems | The doors of the bays of the energy carrier: sealing compatible with venting, and their safety provisions. |
+| | | 052-940 | Novel Egress Architectures for New Types | Door technology for the egress of unconventional configurations. |
+| | | 052-950 | Smart Door Sensing and Health | Embedded sensing and health monitoring of doors. |
+| | | 052-960 | Door Circularity and Disassembly | Design of doors for disassembly, and the identification of their materials. |
+| | | 052-970 | Advanced and Sustainable Door Architectures | Advanced and sustainable door architectures as a whole: more-electric actuation, lightweight structures, doors of energy-carrier bays, novel egress, smart sensing and circularity. |
+| | | 052-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.6.4 Chapter [`053`](050-059_Primary-Structures-and-Programme-Interfaces/053_Fuselage/README.md) — Fuselage
 
@@ -1394,77 +1394,77 @@ Table 50. Chapter 053 — Fuselage
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 053 | | | Fuselage | |
-| | 053-000 | | General | |
-| | | 053-010 | Fuselage General | |
-| | | 053-020 | Fuselage Protective Films and Tapes | |
-| | | 053-030 | Fuselage External Access Doors and Panels General | |
-| | | 053-040 | Fuselage Drains | |
-| | 053-100 | | Nose and Forward Fuselage Structure | |
-| | | 053-110 | Forward Fuselage Zone General | |
-| | | 053-120 | Nose Landing Gear Bay and Door Supports | |
-| | | 053-130 | Forward Avionics Compartment Structure | |
-| | | 053-140 | Radome and Diverters Attach Structure | |
-| | | 053-150 | Forward Fuselage Direct Vision Window | |
-| | | 053-160 | Forward Fuselage External Access Panels | |
-| | 053-200 | | Center Fuselage Structure | |
-| | | 053-210 | Center Fuselage Zone General | |
-| | | 053-220 | Wing to Fuselage Fairing | |
-| | | 053-230 | Main Landing Gear Wheelwell and Sealing | |
-| | | 053-240 | Antenna Provisions and Reinforcements | |
-| | | 053-250 | Middle Avionics Compartment Structure | |
-| | | 053-260 | Center Fuselage External Access and Service Doors | |
-| | 053-300 | | Aft Fuselage Structure | |
-| | | 053-310 | Rear Fuselage Zone General | |
-| | | 053-320 | Rear Fuselage Adjustable Rods | |
-| | | 053-330 | Tail Bumper | |
-| | | 053-340 | Rear Fuselage External Access Panels | |
-| | 053-400 | | Tailcone and Auxiliary Power Module Structure | |
-| | | 053-410 | Tailcone Zone General | |
-| | | 053-420 | Auxiliary Power Module Mounts and Support Struts | |
-| | | 053-430 | Auxiliary Power Module Firewall and Thermal Provisions | |
-| | | 053-440 | Rudder Root Aft Fairing | |
-| | | 053-450 | Tailcone External Access Panels | |
-| | 053-500 | | Fuselage Skin Panels and Doublers | |
-| | | 053-510 | Forward Fuselage Skin | |
-| | | 053-520 | Center Fuselage I Skin | |
-| | | 053-530 | Center Fuselage II Skin | |
-| | | 053-540 | Center Fuselage III Skin | |
-| | | 053-550 | Rear Fuselage Skin | |
-| | | 053-560 | Tailcone Skin | |
-| | 053-600 | | Frames Stringers and Longerons | |
-| | | 053-610 | Forward Fuselage Frames Stringers and Structures | |
-| | | 053-620 | Center Fuselage I Frames Stringers and Structures | |
-| | | 053-630 | Center Fuselage II Frames Stringers and Structures | |
-| | | 053-640 | Center Fuselage III Frames Stringers and Structures | |
-| | | 053-650 | Rear Fuselage Frames Stringers and Structures | |
-| | | 053-660 | Tailcone Frames Stringers and Structures | |
-| | | 053-670 | Window Formers and Surrounding Structure | |
-| | | 053-680 | Door Surrounding Structure | |
-| | 053-700 | | Floor and Pressure Deck Structure | |
-| | | 053-710 | Fuselage Floor Structure General | |
-| | | 053-720 | Forward Fuselage Floor Structure | |
-| | | 053-730 | Center Fuselage Floor Structure | |
-| | | 053-740 | Rear Fuselage Floor Structure | |
-| | | 053-750 | Floor Panels | |
-| | | 053-760 | Seat Tracks | |
-| | 053-800 | | Pressure Bulkheads and Major Attach Fittings | |
-| | | 053-810 | Forward Pressure Bulkhead | |
-| | | 053-820 | Rear Pressure Bulkhead | |
-| | | 053-830 | Forward Fuselage Landing Gear Fittings | |
-| | | 053-840 | Passenger and Service Door Frame Fittings and Plates | |
-| | | 053-850 | Cargo and Baggage Door Frame Fittings and Plates | |
-| | | 053-860 | Fuselage Plug Frame Fittings | |
-| | | 053-870 | Rear Fuselage to Stabilizer Attach Fittings | |
-| | | 053-880 | Door Sills | |
-| | 053-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 053-910 | Energy Carrier Bay Structure | |
-| | | 053-920 | Energy Carrier Crash Protection and Containment Interface | |
-| | | 053-930 | Energy Carrier Mount and Attach Fittings | |
-| | | 053-940 | Electric Energy Maintenance Compartment Structure | |
-| | | 053-950 | Vacated Auxiliary Energy Carrier Tank Compartment Footprint | |
-| | | 053-960 | Energy Carrier Structural Integration | |
-| | | 053-980 | Delta | |
+| 053 | | | Fuselage | The structure of the fuselage: nose, centre, aft and tailcone sections, skins and doublers, frames, stringers and longerons, floors, pressure bulkheads and major fittings, and the structural integration of the energy carrier. |
+| | 053-000 | | General | What applies to the fuselage as a whole: general information, protective films and tapes, access doors and panels, and drains. |
+| | | 053-010 | Fuselage General | General information on the fuselage. |
+| | | 053-020 | Fuselage Protective Films and Tapes | The protective films and tapes of the fuselage. |
+| | | 053-030 | Fuselage External Access Doors and Panels General | What applies to the external access doors and panels of the fuselage as a whole. |
+| | | 053-040 | Fuselage Drains | The drains of the fuselage. |
+| | 053-100 | | Nose and Forward Fuselage Structure | The structure of the nose and the forward fuselage. |
+| | | 053-110 | Forward Fuselage Zone General | What applies to the forward fuselage as a whole. |
+| | | 053-120 | Nose Landing Gear Bay and Door Supports | The bay of the nose landing gear and the supports of its doors. |
+| | | 053-130 | Forward Avionics Compartment Structure | The structure of the forward avionics compartment. |
+| | | 053-140 | Radome and Diverters Attach Structure | The structure that attaches the radome and its lightning diverters. |
+| | | 053-150 | Forward Fuselage Direct Vision Window | The direct vision window of the forward fuselage. |
+| | | 053-160 | Forward Fuselage External Access Panels | The external access panels of the forward fuselage. |
+| | 053-200 | | Center Fuselage Structure | The structure of the centre fuselage. |
+| | | 053-210 | Center Fuselage Zone General | What applies to the centre fuselage as a whole. |
+| | | 053-220 | Wing to Fuselage Fairing | The fairing between wing and fuselage. |
+| | | 053-230 | Main Landing Gear Wheelwell and Sealing | The wheel well of the main landing gear and its sealing. |
+| | | 053-240 | Antenna Provisions and Reinforcements | The structural provisions and reinforcements for antennas. |
+| | | 053-250 | Middle Avionics Compartment Structure | The structure of the middle avionics compartment. |
+| | | 053-260 | Center Fuselage External Access and Service Doors | The external access and service doors of the centre fuselage. |
+| | 053-300 | | Aft Fuselage Structure | The structure of the aft fuselage. |
+| | | 053-310 | Rear Fuselage Zone General | What applies to the rear fuselage as a whole. |
+| | | 053-320 | Rear Fuselage Adjustable Rods | The adjustable rods of the rear fuselage. |
+| | | 053-330 | Tail Bumper | The tail bumper. |
+| | | 053-340 | Rear Fuselage External Access Panels | The external access panels of the rear fuselage. |
+| | 053-400 | | Tailcone and Auxiliary Power Module Structure | The structure of the tailcone and of the installation of the auxiliary power module. |
+| | | 053-410 | Tailcone Zone General | What applies to the tailcone as a whole. |
+| | | 053-420 | Auxiliary Power Module Mounts and Support Struts | The mounts and support struts of the auxiliary power module. |
+| | | 053-430 | Auxiliary Power Module Firewall and Thermal Provisions | The firewall and thermal provisions of the auxiliary power module. |
+| | | 053-440 | Rudder Root Aft Fairing | The aft fairing at the root of the rudder. |
+| | | 053-450 | Tailcone External Access Panels | The external access panels of the tailcone. |
+| | 053-500 | | Fuselage Skin Panels and Doublers | The skin panels of the fuselage and their doublers. |
+| | | 053-510 | Forward Fuselage Skin | The skin of the forward fuselage. |
+| | | 053-520 | Center Fuselage I Skin | The skin of the first centre fuselage section. |
+| | | 053-530 | Center Fuselage II Skin | The skin of the second centre fuselage section. |
+| | | 053-540 | Center Fuselage III Skin | The skin of the third centre fuselage section. |
+| | | 053-550 | Rear Fuselage Skin | The skin of the rear fuselage. |
+| | | 053-560 | Tailcone Skin | The skin of the tailcone. |
+| | 053-600 | | Frames Stringers and Longerons | The frames, stringers and longerons of the fuselage. |
+| | | 053-610 | Forward Fuselage Frames Stringers and Structures | The frames, stringers and structures of the forward fuselage. |
+| | | 053-620 | Center Fuselage I Frames Stringers and Structures | The frames, stringers and structures of the first centre fuselage section. |
+| | | 053-630 | Center Fuselage II Frames Stringers and Structures | The frames, stringers and structures of the second centre fuselage section. |
+| | | 053-640 | Center Fuselage III Frames Stringers and Structures | The frames, stringers and structures of the third centre fuselage section. |
+| | | 053-650 | Rear Fuselage Frames Stringers and Structures | The frames, stringers and structures of the rear fuselage. |
+| | | 053-660 | Tailcone Frames Stringers and Structures | The frames, stringers and structures of the tailcone. |
+| | | 053-670 | Window Formers and Surrounding Structure | The window formers and the structure around windows. |
+| | | 053-680 | Door Surrounding Structure | The structure around doors. |
+| | 053-700 | | Floor and Pressure Deck Structure | The structure of floors and pressure decks. |
+| | | 053-710 | Fuselage Floor Structure General | What applies to the floor structure of the fuselage as a whole. |
+| | | 053-720 | Forward Fuselage Floor Structure | The floor structure of the forward fuselage. |
+| | | 053-730 | Center Fuselage Floor Structure | The floor structure of the centre fuselage. |
+| | | 053-740 | Rear Fuselage Floor Structure | The floor structure of the rear fuselage. |
+| | | 053-750 | Floor Panels | The floor panels. |
+| | | 053-760 | Seat Tracks | The seat tracks. |
+| | 053-800 | | Pressure Bulkheads and Major Attach Fittings | The pressure bulkheads and the major attach fittings of the fuselage. |
+| | | 053-810 | Forward Pressure Bulkhead | The forward pressure bulkhead. |
+| | | 053-820 | Rear Pressure Bulkhead | The rear pressure bulkhead. |
+| | | 053-830 | Forward Fuselage Landing Gear Fittings | The fittings of the landing gear in the forward fuselage. |
+| | | 053-840 | Passenger and Service Door Frame Fittings and Plates | The frame fittings and plates of passenger and service doors. |
+| | | 053-850 | Cargo and Baggage Door Frame Fittings and Plates | The frame fittings and plates of cargo and baggage doors. |
+| | | 053-860 | Fuselage Plug Frame Fittings | The fittings of the plug frames of the fuselage. |
+| | | 053-870 | Rear Fuselage to Stabilizer Attach Fittings | The fittings that attach the stabilizers to the rear fuselage. |
+| | | 053-880 | Door Sills | The sills of the doors. |
+| | 053-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 053-910 | Energy Carrier Bay Structure | The structure of the bay of the energy carrier. |
+| | | 053-920 | Energy Carrier Crash Protection and Containment Interface | The structural interface for crash protection and containment of the energy carrier. |
+| | | 053-930 | Energy Carrier Mount and Attach Fittings | The mounts and attach fittings of the storage of the energy carrier. |
+| | | 053-940 | Electric Energy Maintenance Compartment Structure | The structure of the compartment for maintaining electric energy storage. |
+| | | 053-950 | Vacated Auxiliary Energy Carrier Tank Compartment Footprint | The structural footprint of an auxiliary tank compartment that an energy carrier no longer uses. |
+| | | 053-960 | Energy Carrier Structural Integration | Structural integration of the energy carrier as a whole: its bay, crash protection and containment, mounts and fittings, and the compartments for its maintenance. |
+| | | 053-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.6.5 Chapter [`054`](050-059_Primary-Structures-and-Programme-Interfaces/054_Nacelles-Pylons-and-Propulsion-Integration-Structures/README.md) — Nacelles Pylons and Propulsion Integration Structures
 
@@ -1472,60 +1472,60 @@ Table 51. Chapter 054 — Nacelles Pylons and Propulsion Integration Structures
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 054 | | | Nacelles Pylons and Propulsion Integration Structures | |
-| | 054-000 | | General | |
-| | | 054-010 | Installation Zoning and Configuration Classes | |
-| | | 054-020 | Ownership and Interface Doctrine | |
-| | | 054-030 | Access and Openability Doctrine | |
-| | 054-100 | | Nacelle Structures | |
-| | | 054-110 | Nacelle Barrel and Frame Structure | |
-| | | 054-120 | Nacelle Skins and Acoustic Structure | |
-| | | 054-130 | Nacelle Fitting and Equipment Provisions | |
-| | | 054-140 | Nacelle Drain and Vent Structural Paths | |
-| | 054-200 | | Pylons Mounts and Support Structures | |
-| | | 054-210 | Pylon Primary Box Structure | |
-| | | 054-220 | Mount Structures and Fittings | |
-| | | 054-230 | Support Struts and Auxiliary Members | |
-| | | 054-240 | Pylon to Airframe Interface Structure | |
-| | | 054-250 | Pylon Systems Corridor Provisions | |
-| | 054-300 | | Dorsal and Embedded Propulsion Integration | |
-| | | 054-310 | Dorsal Support and Load Transfer Structure | |
-| | | 054-320 | Dorsal Fairings and Blending Structure | |
-| | | 054-330 | Embedded Inlet Structural Surrounds | |
-| | | 054-340 | Embedded Exhaust Structural Surrounds | |
-| | | 054-350 | Inter Propulsor and Multi Unit Integration Structure | |
-| | 054-400 | | Inlet and Exhaust Structural Interfaces | |
-| | | 054-410 | Inlet Lip and Duct Structure | |
-| | | 054-420 | Exhaust Surround and Shield Structure | |
-| | | 054-430 | Thrust Reverser Structural Interfaces | |
-| | | 054-440 | Auxiliary Intake and Vent Structural Openings | |
-| | 054-500 | | Attachments and Load Transfer Interfaces | |
-| | | 054-510 | Primary Load Path Architecture | |
-| | | 054-520 | Fuse Shear and Load Limiting Structure | |
-| | | 054-530 | Interface Control to Receiving Structure | |
-| | | 054-540 | Separation and Departure Considerations | |
-| | 054-600 | | Fire Thermal and Acoustic Protection Structures | |
-| | | 054-610 | Firewall Panels and Seals Structure | |
-| | | 054-620 | Thermal Barrier and Insulation Structure | |
-| | | 054-630 | Acoustic Treatment Structural Integration | |
-| | | 054-640 | Drainage and Leak Management Structural Provisions | |
-| | 054-700 | | Cowlings Fairings and Access Provisions | |
-| | | 054-710 | Cowl Doors and Latching Structure | |
-| | | 054-720 | Fixed Fairings and Panels | |
-| | | 054-730 | Access Doors and Quick Access Provisions | |
-| | | 054-740 | Surface Protection and Erosion Films | |
-| | 054-800 | | Aerodynamic and Aeroelastic Integration | |
-| | | 054-810 | Interference and Junction Shaping Structure | |
-| | | 054-820 | Pylon Nacelle Aeroelastic Characteristics | |
-| | | 054-830 | Vibration and Dynamic Environment Structure | |
-| | 054-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 054-910 | Cryogenic and Gaseous Carrier Installation Structural Provisions | |
-| | | 054-920 | Electric and Hybrid Installation Structural Provisions | |
-| | | 054-930 | Distributed and Multi Propulsor Installation Structures | |
-| | | 054-940 | Cryogenic and Superconducting Line Corridors | |
-| | | 054-950 | Installation Circularity and Disassembly Provisions | |
-| | | 054-960 | Sustainable Propulsion Installation Provisions | |
-| | | 054-980 | Delta | |
+| 054 | | | Nacelles Pylons and Propulsion Integration Structures | The airframe-side structures that integrate propulsion: nacelles, pylons, mounts and supports, dorsal and embedded installations, inlet and exhaust interfaces, attachments and load transfer, protection structures, cowlings and fairings, and aero-structural integration. |
+| | 054-000 | | General | What applies to the chapter as a whole: what integration structure is, the rule of ownership between `054`, `061` and `077`, the classes of installation, and the doctrine of access. |
+| | | 054-010 | Installation Zoning and Configuration Classes | The classes of installation and configuration: underwing, aft-fuselage, dorsal and embedded. |
+| | | 054-020 | Ownership and Interface Doctrine | The rule of ownership between `054`, `061` and `077`, and the doctrine of mounts, firewalls and other interfaces. |
+| | | 054-030 | Access and Openability Doctrine | The structural doctrine of opening systems: doors, cowls and their access. |
+| | 054-100 | | Nacelle Structures | Nacelle structure as airframe structure: barrels, frames, skins, acoustic structure, fittings and drain paths. |
+| | | 054-110 | Nacelle Barrel and Frame Structure | The primary barrels, frames and longitudinal members of the nacelle. |
+| | | 054-120 | Nacelle Skins and Acoustic Structure | The skin panels of the nacelle, acoustic-lining structure included. |
+| | | 054-130 | Nacelle Fitting and Equipment Provisions | The structural provisions for equipment mounted on the nacelle. |
+| | | 054-140 | Nacelle Drain and Vent Structural Paths | The structural paths of the drains and vents of the nacelle. |
+| | 054-200 | | Pylons Mounts and Support Structures | Pylon boxes, mount structures and support members that transfer the loads of propulsion. |
+| | | 054-210 | Pylon Primary Box Structure | The primary box of the pylon: spars, ribs, skins and closures. |
+| | | 054-220 | Mount Structures and Fittings | The forward and aft mount structures, their links and fittings. |
+| | | 054-230 | Support Struts and Auxiliary Members | Secondary support members and reaction struts. |
+| | | 054-240 | Pylon to Airframe Interface Structure | The interface structure between pylon and airframe. |
+| | | 054-250 | Pylon Systems Corridor Provisions | The structural corridors of the pylon for lines of the energy carrier, harnesses and other systems. |
+| | 054-300 | | Dorsal and Embedded Propulsion Integration | Installations without a conventional discrete pylon: dorsal, embedded and multi-unit integration of propulsion. |
+| | | 054-310 | Dorsal Support and Load Transfer Structure | The frames and members that support a dorsal installation and transfer its loads. |
+| | | 054-320 | Dorsal Fairings and Blending Structure | The external fairing and blending structure of a dorsal installation. |
+| | | 054-330 | Embedded Inlet Structural Surrounds | The structural surrounds of embedded and boundary-layer inlets. |
+| | | 054-340 | Embedded Exhaust Structural Surrounds | The structural surrounds and shielding of embedded exhausts. |
+| | | 054-350 | Inter Propulsor and Multi Unit Integration Structure | The structure shared between propulsors in a multi-unit installation. |
+| | 054-400 | | Inlet and Exhaust Structural Interfaces | The structural interfaces of the inlets and exhausts of conventional installations. |
+| | | 054-410 | Inlet Lip and Duct Structure | The structure of the inlet lip and duct. |
+| | | 054-420 | Exhaust Surround and Shield Structure | The structure, shields and surrounds next to the exhaust. |
+| | | 054-430 | Thrust Reverser Structural Interfaces | The structural interfaces with thrust reverser provisions. |
+| | | 054-440 | Auxiliary Intake and Vent Structural Openings | The structural openings of secondary intakes and vents. |
+| | 054-500 | | Attachments and Load Transfer Interfaces | The attachment architecture of the chapter: fuse and shear concepts, load limiting, and the load paths into the receiving structure. |
+| | | 054-510 | Primary Load Path Architecture | The declared load paths from the propulsor to the receiving structure. |
+| | | 054-520 | Fuse Shear and Load Limiting Structure | The structural elements that order failure and limit loads: fuses and shear elements. |
+| | | 054-530 | Interface Control to Receiving Structure | The definition of the interfaces with the receiving structure of `053` and `057`. |
+| | | 054-540 | Separation and Departure Considerations | Structural considerations for a controlled separation or departure of the propulsor. |
+| | 054-600 | | Fire Thermal and Acoustic Protection Structures | The protection structures of the installation: firewalls and seals, thermal barriers, acoustic treatment, and drainage and leak management. |
+| | | 054-610 | Firewall Panels and Seals Structure | Firewall panels, their penetrations and seals. |
+| | | 054-620 | Thermal Barrier and Insulation Structure | Thermal barrier structures and their insulation. |
+| | | 054-630 | Acoustic Treatment Structural Integration | The structural integration of acoustic treatment beyond the nacelle skins. |
+| | | 054-640 | Drainage and Leak Management Structural Provisions | Structural provisions for drainage and the management of leaks. |
+| | 054-700 | | Cowlings Fairings and Access Provisions | The external openable and fixed surfaces of the installation: cowl doors, latching structure, fixed fairings and access. |
+| | | 054-710 | Cowl Doors and Latching Structure | Openable cowl structures, their hinges and latch lines. |
+| | | 054-720 | Fixed Fairings and Panels | Fixed aerodynamic fairings and panels of the installation. |
+| | | 054-730 | Access Doors and Quick Access Provisions | Access openings and their reinforcements. |
+| | | 054-740 | Surface Protection and Erosion Films | Protection films against erosion on the surfaces of the installation. |
+| | 054-800 | | Aerodynamic and Aeroelastic Integration | The aero-structural integration of the installation: interference shaping, aeroelastic characteristics and the dynamic environment. |
+| | | 054-810 | Interference and Junction Shaping Structure | Junction fairing structure that controls aerodynamic interference. |
+| | | 054-820 | Pylon Nacelle Aeroelastic Characteristics | The aeroelastic and whirl-mode characteristics of pylon and nacelle. |
+| | | 054-830 | Vibration and Dynamic Environment Structure | The doctrine of structural response to vibration and the dynamic environment. |
+| | 054-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 054-910 | Cryogenic and Gaseous Carrier Installation Structural Provisions | Structural provisions for installing propulsion that uses a cryogenic or gaseous carrier. |
+| | | 054-920 | Electric and Hybrid Installation Structural Provisions | Structures for electric and hybrid installations, such as heavy electric machines. |
+| | | 054-930 | Distributed and Multi Propulsor Installation Structures | Repeating installation structures for distributed and multi-propulsor configurations. |
+| | | 054-940 | Cryogenic and Superconducting Line Corridors | Structural corridors and supports for cryogenic and superconducting lines. |
+| | | 054-950 | Installation Circularity and Disassembly Provisions | Design of installations for disassembly, and the identification of their materials. |
+| | | 054-960 | Sustainable Propulsion Installation Provisions | Sustainable propulsion installation provisions as a whole: the green-native installation structures of each carrier and architecture. |
+| | | 054-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.6.6 Chapter [`055`](050-059_Primary-Structures-and-Programme-Interfaces/055_Stabilizers/README.md) — Stabilizers
 
@@ -1533,66 +1533,66 @@ Table 52. Chapter 055 — Stabilizers
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 055 | | | Stabilizers | |
-| | 055-000 | | General | |
-| | | 055-010 | Surface Protection and Films | |
-| | | 055-020 | Access Provisions | |
-| | | 055-030 | Mass Balance and Trim Provisions | |
-| | | 055-040 | Empennage Zoning and Reference Geometry | |
-| | 055-100 | | Horizontal Stabilizer Structure | |
-| | | 055-110 | Stabilizer Skins and Stiffened Panels | |
-| | | 055-120 | Stabilizer Spars | |
-| | | 055-130 | Stabilizer Ribs and Stringers | |
-| | | 055-140 | Center Section Pivot and Screwjack Attach Structure | |
-| | | 055-150 | Sliding Fairings and Trim Kinematic Interfaces | |
-| | | 055-160 | Integral Volume Provisions | |
-| | 055-200 | | Elevator Structures | |
-| | | 055-210 | Elevator Skin and Structure | |
-| | | 055-220 | Elevator Hinge and Actuator Fittings | |
-| | | 055-230 | Stabilizer to Elevator Interfaces and Seals | |
-| | | 055-240 | Elevator Fairings and Tips | |
-| | | 055-250 | Elevator Balance Provisions | |
-| | 055-300 | | Vertical Stabilizer Structure | |
-| | | 055-310 | Fin Skins and Panels | |
-| | | 055-320 | Fin Spars Ribs and Stringers | |
-| | | 055-330 | Fin Root Attachment and Fittings | |
-| | | 055-340 | Dorsal Fin and Fillet Structures | |
-| | | 055-350 | Root and Aerodynamic Seals | |
-| | 055-400 | | Rudder Structures | |
-| | | 055-410 | Rudder Skin and Structure | |
-| | | 055-420 | Rudder Hinge and Actuator Fittings | |
-| | | 055-430 | Multi Panel Rudder Provisions | |
-| | | 055-440 | Rudder Fairings and Tips | |
-| | | 055-450 | Rudder Balance Provisions | |
-| | 055-500 | | Leading Edges Tips and Fairings | |
-| | | 055-510 | Fixed Leading Edge Structures | |
-| | | 055-520 | LE Intake and Scoop Structural Surrounds | |
-| | | 055-530 | Tip Structures and Fairings | |
-| | | 055-540 | Ice Protection Integration Provisions | |
-| | 055-600 | | Hinges Fittings and Attachments | |
-| | | 055-610 | Hinge Line Architectures | |
-| | | 055-620 | Actuator and Reaction Fittings | |
-| | | 055-630 | Trim Pivot and Attach Structure | |
-| | | 055-640 | Attachment to Receiving Structure | |
-| | | 055-650 | Joints Splices and Fastening | |
-| | 055-700 | | Empennage Systems Installation Provisions | |
-| | | 055-710 | Harness Routing and Bonding Provisions | |
-| | | 055-720 | Static Discharger Provisions | |
-| | | 055-730 | Lights and Antenna Provisions | |
-| | | 055-740 | Sensor Installation Provisions | |
-| | 055-800 | | Aeroelastic Balance and Dynamic Characteristics | |
-| | | 055-810 | Flutter and Aeroelastic Doctrine | |
-| | | 055-820 | Surface Balance Doctrine | |
-| | | 055-830 | Dynamic Environment and Buffet | |
-| | 055-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 055-910 | All Movable and Reduced Tail Structures | |
-| | | 055-920 | Morphing and Adaptive Empennage Structures | |
-| | | 055-930 | Thermoplastic and Welded Empennage Structures | |
-| | | 055-940 | Aft Propulsion Interaction Provisions | |
-| | | 055-950 | Load Alleviation Structural Provisions | |
-| | | 055-960 | Empennage Circularity and Disassembly | |
-| | | 055-970 | Advanced and Sustainable Empennage Architectures | |
-| | | 055-980 | Delta | |
+| 055 | | | Stabilizers | The structures of the empennage as classes: horizontal stabilizer and elevators, vertical stabilizer and rudder, leading edges, tips and fairings, hinges and attachments, systems provisions, and aeroelastic characteristics. |
+| | 055-000 | | General | What applies to the empennage as a whole: surface protection, access, mass balance and reference geometry. |
+| | | 055-010 | Surface Protection and Films | Protection films against erosion on the surfaces of the empennage. |
+| | | 055-020 | Access Provisions | The doctrine of access panels for each class of surface. |
+| | | 055-030 | Mass Balance and Trim Provisions | The provisions of balance weights on control surfaces. |
+| | | 055-040 | Empennage Zoning and Reference Geometry | The stations and reference geometry of the empennage; a zone states effectivity, not the home of a topic. |
+| | 055-100 | | Horizontal Stabilizer Structure | The box structure of the horizontal stabilizer, the structural class of the trimmable stabilizer included. |
+| | | 055-110 | Stabilizer Skins and Stiffened Panels | The upper and lower stiffened panels of the horizontal stabilizer. |
+| | | 055-120 | Stabilizer Spars | The front and rear spars of the horizontal stabilizer and their terminations. |
+| | | 055-130 | Stabilizer Ribs and Stringers | The ribs and stringers of the horizontal stabilizer. |
+| | | 055-140 | Center Section Pivot and Screwjack Attach Structure | The pivot of a trimmable stabilizer and the structure that attaches its screwjack. |
+| | | 055-150 | Sliding Fairings and Trim Kinematic Interfaces | Sliding fairings and the structural interfaces of the trim kinematics. |
+| | | 055-160 | Integral Volume Provisions | Structural provisions for internal volumes of the stabilizer, where a configuration uses them. |
+| | 055-200 | | Elevator Structures | The structural class of the elevator: structure, fittings, interfaces with the stabilizer and fairings. |
+| | | 055-210 | Elevator Skin and Structure | The skins, spars and ribs of the elevator, as a class. |
+| | | 055-220 | Elevator Hinge and Actuator Fittings | The fittings of the elevator hinge line and of its actuators. |
+| | | 055-230 | Stabilizer to Elevator Interfaces and Seals | The gaps, seals and interfaces between stabilizer and elevator. |
+| | | 055-240 | Elevator Fairings and Tips | The root and tip fairings of the elevator. |
+| | | 055-250 | Elevator Balance Provisions | The balance provisions of the elevator, after the doctrine of `055-030`. |
+| | 055-300 | | Vertical Stabilizer Structure | The box of the vertical stabilizer, its root attachment, dorsal fin and seals. |
+| | | 055-310 | Fin Skins and Panels | The skin panels of the fin and their stiffening. |
+| | | 055-320 | Fin Spars Ribs and Stringers | The spars, ribs and stringers of the fin. |
+| | | 055-330 | Fin Root Attachment and Fittings | The root attach fittings of the fin and their backup structure. |
+| | | 055-340 | Dorsal Fin and Fillet Structures | The structural classes of the dorsal fin and fillets. |
+| | | 055-350 | Root and Aerodynamic Seals | The root seals and the aerodynamic sealing of the fin junction. |
+| | 055-400 | | Rudder Structures | The structural class of the rudder, multi-panel arrangements included; its actuation and control belong to `027`. |
+| | | 055-410 | Rudder Skin and Structure | The skins, spars and ribs of the rudder, as a class. |
+| | | 055-420 | Rudder Hinge and Actuator Fittings | The fittings of the rudder hinge line and of its actuators. |
+| | | 055-430 | Multi Panel Rudder Provisions | The structural provisions of segmented and multi-panel rudders. |
+| | | 055-440 | Rudder Fairings and Tips | The fairings and tips of the rudder. |
+| | | 055-450 | Rudder Balance Provisions | The balance provisions of the rudder, after the doctrine of `055-030`. |
+| | 055-500 | | Leading Edges Tips and Fairings | The fixed leading edges of the empennage, intake provisions in the fin leading edge, tips and fairings, and the integration of ice protection. |
+| | | 055-510 | Fixed Leading Edge Structures | The structural classes of the fixed leading edges of stabilizer and fin. |
+| | | 055-520 | LE Intake and Scoop Structural Surrounds | The structural surrounds of intakes and scoops in leading edges. |
+| | | 055-530 | Tip Structures and Fairings | The tip structures and fairings of the empennage surfaces. |
+| | | 055-540 | Ice Protection Integration Provisions | The structural integration of the ice protection of the empennage. |
+| | 055-600 | | Hinges Fittings and Attachments | The attachment architecture of the empennage: hinge lines, actuator and reaction fittings, the trim pivot, attachment to the receiving structure, and joints. |
+| | | 055-610 | Hinge Line Architectures | The classes of hinge line and the order in which the surface supports fail. |
+| | | 055-620 | Actuator and Reaction Fittings | The fittings that introduce actuator loads and react them. |
+| | | 055-630 | Trim Pivot and Attach Structure | The pivot and screwjack attach structure of trimmable surfaces. |
+| | | 055-640 | Attachment to Receiving Structure | The interface of the empennage with the fittings of `053-800`. |
+| | | 055-650 | Joints Splices and Fastening | The joints, splices and fastening of the empennage, after the practices of `051-510`. |
+| | 055-700 | | Empennage Systems Installation Provisions | The structure-side provisions for systems installed on the empennage. |
+| | | 055-710 | Harness Routing and Bonding Provisions | Provisions for routing and bonding harnesses on the empennage. |
+| | | 055-720 | Static Discharger Provisions | Provisions for mounting static dischargers; the function belongs to `023-600`. |
+| | | 055-730 | Lights and Antenna Provisions | Provisions for the lights and antennas of the empennage. |
+| | | 055-740 | Sensor Installation Provisions | Provisions for sensors installed on the empennage. |
+| | 055-800 | | Aeroelastic Balance and Dynamic Characteristics | The aeroelastic, balance and dynamic characteristics of the empennage structure. |
+| | | 055-810 | Flutter and Aeroelastic Doctrine | The declared aeroelastic and flutter characteristics of the empennage. |
+| | | 055-820 | Surface Balance Doctrine | The philosophy of balance for each class of surface; its execution belongs to `051-600`. |
+| | | 055-830 | Dynamic Environment and Buffet | The doctrine of structural response to buffet and dynamic loads. |
+| | 055-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 055-910 | All Movable and Reduced Tail Structures | Structural classes of all-movable surfaces and reduced tails. |
+| | | 055-920 | Morphing and Adaptive Empennage Structures | Empennage structures that adapt their shape. |
+| | | 055-930 | Thermoplastic and Welded Empennage Structures | Torsion boxes of welded thermoplastic and other thermoplastic empennage structures. |
+| | | 055-940 | Aft Propulsion Interaction Provisions | Empennage-side provisions where aft or distributed propulsion interacts with the tail. |
+| | | 055-950 | Load Alleviation Structural Provisions | Structural provisions for active load alleviation. |
+| | | 055-960 | Empennage Circularity and Disassembly | Design of the empennage for disassembly, and the identification of its materials. |
+| | | 055-970 | Advanced and Sustainable Empennage Architectures | Advanced and sustainable empennage architectures as a whole: all-movable and reduced tails, morphing, thermoplastics, interaction with propulsion, load alleviation and circularity. |
+| | | 055-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.6.7 Chapter [`056`](050-059_Primary-Structures-and-Programme-Interfaces/056_Windows/README.md) — Windows
 
@@ -1600,63 +1600,63 @@ Table 53. Chapter 056 — Windows
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 056 | | | Windows | |
-| | 056-000 | | General | |
-| | | 056-010 | Transparency Classes and Doctrine | |
-| | | 056-020 | Optical Requirements Doctrine | |
-| | | 056-030 | Bird Strike and Impact Doctrine | |
-| | | 056-040 | Window Zoning and Reference Conventions | |
-| | 056-100 | | Flight Compartment Windows | |
-| | | 056-110 | Windshield Panel Assemblies | |
-| | | 056-120 | Direct Vision and Openable Window Assemblies | |
-| | | 056-130 | Cockpit Side and Fixed Window Assemblies | |
-| | | 056-140 | Flight Compartment Retention and Fail Safe Provisions | |
-| | | 056-150 | Heated Element and Sensor Integration Provisions | |
-| | 056-200 | | Passenger Cabin Windows | |
-| | | 056-210 | Cabin Window Pane Assemblies | |
-| | | 056-220 | Cabin Window Retainers and Clips | |
-| | | 056-230 | Cabin Window Seals | |
-| | | 056-240 | Reveal and Furnishing Interface Provisions | |
-| | | 056-250 | Enlarged and Special Format Cabin Windows | |
-| | 056-300 | | Door and Hatch Windows | |
-| | | 056-310 | Passenger Door Window Assemblies | |
-| | | 056-320 | Escape Hatch Window Assemblies | |
-| | | 056-330 | Service and Cargo Door Viewing Ports | |
-| | | 056-340 | Door Window Retention and Sealing | |
-| | 056-400 | | Sensor and Special Apertures | |
-| | | 056-410 | Vision System Window Assemblies | |
-| | | 056-420 | Camera and Monitoring Apertures | |
-| | | 056-430 | Instrument and Special Ports | |
-| | | 056-440 | Aperture Environmental Protection | |
-| | 056-500 | | Retention Seals and Pressure Boundary | |
-| | | 056-510 | Retention System Architectures | |
-| | | 056-520 | Pressure Boundary Sealing | |
-| | | 056-530 | Interspace Venting and Misting Management | |
-| | | 056-540 | Drainage and Environmental Sealing | |
-| | 056-600 | | Transparency Materials and Optical Properties | |
-| | | 056-610 | Glass and Glass Laminate Classes | |
-| | | 056-620 | Acrylic and Polycarbonate Classes | |
-| | | 056-630 | Interlayers and Bonding Systems | |
-| | | 056-640 | Coatings Conductive and Hydrophobic | |
-| | | 056-650 | Optical Quality and Aging Characteristics | |
-| | 056-700 | | Environmental Protection and Heating Interfaces | |
-| | | 056-710 | Heating and Demist Interface Provisions | |
-| | | 056-720 | Rain Removal Interface Provisions | |
-| | | 056-730 | Solar and UV Management | |
-| | | 056-740 | Erosion and External Protection | |
-| | 056-800 | | Monitoring Inspection and Health | |
-| | | 056-810 | Transparency Damage Classes and Inspection | |
-| | | 056-820 | Heater Element Monitoring Interfaces | |
-| | | 056-830 | Health Data and Records | |
-| | 056-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 056-910 | Electrochromic and Dimmable Window Systems | |
-| | | 056-920 | Windowless and Virtual Window Provisions | |
-| | | 056-930 | Advanced Lightweight Transparencies | |
-| | | 056-940 | Thermal Performance Glazing | |
-| | | 056-950 | Smart Sensing Transparencies | |
-| | | 056-960 | Transparency Circularity and Disassembly | |
-| | | 056-970 | Advanced and Sustainable Window Architectures | |
-| | | 056-980 | Delta | |
+| 056 | | | Windows | Transparencies as classes: flight compartment windows, cabin windows, door and hatch windows, sensor apertures, retention and sealing, materials and optics, environmental protection, and inspection and health. |
+| | 056-000 | | General | What applies to the chapter as a whole: classes of transparency, their optical and structural roles, and the boundary between assembly and the function it serves. |
+| | | 056-010 | Transparency Classes and Doctrine | The taxonomy of transparency classes and their pressure-bearing roles. |
+| | | 056-020 | Optical Requirements Doctrine | Classes of optical quality, distortion and visibility. |
+| | | 056-030 | Bird Strike and Impact Doctrine | The doctrine of resistance to bird strike and impact, as a class property. |
+| | | 056-040 | Window Zoning and Reference Conventions | The conventions by which transparencies are referenced; a zone states effectivity, not the home of a topic. |
+| | 056-100 | | Flight Compartment Windows | Windshields and cockpit windows as classes: fixed panels, openable direct-vision windows, retention and heating provisions. |
+| | | 056-110 | Windshield Panel Assemblies | Windshield panes: their build-ups, interlayers and assemblies. |
+| | | 056-120 | Direct Vision and Openable Window Assemblies | The classes of openable cockpit window, direct vision included. |
+| | | 056-130 | Cockpit Side and Fixed Window Assemblies | The fixed side-window assemblies of the flight compartment. |
+| | | 056-140 | Flight Compartment Retention and Fail Safe Provisions | The retention systems of flight compartment windows and their fail-safe provisions. |
+| | | 056-150 | Heated Element and Sensor Integration Provisions | The assembly-side provisions for heating elements and sensors. |
+| | 056-200 | | Passenger Cabin Windows | The class of cabin window assembly: outer and inner panes, seals, retainers and interfaces with the reveal. |
+| | | 056-210 | Cabin Window Pane Assemblies | The outer structural pane, the inner pane and the vented assembly of cabin windows. |
+| | | 056-220 | Cabin Window Retainers and Clips | The classes of retention hardware of cabin windows. |
+| | | 056-230 | Cabin Window Seals | The sealing systems of cabin windows. |
+| | | 056-240 | Reveal and Furnishing Interface Provisions | The assembly-side interfaces with the reveal and the furnishings of the cabin. |
+| | | 056-250 | Enlarged and Special Format Cabin Windows | Cabin transparencies of large or special format. |
+| | 056-300 | | Door and Hatch Windows | The classes of window carried by door and hatch leaves: viewing ports, door windows and escape-hatch windows. |
+| | | 056-310 | Passenger Door Window Assemblies | The class of passenger door window: panes, integral frame and retention. |
+| | | 056-320 | Escape Hatch Window Assemblies | The class of window carried by escape hatches of `052-200`. |
+| | | 056-330 | Service and Cargo Door Viewing Ports | The classes of viewing port of service and cargo doors. |
+| | | 056-340 | Door Window Retention and Sealing | Retention and sealing of door windows toward the carrying leaf. |
+| | 056-400 | | Sensor and Special Apertures | Transparent apertures that serve sensors and special functions. |
+| | | 056-410 | Vision System Window Assemblies | The aperture windows of enhanced-vision sensors. |
+| | | 056-420 | Camera and Monitoring Apertures | The classes of camera aperture, external cameras included. |
+| | | 056-430 | Instrument and Special Ports | The classes of special transparent port. |
+| | | 056-440 | Aperture Environmental Protection | Protection of apertures against contamination, with their heating. |
+| | 056-500 | | Retention Seals and Pressure Boundary | Retention and sealing technology across classes: the transparency as part of the pressure boundary. |
+| | | 056-510 | Retention System Architectures | Bolted, clamped and bonded classes of retention. |
+| | | 056-520 | Pressure Boundary Sealing | The primary sealing of transparencies as part of the pressure boundary. |
+| | | 056-530 | Interspace Venting and Misting Management | Vented interspaces, desiccation and the management of misting. |
+| | | 056-540 | Drainage and Environmental Sealing | Drainage paths and environmental sealing of transparencies. |
+| | 056-600 | | Transparency Materials and Optical Properties | The classes of transparency material and their optical and structural properties. |
+| | | 056-610 | Glass and Glass Laminate Classes | Glass and laminated glass. |
+| | | 056-620 | Acrylic and Polycarbonate Classes | Stretched acrylic and polycarbonate. |
+| | | 056-630 | Interlayers and Bonding Systems | Interlayers and bonding systems of transparencies. |
+| | | 056-640 | Coatings Conductive and Hydrophobic | Coatings of transparencies: conductive heating films and hydrophobic coatings. |
+| | | 056-650 | Optical Quality and Aging Characteristics | Optical classes, crazing and the ageing of transparencies. |
+| | 056-700 | | Environmental Protection and Heating Interfaces | The assembly-side interfaces of environmental functions: anti-icing and demisting, rain removal, solar and UV management, and protection against erosion. |
+| | | 056-710 | Heating and Demist Interface Provisions | The assembly interfaces of windshield heating and demisting. |
+| | | 056-720 | Rain Removal Interface Provisions | The interfaces of wipers and other rain-removal systems. |
+| | | 056-730 | Solar and UV Management | Management of the solar load and of ultraviolet light through transparencies. |
+| | | 056-740 | Erosion and External Protection | External protection of transparencies against erosion. |
+| | 056-800 | | Monitoring Inspection and Health | Inspection and health of transparencies: damage classes, heater monitoring and health records. |
+| | | 056-810 | Transparency Damage Classes and Inspection | Classes of damage to transparencies, such as crazing, delamination and arcing, and their inspection. |
+| | | 056-820 | Heater Element Monitoring Interfaces | The monitoring interfaces of heating films and elements. |
+| | | 056-830 | Health Data and Records | Health records of transparencies sent to onboard maintenance. |
+| | 056-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 056-910 | Electrochromic and Dimmable Window Systems | Classes of dimmable transparency, electrochromic included. |
+| | | 056-920 | Windowless and Virtual Window Provisions | Structural blanking, camera apertures and displays for windowless cabins and virtual windows. |
+| | | 056-930 | Advanced Lightweight Transparencies | Lightweight and hybrid classes of transparency. |
+| | | 056-940 | Thermal Performance Glazing | Classes of glazing that reduce the thermal load of the cabin. |
+| | | 056-950 | Smart Sensing Transparencies | Transparencies with embedded sensing. |
+| | | 056-960 | Transparency Circularity and Disassembly | Identification of the materials of transparencies and their end of life. |
+| | | 056-970 | Advanced and Sustainable Window Architectures | Advanced and sustainable window architectures as a whole: electrochromic dimming, windowless provisions, lightweight and thermal glazing, smart sensing and circularity. |
+| | | 056-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.6.8 Chapter [`057`](050-059_Primary-Structures-and-Programme-Interfaces/057_Wings/README.md) — Wings
 
@@ -1664,70 +1664,70 @@ Table 54. Chapter 057 — Wings
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 057 | | | Wings | |
-| | 057-000 | | General | |
-| | | 057-010 | Wing Surface Protection and Films | |
-| | | 057-020 | Wing Access Provisions | |
-| | | 057-030 | Mass Balance and Trim Provisions | |
-| | | 057-040 | Wing Zoning Stations and Reference Geometry | |
-| | 057-100 | | Wing Root and Center Integration | |
-| | | 057-110 | Root Skins and Panels | |
-| | | 057-120 | Root Internal Structure | |
-| | | 057-130 | Root Spar Terminations | |
-| | | 057-140 | Root Ribs and Sealing Dams | |
-| | | 057-150 | Wing to Body Attachment and Fairing Interfaces | |
-| | 057-200 | | Wing Main Box | |
-| | | 057-210 | Main Box Skins and Stiffened Panels | |
-| | | 057-220 | Main Box Spars | |
-| | | 057-230 | Main Box Ribs | |
-| | | 057-240 | Stringers and Stiffeners | |
-| | | 057-250 | Integral Volume Provisions | |
-| | | 057-260 | Main Box Access Panels | |
-| | 057-300 | | Outer Wing and Transitions | |
-| | | 057-310 | Outer Wing Skins | |
-| | | 057-320 | Outer Wing Spars and Ribs | |
-| | | 057-330 | Landing Gear Support Fittings | |
-| | | 057-340 | Span Transition and Kink Structure | |
-| | 057-400 | | Wing Tips and Tip Devices | |
-| | | 057-410 | Wing Tip Structure | |
-| | | 057-420 | Winglet and Tip Device Structure | |
-| | | 057-430 | Tip Device Leading Edges and Protection | |
-| | | 057-440 | Tip Lighting and Antenna Fairings | |
-| | | 057-450 | Folding and Adaptive Tip Provisions | |
-| | 057-500 | | Leading Edge and LE Device Structures | |
-| | | 057-510 | Fixed Leading Edge Structure | |
-| | | 057-520 | Slat Structures | |
-| | | 057-530 | LE Device Tracks Racks and Bearings | |
-| | | 057-540 | LE Seals and Interfaces | |
-| | | 057-550 | LE Systems Integration Provisions | |
-| | 057-600 | | Trailing Edge and TE Device Structures | |
-| | | 057-610 | Fixed Trailing Edge Structure and Seals | |
-| | | 057-620 | Flap Structures | |
-| | | 057-630 | Flap Tracks Carriages and Mechanism Structure | |
-| | | 057-640 | Aileron and Spoiler Surface Structures | |
-| | | 057-650 | TE Fairings and Track Fairings | |
-| | 057-700 | | Attachments Joints and Fittings | |
-| | | 057-710 | Major Attach Fittings | |
-| | | 057-720 | Pylon and Propulsor Attach Provisions | |
-| | | 057-730 | Control Surface Hinge and Actuator Fittings | |
-| | | 057-740 | Strut and Brace Attachment Provisions | |
-| | | 057-750 | Joints Splices and Fastening Architecture | |
-| | 057-800 | | Wing Systems Installation Provisions | |
-| | | 057-810 | Harness Routing and Bonding Provisions | |
-| | | 057-820 | Energy Carrier Volume Boundary Provisions | |
-| | | 057-830 | Ice Protection Integration Provisions | |
-| | | 057-840 | Sensor and Light Installation Provisions | |
-| | | 057-850 | Ground Point Jacking and Safety Provisions | |
-| | 057-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 057-910 | High Aspect Ratio and Braced Wing Structures | |
-| | | 057-920 | Laminar Flow Surface Structures | |
-| | | 057-930 | Morphing and Adaptive Structures | |
-| | | 057-940 | Thermoplastic and Welded Wing Structures | |
-| | | 057-950 | Distributed Propulsion Structural Integration | |
-| | | 057-960 | Structural Health Monitoring Integration | |
-| | | 057-970 | Circularity Disassembly and Recycling Provisions | |
-| | | 057-980 | Delta | |
-| | | 057-990 | Novel Wing Architectures and Sustainable Technologies | |
+| 057 | | | Wings | The primary and secondary structure of the wing: root and centre integration, main box, outer wing and transitions, tips and tip devices, leading and trailing edges and their devices, attachments, and the provisions for systems. |
+| | 057-000 | | General | What applies to the wing as a whole: surface protection, access, mass balance and reference geometry. |
+| | | 057-010 | Wing Surface Protection and Films | Protection films against erosion on the surfaces of the wing. |
+| | | 057-020 | Wing Access Provisions | The doctrine of access panels and openings across the wing. |
+| | | 057-030 | Mass Balance and Trim Provisions | The provisions of balance weights for the surfaces that need them. |
+| | | 057-040 | Wing Zoning Stations and Reference Geometry | The stations and reference geometry of the wing; a zone states effectivity, not the home of a topic. |
+| | 057-100 | | Wing Root and Center Integration | The structure of the wing root and its integration with the centre body: skins, internal structure, spar terminations, ribs and attachment. |
+| | | 057-110 | Root Skins and Panels | The skin panels of the root and their reinforcement. |
+| | | 057-120 | Root Internal Structure | The internal structure of the root that carries the span loads to the centre body. |
+| | | 057-130 | Root Spar Terminations | The run-outs and termination fittings of the spars at the root. |
+| | | 057-140 | Root Ribs and Sealing Dams | The ribs of the root, sealing dams included. |
+| | | 057-150 | Wing to Body Attachment and Fairing Interfaces | The wing-side attach fittings to the body and the interfaces with the fairing. |
+| | 057-200 | | Wing Main Box | The primary torsion and bending box: stiffened skins, spars, ribs and stringers, with access and the provisions of internal volumes. |
+| | | 057-210 | Main Box Skins and Stiffened Panels | The upper and lower stiffened skin panels of the main box. |
+| | | 057-220 | Main Box Spars | The front and rear spars: shear webs, caps and local reinforcements. |
+| | | 057-230 | Main Box Ribs | The classes of rib, for load, sealing and systems support, and the doctrine of their pitch. |
+| | | 057-240 | Stringers and Stiffeners | The stringer systems and the joining of skin and stringers. |
+| | | 057-250 | Integral Volume Provisions | The structural provisions of internal volumes, dry or used by the energy carrier. |
+| | | 057-260 | Main Box Access Panels | The access openings of the main box, their reinforcement and sealing. |
+| | 057-300 | | Outer Wing and Transitions | The outboard wing and its transitions, the support fittings of the landing gear included. |
+| | | 057-310 | Outer Wing Skins | The outboard skin panels and their taper transitions. |
+| | | 057-320 | Outer Wing Spars and Ribs | The outboard continuation of spars and ribs, through kinks and transitions. |
+| | | 057-330 | Landing Gear Support Fittings | The attachment fittings of wing-mounted landing gear and their structure. |
+| | | 057-340 | Span Transition and Kink Structure | The structure of transitions in geometry along the span, kinks included. |
+| | 057-400 | | Wing Tips and Tip Devices | The tip structure and tip devices, winglets included, and their integration. |
+| | | 057-410 | Wing Tip Structure | The closure structure, skins and internal members of the tip. |
+| | | 057-420 | Winglet and Tip Device Structure | The skins, spars and ribs of winglets and other tip devices, as a class. |
+| | | 057-430 | Tip Device Leading Edges and Protection | The leading edges of tip devices and their protection. |
+| | | 057-440 | Tip Lighting and Antenna Fairings | The structural fairings for lights and antennas at the tip. |
+| | | 057-450 | Folding and Adaptive Tip Provisions | The structural provisions of folding and adaptive tips. |
+| | 057-500 | | Leading Edge and LE Device Structures | The fixed leading edge and the structures of leading-edge devices, slats included. |
+| | | 057-510 | Fixed Leading Edge Structure | The skins, stringers, ribs and access of the fixed leading edge. |
+| | | 057-520 | Slat Structures | The surface structure of slats: skins, girders, spars and ribs. |
+| | | 057-530 | LE Device Tracks Racks and Bearings | The tracks, racks, rollers and bearings of leading-edge devices. |
+| | | 057-540 | LE Seals and Interfaces | The seals and interfaces of the leading edge. |
+| | | 057-550 | LE Systems Integration Provisions | The structural provisions of the leading edge for systems, such as ice protection. |
+| | 057-600 | | Trailing Edge and TE Device Structures | The fixed trailing edge and the structures of trailing-edge devices: flaps, ailerons, spoilers and fairings. |
+| | | 057-610 | Fixed Trailing Edge Structure and Seals | The fixed trailing-edge structure and its seals. |
+| | | 057-620 | Flap Structures | The surfaces of flaps, aft elements of multi-element flaps included. |
+| | | 057-630 | Flap Tracks Carriages and Mechanism Structure | The track supports, carriages and mechanism structure of flaps. |
+| | | 057-640 | Aileron and Spoiler Surface Structures | The surface structures of ailerons and spoilers. |
+| | | 057-650 | TE Fairings and Track Fairings | The fairings of tracks and mechanisms on the trailing edge. |
+| | 057-700 | | Attachments Joints and Fittings | The attachment structure across the wing: major fittings, pylon and propulsor attachment, control-surface fittings, struts and braces, and joints. |
+| | | 057-710 | Major Attach Fittings | The primary attach fittings and their backup structure. |
+| | | 057-720 | Pylon and Propulsor Attach Provisions | The wing-side attach provisions of pylons and propulsors. |
+| | | 057-730 | Control Surface Hinge and Actuator Fittings | The hinge lines and actuator fittings of control surfaces. |
+| | | 057-740 | Strut and Brace Attachment Provisions | The attachment provisions of struts and braces. |
+| | | 057-750 | Joints Splices and Fastening Architecture | The architecture of spanwise and chordwise joints, splices and fastening. |
+| | 057-800 | | Wing Systems Installation Provisions | The structure side of systems installation: routing and bonding, the boundary of carrier volumes, ice protection, sensors and lights, and ground points. |
+| | | 057-810 | Harness Routing and Bonding Provisions | The structural paths for routing harnesses and the provisions for bonding. |
+| | | 057-820 | Energy Carrier Volume Boundary Provisions | The structural boundary of the volumes that hold the energy carrier. |
+| | | 057-830 | Ice Protection Integration Provisions | The structural integration of ice protection in the wing. |
+| | | 057-840 | Sensor and Light Installation Provisions | The structural provisions for sensors and lights. |
+| | | 057-850 | Ground Point Jacking and Safety Provisions | The jack points, safety points and ground provisions of the wing. |
+| | 057-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 057-910 | High Aspect Ratio and Braced Wing Structures | The structural technology of high-aspect-ratio and braced wings. |
+| | | 057-920 | Laminar Flow Surface Structures | Structures driven by the surface quality that laminar flow needs, such as joints and fasteners. |
+| | | 057-930 | Morphing and Adaptive Structures | Structural concepts of wings that adapt their shape. |
+| | | 057-940 | Thermoplastic and Welded Wing Structures | Welded thermoplastic primary structure and other thermoplastic wing structures. |
+| | | 057-950 | Distributed Propulsion Structural Integration | Structural integration of distributed propulsion along the span. |
+| | | 057-960 | Structural Health Monitoring Integration | Integration of embedded and applied structural health monitoring. |
+| | | 057-970 | Circularity Disassembly and Recycling Provisions | Design of the wing for disassembly and recycling. |
+| | | 057-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
+| | | 057-990 | Novel Wing Architectures and Sustainable Technologies | Novel wing architectures and sustainable technologies as a whole. |
 
 #### 3.6.9 Chapter [`058`](050-059_Primary-Structures-and-Programme-Interfaces/058_Advanced-and-Green-Structural-Systems/README.md) — Advanced and Green Structural Systems
 
@@ -1735,60 +1735,60 @@ Table 55. Chapter 058 — Advanced and Green Structural Systems
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 058 | | | Advanced and Green Structural Systems | |
-| | 058-000 | | General and Chapter Doctrine | |
-| | | 058-010 | Reason to Exist and Ownership Rule | |
-| | | 058-020 | Router to Component Advanced Blocks | |
-| | | 058-030 | Evidence Status and Graduation Discipline | |
-| | | 058-040 | Terminology of Multifunctional Structures | |
-| | 058-100 | | Multifunctional Structures Discipline | |
-| | | 058-110 | Multifunction Classification and Doctrine | |
-| | | 058-120 | Load and Function Interaction Principles | |
-| | | 058-130 | Mass and Energy Accounting of Multifunction | |
-| | | 058-140 | Verification Doctrine for Dual Role Structures | |
-| | 058-200 | | Structural Energy Storage | |
-| | | 058-210 | Structural Battery Application Architecture | |
-| | | 058-220 | Load and Electrical Function Interaction | |
-| | | 058-230 | Structural Storage Interfaces | |
-| | | 058-240 | Structural Storage Evidence Doctrine | |
-| | 058-300 | | Integrated Antenna and Sensor Structures | |
-| | | 058-310 | Conformal Load Bearing Antenna Structures | |
-| | | 058-320 | Embedded Sensor Network Structures | |
-| | | 058-330 | Electromagnetic and Structural Co Design | |
-| | | 058-340 | Integrated Aperture Evidence Doctrine | |
-| | 058-400 | | Airframe Structural Health Architecture | |
-| | | 058-410 | SHM Network Architecture | |
-| | | 058-420 | SHM Data and Decision Doctrine | |
-| | | 058-430 | SHM Certification Credit Doctrine | |
-| | | 058-440 | SHM Evidence and Qualification | |
-| | 058-500 | | Thermal and Environmental Multifunction Structures | |
-| | | 058-510 | Heat Path Bearing Structures | |
-| | | 058-520 | Integrated Insulation Structures | |
-| | | 058-530 | Environmental Barrier Structures | |
-| | | 058-540 | Thermal Structural Interaction Doctrine | |
-| | 058-600 | | Bio Based and Recycled Structural Applications | |
-| | | 058-610 | Bio Based Material Application Classes | |
-| | | 058-620 | Recycled Fiber and Reclaimed Material Applications | |
-| | | 058-630 | Qualification Doctrine for Variable Feedstock | |
-| | | 058-640 | Application Traceability and Passport Content | |
-| | 058-700 | | Circular Airframe Architecture | |
-| | | 058-710 | Airframe Disassembly Architecture | |
-| | | 058-720 | Material Identification and Flow Architecture | |
-| | | 058-730 | Reuse Remanufacture and Recycle Doctrine | |
-| | | 058-740 | Circularity Evidence and Passport Integration | |
-| | 058-800 | | Certification Pathfinding for Novel Structural Technologies | |
-| | | 058-810 | Pathfinding Doctrine and Scope | |
-| | | 058-820 | Bonded and Jointless Primary Structure Paths | |
-| | | 058-830 | Dual Role Structure Compliance Paths | |
-| | | 058-840 | Monitored Structure Credit Paths | |
-| | | 058-850 | Novel Process Structure Paths | |
-| | 058-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 058-910 | Intake and Screening of Structural Concepts | |
-| | | 058-920 | Registered Structural Concepts | |
-| | | 058-930 | Graduation to Component Blocks | |
-| | | 058-940 | Cross Band Structural Watch | |
-| | | 058-950 | Structural Technology Watch and Graduation | |
-| | | 058-980 | Delta | |
+| 058 | | | Advanced and Green Structural Systems | Structural technologies and doctrines that span components of the airframe: multifunctional structures, structural energy storage, integrated apertures, structural health, thermal and environmental structures, bio-based and recycled materials, circular airframe architecture, and pathfinding for certification. |
+| | 058-000 | | General and Chapter Doctrine | What applies to the chapter as a whole: the rule that justifies the chapter, and the router to the advanced blocks of each component chapter. |
+| | | 058-010 | Reason to Exist and Ownership Rule | The rule that a technology lives here only when it spans components, and who owns what. |
+| | | 058-020 | Router to Component Advanced Blocks | The index that maps advanced technologies on the component side to the blocks of their chapters. |
+| | | 058-030 | Evidence Status and Graduation Discipline | The declared evidence status of each concept, and the discipline of its graduation. |
+| | | 058-040 | Terminology of Multifunctional Structures | The controlled vocabulary of structures that also perform a function. |
+| | 058-100 | | Multifunctional Structures Discipline | The discipline of structures that carry load and perform a second function: classification, interaction principles, accounting and verification. |
+| | | 058-110 | Multifunction Classification and Doctrine | The classes of integration of structure and function, and their doctrine. |
+| | | 058-120 | Load and Function Interaction Principles | How the structural and functional failure modes of one article interact. |
+| | | 058-130 | Mass and Energy Accounting of Multifunction | The airframe-level doctrine of accounting for the mass and energy of multifunctional structures. |
+| | | 058-140 | Verification Doctrine for Dual Role Structures | The principles of verification where one article holds two roles. |
+| | 058-200 | | Structural Energy Storage | Load-bearing energy storage as an architecture of the airframe: structural batteries and supercapacitors. |
+| | | 058-210 | Structural Battery Application Architecture | Where and how load-bearing storage applies on the airframe. |
+| | | 058-220 | Load and Electrical Function Interaction | The doctrine of interaction between structural damage and electrical function. |
+| | | 058-230 | Structural Storage Interfaces | The interfaces of structural storage with propulsion in `074` and with aircraft electrical power in `024`. |
+| | | 058-240 | Structural Storage Evidence Doctrine | The classes of evidence of storage structures with two roles. |
+| | 058-300 | | Integrated Antenna and Sensor Structures | Conformal and load-bearing antenna and sensor structures across the airframe. |
+| | | 058-310 | Conformal Load Bearing Antenna Structures | Classes of structurally integrated antenna. |
+| | | 058-320 | Embedded Sensor Network Structures | Structures that embed distributed sensing. |
+| | | 058-330 | Electromagnetic and Structural Co Design | The doctrine of designing electromagnetic and structural function together. |
+| | | 058-340 | Integrated Aperture Evidence Doctrine | The doctrine of evidence for load-bearing radiating structures. |
+| | 058-400 | | Airframe Structural Health Architecture | Structural health monitoring as an architecture of the airframe: network topology, data and decision, credit in certification, and qualification. |
+| | | 058-410 | SHM Network Architecture | The topology and coverage of the sensing network of the airframe. |
+| | | 058-420 | SHM Data and Decision Doctrine | The path from sensing to a maintenance decision: classes of data and of decision. |
+| | | 058-430 | SHM Certification Credit Doctrine | When and how monitoring earns credit against inspection intervals. |
+| | | 058-440 | SHM Evidence and Qualification | The doctrine of qualifying structural health monitoring as a system. |
+| | 058-500 | | Thermal and Environmental Multifunction Structures | Structures that carry thermal or environmental functions across components. |
+| | | 058-510 | Heat Path Bearing Structures | Structural classes that deliberately carry heat. |
+| | | 058-520 | Integrated Insulation Structures | Insulation integrated into structure, beyond the compartments. |
+| | | 058-530 | Environmental Barrier Structures | Structural classes of environmental barrier across components. |
+| | | 058-540 | Thermal Structural Interaction Doctrine | The doctrine of interaction between thermal duty and structural duty. |
+| | 058-600 | | Bio Based and Recycled Structural Applications | The airframe-level application of bio-based and recycled structural materials. |
+| | | 058-610 | Bio Based Material Application Classes | The structural roles admissible for bio-based materials. |
+| | | 058-620 | Recycled Fiber and Reclaimed Material Applications | Classes of application of recycled fibre and reclaimed materials. |
+| | | 058-630 | Qualification Doctrine for Variable Feedstock | The doctrine of evidence where the feedstock varies. |
+| | | 058-640 | Application Traceability and Passport Content | The structural content of material passports, and the traceability of applications. |
+| | 058-700 | | Circular Airframe Architecture | Circularity at the level of the airframe: architecture for disassembly, flows of materials at end of life, and their evidence. |
+| | | 058-710 | Airframe Disassembly Architecture | The joint and module architecture of the aircraft for disassembly. |
+| | | 058-720 | Material Identification and Flow Architecture | Identification of materials and the architecture of their recovery flows across the airframe. |
+| | | 058-730 | Reuse Remanufacture and Recycle Doctrine | The hierarchy of reuse, remanufacture and recycling of structure at end of life. |
+| | | 058-740 | Circularity Evidence and Passport Integration | The evidence of circularity and its integration into the product passport. |
+| | 058-800 | | Certification Pathfinding for Novel Structural Technologies | Doctrine for finding a path to certification for novel structural technologies; it is not a certification basis. |
+| | | 058-810 | Pathfinding Doctrine and Scope | What pathfinding is and is not, and its relationship with the authorities. |
+| | | 058-820 | Bonded and Jointless Primary Structure Paths | Compliance paths for bonded and jointless primary structure. |
+| | | 058-830 | Dual Role Structure Compliance Paths | Compliance paths for an article certified under two functions. |
+| | | 058-840 | Monitored Structure Credit Paths | Compliance paths for structures that take credit from monitoring. |
+| | | 058-850 | Novel Process Structure Paths | Compliance paths for structures made by novel processes. |
+| | 058-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 058-910 | Intake and Screening of Structural Concepts | How structural concepts enter the watch, and their screening. |
+| | | 058-920 | Registered Structural Concepts | The living register of watched structural concepts, with their declared status. |
+| | | 058-930 | Graduation to Component Blocks | The criteria and process that move an established concept to its component block. |
+| | | 058-940 | Cross Band Structural Watch | The watch on the materials band and on external structural research. |
+| | | 058-950 | Structural Technology Watch and Graduation | The watch of structural technology and its graduation as a whole: intake, tracking of evidence status and graduation. |
+| | | 058-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.6.10 Chapter [`059`](050-059_Primary-Structures-and-Programme-Interfaces/059_Programme-Structural-Interfaces/README.md) — Programme Structural Interfaces
 
@@ -1796,53 +1796,53 @@ Table 56. Chapter 059 — Programme Structural Interfaces
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 059 | | | Programme Structural Interfaces | |
-| | 059-000 | | General and Layer Doctrine | |
-| | | 059-010 | Layer Model and Ownership | |
-| | | 059-020 | What May and May Not Live in the Taxonomy | |
-| | | 059-030 | Terminology of Interfaces and Mapping | |
-| | 059-100 | | Downstream Mapping Model | |
-| | | 059-110 | Impact Study Interface | |
-| | | 059-120 | Product Breakdown Interface | |
-| | | 059-130 | Data Module Mapping Interface | |
-| | | 059-140 | Thread Index Consumption | |
-| | 059-200 | | Effectivity and Declaration Grammar | |
-| | | 059-210 | Declaration Points and Granularity | |
-| | | 059-220 | Effectivity Model References | |
-| | | 059-230 | Instance Sizing and Delta Declarations | |
-| | | 059-240 | Validation Rules for Declarations | |
-| | 059-300 | | Downstream Interface Definition Schemas | |
-| | | 059-310 | Interface Record Schema Class | |
-| | | 059-320 | Address Reference Rules | |
-| | | 059-330 | Evidence and Traceability Fields | |
-| | | 059-340 | Schema Versioning and Compatibility | |
-| | 059-400 | | Assembly and Station Convention Classes | |
-| | | 059-410 | Station and Position Convention Classes | |
-| | | 059-420 | Part Number Mapping Structure Classes | |
-| | | 059-430 | Assembly Interface Declaration Classes | |
-| | 059-500 | | Crosswalks and Legacy Mapping Doctrine | |
-| | | 059-510 | Crosswalk Artifact Classes | |
-| | | 059-520 | Legacy Chapter Mapping Rules | |
-| | | 059-530 | Crosswalk Maintenance and Supersession | |
-| | 059-600 | | Structural Evidence Interface | |
-| | | 059-610 | Evidence Subject Interface Doctrine | |
-| | | 059-620 | Passport Channel Interface | |
-| | | 059-630 | Evidence Traceability Rules | |
-| | 059-700 | | Change Propagation and Impact Doctrine | |
-| | | 059-710 | Change Classes and Notification | |
-| | | 059-720 | Downstream Impact Assessment Doctrine | |
-| | | 059-730 | Supersession and Re Declaration Rules | |
-| | 059-800 | | Interface Governance and Ratification | |
-| | | 059-810 | Authority Layers and Roles | |
-| | | 059-820 | Ratification Recording | |
-| | | 059-830 | Dispute and Boundary Resolution Process | |
-| | 059-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 059-910 | Machine Readable Artifact Classes | |
-| | | 059-920 | Draft Requirements Generation | |
-| | | 059-930 | Validation Tooling Classes | |
-| | | 059-940 | Automation Evidence and Determinism | |
-| | | 059-950 | Machine Readable Interfaces and Automation | |
-| | | 059-980 | Delta | |
+| 059 | | | Programme Structural Interfaces | The doctrine of the interface between the structures range and the downstream layers of a programme: the layer model, the mapping model, the grammar of declarations, interface schemas, conventions, crosswalks, evidence, change propagation, governance and automation. |
+| | 059-000 | | General and Layer Doctrine | What applies to the chapter as a whole: the layer model, in which the taxonomy documents technology and the downstream layers declare their instances. |
+| | | 059-010 | Layer Model and Ownership | The three layers, their owners and their artefacts. |
+| | | 059-020 | What May and May Not Live in the Taxonomy | The rule of agnosticism made operational: what may and may not live in the taxonomy. |
+| | | 059-030 | Terminology of Interfaces and Mapping | The controlled vocabulary of interfaces and mapping, applicability and effectivity included. |
+| | 059-100 | | Downstream Mapping Model | The chain from the taxonomy to delivered documentation: impact study, product breakdown, data module mapping and thread indexes. |
+| | | 059-110 | Impact Study Interface | What an impact study takes from the taxonomy, and what it returns. |
+| | | 059-120 | Product Breakdown Interface | How product breakdown structures reference the addresses of the taxonomy. |
+| | | 059-130 | Data Module Mapping Interface | How the subjects of the taxonomy map to requirements of data modules. |
+| | | 059-140 | Thread Index Consumption | How cross-cutting thread indexes serve as starting points downstream. |
+| | 059-200 | | Effectivity and Declaration Grammar | The grammar by which downstream layers declare applicability and effectivity on structure. |
+| | | 059-210 | Declaration Points and Granularity | The levels of the taxonomy at which downstream declarations attach, and their granularity. |
+| | | 059-220 | Effectivity Model References | References to the applicability model of the publication standard. |
+| | | 059-230 | Instance Sizing and Delta Declarations | How counts of instances and deltas are declared downstream. |
+| | | 059-240 | Validation Rules for Declarations | The consistency rules that a downstream declaration must satisfy. |
+| | 059-300 | | Downstream Interface Definition Schemas | The classes of schema by which downstream layers define structural interface items. |
+| | | 059-310 | Interface Record Schema Class | The controlled record structure of a downstream structural interface item. |
+| | | 059-320 | Address Reference Rules | How records reference the addresses of the taxonomy: exact codes only. |
+| | | 059-330 | Evidence and Traceability Fields | The fields of traceability and evidence that a record must carry. |
+| | | 059-340 | Schema Versioning and Compatibility | The doctrine of versioning and compatibility of schema classes. |
+| | 059-400 | | Assembly and Station Convention Classes | The classes of convention for assembly stations, identification of positions, and the mapping of part numbers. |
+| | | 059-410 | Station and Position Convention Classes | Controlled classes of station and position convention. |
+| | | 059-420 | Part Number Mapping Structure Classes | Classes of structure for mapping breakdown items to part numbers. |
+| | | 059-430 | Assembly Interface Declaration Classes | Classes for declaring structural interfaces at assembly level. |
+| | 059-500 | | Crosswalks and Legacy Mapping Doctrine | The doctrine of crosswalks between the chapters of the taxonomy, external standards and legacy systems. |
+| | | 059-510 | Crosswalk Artifact Classes | Controlled classes of crosswalk artefact and their requirements. |
+| | | 059-520 | Legacy Chapter Mapping Rules | Rules for mapping to legacy chapter systems while keeping the taxonomy agnostic. |
+| | | 059-530 | Crosswalk Maintenance and Supersession | How crosswalks follow changes of the taxonomy and of external editions, and their supersession. |
+| | 059-600 | | Structural Evidence Interface | How the evidence subjects of the taxonomy connect to downstream certification data and to the product passport. |
+| | | 059-610 | Evidence Subject Interface Doctrine | How downstream layers take in the evidence subjects of chapters. |
+| | | 059-620 | Passport Channel Interface | The path of structural content to the digital product passport. |
+| | | 059-630 | Evidence Traceability Rules | The rules that link downstream evidence items to the taxonomy. |
+| | 059-700 | | Change Propagation and Impact Doctrine | How changes of the taxonomy propagate downstream: notification, impact assessment and new declarations. |
+| | | 059-710 | Change Classes and Notification | The classes of change of the taxonomy, and their downstream notification. |
+| | | 059-720 | Downstream Impact Assessment Doctrine | How downstream layers assess and record the impact of a change. |
+| | | 059-730 | Supersession and Re Declaration Rules | The rules for superseding mappings and declaring them again. |
+| | 059-800 | | Interface Governance and Ratification | The governance of the interface: who ratifies schemas, crosswalks and mapping rules, and how disputes are settled. |
+| | | 059-810 | Authority Layers and Roles | Which authority ratifies which class of interface artefact. |
+| | | 059-820 | Ratification Recording | How ratifications of the interface are recorded and referenced. |
+| | | 059-830 | Dispute and Boundary Resolution Process | How disputes over mapping between layers are settled. |
+| | 059-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 059-910 | Machine Readable Artifact Classes | Classes of interface artefact that conform to a schema and can be parsed by machine. |
+| | | 059-920 | Draft Requirements Generation | Generation of draft documentation requirements from the taxonomy. |
+| | | 059-930 | Validation Tooling Classes | Classes of tool that validate downstream declarations against the taxonomy. |
+| | | 059-940 | Automation Evidence and Determinism | The doctrine of determinism and evidence of interface automation. |
+| | | 059-950 | Machine Readable Interfaces and Automation | Machine-readable interfaces and automation as a whole: artefacts, generated drafts, validation tools and their evidence. |
+| | | 059-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 ### 3.7 Master range [`060–069`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md) — Sustainable Energy Carrier Combustion Propulsion
 
@@ -2732,10 +2732,20 @@ One row for each chapter that holds a definition: its state, the date of draftin
 | 047 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 047](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/047_Inerting-and-Protective-Atmospheres) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 048 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `048`, `048-100`, `048-200`, `048-500` and `048-600`. |
 | 049 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 049](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/049_Auxiliary-Power-Module) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 050 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 050](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/050_Cargo-and-Accessory-Compartments) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 051 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 051](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/051_Standard-Practices-Structures) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 052 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 052](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/052_Doors) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 053 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 053](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/053_Fuselage) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `053-000`, `053-010`, `053-020`, `053-030`, `053-040`, `053-100`, `053-110`, `053-120`, `053-130`, `053-140`, `053-150`, `053-160`, `053-200`, `053-210`, `053-220`, `053-230`, `053-240`, `053-250`, `053-260`, `053-300`, `053-310`, `053-320`, `053-330`, `053-340`, `053-400`, `053-410`, `053-420`, `053-430`, `053-440`, `053-450`, `053-500`, `053-510`, `053-520`, `053-530`, `053-540`, `053-550`, `053-560`, `053-600`, `053-610`, `053-620`, `053-630`, `053-640`, `053-650`, `053-660`, `053-670`, `053-680`, `053-700`, `053-710`, `053-720`, `053-730`, `053-740`, `053-750`, `053-760`, `053-800`, `053-810`, `053-820`, `053-830`, `053-840`, `053-850`, `053-860`, `053-870`, `053-880`, `053-910`, `053-920`, `053-930`, `053-940` and `053-950`. |
+| 054 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 054](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/054_Nacelles-Pylons-and-Propulsion-Integration-Structures) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 055 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 055](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/055_Stabilizers) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 056 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 056](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/056_Windows) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 057 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 057](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/057_Wings) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 058 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 058](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/058_Advanced-and-Green-Structural-Systems) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 059 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 059](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/059_Programme-Structural-Interfaces) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 
 ## Change log
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-09 | First issue: the breakdown of the tree, and the definitions of chapter 021 as a pilot |
-| 0.2.0 | 2026-12-09 | Definitions drafted for 45 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
+| 0.2.0 | 2026-12-09 | Definitions drafted for 55 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
