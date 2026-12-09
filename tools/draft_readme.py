@@ -11,17 +11,24 @@
 Templates: one per profile of a home (system, structure, function, interface, activity, information, governance,
 architecture class) and one per other role (closure, record template, index, pointer). A skeleton keeps the stub's
 code, title, level, parent link, source and children, and takes everything else from the template of its role and
-profile. --apply writes it over the stub only: a README that is not a stub is never touched.
+profile. --apply writes it over the stub only: a README that is not a stub is never touched, and a README that
+changed after it was read is left as it is. Every write goes through a temporary file in the same folder, renamed
+over the target, which keeps its mode. There is no lock: the rename can still lose an edit made in the instant
+between the last read and the rename.
 
 Every line in italics is a question for the author: the answer replaces it. tools/check_readme.py reports any that
 is left. Placeholders are CODE, Title, PROFILE, YYYY-MM-DD, REGISTER-PATH, VIEWS-PATH and NNN.
 """
 import argparse
+import contextlib
 from datetime import date
 import hashlib
+import os
 import pathlib
 import re
+import stat
 import sys
+import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_stubs  # noqa: E402
@@ -169,6 +176,45 @@ ROLE_TEMPLATES = {
 TEMPLATE_NAMES = tuple(PROFILES) + tuple(ROLE_TEMPLATES)
 
 
+def valid_date(value):
+    """True for a real calendar date written YYYY-MM-DD, and nothing else."""
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except (TypeError, ValueError):
+        return False
+
+
+def write_atomic(path, text):
+    """Write TEXT, UTF-8 with LF line ends, through a temporary file renamed over PATH; keep the mode of PATH."""
+    path = pathlib.Path(os.path.realpath(path))
+    if path.exists():
+        mode = stat.S_IMODE(path.stat().st_mode)
+    else:
+        mask = os.umask(0)
+        os.umask(mask)
+        mode = 0o666 & ~mask
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+            f.flush()
+            os.fsync(f.fileno())
+        os.chmod(tmp, mode)
+        os.replace(tmp, path)
+    except BaseException:
+        with contextlib.suppress(FileNotFoundError):
+            os.unlink(tmp)
+        raise
+
+
+def write_if_unchanged(path, before, text):
+    """Write TEXT over PATH only if PATH still holds BEFORE, the text that TEXT was built from."""
+    now = path.read_text(encoding="utf-8") if path.is_file() else None
+    if now != before:
+        raise SystemExit(f"STOP: {path.name} changed after it was read; nothing written. Run the command again.")
+    write_atomic(path, text)
+
+
 def front_matter(code, title, level, role, profiles, day):
     lines = ["---", f"document_id: S-ATLAS-{code}", f'title: "{code} — {title}"', f'code: "{code}"', f"level: {level}",
              f"role: {role}"]
@@ -310,7 +356,15 @@ def canonical(path):
 
 def skeleton(root, code, role, profiles, register=None, views=None, day=None):
     """(path of the README, text of the skeleton) for node CODE, built from its stub."""
+    readme, _, text = draft(root, code, role, profiles, register, views, day)
+    return readme, text
+
+
+def draft(root, code, role, profiles, register=None, views=None, day=None):
+    """(path of the README, the stub as read, text of the skeleton) for node CODE."""
     day = day or date.today().isoformat()
+    if not valid_date(day):
+        raise SystemExit(f"STOP: the date {day} is not a real date written YYYY-MM-DD")
     rel, depth = find_node(root, code)
     readme = root / rel / "README.md"
     text = readme.read_text(encoding="utf-8")
@@ -348,7 +402,7 @@ def skeleton(root, code, role, profiles, register=None, views=None, day=None):
              header(prefix, role, names), body(role, keys, children, "\n\n".join(evidence), day)]
     if up:
         parts.append(up)
-    return readme, "\n\n".join(parts) + "\n"
+    return readme, text, "\n\n".join(parts) + "\n"
 
 
 def stale_templates(root):
@@ -395,19 +449,24 @@ def main(argv):
                 "to update" if path.is_file() else "new"
             if a.apply and state != "current":
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(new, encoding="utf-8")
+                write_atomic(path, new)
             print(f"{'APPLY' if a.apply else 'PLAN '} {TEMPLATE_DIR}/{name}.md: {state}")
     elif a.command == "draw":
         root = a.root.resolve()
-        nodes = [(rel, depth) for rel, depth in coded_folders(root)
-                 if not a.stubs or build_stubs.is_stub((root / rel / "README.md").read_text(encoding="utf-8"))]
+
+        def readme_of(rel):
+            path = root / rel / "README.md"
+            return path.read_text(encoding="utf-8") if path.is_file() else ""
+        nodes = [(rel, depth) for rel, depth in coded_folders(root) if not a.stubs or build_stubs.is_stub(readme_of(rel))]
+        if not nodes:
+            raise SystemExit(f"STOP: no coded folder{' with a stub' if a.stubs else ''} under {root} to draw from")
         rel, depth = nodes[int(hashlib.sha256(a.seed.encode()).hexdigest(), 16) % len(nodes)]
-        status = build_stubs.status_of((root / rel / "README.md").read_text(encoding="utf-8"))
+        status = build_stubs.status_of(readme_of(rel)) if (root / rel / "README.md").is_file() else "no README"
         print(f"{build_stubs.code_of(rel.parts[-1])}\t{build_stubs.LEVEL[depth]}\t{status}\t{rel.as_posix()}")
     else:
-        readme, text = skeleton(a.root.resolve(), a.code, a.role, a.profile, a.register, a.views, a.date)
+        readme, stub, text = draft(a.root.resolve(), a.code, a.role, a.profile, a.register, a.views, a.date)
         if a.apply:
-            readme.write_text(text, encoding="utf-8")
+            write_if_unchanged(readme, stub, text)
             print(f"APPLY {readme.relative_to(a.root.resolve())}: skeleton written. Answer every line in italics, then "
                   f"run tools/check_readme.py, tools/build_stubs.py . --index --apply and tools/satlas_lint.py .",
                   file=sys.stderr)

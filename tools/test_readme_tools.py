@@ -110,6 +110,45 @@ class Skeletons(unittest.TestCase):
         self.assertTrue((ROOT / out[0].strip().split("\t")[3] / "README.md").is_file())
 
 
+class Writes(unittest.TestCase):
+    def tmp(self):
+        tmp = pathlib.Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, tmp)
+        return tmp
+
+    def test_an_invalid_date_is_refused(self):
+        for day in ("2026-02-30", "2026-12-9", "20261209", "today"):
+            with self.subTest(day=day):
+                with self.assertRaises(SystemExit):
+                    draft_readme.skeleton(ROOT, "028-110", "home", ["system"], day=day)
+
+    def test_a_write_keeps_the_mode_and_leaves_no_temporary_file(self):
+        path = self.tmp() / "README.md"
+        path.write_text("old\n", encoding="utf-8")
+        path.chmod(0o640)
+        draft_readme.write_atomic(path, "new\n")
+        self.assertEqual(path.read_bytes(), b"new\n")
+        self.assertEqual(path.stat().st_mode & 0o777, 0o640)
+        self.assertEqual([x.name for x in path.parent.iterdir()], ["README.md"])
+
+    def test_a_readme_changed_after_it_was_read_is_left_alone(self):
+        path = self.tmp() / "README.md"
+        path.write_text("edited by hand\n", encoding="utf-8")
+        with self.assertRaises(SystemExit):
+            draft_readme.write_if_unchanged(path, "the stub as read\n", "skeleton\n")
+        self.assertEqual(path.read_text(encoding="utf-8"), "edited by hand\n")
+        draft_readme.write_if_unchanged(path, "edited by hand\n", "skeleton\n")
+        self.assertEqual(path.read_text(encoding="utf-8"), "skeleton\n")
+
+    def test_a_draw_with_nothing_to_draw_stops_cleanly(self):
+        tmp = self.tmp()
+        for extra in ([], ["--stubs"]):
+            with self.subTest(extra=extra):
+                with self.assertRaises(SystemExit) as stop:
+                    draft_readme.main(["draw", "1", "--root", str(tmp)] + extra)
+                self.assertIn("STOP: no coded folder", str(stop.exception))
+
+
 class Checker(unittest.TestCase):
     BAD = """\
 ---
