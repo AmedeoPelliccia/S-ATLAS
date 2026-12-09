@@ -6,7 +6,7 @@ Follow these rules step by step whenever you read, draft or change anything in S
 
 1. [README.md](README.md): what S-ATLAS is and what it is not.
 2. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md): numbering, levels, closure groups and the Delta.
-3. Proposals, not ratified: the README model [SATLAS-RVW-PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.2.0_2026-12-08.md), the [templates](studies/stost/templates/), the SToST method [STOST-SPEC-001](studies/stost/STOST-SPEC-001.md) and its binding [SATLAS-STOST-BND-001](studies/stost/SATLAS-STOST-BND-001.md). Their entry page is [`000-090`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-090_SToST-and-Node-README-Templates/README.md).
+3. Proposals, not ratified: the README model [SATLAS-RVW-PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md), the [templates](studies/stost/templates/), the SToST method [STOST-SPEC-001](studies/stost/STOST-SPEC-001.md) and its binding [SATLAS-STOST-BND-001](studies/stost/SATLAS-STOST-BND-001.md). Their entry page is [`000-090`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-090_SToST-and-Node-README-Templates/README.md).
 4. The doctrine of each node: its text in Q-plus-A, at the commit that its stub names.
 
 Keep three planes apart and say which one each statement belongs to: (1) published standards and established engineering; (2) the authority's doctrine and frameworks, everything in `studies/` included; (3) hypotheses. Never present plane 2 or 3 as plane 1.
