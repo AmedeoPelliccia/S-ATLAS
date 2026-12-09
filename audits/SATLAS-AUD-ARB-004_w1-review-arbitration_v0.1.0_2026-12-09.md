@@ -9,7 +9,7 @@
 | Object | Automated review of pull request 5 by Sourcery: nine comments on head `4d59763`. Also the authority's question of 2026-12-09 on where the research results belong, and the change it approved |
 | Status | Arbitration. Nothing here is ratified |
 
-> **Planes.** The verdicts and the README projection are plane 2. The facts they rest on are recorded with their sources in [SATLAS-RES-BAND-001](../studies/research/band/SATLAS-RES-BAND-001_common-sources_v0.4.0_2026-12-09.md).
+> **Planes.** The verdicts and the README projection are plane 2. The facts they rest on are recorded with their sources in [SATLAS-RES-BAND-001](https://github.com/AmedeoPelliccia/S-ATLAS/blob/42718779b97ac76a152c86d0290ef3eaede1d965/studies/research/band/SATLAS-RES-BAND-001_common-sources_v0.2.0_2026-12-09.md).
 
 ---
 

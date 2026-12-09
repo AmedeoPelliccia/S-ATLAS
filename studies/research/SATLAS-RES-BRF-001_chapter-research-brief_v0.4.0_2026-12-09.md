@@ -6,7 +6,7 @@
 | Version | 0.4.0 |
 | Date | 2026-12-09 |
 | Author | Claude, for wave W1 of the README plan approved by the architecture authority on 2026-12-08 |
-| Base | README model `SATLAS-RVW-PRP-002` v0.3.0. SToST method `STOST-SPEC-001` 0.2.1 and binding `SATLAS-STOST-BND-001` 0.5.0. Band register [`SATLAS-RES-BAND-001`](band/SATLAS-RES-BAND-001_common-sources_v0.4.0_2026-12-09.md) v0.4.0. Lifecycle: Q-plus-A `02_LIFECYCLE_MODEL/README.md` at `4da4efd`. S-ATLAS at `main` `234445e` |
+| Base | README model `SATLAS-RVW-PRP-002` v0.3.0. SToST method `STOST-SPEC-001` 0.2.1 and binding `SATLAS-STOST-BND-001` 0.5.0. Band register [`SATLAS-RES-BAND-001`](https://github.com/AmedeoPelliccia/S-ATLAS/blob/5d8a818d97615301a9b01ee26108dc61dc8f111c/studies/research/band/SATLAS-RES-BAND-001_common-sources_v0.4.0_2026-12-09.md) v0.4.0. Lifecycle: Q-plus-A `02_LIFECYCLE_MODEL/README.md` at `4da4efd`. S-ATLAS at `main` `234445e` |
 | Status | Ratified by the architecture authority on 2026-12-09: decisions R1–R7, with the positions of §13. The wave plan was approved on 2026-12-08 |
 
 > **Planes.** The brief is a method, plane 2. Plane-1 sources enter a research only through the register, each with its edition and status. The doctrine of each node is the authority's text in Q-plus-A (plane 2). A research never presents plane 2 or 3 as plane 1.
