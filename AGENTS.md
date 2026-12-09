@@ -51,7 +51,7 @@ The stage names are those of the lifecycle model in Q-plus-A at `4da4efd`, as PR
 - Name a programme, or write a value, an applicability or an effectivity.
 - Cite a standard by hand, or without its edition.
 - Write TRL, or a stage number such as `LC01`.
-- Edit by hand a generated block, a stub, `INDEX.md` or a template: their generators are in `tools/` and `studies/stost/`. In `DEFINITIONS.md` only the definitions, the source rows and the change log are written by hand; `tools/build_definitions.py` writes the rest.
+- Edit by hand a generated block, a stub, `INDEX.md` or a template: their generators are in `tools/` and `studies/stost/`. In `DEFINITIONS.md` only the definitions, the source rows, the routes and the change log are written by hand; `tools/build_definitions.py` writes the rest.
 - Overwrite text written by hand: report it instead.
 - Claim that a README conforms without the checks of step 9.
 - Set `status: reviewed` on a green lint alone. `reviewed` needs a review documented as the role requires: for an index, a reader who finds the right child; for a home, the technical answer (PRP-002 §6.2).
