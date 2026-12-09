@@ -1,0 +1,68 @@
+# SToST application to S-ATLAS
+
+| Document ID | Version | Date | Status | Language |
+|---|---|---|---|---|
+| `SATLAS-STOST-BND-001` | 0.2.0 | 2026-12-08 | Working candidate for authority review | English |
+
+The method is [STOST-SPEC-001](STOST-SPEC-001.md). Start with the [decision views](stost_views.md) to use the pilot or the [register](stost_pilot.yaml) to review its evidence. The views carry this binding's ID and a representation label.
+
+## 1. Binding and scope
+
+The civil aviation pilot covers three functional homes. It uses S-ATLAS revision `5246b891` and Q+ATLANTIDE lifecycle revision `4da4efdd`, LC-A through LC-N. The YAML embeds the subset of nodes needed to resolve references and research findings. Roles and editorial profiles in that subset support the pilot. They do not assign duties to any named programme. [S-ATLAS index](https://github.com/AmedeoPelliccia/S-ATLAS/blob/5246b891c6e7367fe83a1c7177d5f29faecd2edf/INDEX.md) · [Lifecycle model](https://github.com/AmedeoPelliccia/Q-plus-A/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/README.md)
+
+| Home | Decision that exercises the binding | Reference |
+|---|---|---|
+| `012-110` Energy Carrier Servicing | Separate verification of the LH₂ coupling from the local ramp safety zone, even at the same stage. The programme-level dossier identifies both interface owners. | LC-I, S02 and S03 |
+| `000-470` Environmental Objectives and Well to Wake | Separate the objective author's functional unit and comparison boundary from the analyst's assessment of a CORSIA method for eligible fuel pathways. Trace a non-CO₂ comparison to operating evidence. | LC-A, E01 and E07. LC-D, E05 → LC-L, E06 |
+| `028-110` Primary Storage Unit | Two sources can concern one carrier-quality decision. Each covers only its declared substance and use. The installation integrator assesses the unit and consumer. | LC-J, P02 and P03 |
+
+Coded S-ATLAS addresses at this revision end at subdivision. Nine-digit subjects belong to the programme layer. The neutral validator can accept another binding with deeper addresses. In this binding the starting authority for a node is the pinned index and numbering rule. [Numbering and Structure Orientation](https://github.com/AmedeoPelliccia/S-ATLAS/blob/5246b891c6e7367fe83a1c7177d5f29faecd2edf/000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md)
+
+When a missing item blocks an actual programme decision, its KNOT and linked KNU belong downstream, grouped by **S-ATLAS chapter**. An ATA mapping is a cross-reference. The external source-level finding and its closure remain in SToST. A programme decision records its own evidence, credit and authority.
+
+## 2. Disposition of the arbitration
+
+These dispositions apply to this candidate. The historical proposal and arbitration remain individually identifiable. In particular PRP-003 v0.2.0 §6.5 still describes automatic inheritance. The rule implemented here is the explicit opt-in accepted in ARB-003 §5.
+
+| Request | Implementation or disposition |
+|---|---|
+| C1 | Controlled IDs for method and binding. The views identify their document, representation, version and raw registry SHA-256. |
+| C2 | E01 retains `lca-boundary` for the objective author. E07 uses `corsia-method-boundary` for the life-cycle analyst. The reader belongs to the question. E02/E03 and P02/P03 remain valid examples of several references for one decision. |
+| C3 | Programme KNOT/KNU filing follows the S-ATLAS chapter, as specified above. |
+| C4 | G4a retains battery ageing for `074` and `024-360`. G4b retains HV-cable maintenance intervals for `024-700`, `020-800`, and `079`. Both trace to FAA AMRP FY2026–2027, FY2026 portion, *Propulsion and Fuel Systems*, printed pp. 16–17 / PDF pp. 31–32. Both remain open research questions with separate closure tests. [FAA research plan](https://www.transportation.gov/sites/dot.gov/files/2026-09/AMRP%20FY2026-2027%20FAA.pdf#page=32) |
+| C5 | P05 keeps the edition reviewed, DO-160G. SC-135's approved 24 September 2026 terms of reference give March 2027 for expected publication of DO-160H. The status event records a revised schedule. Final publication still requires evidence. [RTCA SC-135, p. 2](https://www.rtca.org/wp-content/uploads/2026/09/SC-135-TOR-Approved-2026-09-24.pdf#page=2) |
+| C6 | S04 retains IGOM edition 14 for 2026. A dated IATA event points to a separate entry for edition 15 for 2027, prompting review of S04. The operator or handler identifies the controlled instruction for the period. [IATA publication](https://www.iata.org/en/publications/manuals/iata-ground-operations-manual/) · [Dated release](https://www.iata.org/en/pressroom/2026-releases/09-07-iata-releases-2027-cargo-ground-operations-manuals/) |
+| C7 | Nine-digit subjects can be represented in a different binding. The pinned S-ATLAS grammar explicitly delegates them downstream. |
+| C8 | E03 records a dated review since recital 51 gives 2027 and FY2026, while Article 2 gives 2028 and FY2027. Article 2 conditions entry into force on OJ publication. The formal legal status for a particular reporting period remains open in G10. [Adopted text, rec. 51 and art. 2](https://ec.europa.eu/finance/docs/level-2-measures/taxonomy-regulation-delegated-act-2026-8398_en.pdf#page=19) |
+| C9 | Function is assigned to the authoritative home, chemistry to source scope, approval credit to the decision. Distinguish installed-equipment supply at `024-360` from propulsion at `074`. |
+| C10 | English is the editorial choice for this candidate's method, binding, YAML and views. Language adoption and final placement remain with the authority. |
+| C11 | Questions carry a reader-role ID. References carry one or more owner-role IDs. The validator checks membership. Editorial review of `binding.roles` distinguishes organisational roles from named organisations. |
+| S02 | The EUROCAE work programme is a source for document status. S02 points to G2, type `standard-in-development`. The open requirement is an agreed test protocol and a traceable issued basis. A past target date does not establish publication. |
+
+## 3. Additional source checks
+
+| Item | Evidence and limit |
+|---|---|
+| G1 | The public Clean Aviation project sheet explicitly lists cryogenic storage, leak detection, ventilation and operations. It records the scope of the project's gap analysis. [Clean Aviation, CONCERTO, p. 42](https://www.clean-aviation.eu/sites/default/files/2026-06/FINAL-2026-Clean-Aviation_Highlights_25-26.pdf#page=42) |
+| G2 | EUROCAE describes the industry guidance as a joint publication with SAE. S01 and S03 use one bibliographic item with both identifiers. S02 tracks separate work in development. [EUROCAE announcement](https://www.eurocae.net/eurocae-and-sae-international-publish-first-global-guidelines-for-airport-hydrogen-fueling-stations/) · [Work programme](https://www.eurocae.net/working-group/wg-80-sg-1/) |
+| G8 | ETSO-C179b §3.1.1 points to DO-311A dated 19 December 2017 for rechargeable lithium batteries powering aircraft equipment, including emergency systems. It excludes reliance on Appendix C for this ETSO. The CMT position on propulsion batteries is dated 30 May 2024. The ASTM F3239/F3239M-26a public scope addresses electric propulsion systems. Clause-level battery coverage and authority recognition for specific propulsion credit remain open. [EASA, CS-ETSO Amendment 16, p. 235](https://www.easa.europa.eu/sites/default/files/dfu/CS-ETSO%20%20Amendment%2016.pdf#page=235) · [CMT decision](https://www.easa.europa.eu/en/downloads/140391/en) · [ASTM catalogue](https://store.astm.org/f3239_f3239m-26a.html) |
+| G9 | ISO 14687:2025 Table 2 refutes the broad absence of aircraft uses. It identifies liquid Type II grade C for on-board propulsion/electric power and distinguishes gaseous Type I grade C for ground support, with the specified PEM exception. P02 retains the separate check on the specific consumer, installation and compliance credit. [ISO catalogue](https://www.iso.org/standard/82660.html) · [Table 2, printed p. 4](https://cdn.standards.iteh.ai/sist-preview/82660/00a0f57031654e3d81cb3cf22366ed44/ISO-14687-2025.pdf#page=10) |
+| G10 | Paragraphs 185–186 of T-77/24 explain severability from §§6.18 and 6.19 and annulment of §3.21 as a whole. The 10 August OJ notice reports the judgment. The 26 November Commission text reintroduces §3.21 and addresses the business-aviation exclusion. Existence of an appeal, the replacement instrument's OJ publication and its operative dates require a separate check. [Court judgment](https://juris.curia.europa.eu/juris/document/document.jsf?docid=312830&doclang=EN) · [OJ notice of judgment](https://eur-lex.europa.eu/eli/C/2026/4179/oj/eng) · [Commission adoption](https://finance.ec.europa.eu/news/commission-adopts-amended-criteria-simplify-eu-taxonomy-2026-11-26_en) |
+
+## 4. Replay
+
+Use Python 3 and PyYAML 6. Run from an extracted copy of this archive. File names are relative to that directory.
+
+```sh
+python3 stost_check.py stost_pilot.yaml
+python3 test_stost.py
+python3 stost_check.py stost_pilot.yaml --check-view stost_views.md
+python3 stost_check.py stost_pilot.yaml --impact do160h-schedule
+python3 stost_check.py stost_pilot.yaml --impact igom15-release
+python3 stost_check.py stost_pilot.yaml --impact tax-text-dates
+python3 stost_check.py stost_pilot.yaml --plan stost_views.md
+```
+
+`--view` writes to standard output. `--plan` previews a change. `--apply PATH` creates a generated view or atomically replaces an existing view marked for this binding. Both views and registry may be read offline. Following publisher links requires network access. The [test and reading record](STOST-TEST-A6-001.md) identifies the inputs actually tested.
+
+D-S1–D-S8 are working positions for this pilot. They cover decision identity, kinds of reference, class-level relevance, explicit inheritance, finding types, the three trial nodes, candidate home/format and civil aviation scope. The eight governance decisions and final repository placement remain reserved for the architecture authority.
