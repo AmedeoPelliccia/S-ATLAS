@@ -5,8 +5,8 @@ code: 000-000
 level: group
 agnostic: true
 status: draft
-version: "0.3.1"
-date: "2026-12-08"
+version: "0.3.2"
+date: "2026-12-09"
 ---
 
 # 000-000 — General Introduction
@@ -51,6 +51,7 @@ This group is the **orientation entry point** for the entire S-ATLAS data set. I
 | `000-060` | [`000-060_Standards-Alignment-ATA-iSpec-2200/`](000-060_Standards-Alignment-ATA-iSpec-2200/README.md) | ATA / iSpec 2200 / S1000D relationship |
 | `000-070` | [`000-070_Document-Control-and-Configuration/`](000-070_Document-Control-and-Configuration/README.md) | Versioning, change control, SSOT+PUB |
 | `000-080` | [`000-080_Traceability-and-Evidence-Index/`](000-080_Traceability-and-Evidence-Index/README.md) | Subdivision → requirement → evidence → DMC |
+| `000-090` | [`000-090_SToST-and-Node-README-Templates/`](000-090_SToST-and-Node-README-Templates/README.md) | SToST and one README template per profile |
 
 ---
 
@@ -67,6 +68,7 @@ graph LR
     README --> I006["000-060<br/>Standards Alignment"]
     README --> I007["000-070<br/>Document Control"]
     README --> I008["000-080<br/>Traceability Index"]
+    README --> I009["000-090<br/>SToST and Templates"]
 
     style README fill:#0d6efd,color:#fff
     style I000 fill:#198754,color:#fff
@@ -179,6 +181,7 @@ Group `000-000` is the **entry point**. It exists so that any stakeholder — en
 | How does it relate to ATA / iSpec 2200? | [`000-060`](000-060_Standards-Alignment-ATA-iSpec-2200/README.md) |
 | How is it version-controlled? | [`000-070`](000-070_Document-Control-and-Configuration/README.md) |
 | How does each subdivision trace to evidence? | [`000-080`](000-080_Traceability-and-Evidence-Index/README.md) |
+| How do I document a node and the standards behind it? | [`000-090`](000-090_SToST-and-Node-README-Templates/README.md) |
 
 ---
 
@@ -202,7 +205,7 @@ graph TD
     MR["Master range 000–009<br/>General Information &amp; Service"]
     CH["Chapter 000<br/>General"]
     GR["Group 000-000<br/>General Introduction"]
-    SUB["Subdivisions 000-010 … 000-080<br/>one README each"]
+    SUB["Subdivisions 000-010 … 000-090<br/>one README each"]
 
     BAND --> MR
     MR --> CH
@@ -230,7 +233,8 @@ graph TD
 ├── 000-050_Numbering-and-Structure-Orientation/README.md
 ├── 000-060_Standards-Alignment-ATA-iSpec-2200/README.md
 ├── 000-070_Document-Control-and-Configuration/README.md
-└── 000-080_Traceability-and-Evidence-Index/README.md
+├── 000-080_Traceability-and-Evidence-Index/README.md
+└── 000-090_SToST-and-Node-README-Templates/README.md
 ```
 
 ---
@@ -254,4 +258,4 @@ flowchart LR
 
 ---
 
-*Document footprint: S-ATLAS-000-000 · v0.3.1 · 2026-12-08 · Status: draft · SHA-256: TBS*
+*Document footprint: S-ATLAS-000-000 · v0.3.2 · 2026-12-09 · Status: draft · SHA-256: TBS*

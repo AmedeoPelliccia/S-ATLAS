@@ -2,12 +2,12 @@
 
 Every coded folder of this repository, with a link to its README. [`tools/build_stubs.py`](tools/build_stubs.py) writes this file from the folders: do not edit it by hand.
 
-1868 coded folders: 10 master ranges, 95 chapters, 803 groups and 960 subdivisions. 1838 of them are stubs, not yet audited.
+1869 coded folders: 10 master ranges, 95 chapters, 803 groups and 961 subdivisions. 1838 of them are stubs, not yet audited.
 
 Up: [S-ATLAS](README.md)
 
 <details>
-<summary><b><code>000–009</code> General Information and Service</b> · 10 chapters, 50 groups, 31 subdivisions</summary>
+<summary><b><code>000–009</code> General Information and Service</b> · 10 chapters, 50 groups, 32 subdivisions</summary>
 
 [Master range `000–009`](000-009_General-Information-and-Service/README.md)
 
@@ -21,6 +21,7 @@ Up: [S-ATLAS](README.md)
     - [`000-060`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-060_Standards-Alignment-ATA-iSpec-2200/README.md) Standards Alignment ATA iSpec 2200 · draft
     - [`000-070`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-070_Document-Control-and-Configuration/README.md) Document Control and Configuration · draft
     - [`000-080`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-080_Traceability-and-Evidence-Index/README.md) Traceability and Evidence Index · draft
+    - [`000-090`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-090_SToST-and-Node-README-Templates/README.md) SToST and Node README Templates · draft
   - [`000-100`](000-009_General-Information-and-Service/000_General/000-100_Applicability-and-Effectivity-Boundary/README.md) Applicability and Effectivity Boundary
   - [`000-200`](000-009_General-Information-and-Service/000_General/000-200_Identification-and-Designation/README.md) Identification and Designation
   - [`000-300`](000-009_General-Information-and-Service/000_General/000-300_Vocabulary-Units-and-Reference-Frames/README.md) Vocabulary Units and Reference Frames
