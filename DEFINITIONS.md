@@ -1852,18 +1852,18 @@ Table 57. Chapter 060 — General and Range Doctrine
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 060 | | | General and Range Doctrine | |
-| | 060-000 | | General Information | |
-| | 060-100 | | Range Scope and Doctrine | |
-| | 060-200 | | Sustainable Energy Carriers Overview | |
-| | 060-300 | | Commonality and Product Line Principles | |
-| | 060-400 | | Safety and Certification Framework | |
-| | 060-500 | | Environmental Performance and Non CO2 Doctrine | |
-| | 060-600 | | Interfaces to Aircraft Systems | |
-| | 060-700 | | Standard Practices Powerplant | |
-| | 060-800 | | Testing and Evidence Framework | |
-| | 060-900 | | Glossary and Controlled Vocabulary | |
-| | | 060-980 | Delta | |
+| 060 | | | General and Range Doctrine | What applies to master range 060–069 as a whole: its scope and doctrine, the sustainable energy carriers, commonality, the framework of safety and certification, environmental performance, interfaces with aircraft systems, standard practices, testing and evidence, and the glossary. |
+| | 060-000 | | General Information | What applies to the chapter as a whole. |
+| | 060-100 | | Range Scope and Doctrine | The scope and doctrine of the master range of combustion propulsion with sustainable carriers. |
+| | 060-200 | | Sustainable Energy Carriers Overview | An overview of the sustainable energy carriers that the range admits for combustion. |
+| | 060-300 | | Commonality and Product Line Principles | The principles of commonality across a product line of combustion propulsion. |
+| | 060-400 | | Safety and Certification Framework | The framework of safety and certification of combustion propulsion with sustainable carriers. |
+| | 060-500 | | Environmental Performance and Non CO2 Doctrine | The environmental performance of combustion propulsion, and the doctrine of its non-CO2 effects. |
+| | 060-600 | | Interfaces to Aircraft Systems | The interfaces of combustion propulsion with the systems of the aircraft. |
+| | 060-700 | | Standard Practices Powerplant | Standard practices of the powerplant. |
+| | 060-800 | | Testing and Evidence Framework | The framework of testing and evidence of combustion propulsion. |
+| | 060-900 | | Glossary and Controlled Vocabulary | The closure group of the chapter: the glossary and controlled vocabulary of the range, with its glossary and register, as `000-050` defines the closure group. |
+| | | 060-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.7.2 Chapter [`061`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/061_Powerplant-Installation-and-Nacelle-Integration/README.md) — Powerplant Installation and Nacelle Integration
 
@@ -1871,19 +1871,19 @@ Table 58. Chapter 061 — Powerplant Installation and Nacelle Integration
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 061 | | | Powerplant Installation and Nacelle Integration | |
-| | 061-000 | | General Information | |
-| | 061-100 | | Engine Mounting and Structural Interfaces | |
-| | 061-200 | | Nacelle and Cowling Integration | |
-| | 061-300 | | Firewalls and Zone Segregation | |
-| | 061-400 | | Drains Vents and Leak Management | |
-| | 061-500 | | Powerplant Build Up and Interchangeability | |
-| | 061-600 | | Vibration Isolation and Dynamic Interfaces | |
-| | 061-700 | | Access and Maintainability Provisions | |
-| | 061-800 | | Installation Aerodynamics and Integration Effects | |
-| | 061-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 061-910 | Ground Handling and Transport Interfaces | |
-| | | 061-980 | Delta | |
+| 061 | | | Powerplant Installation and Nacelle Integration | Installation of the powerplant and its integration with the nacelle: mounting and structural interfaces, cowling, firewalls and segregation, drains and vents, build-up and interchangeability, vibration isolation, access, installation aerodynamics, and ground handling and transport. |
+| | 061-000 | | General Information | What applies to the chapter as a whole. |
+| | 061-100 | | Engine Mounting and Structural Interfaces | Mounting of the engine and its structural interfaces with the airframe. |
+| | 061-200 | | Nacelle and Cowling Integration | Integration of the nacelle and the cowling with the engine. |
+| | 061-300 | | Firewalls and Zone Segregation | Firewalls and the segregation of the fire zones of the powerplant. |
+| | 061-400 | | Drains Vents and Leak Management | Drains, vents and the management of leaks of the powerplant. |
+| | 061-500 | | Powerplant Build Up and Interchangeability | Build-up of the powerplant and the interchangeability of its units. |
+| | 061-600 | | Vibration Isolation and Dynamic Interfaces | Isolation of vibration and the dynamic interfaces of the powerplant. |
+| | 061-700 | | Access and Maintainability Provisions | Provisions for access to the powerplant and for its maintainability. |
+| | 061-800 | | Installation Aerodynamics and Integration Effects | The aerodynamics of the installation and the effects of integration. |
+| | 061-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 061-910 | Ground Handling and Transport Interfaces | The interfaces of the powerplant for ground handling and transport. |
+| | | 061-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.7.3 Chapter [`062`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/062_Combustion-Machinery/README.md) — Combustion Machinery
 
@@ -1891,19 +1891,19 @@ Table 59. Chapter 062 — Combustion Machinery
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 062 | | | Combustion Machinery | |
-| | 062-000 | | General Information | |
-| | 062-100 | | Compression Systems | |
-| | 062-200 | | Turbine Systems | |
-| | 062-300 | | Shafts Bearings and Rotordynamics | |
-| | 062-400 | | Sealing Systems | |
-| | 062-500 | | Rotor Integrity and Containment | |
-| | 062-600 | | Materials and Coatings for Carrier Compatibility | |
-| | 062-700 | | Clearance Control and Tip Management | |
-| | 062-800 | | Reciprocating and Rotary Combustion Machines | |
-| | 062-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 062-910 | Turbomachinery Health Characteristics | |
-| | | 062-980 | Delta | |
+| 062 | | | Combustion Machinery | The machinery of combustion engines: compression, turbines, shafts and bearings, sealing, rotor integrity and containment, materials and coatings compatible with the carrier, clearance control, and reciprocating and rotary machines. |
+| | 062-000 | | General Information | What applies to the chapter as a whole. |
+| | 062-100 | | Compression Systems | Compression systems. |
+| | 062-200 | | Turbine Systems | Turbine systems. |
+| | 062-300 | | Shafts Bearings and Rotordynamics | Shafts, bearings and rotordynamics. |
+| | 062-400 | | Sealing Systems | Sealing systems of the machinery. |
+| | 062-500 | | Rotor Integrity and Containment | Integrity of the rotors and containment of their failure. |
+| | 062-600 | | Materials and Coatings for Carrier Compatibility | Materials and coatings compatible with the energy carrier. |
+| | 062-700 | | Clearance Control and Tip Management | Control of clearances and management of blade tips. |
+| | 062-800 | | Reciprocating and Rotary Combustion Machines | Reciprocating and rotary combustion machines. |
+| | 062-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 062-910 | Turbomachinery Health Characteristics | The health characteristics of turbomachinery. |
+| | | 062-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.7.4 Chapter [`063`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/063_Combustion-Systems-for-Sustainable-Carriers/README.md) — Combustion Systems for Sustainable Carriers
 
@@ -1911,18 +1911,18 @@ Table 60. Chapter 063 — Combustion Systems for Sustainable Carriers
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 063 | | | Combustion Systems for Sustainable Carriers | |
-| | 063-000 | | General Information | |
-| | 063-100 | | Carrier Flexible Combustor Architectures | |
-| | 063-200 | | Carbon Free Carrier Combustion Systems | |
-| | 063-300 | | Drop in Liquid Carrier Combustion and Compatibility | |
-| | 063-400 | | Injection Mixing and Flame Stabilization | |
-| | 063-500 | | Emissions Formation and Control | |
-| | 063-600 | | Combustion Dynamics and Instability Management | |
-| | 063-700 | | Ignition and Relight Envelope | |
-| | 063-800 | | Liner Cooling and Thermal Management | |
-| | 063-900 | | Combustion Diagnostics and Evidence | |
-| | | 063-980 | Delta | |
+| 063 | | | Combustion Systems for Sustainable Carriers | Combustion systems for sustainable carriers: combustors that accept more than one carrier, carbon-free and drop-in carriers, injection and flame stabilization, emissions, dynamics, ignition and relight, liner cooling, and diagnostics and evidence. |
+| | 063-000 | | General Information | What applies to the chapter as a whole. |
+| | 063-100 | | Carrier Flexible Combustor Architectures | Combustor architectures that accept more than one carrier. |
+| | 063-200 | | Carbon Free Carrier Combustion Systems | Combustion systems for carriers free of carbon. |
+| | 063-300 | | Drop in Liquid Carrier Combustion and Compatibility | Combustion of drop-in liquid carriers, and their compatibility. |
+| | 063-400 | | Injection Mixing and Flame Stabilization | Injection, mixing and stabilization of the flame. |
+| | 063-500 | | Emissions Formation and Control | Formation and control of emissions in combustion. |
+| | 063-600 | | Combustion Dynamics and Instability Management | Combustion dynamics and the management of instabilities. |
+| | 063-700 | | Ignition and Relight Envelope | The envelope of ignition and relight. |
+| | 063-800 | | Liner Cooling and Thermal Management | Cooling and thermal management of the combustor liner. |
+| | 063-900 | | Combustion Diagnostics and Evidence | The closure group of the chapter: diagnostics and evidence of combustion, with its glossary and register, as `000-050` defines the closure group. |
+| | | 063-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.7.5 Chapter [`064`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/064_Carrier-Delivery-Metering-and-Conditioning/README.md) — Carrier Delivery Metering and Conditioning
 
@@ -1930,19 +1930,19 @@ Table 61. Chapter 064 — Carrier Delivery Metering and Conditioning
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 064 | | | Carrier Delivery Metering and Conditioning | |
-| | 064-000 | | General Information | |
-| | 064-100 | | Aircraft Interface and Reception | |
-| | 064-200 | | Engine Side Distribution and Manifolds | |
-| | 064-300 | | Metering and Flow Control | |
-| | 064-400 | | Thermal Conditioning and Heat Exchange | |
-| | 064-500 | | Pumping and Pressurization | |
-| | 064-600 | | Purge Inerting and Safe States | |
-| | 064-700 | | Carrier Quality and Contamination Management | |
-| | 064-800 | | Dual Carrier and Transition Operation | |
-| | 064-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 064-910 | Delivery System Protection and Relief | |
-| | | 064-980 | Delta | |
+| 064 | | | Carrier Delivery Metering and Conditioning | Delivery of the energy carrier to the engine: reception from the aircraft, engine-side distribution, metering, thermal conditioning, pumping, purge and inerting, quality and contamination, operation with two carriers, and protection and relief. |
+| | 064-000 | | General Information | What applies to the chapter as a whole. |
+| | 064-100 | | Aircraft Interface and Reception | The interface with the aircraft, and the reception of the carrier at the engine. |
+| | 064-200 | | Engine Side Distribution and Manifolds | Distribution of the carrier on the engine side, and its manifolds. |
+| | 064-300 | | Metering and Flow Control | Metering of the carrier and control of its flow. |
+| | 064-400 | | Thermal Conditioning and Heat Exchange | Thermal conditioning of the carrier and its heat exchange. |
+| | 064-500 | | Pumping and Pressurization | Pumping and pressurization of the carrier. |
+| | 064-600 | | Purge Inerting and Safe States | Purge, inerting and the safe states of the delivery system. |
+| | 064-700 | | Carrier Quality and Contamination Management | Management of the quality of the carrier and of its contamination. |
+| | 064-800 | | Dual Carrier and Transition Operation | Operation with two carriers and the transition between them. |
+| | 064-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 064-910 | Delivery System Protection and Relief | Protection and pressure relief of the delivery system. |
+| | | 064-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.7.6 Chapter [`065`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/065_Engine-Air-and-Thermal-Management/README.md) — Engine Air and Thermal Management
 
@@ -1950,18 +1950,18 @@ Table 62. Chapter 065 — Engine Air and Thermal Management
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 065 | | | Engine Air and Thermal Management | |
-| | 065-000 | | General Information | |
-| | 065-100 | | Secondary Air Systems | |
-| | 065-200 | | Turbine Cooling Air | |
-| | 065-300 | | Thermal Management Architecture | |
-| | 065-400 | | Bleed and Bleedless Offtake Provisions | |
-| | 065-500 | | Anti Ice Air Provisions | |
-| | 065-600 | | Ventilation and Nacelle Cooling | |
-| | 065-700 | | Heat Exchangers and Recuperation | |
-| | 065-800 | | Active Thermal Control | |
-| | 065-900 | | Thermal Evidence and Characterization | |
-| | | 065-980 | Delta | |
+| 065 | | | Engine Air and Thermal Management | Air and thermal management of the engine: secondary air, turbine cooling, thermal architecture, offtake provisions, anti-ice air, ventilation, heat exchange and recuperation, active thermal control, and thermal evidence. |
+| | 065-000 | | General Information | What applies to the chapter as a whole. |
+| | 065-100 | | Secondary Air Systems | The secondary air systems of the engine. |
+| | 065-200 | | Turbine Cooling Air | Cooling air of the turbine. |
+| | 065-300 | | Thermal Management Architecture | The architecture of thermal management of the engine. |
+| | 065-400 | | Bleed and Bleedless Offtake Provisions | Provisions for bleed offtake, and for bleedless operation. |
+| | 065-500 | | Anti Ice Air Provisions | Provisions of air for anti-icing. |
+| | 065-600 | | Ventilation and Nacelle Cooling | Ventilation and cooling of the nacelle. |
+| | 065-700 | | Heat Exchangers and Recuperation | Heat exchangers and recuperation. |
+| | 065-800 | | Active Thermal Control | Active thermal control of the engine. |
+| | 065-900 | | Thermal Evidence and Characterization | The closure group of the chapter: thermal evidence and characterization, with its glossary and register, as `000-050` defines the closure group. |
+| | | 065-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.7.7 Chapter [`066`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/066_Control-Monitoring-and-Indicating/README.md) — Control Monitoring and Indicating
 
@@ -1969,18 +1969,18 @@ Table 63. Chapter 066 — Control Monitoring and Indicating
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 066 | | | Control Monitoring and Indicating | |
-| | 066-000 | | General Information | |
-| | 066-100 | | Control System Architecture | |
-| | 066-200 | | Carrier Aware Control Laws | |
-| | 066-300 | | Sensors and Instrumentation | |
-| | 066-400 | | Actuation and Effectors | |
-| | 066-500 | | Protection Functions and Limits | |
-| | 066-600 | | Indicating and Crew Interface Data | |
-| | 066-700 | | Health Monitoring and Diagnostics | |
-| | 066-800 | | Software and Certification Aspects | |
-| | 066-900 | | Control System Evidence | |
-| | | 066-980 | Delta | |
+| 066 | | | Control Monitoring and Indicating | Control, monitoring and indication of the engine: control architecture, control laws aware of the carrier, sensors, actuation, protection, indication, health monitoring, software and certification, and evidence. |
+| | 066-000 | | General Information | What applies to the chapter as a whole. |
+| | 066-100 | | Control System Architecture | The architecture of the engine control system. |
+| | 066-200 | | Carrier Aware Control Laws | Control laws that take account of the energy carrier. |
+| | 066-300 | | Sensors and Instrumentation | Sensors and instrumentation of the engine. |
+| | 066-400 | | Actuation and Effectors | Actuators and effectors of engine control. |
+| | 066-500 | | Protection Functions and Limits | Protection functions and limits of the engine. |
+| | 066-600 | | Indicating and Crew Interface Data | Indication, and data for the interface with the crew. |
+| | 066-700 | | Health Monitoring and Diagnostics | Monitoring of engine health, and diagnostics. |
+| | 066-800 | | Software and Certification Aspects | Software of the control system and its aspects of certification. |
+| | 066-900 | | Control System Evidence | The closure group of the chapter: the evidence of the control system, with its glossary and register, as `000-050` defines the closure group. |
+| | | 066-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.7.8 Chapter [`067`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/067_Exhaust-Emissions-and-Contrail-Management/README.md) — Exhaust Emissions and Contrail Management
 
@@ -1988,18 +1988,18 @@ Table 64. Chapter 067 — Exhaust Emissions and Contrail Management
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 067 | | | Exhaust Emissions and Contrail Management | |
-| | 067-000 | | General Information | |
-| | 067-100 | | Exhaust System and Nozzles | |
-| | 067-200 | | Gaseous Emissions Characterization | |
-| | 067-300 | | Particulate and nvPM | |
-| | 067-400 | | Contrail Formation and Mitigation | |
-| | 067-500 | | Water Vapour and Plume Behavior | |
-| | 067-600 | | Propulsion Noise at Source | |
-| | 067-700 | | Emissions Measurement and Instrumentation | |
-| | 067-800 | | Thrust Reverser Provisions | |
-| | 067-900 | | Environmental Evidence and Reporting | |
-| | | 067-980 | Delta | |
+| 067 | | | Exhaust Emissions and Contrail Management | Exhaust and emissions of the engine: exhaust and nozzles, gaseous emissions, particulates, contrails, water vapour and plume, noise at source, measurement, thrust reverser provisions, and environmental evidence and reporting. |
+| | 067-000 | | General Information | What applies to the chapter as a whole. |
+| | 067-100 | | Exhaust System and Nozzles | The exhaust system and nozzles. |
+| | 067-200 | | Gaseous Emissions Characterization | Characterization of gaseous emissions. |
+| | 067-300 | | Particulate and nvPM | Particulate emissions, non-volatile particulate matter included. |
+| | 067-400 | | Contrail Formation and Mitigation | Formation and mitigation of contrails. |
+| | 067-500 | | Water Vapour and Plume Behavior | Water vapour and the behaviour of the plume. |
+| | 067-600 | | Propulsion Noise at Source | Noise of propulsion at its source. |
+| | 067-700 | | Emissions Measurement and Instrumentation | Measurement of emissions, and its instrumentation. |
+| | 067-800 | | Thrust Reverser Provisions | Provisions for the thrust reverser. |
+| | 067-900 | | Environmental Evidence and Reporting | The closure group of the chapter: environmental evidence and reporting, with its glossary and register, as `000-050` defines the closure group. |
+| | | 067-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.7.9 Chapter [`068`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/068_Turbogenerators-and-Power-Offtakes/README.md) — Turbogenerators and Power Offtakes
 
@@ -2007,18 +2007,18 @@ Table 65. Chapter 068 — Turbogenerators and Power Offtakes
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 068 | | | Turbogenerators and Power Offtakes | |
-| | 068-000 | | General Information | |
-| | 068-100 | | Turbogenerator Architectures | |
-| | 068-200 | | Generator Integration and Cooling | |
-| | 068-300 | | Mechanical Offtakes and Gearboxes | |
-| | 068-400 | | Accessory Drives | |
-| | 068-500 | | Power Quality at Machine Interface | |
-| | 068-600 | | Transient Behavior and Load Response | |
-| | 068-700 | | Turbogenerator Control Interface | |
-| | 068-800 | | Hybrid Duty Cycles and Endurance | |
-| | 068-900 | | Offtake Evidence and Characterization | |
-| | | 068-980 | Delta | |
+| 068 | | | Turbogenerators and Power Offtakes | Turbogenerators and power offtakes: architectures, generator integration and cooling, mechanical offtakes and gearboxes, accessory drives, power quality, transient response, control interface, hybrid duty cycles, and evidence. |
+| | 068-000 | | General Information | What applies to the chapter as a whole. |
+| | 068-100 | | Turbogenerator Architectures | Architectures of turbogenerators. |
+| | 068-200 | | Generator Integration and Cooling | Integration and cooling of the generator. |
+| | 068-300 | | Mechanical Offtakes and Gearboxes | Mechanical offtakes and gearboxes. |
+| | 068-400 | | Accessory Drives | Accessory drives. |
+| | 068-500 | | Power Quality at Machine Interface | Power quality at the interface of the machine. |
+| | 068-600 | | Transient Behavior and Load Response | Transient behaviour and response to load. |
+| | 068-700 | | Turbogenerator Control Interface | The control interface of the turbogenerator. |
+| | 068-800 | | Hybrid Duty Cycles and Endurance | Hybrid duty cycles and endurance. |
+| | 068-900 | | Offtake Evidence and Characterization | The closure group of the chapter: the evidence and characterization of offtakes, with its glossary and register, as `000-050` defines the closure group. |
+| | | 068-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.7.10 Chapter [`069`](060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/069_Lubrication-Ignition-Starting-and-Accessories/README.md) — Lubrication Ignition Starting and Accessories
 
@@ -2026,18 +2026,18 @@ Table 66. Chapter 069 — Lubrication Ignition Starting and Accessories
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 069 | | | Lubrication Ignition Starting and Accessories | |
-| | 069-000 | | General Information | |
-| | 069-100 | | Lubrication Systems | |
-| | 069-200 | | Oil Thermal Management | |
-| | 069-300 | | Ignition Systems | |
-| | 069-400 | | Starting Systems | |
-| | 069-500 | | Accessory Systems and Mounting | |
-| | 069-600 | | Seals Buffering and Vent Systems | |
-| | 069-700 | | Chip Detection and Debris Monitoring | |
-| | 069-800 | | Servicing Points and Ground Interfaces | |
-| | 069-900 | | Auxiliary Systems Evidence | |
-| | | 069-980 | Delta | |
+| 069 | | | Lubrication Ignition Starting and Accessories | Lubrication, ignition, starting and accessories of combustion engines: oil thermal management, accessory mounting, seals and vents, chip detection, servicing points, and evidence. |
+| | 069-000 | | General Information | What applies to the chapter as a whole. |
+| | 069-100 | | Lubrication Systems | Lubrication systems. |
+| | 069-200 | | Oil Thermal Management | Thermal management of the oil. |
+| | 069-300 | | Ignition Systems | Ignition systems. |
+| | 069-400 | | Starting Systems | Starting systems. |
+| | 069-500 | | Accessory Systems and Mounting | Accessory systems and their mounting. |
+| | 069-600 | | Seals Buffering and Vent Systems | Seals, buffering and vent systems. |
+| | 069-700 | | Chip Detection and Debris Monitoring | Detection of chips and monitoring of debris. |
+| | 069-800 | | Servicing Points and Ground Interfaces | Servicing points and ground interfaces. |
+| | 069-900 | | Auxiliary Systems Evidence | The closure group of the chapter: the evidence of auxiliary systems, with its glossary and register, as `000-050` defines the closure group. |
+| | | 069-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 ### 3.8 Master range [`070–079`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/README.md) — Electric Hybrid Electric Propulsion and Propulsors
 
@@ -2047,18 +2047,18 @@ Table 67. Chapter 070 — General and Range Doctrine
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 070 | | | General and Range Doctrine | |
-| | 070-000 | | General Information | |
-| | 070-100 | | Range Scope and Doctrine | |
-| | 070-200 | | Electric Propulsion Classes Overview | |
-| | 070-300 | | Commonality and Modularity Principles | |
-| | 070-400 | | Safety and Certification Framework | |
-| | 070-500 | | Environmental Performance Doctrine | |
-| | 070-600 | | Interfaces to Aircraft Systems | |
-| | 070-700 | | Standard Practices Electric Propulsion | |
-| | 070-800 | | Testing and Evidence Framework | |
-| | 070-900 | | Glossary and Controlled Vocabulary | |
-| | | 070-980 | Delta | |
+| 070 | | | General and Range Doctrine | What applies to master range 070–079 as a whole: its scope and doctrine, the classes of electric propulsion, commonality and modularity, the framework of safety and certification, environmental performance, interfaces with aircraft systems, standard practices, testing and evidence, and the glossary. |
+| | 070-000 | | General Information | What applies to the chapter as a whole. |
+| | 070-100 | | Range Scope and Doctrine | The scope and doctrine of the master range of electric and hybrid-electric propulsion and propulsors. |
+| | 070-200 | | Electric Propulsion Classes Overview | An overview of the classes of electric propulsion. |
+| | 070-300 | | Commonality and Modularity Principles | The principles of commonality and modularity of electric propulsion. |
+| | 070-400 | | Safety and Certification Framework | The framework of safety and certification of electric propulsion. |
+| | 070-500 | | Environmental Performance Doctrine | The doctrine of the environmental performance of electric propulsion. |
+| | 070-600 | | Interfaces to Aircraft Systems | The interfaces of electric propulsion with the systems of the aircraft. |
+| | 070-700 | | Standard Practices Electric Propulsion | Standard practices of electric propulsion. |
+| | 070-800 | | Testing and Evidence Framework | The framework of testing and evidence of electric propulsion. |
+| | 070-900 | | Glossary and Controlled Vocabulary | The closure group of the chapter: the glossary and controlled vocabulary of the range, with its glossary and register, as `000-050` defines the closure group. |
+| | | 070-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.8.2 Chapter [`071`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/071_Propulsion-Architectures-and-Energy-Management/README.md) — Propulsion Architectures and Energy Management
 
@@ -2066,18 +2066,18 @@ Table 68. Chapter 071 — Propulsion Architectures and Energy Management
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 071 | | | Propulsion Architectures and Energy Management | |
-| | 071-000 | | General Information | |
-| | 071-100 | | Battery Electric Architectures | |
-| | 071-200 | | Series Hybrid and Turboelectric Architectures | |
-| | 071-300 | | Parallel and Mixed Hybrid Architectures | |
-| | 071-400 | | Fuel Cell Hybrid Architectures | |
-| | 071-500 | | Energy Management Strategies | |
-| | 071-600 | | Power Allocation and Sizing | |
-| | 071-700 | | Degraded Modes and Reversion | |
-| | 071-800 | | Supervisory Control and Monitoring | |
-| | 071-900 | | Architecture Evidence | |
-| | | 071-980 | Delta | |
+| 071 | | | Propulsion Architectures and Energy Management | The architectures of electric and hybrid propulsion and the management of their energy: battery-electric, series hybrid and turboelectric, parallel and mixed hybrid, and fuel-cell hybrid architectures, energy management, power allocation and sizing, degraded modes, supervisory control, and evidence. |
+| | 071-000 | | General Information | What applies to the chapter as a whole. |
+| | 071-100 | | Battery Electric Architectures | Battery-electric propulsion architectures. |
+| | 071-200 | | Series Hybrid and Turboelectric Architectures | Series hybrid and turboelectric propulsion architectures. |
+| | 071-300 | | Parallel and Mixed Hybrid Architectures | Parallel and mixed hybrid propulsion architectures. |
+| | 071-400 | | Fuel Cell Hybrid Architectures | Fuel-cell hybrid propulsion architectures. |
+| | 071-500 | | Energy Management Strategies | Strategies for managing the energy of propulsion. |
+| | 071-600 | | Power Allocation and Sizing | Allocation of power between sources and propulsors, and the sizing of the architecture. |
+| | 071-700 | | Degraded Modes and Reversion | Degraded modes of the propulsion architecture and reversion. |
+| | 071-800 | | Supervisory Control and Monitoring | Supervisory control of the propulsion architecture, and its monitoring. |
+| | 071-900 | | Architecture Evidence | The closure group of the chapter: the evidence of the architecture, with its glossary and register, as `000-050` defines the closure group. |
+| | | 071-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.8.3 Chapter [`072`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/072_Electric-Machines-for-Propulsion/README.md) — Electric Machines for Propulsion
 
@@ -2085,18 +2085,18 @@ Table 69. Chapter 072 — Electric Machines for Propulsion
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 072 | | | Electric Machines for Propulsion | |
-| | 072-000 | | General Information | |
-| | 072-100 | | Machine Topologies | |
-| | 072-200 | | Windings and Insulation Systems | |
-| | 072-300 | | Magnetics and Materials | |
-| | 072-400 | | Bearings and Mechanical Integration | |
-| | 072-500 | | Machine Cooling Interfaces | |
-| | 072-600 | | Machine Control Interfaces | |
-| | 072-700 | | Generators for Hybrid Sets | |
-| | 072-800 | | Advanced Machine Concepts | |
-| | 072-900 | | Machine Evidence | |
-| | | 072-980 | Delta | |
+| 072 | | | Electric Machines for Propulsion | Electric machines for propulsion: topologies, windings and insulation, magnetics and materials, bearings and mechanical integration, cooling and control interfaces, generators of hybrid sets, advanced concepts, and evidence. |
+| | 072-000 | | General Information | What applies to the chapter as a whole. |
+| | 072-100 | | Machine Topologies | The topologies of electric machines. |
+| | 072-200 | | Windings and Insulation Systems | Windings and insulation systems of the machines. |
+| | 072-300 | | Magnetics and Materials | Magnetics and materials of the machines. |
+| | 072-400 | | Bearings and Mechanical Integration | Bearings and the mechanical integration of the machines. |
+| | 072-500 | | Machine Cooling Interfaces | The interfaces of the machines with cooling. |
+| | 072-600 | | Machine Control Interfaces | The interfaces of the machines with their control. |
+| | 072-700 | | Generators for Hybrid Sets | Generators of hybrid sets. |
+| | 072-800 | | Advanced Machine Concepts | Advanced concepts of electric machines. |
+| | 072-900 | | Machine Evidence | The closure group of the chapter: the evidence of the machines, with its glossary and register, as `000-050` defines the closure group. |
+| | | 072-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.8.4 Chapter [`073`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/073_Power-Electronics-and-Conversion/README.md) — Power Electronics and Conversion
 
@@ -2104,18 +2104,18 @@ Table 70. Chapter 073 — Power Electronics and Conversion
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 073 | | | Power Electronics and Conversion | |
-| | 073-000 | | General Information | |
-| | 073-100 | | Inverter Architectures | |
-| | 073-200 | | Converter and Rectifier Systems | |
-| | 073-300 | | Switching Devices and Modules | |
-| | 073-400 | | Gate Drive and Control | |
-| | 073-500 | | EMI EMC and Filtering | |
-| | 073-600 | | Power Electronics Cooling Interfaces | |
-| | 073-700 | | Fault Behavior and Protection Coordination | |
-| | 073-800 | | Altitude and Environmental Effects | |
-| | 073-900 | | Power Electronics Evidence | |
-| | | 073-980 | Delta | |
+| 073 | | | Power Electronics and Conversion | Power electronics and conversion of propulsion: inverters, converters and rectifiers, switching devices, gate drive and control, electromagnetic compatibility and filtering, cooling interfaces, fault behaviour and protection, environmental effects, and evidence. |
+| | 073-000 | | General Information | What applies to the chapter as a whole. |
+| | 073-100 | | Inverter Architectures | The architectures of inverters. |
+| | 073-200 | | Converter and Rectifier Systems | Converter and rectifier systems. |
+| | 073-300 | | Switching Devices and Modules | Switching devices and power modules. |
+| | 073-400 | | Gate Drive and Control | Gate drive and the control of power electronics. |
+| | 073-500 | | EMI EMC and Filtering | Electromagnetic interference and compatibility, and filtering. |
+| | 073-600 | | Power Electronics Cooling Interfaces | The interfaces of power electronics with cooling. |
+| | 073-700 | | Fault Behavior and Protection Coordination | Behaviour of power electronics in fault, and the coordination of protection. |
+| | 073-800 | | Altitude and Environmental Effects | The effects of altitude and environment on power electronics. |
+| | 073-900 | | Power Electronics Evidence | The closure group of the chapter: the evidence of power electronics, with its glossary and register, as `000-050` defines the closure group. |
+| | | 073-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.8.5 Chapter [`074`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/074_Propulsion-Energy-Storage-Systems/README.md) — Propulsion Energy Storage Systems
 
@@ -2123,18 +2123,18 @@ Table 71. Chapter 074 — Propulsion Energy Storage Systems
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 074 | | | Propulsion Energy Storage Systems | |
-| | 074-000 | | General Information | |
-| | 074-100 | | Pack Architectures | |
-| | 074-200 | | Battery Management Systems | |
-| | 074-300 | | Thermal Runaway Containment | |
-| | 074-400 | | Crashworthiness and Structural Integration | |
-| | 074-500 | | Charging and Ground Energy Interfaces | |
-| | 074-600 | | State Estimation and Health | |
-| | 074-700 | | Storage Thermal Conditioning | |
-| | 074-800 | | Alternative Storage Integration | |
-| | 074-900 | | Storage Evidence | |
-| | | 074-980 | Delta | |
+| 074 | | | Propulsion Energy Storage Systems | Energy storage for propulsion: pack architectures, battery management, containment of thermal runaway, crashworthiness and structural integration, charging and ground interfaces, state estimation and health, thermal conditioning, alternative storage, and evidence. |
+| | 074-000 | | General Information | What applies to the chapter as a whole. |
+| | 074-100 | | Pack Architectures | The architectures of storage packs. |
+| | 074-200 | | Battery Management Systems | Battery management systems. |
+| | 074-300 | | Thermal Runaway Containment | Containment of thermal runaway. |
+| | 074-400 | | Crashworthiness and Structural Integration | Crashworthiness of storage and its structural integration. |
+| | 074-500 | | Charging and Ground Energy Interfaces | Charging and the interfaces of storage with ground energy. |
+| | 074-600 | | State Estimation and Health | Estimation of the state and health of storage. |
+| | 074-700 | | Storage Thermal Conditioning | Thermal conditioning of storage. |
+| | 074-800 | | Alternative Storage Integration | Integration of storage other than batteries. |
+| | 074-900 | | Storage Evidence | The closure group of the chapter: the evidence of storage, with its glossary and register, as `000-050` defines the closure group. |
+| | | 074-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.8.6 Chapter [`075`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/075_Fuel-Cell-Electric-Powertrains/README.md) — Fuel Cell Electric Powertrains
 
@@ -2142,18 +2142,18 @@ Table 72. Chapter 075 — Fuel Cell Electric Powertrains
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 075 | | | Fuel Cell Electric Powertrains | |
-| | 075-000 | | General Information | |
-| | 075-100 | | Stack Integration Architectures | |
-| | 075-200 | | Balance of Plant Air Systems | |
-| | 075-300 | | Balance of Plant Reactant Handling | |
-| | 075-400 | | Water and Humidity Management | |
-| | 075-500 | | Fuel Cell Thermal Integration | |
-| | 075-600 | | Power Conditioning Interface | |
-| | 075-700 | | Start Stop and Freeze Management | |
-| | 075-800 | | Stack Health and Degradation | |
-| | 075-900 | | Fuel Cell Powertrain Evidence | |
-| | | 075-980 | Delta | |
+| 075 | | | Fuel Cell Electric Powertrains | Fuel-cell electric powertrains: stack integration, the balance of plant for air and for reactants, water and humidity, thermal integration, power conditioning, start, stop and freeze management, stack health, and evidence. |
+| | 075-000 | | General Information | What applies to the chapter as a whole. |
+| | 075-100 | | Stack Integration Architectures | The architectures that integrate fuel-cell stacks. |
+| | 075-200 | | Balance of Plant Air Systems | The balance of plant that supplies air to the stacks. |
+| | 075-300 | | Balance of Plant Reactant Handling | The balance of plant that handles the reactants. |
+| | 075-400 | | Water and Humidity Management | Management of water and humidity in the fuel cells. |
+| | 075-500 | | Fuel Cell Thermal Integration | Thermal integration of the fuel cells. |
+| | 075-600 | | Power Conditioning Interface | The interface of the fuel cells with power conditioning. |
+| | 075-700 | | Start Stop and Freeze Management | Start, stop and freeze management of the fuel cells. |
+| | 075-800 | | Stack Health and Degradation | Health and degradation of the stacks. |
+| | 075-900 | | Fuel Cell Powertrain Evidence | The closure group of the chapter: the evidence of the fuel-cell powertrain, with its glossary and register, as `000-050` defines the closure group. |
+| | | 075-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.8.7 Chapter [`076`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/076_Propulsion-Power-Distribution-and-Protection/README.md) — Propulsion Power Distribution and Protection
 
@@ -2161,18 +2161,18 @@ Table 73. Chapter 076 — Propulsion Power Distribution and Protection
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 076 | | | Propulsion Power Distribution and Protection | |
-| | 076-000 | | General Information | |
-| | 076-100 | | HV Network Architectures | |
-| | 076-200 | | Cables Connectors and Busbars | |
-| | 076-300 | | Contactors and Switching | |
-| | 076-400 | | Protection and Fault Isolation | |
-| | 076-500 | | Insulation Coordination and Monitoring | |
-| | 076-600 | | Grounding Bonding and Returns | |
-| | 076-700 | | Interface to Aircraft Electrical Network | |
-| | 076-800 | | Arc Fault Management | |
-| | 076-900 | | Distribution Evidence | |
-| | | 076-980 | Delta | |
+| 076 | | | Propulsion Power Distribution and Protection | Distribution and protection of propulsion power: high-voltage networks, cables, connectors and busbars, contactors, protection and fault isolation, insulation coordination, grounding and returns, the interface with the aircraft network, arc faults, and evidence. |
+| | 076-000 | | General Information | What applies to the chapter as a whole. |
+| | 076-100 | | HV Network Architectures | The architectures of the high-voltage networks of propulsion. |
+| | 076-200 | | Cables Connectors and Busbars | Cables, connectors and busbars. |
+| | 076-300 | | Contactors and Switching | Contactors and switching. |
+| | 076-400 | | Protection and Fault Isolation | Protection and the isolation of faults. |
+| | 076-500 | | Insulation Coordination and Monitoring | Coordination and monitoring of insulation. |
+| | 076-600 | | Grounding Bonding and Returns | Grounding, bonding and current returns. |
+| | 076-700 | | Interface to Aircraft Electrical Network | The interface of propulsion power with the electrical network of the aircraft. |
+| | 076-800 | | Arc Fault Management | Management of arc faults. |
+| | 076-900 | | Distribution Evidence | The closure group of the chapter: the evidence of distribution, with its glossary and register, as `000-050` defines the closure group. |
+| | | 076-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.8.8 Chapter [`077`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/077_Propulsors-Installation-and-Distributed-Integration/README.md) — Propulsors Installation and Distributed Integration
 
@@ -2180,27 +2180,27 @@ Table 74. Chapter 077 — Propulsors Installation and Distributed Integration
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 077 | | | Propulsors Installation and Distributed Integration | |
-| | 077-000 | | General Information | |
-| | 077-100 | | Ducted Fan Propulsor Units | |
-| | | 077-110 | Ducted Fans | |
-| | 077-200 | | Open Propeller Units | |
-| | | 077-210 | Propellers Pitch Change and Controlling | |
-| | | 077-220 | Lift Rotors and Antitorque Rotors | |
-| | | 077-230 | Open Rotors | |
-| | 077-300 | | Distributed Propulsion Arrays | |
-| | 077-400 | | Boundary Layer Ingestion Integration | |
-| | 077-500 | | Propulsor Structural Installation | |
-| | | 077-520 | Blade and Pylon Folding | |
-| | | 077-530 | Propulsor Acoustic Characteristics | |
-| | 077-600 | | Rotor and Propulsor Drives | |
-| | | 077-610 | Rotor Drives Gearboxes and Rotor Brakes | |
-| | 077-700 | | Propulsor Control and Pitch Systems | |
-| | | 077-710 | Propulsor Indicating and Health | |
-| | | 077-720 | Rotor Flight Control Cyclic and Collective Pitch | |
-| | 077-800 | | Ice Protection Interfaces | |
-| | 077-900 | | Propulsor Evidence | |
-| | | 077-980 | Delta | |
+| 077 | | | Propulsors Installation and Distributed Integration | Installation of propulsors and their distributed integration: ducted fans, open propellers and rotors, distributed arrays, boundary-layer ingestion, structural installation, drives, control and pitch, ice protection interfaces, and evidence. |
+| | 077-000 | | General Information | What applies to the chapter as a whole. |
+| | 077-100 | | Ducted Fan Propulsor Units | Propulsor units with ducted fans. |
+| | | 077-110 | Ducted Fans | Ducted fans. |
+| | 077-200 | | Open Propeller Units | Propulsor units with open propellers. |
+| | | 077-210 | Propellers Pitch Change and Controlling | Propellers, their pitch change and its control. |
+| | | 077-220 | Lift Rotors and Antitorque Rotors | Lift rotors and anti-torque rotors. |
+| | | 077-230 | Open Rotors | Open rotors. |
+| | 077-300 | | Distributed Propulsion Arrays | Arrays of distributed propulsors. |
+| | 077-400 | | Boundary Layer Ingestion Integration | Integration of propulsors that ingest the boundary layer. |
+| | 077-500 | | Propulsor Structural Installation | The structural installation of propulsors. |
+| | | 077-520 | Blade and Pylon Folding | Folding of blades and pylons. |
+| | | 077-530 | Propulsor Acoustic Characteristics | The acoustic characteristics of propulsors. |
+| | 077-600 | | Rotor and Propulsor Drives | The drives of rotors and propulsors. |
+| | | 077-610 | Rotor Drives Gearboxes and Rotor Brakes | Rotor drives, gearboxes and rotor brakes. |
+| | 077-700 | | Propulsor Control and Pitch Systems | Control of propulsors and their pitch systems. |
+| | | 077-710 | Propulsor Indicating and Health | Indication and health of propulsors. |
+| | | 077-720 | Rotor Flight Control Cyclic and Collective Pitch | Cyclic and collective pitch control of rotors. |
+| | 077-800 | | Ice Protection Interfaces | The interfaces of propulsors with ice protection. |
+| | 077-900 | | Propulsor Evidence | The closure group of the chapter: the evidence of propulsors, with its glossary and register, as `000-050` defines the closure group. |
+| | | 077-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.8.9 Chapter [`078`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/078_Thermal-Management-of-Electric-Propulsion/README.md) — Thermal Management of Electric Propulsion
 
@@ -2208,18 +2208,18 @@ Table 75. Chapter 078 — Thermal Management of Electric Propulsion
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 078 | | | Thermal Management of Electric Propulsion | |
-| | 078-000 | | General Information | |
-| | 078-100 | | Thermal Architecture and Budgets | |
-| | 078-200 | | Liquid Cooling Systems | |
-| | 078-300 | | Air and Two Phase Cooling | |
-| | 078-400 | | Cold Plates and Heat Exchangers | |
-| | 078-500 | | Waste Heat Recovery and Reuse | |
-| | 078-600 | | Cryogenic Thermal Synergies | |
-| | 078-700 | | Thermal Control and Monitoring | |
-| | 078-800 | | Extreme Ambient Operation | |
-| | 078-900 | | Thermal Evidence | |
-| | | 078-980 | Delta | |
+| 078 | | | Thermal Management of Electric Propulsion | Thermal management of electric propulsion: architecture and budgets, liquid, air and two-phase cooling, cold plates and heat exchangers, recovery of waste heat, cryogenic synergies, control and monitoring, extreme ambients, and evidence. |
+| | 078-000 | | General Information | What applies to the chapter as a whole. |
+| | 078-100 | | Thermal Architecture and Budgets | The thermal architecture of electric propulsion and its budgets. |
+| | 078-200 | | Liquid Cooling Systems | Liquid cooling systems. |
+| | 078-300 | | Air and Two Phase Cooling | Air and two-phase cooling. |
+| | 078-400 | | Cold Plates and Heat Exchangers | Cold plates and heat exchangers. |
+| | 078-500 | | Waste Heat Recovery and Reuse | Recovery and reuse of waste heat. |
+| | 078-600 | | Cryogenic Thermal Synergies | Thermal synergies with a cryogenic carrier. |
+| | 078-700 | | Thermal Control and Monitoring | Thermal control and monitoring. |
+| | 078-800 | | Extreme Ambient Operation | Operation in extreme ambient conditions. |
+| | 078-900 | | Thermal Evidence | The closure group of the chapter: the thermal evidence, with its glossary and register, as `000-050` defines the closure group. |
+| | | 078-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 #### 3.8.10 Chapter [`079`](070-079_Electric-Hybrid-Electric-Propulsion-and-Propulsors/079_High-Voltage-Safety-and-System-Evidence/README.md) — High Voltage Safety and System Evidence
 
@@ -2227,18 +2227,18 @@ Table 76. Chapter 079 — High Voltage Safety and System Evidence
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 079 | | | High Voltage Safety and System Evidence | |
-| | 079-000 | | General Information | |
-| | 079-100 | | HV Safety Doctrine and Zones | |
-| | 079-200 | | Interlocks and Safe Isolation | |
-| | 079-300 | | Maintenance Safety Provisions | |
-| | 079-400 | | Lightning and HIRF Aspects of HV Systems | |
-| | 079-500 | | Failure Containment and Segregation | |
-| | 079-600 | | Emergency Provisions and First Response | |
-| | 079-700 | | System Level Verification Approach | |
-| | 079-800 | | Integrated Test and Iron Bird Evidence | |
-| | 079-900 | | Range Evidence Index | |
-| | | 079-980 | Delta | |
+| 079 | | | High Voltage Safety and System Evidence | High-voltage safety and the evidence of the propulsion system: safety doctrine, interlocks and isolation, maintenance safety, lightning and high-intensity radiated fields, failure containment and segregation, emergency provisions, system verification, integrated testing, and the evidence index of the range. |
+| | 079-000 | | General Information | What applies to the chapter as a whole. |
+| | 079-100 | | HV Safety Doctrine and Zones | The doctrine of high-voltage safety and of its areas; a zone states effectivity, not the home of a topic. |
+| | 079-200 | | Interlocks and Safe Isolation | Interlocks and safe isolation of high voltage. |
+| | 079-300 | | Maintenance Safety Provisions | Provisions for safety in maintenance of high-voltage systems. |
+| | 079-400 | | Lightning and HIRF Aspects of HV Systems | The aspects of lightning and of high-intensity radiated fields in high-voltage systems. |
+| | 079-500 | | Failure Containment and Segregation | Containment and segregation of failures. |
+| | 079-600 | | Emergency Provisions and First Response | Emergency provisions and first response to high-voltage hazards. |
+| | 079-700 | | System Level Verification Approach | The approach to verification at system level. |
+| | 079-800 | | Integrated Test and Iron Bird Evidence | Evidence from integrated tests and the iron bird. |
+| | 079-900 | | Range Evidence Index | The closure group of the chapter: the evidence index of the range, with its glossary and register, as `000-050` defines the closure group. |
+| | | 079-980 | Delta | Topics of the chapter that find no place in its groups, tagged [G]. |
 
 ### 3.9 Master range [`080–089`](080-089_Alternative-and-Quantum-Propulsion/README.md) — Alternative and Quantum Propulsion
 
@@ -2742,10 +2742,30 @@ One row for each chapter that holds a definition: its state, the date of draftin
 | 057 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 057](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/057_Wings) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 058 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 058](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/058_Advanced-and-Green-Structural-Systems) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 | 059 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 059](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/059_Programme-Structural-Interfaces) and the [register of master range 050–059](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/050-059_Primary-Structures-and-Programme-Interfaces/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 060 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 060](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/060_General-and-Range-Doctrine) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `060`, `060-100`, `060-200`, `060-300`, `060-400`, `060-500`, `060-600`, `060-700`, `060-800` and `060-900`. |
+| 061 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 061](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/061_Powerplant-Installation-and-Nacelle-Integration) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `061`, `061-100`, `061-200`, `061-300`, `061-400`, `061-500`, `061-600`, `061-700`, `061-800` and `061-910`. |
+| 062 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 062](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/062_Combustion-Machinery) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `062`, `062-100`, `062-200`, `062-300`, `062-400`, `062-500`, `062-600`, `062-700`, `062-800` and `062-910`. |
+| 063 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 063](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/063_Combustion-Systems-for-Sustainable-Carriers) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `063`, `063-100`, `063-200`, `063-300`, `063-400`, `063-500`, `063-600`, `063-700`, `063-800` and `063-900`. |
+| 064 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 064](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/064_Carrier-Delivery-Metering-and-Conditioning) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `064`, `064-100`, `064-200`, `064-300`, `064-400`, `064-500`, `064-600`, `064-700`, `064-800` and `064-910`. |
+| 065 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 065](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/065_Engine-Air-and-Thermal-Management) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `065`, `065-100`, `065-200`, `065-300`, `065-400`, `065-500`, `065-600`, `065-700`, `065-800` and `065-900`. |
+| 066 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 066](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/066_Control-Monitoring-and-Indicating) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `066`, `066-100`, `066-200`, `066-300`, `066-400`, `066-500`, `066-600`, `066-700`, `066-800` and `066-900`. |
+| 067 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 067](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/067_Exhaust-Emissions-and-Contrail-Management) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `067`, `067-100`, `067-200`, `067-300`, `067-400`, `067-500`, `067-600`, `067-700`, `067-800` and `067-900`. |
+| 068 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 068](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/068_Turbogenerators-and-Power-Offtakes) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `068`, `068-100`, `068-200`, `068-300`, `068-400`, `068-500`, `068-600`, `068-700`, `068-800` and `068-900`. |
+| 069 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 069](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/069_Lubrication-Ignition-Starting-and-Accessories) and the [register of master range 060–069](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/060-069_Sustainable-Energy-Carrier-Combustion-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `069`, `069-100`, `069-200`, `069-300`, `069-400`, `069-500`, `069-600`, `069-700`, `069-800` and `069-900`. |
+| 070 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 070](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/070_General-and-Range-Doctrine) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `070`, `070-100`, `070-200`, `070-300`, `070-400`, `070-500`, `070-600`, `070-700`, `070-800` and `070-900`. |
+| 071 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 071](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/071_Propulsion-Architectures-and-Energy-Management) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `071`, `071-100`, `071-200`, `071-300`, `071-400`, `071-500`, `071-600`, `071-700`, `071-800` and `071-900`. |
+| 072 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 072](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/072_Electric-Machines-for-Propulsion) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `072`, `072-100`, `072-200`, `072-300`, `072-400`, `072-500`, `072-600`, `072-700`, `072-800` and `072-900`. |
+| 073 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 073](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/073_Power-Electronics-and-Conversion) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `073`, `073-100`, `073-200`, `073-300`, `073-400`, `073-500`, `073-600`, `073-700`, `073-800` and `073-900`. |
+| 074 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 074](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/074_Propulsion-Energy-Storage-Systems) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `074`, `074-100`, `074-200`, `074-300`, `074-400`, `074-500`, `074-600`, `074-700`, `074-800` and `074-900`. |
+| 075 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 075](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/075_Fuel-Cell-Electric-Powertrains) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `075`, `075-100`, `075-200`, `075-300`, `075-400`, `075-500`, `075-600`, `075-700`, `075-800` and `075-900`. |
+| 076 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 076](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/076_Propulsion-Power-Distribution-and-Protection) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `076`, `076-100`, `076-200`, `076-300`, `076-400`, `076-500`, `076-600`, `076-700`, `076-800` and `076-900`. |
+| 077 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 077](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/077_Electric-Propulsors-Installation-and-Distributed-Integration) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `077`, `077-100`, `077-110`, `077-200`, `077-210`, `077-220`, `077-230`, `077-300`, `077-400`, `077-500`, `077-520`, `077-530`, `077-600`, `077-610`, `077-700`, `077-710`, `077-720`, `077-800` and `077-900`. |
+| 078 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 078](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/078_Thermal-Management-of-Electric-Propulsion) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `078`, `078-100`, `078-200`, `078-300`, `078-400`, `078-500`, `078-600`, `078-700`, `078-800` and `078-900`. |
+| 079 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 079](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/079_High-Voltage-Safety-and-System-Evidence) and the [register of master range 070–079](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/070-079_Electric-and-Hybrid-Electric-Propulsion/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `079`, `079-100`, `079-200`, `079-300`, `079-400`, `079-500`, `079-600`, `079-700`, `079-800` and `079-900`. |
 
 ## Change log
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-09 | First issue: the breakdown of the tree, and the definitions of chapter 021 as a pilot |
-| 0.2.0 | 2026-12-09 | Definitions drafted for 55 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
+| 0.2.0 | 2026-12-09 | Definitions drafted for 75 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
