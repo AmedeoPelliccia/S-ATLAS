@@ -3,10 +3,10 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-RES-BRF-001` |
-| Version | 0.2.0 |
+| Version | 0.3.0 |
 | Date | 2026-12-09 |
 | Author | Claude, for wave W1 of the README plan approved by the architecture authority on 2026-12-08 |
-| Base | README model `SATLAS-RVW-PRP-002` v0.2.0. SToST method `STOST-SPEC-001` 0.2.1 and binding `SATLAS-STOST-BND-001` 0.4.0. Band register [`SATLAS-RES-BAND-001`](band/SATLAS-RES-BAND-001_common-sources_v0.3.0_2026-12-09.md) v0.2.0. Lifecycle: Q-plus-A `02_LIFECYCLE_MODEL/README.md` at `4da4efd`. S-ATLAS at `main` `234445e` |
+| Base | README model `SATLAS-RVW-PRP-002` v0.2.0. SToST method `STOST-SPEC-001` 0.2.1 and binding `SATLAS-STOST-BND-001` 0.5.0. Band register [`SATLAS-RES-BAND-001`](band/SATLAS-RES-BAND-001_common-sources_v0.3.0_2026-12-09.md) v0.3.0. Lifecycle: Q-plus-A `02_LIFECYCLE_MODEL/README.md` at `4da4efd`. S-ATLAS at `main` `234445e` |
 | Status | Proposal. The authority approved the wave plan; this brief and its decisions (§13) are not ratified |
 
 > **Planes.** The brief is a method, plane 2. Plane-1 sources enter a research only through the register, each with its edition and status. The doctrine of each node is the authority's text in Q-plus-A (plane 2). A research never presents plane 2 or 3 as plane 1.
@@ -66,7 +66,7 @@ The run records the revision of every input in its research record, and none of 
 1. **Classify each node.** Give each node a role (index, home, template, pointer or closure) with the decision tree of PRP-002 §6.1. Give each home and each template a profile list, primary first. Write down every assumption.
 2. **Build the audit grid.** For each home and template, add one row per stage in which the node is used: the reader, the decision, the evidence and the home (PRP-002 §8.1).
 3. **Write the questions.** Each row becomes a question with a stable ID and one reader role. Reuse a band question when the decision is the same.
-4. **Review the inherited candidates.** For each band reference the node inherits, decide to keep, narrow or suppress it, and record that as an override with a reason. Never widen one. A reference whose source has an event not yet acknowledged, shown as REVIEW by `--impact`, is not kept as usable until the event is read. The band review acknowledges the event on the root reference with a dated check, and the override then lists it in `seen`; an override cannot acknowledge an event that the root reference has not. Until then the reference stays a candidate, and the root README shows the open review.
+4. **Review the inherited candidates.** For each band reference the node inherits, decide to keep, narrow or suppress it, and record that as an override with a reason. Never widen one. A reference whose source has an event not yet acknowledged, shown as REVIEW by `--impact`, is not kept as usable until the event is read. The band review acknowledges the event on the root reference with a dated check, and the override then lists it in `seen`; an override cannot acknowledge an event that the root reference has not, and an override checked before the root reference's last check does not count until the node checks again. Until then the reference stays a candidate, and the READMEs of the root and of the node show the open review.
 5. **Research the chapter sources.** These are product-class sources, chapter frames, standards in development and research plans, under the rules of §5.
 6. **Record the findings.** Where no source answers a decision, record a finding and search to refute it (§6).
 7. **Draft the READMEs** under §7, and generate their SToST blocks.
@@ -111,7 +111,7 @@ It records each query with its date and result.
 - **Starting point.** Start from the Q-plus-A text of the node. Keep its doctrine and mark its plane.
 - **Programme-agnostic.** The draft contains no programme name, applicability, effectivity or value. A programme example points downstream.
 - **Lifecycle table.** Only rows that pass PRP-002 §8.1. A row backed by an external source cites its SToST reference by ID; the generated block carries the details.
-- **SToST block.** "Evidence and references" holds the generated block of the node between SToST markers (binding §6): its own references, a summary of the inherited ones with a link to the README that anchors them, its overrides with their reason, and its open reviews and findings. `stost_check.py --project-apply` writes it and lint T9 checks it; nobody edits it by hand. The node must be a trial node of the register. The band's common sources stay in the root README, section "Common sources by stage" (decision R2).
+- **SToST block.** "Evidence and references" holds the generated block of the node between SToST markers (binding §6): its own references, a summary of the inherited ones with a link to the README that anchors them, its overrides with their reason, and its open reviews and findings. `stost_check.py --project-apply` writes it and lint T9 checks it; nobody edits it by hand. The node must be a trial node of the register. Once its README is drafted, add the node to the binding's `readme_blocks`, so that lint T9 requires the block. Marker paths are written from the repository root. The band's common sources stay in the root README, section "Common sources by stage" (decision R2).
 - **Evidence and references.** Every reference is tagged with its plane. External equivalences appear only where a document states them. An ATA mapping is a cross-reference.
 - **Diagrams.** Mermaid where an architecture or a flow benefits from one. SVG only where Mermaid cannot express it.
 - **Tree rules.** Lint T1–T8 hold:
@@ -137,7 +137,7 @@ The counts include the READMEs of the ranges, six, two, one and one: 1,868 READM
 | Check | Passes when |
 |---|---|
 | Tree | Lint T1–T8 pass on the branch |
-| Register | The validator accepts it, the views regenerate byte for byte, `--impact` lists every use of each event, and `--check-project` and lint T9 find every README block current |
+| Register | The validator accepts it, the views regenerate byte for byte, `--impact` lists every use of each event, and `--check-project` and lint T9 find every required README block present and current |
 | Drafts | The PRP-002 §11 checklist passes on every draft |
 | Reading | A6 on a sample: the chapter README and at least two homes |
 | Facts | The auditor re-verifies at least one source in five, from its URL, and every source marked P or N |
@@ -163,7 +163,7 @@ Each run records the same measures, so that W2 can calibrate the following waves
 | Deliverable | Where |
 |---|---|
 | Register delta | In the band register `studies/research/band/stost_band.yaml`: the chapter's nodes in the binding subset, plus its questions, sources, references, overrides and findings. One run at a time edits it (decision R4) |
-| Generated views and README blocks | `--apply` to the view file next to the register, then `--project-apply .` for the README blocks. Every node whose README carries a block is a trial node |
+| Generated views and README blocks | `--apply` to the view file next to the register, then `--project-apply .` for the README blocks. Every node whose README carries a block is a trial node listed in `readme_blocks` |
 | README drafts | In the coded folders of the chapter, replacing the stubs |
 | Research record | `studies/research/<chapter>/`, document `SATLAS-RES-<chapter>-001`: inputs, assumptions, research log with queries and dates, statuses, findings, measures, points for the authority |
 | Pull request | One per chapter: what, commits, verification, reserved decisions, open points |
@@ -188,7 +188,8 @@ Follow SATLAS-RES-BRF-001 v0.1.0. Read these inputs at these revisions: <list of
    EUROCAE, RTCA, SAE, ASTM, ISO, IEC, ASD, A4A, EASA, FAA and ICAO; log every query with its date.
 7. Draft each README from its Q-plus-A text under PRP-002: no programme names, applicability or values;
    lifecycle rows only where the question, evidence or home changes; profile only for homes and templates.
-   Put the SToST markers in Evidence and references and run --project-apply; never edit inside the block.
+   Put the SToST markers in Evidence and references, add the node to readme_blocks in the binding,
+   then run --project-apply; never edit inside the block.
 8. Keep the three planes apart in every statement: standards and established engineering;
    the authority's doctrine; hypotheses.
 9. Deliver: register delta, README drafts, research record with log, findings, measures and open questions.
@@ -209,6 +210,8 @@ State what you did not verify. Do not ratify anything.
 
 ## 14. What changed and what stays open
 
+**Changed in 0.3.0.** The re-audit of pull request 5 is arbitrated in SATLAS-AUD-ARB-005. Step 4 gains the date order of acknowledgements, and the README of the node shows the open reviews of inherited references. A drafted README joins `readme_blocks`, so lint T9 requires its block. Binding 0.5.0.
+
 **Changed in 0.2.0.** The review of pull request 5 is arbitrated in SATLAS-AUD-ARB-004: profile only for homes and templates; no inherited reference kept over an unacknowledged event; counts that include the range READMEs. The README projection is new: generated blocks, lint T9, and the root README for the common sources.
 
 **Open.**
@@ -223,5 +226,6 @@ State what you did not verify. Do not ratify anything.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.3.0 | 2026-12-09 | Re-audit of pull request 5 arbitrated (SATLAS-AUD-ARB-005): date order of acknowledgements in §4, required README blocks in §7, §9, §11 and §12 |
 | 0.2.0 | 2026-12-09 | Review of pull request 5 arbitrated (SATLAS-AUD-ARB-004). README projection by generated blocks: §4, §7, §9, §11, §12, R2 and R7 |
 | 0.1.0 | 2026-12-08 | First issue, for audit |
