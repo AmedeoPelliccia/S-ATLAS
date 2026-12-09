@@ -438,32 +438,32 @@ Table 18. Chapter 021 — Air Conditioning Environmental Control
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 021 | | | Air Conditioning Environmental Control | |
-| | 021-000 | | General | |
-| | 021-100 | | Air Compression Electric | |
-| | 021-200 | | Distribution | |
-| | | 021-210 | Cockpit Distribution | |
-| | | 021-220 | Passenger Cabin Distribution | |
-| | | 021-230 | Gasper | |
-| | | 021-240 | Recirculation | |
-| | | 021-250 | Ram Air Ventilation | |
-| | | 021-260 | Avionics Compartment Ventilation | |
-| | | 021-270 | Cargo Compartment Ventilation | |
-| | | 021-280 | Miscellaneous Equipment and Chiller Ventilation | |
-| | | 021-290 | Low Pressure Ground Supply | |
-| | 021-300 | | Pressurization Control | |
-| | | 021-310 | Pressurization Control and Indication | |
-| | | 021-320 | Cabin Pressure Relief | |
-| | | 021-330 | Cargo Compartment Pressure Equalization | |
-| | 021-400 | | Heating | |
-| | | 021-410 | Floor Panel Heating | |
-| | 021-500 | | Environmental Cooling Electric Integrated | |
-| | | 021-510 | Environmental Cooling Unit Electric | |
-| | 021-600 | | Temperature Control | |
-| | | 021-610 | Cockpit Zone Temperature Control | |
-| | | 021-620 | Passenger Cabin Zone Temperature Control | |
-| | 021-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 021-980 | Delta | |
+| 021 | | | Air Conditioning Environmental Control | Air supply, conditioning, distribution, pressurization and temperature control for the flight deck, the cabin and the equipment and cargo compartments, with the thermal integration of environmental control with the energy system. |
+| | 021-000 | | General | What applies to the chapter as a whole, and the controllers shared by more than one of its groups. |
+| | 021-100 | | Air Compression Electric | Supply of compressed outside air where no bleed air is taken: the electrically driven compressors, their drive, inlet and ducting, flow and surge control, and sensors and protection. |
+| | 021-200 | | Distribution | Carriage of the conditioned air from the supply to the compartments: main ducts, check valves and air mixing, with the distribution, ventilation and ground supply of `021-210` to `021-290`. |
+| | | 021-210 | Cockpit Distribution | Distribution of conditioned air within the flight deck: ducts, outlets and their shutoff valves. |
+| | | 021-220 | Passenger Cabin Distribution | Distribution of conditioned air within the passenger cabin: ducts, plenums and outlets. |
+| | | 021-230 | Gasper | Individual air outlets at occupant positions, with their ducts and their shutoff and check valves. |
+| | | 021-240 | Recirculation | Return of cabin air into distribution: recirculation fans, filters and ducts, and their control. |
+| | | 021-250 | Ram Air Ventilation | Ventilation with outside ram air when the normal air supply is lost: the emergency ram-air valve, the inlets and the ducts. |
+| | | 021-260 | Avionics Compartment Ventilation | Ventilation of the avionics and electronic equipment compartments: fans, ducts and sensors. |
+| | | 021-270 | Cargo Compartment Ventilation | Ventilation of the cargo compartments: fans, valves and ducts. |
+| | | 021-280 | Miscellaneous Equipment and Chiller Ventilation | Ventilation of equipment outside `021-260` and `021-270`, chillers included. |
+| | | 021-290 | Low Pressure Ground Supply | Intake of conditioned air from a ground source into distribution: the ground connection, its check valve and its duct. |
+| | 021-300 | | Pressurization Control | Control of the pressure of the pressurized compartments, from the crew control panel to control and indication, pressure relief and the equalization of the cargo compartments. |
+| | | 021-310 | Pressurization Control and Indication | Control of cabin pressure and its indication to the crew: the pressure controller, the outflow valve and the indications. |
+| | | 021-320 | Cabin Pressure Relief | Protection of the pressurized compartments against an excessive positive or negative pressure difference: the relief valves and their static ports. |
+| | | 021-330 | Cargo Compartment Pressure Equalization | Equalization of pressure across the boundaries of the cargo compartments: the equalization valves. |
+| | 021-400 | | Heating | Electric heating in the compartments, apart from the control of air temperature in `021-600`: floor panel heating in `021-410`. |
+| | | 021-410 | Floor Panel Heating | Heated floor panels and their control module. |
+| | 021-500 | | Environmental Cooling Electric Integrated | Cooling and dehumidification of the supplied air by electrically driven equipment, integrated with the thermal management of the energy system. |
+| | | 021-510 | Environmental Cooling Unit Electric | The cooling unit: its electrically driven compressor or unit, heat-exchanger network, working-fluid loop or interface with a cryogenic cold sink, water extraction and humidity control, and sensors and protection. |
+| | 021-600 | | Temperature Control | Control of air temperature zone by zone, for the flight deck in `021-610` and for the passenger cabin in `021-620`. |
+| | | 021-610 | Cockpit Zone Temperature Control | Temperature control of the flight deck zone: zone and duct temperature sensors and their control. |
+| | | 021-620 | Passenger Cabin Zone Temperature Control | Temperature control of each passenger cabin zone, with electric trim heating for each zone. |
+| | 021-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 021-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: the thermal integration of the energy system with environmental control, namely waste-heat recovery for heating, use of a cryogenic cold sink for cooling where the Energy-Carrier offers one, coupling with the thermal management system, and the interface of the air-supply compressors with the energy system, process air included. |
 
 #### 3.3.3 Chapter [`022`](020-029_Core-Aircraft-Systems/022_Auto-Flight/README.md) — Auto Flight
 
@@ -2687,9 +2687,10 @@ One row for each chapter that holds a definition: its state, the date of draftin
 
 | Chapter | State | Drafted | Sources |
 |---|---|---|---|
+| 021 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [README of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md) §1, §4 and notes c-2110, c-2150, c-2151 and c-2162; the [README of chapter 021](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/021_Air-Conditioning-Environmental-Control/README.md) and those of its nodes `021-100`, `021-510` and `021-900`, whose content the Delta `021-980` holds. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for `021-000`, `021-900` and `021-980`. Heritage names and configuration details of the source left out. |
 
 ## Change log
 
 | Version | Date | Change |
 |---|---|---|
-| 0.1.0 | 2026-12-09 | First issue: the breakdown of the tree; no definition yet |
+| 0.1.0 | 2026-12-09 | First issue: the breakdown of the tree, and the definitions of chapter 021 as a pilot |
