@@ -25,6 +25,9 @@ Checks
       matter, title and header lines, sections in order, stages LC-A to LC-N, no placeholder or question of a template
       left; every SToST comment of a README is a valid marker; the templates in studies/stost/templates equal what
       tools/draft_readme.py writes (added 2026-12-09)
+  T11 DEFINITIONS.md equals what tools/build_definitions.py writes from the folders and from the definitions it holds;
+      no definition holds TRL, a stage number or a placeholder; each chapter with a definition has its source row,
+      with a state, a date and its sources (added 2026-12-09)
 Exit status 0 when every check passes.
 """
 import os
@@ -136,12 +139,18 @@ def readme_model(root):
     return check_readme.check_tree(root) + draft_readme.stale_templates(root)
 
 
+def definitions(root):
+    """T11: DEFINITIONS.md, its generated breakdown and the rules of its definitions."""
+    import build_definitions  # noqa: E402  (tools/, on the path above)
+    return build_definitions.problems(root)
+
+
 def main(argv):
     root = pathlib.Path(argv[1]).resolve()
     deny = []
     if "--deny" in argv:
         deny = [w.strip() for w in pathlib.Path(argv[argv.index("--deny") + 1]).read_text(encoding="utf-8").splitlines() if w.strip()]
-    bad = {k: [] for k in ("T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9", "T10")}
+    bad = {k: [] for k in ("T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9", "T10", "T11")}
     coded = 0
     for d in sorted(p for p in root.rglob("*") if p.is_dir()):
         rel = d.relative_to(root)
@@ -229,9 +238,11 @@ def main(argv):
              "T4": "relative links resolve", "T5": "no retired or denied word", "T6": "stubs match the folders",
              "T7": "the index matches the folders", "T8": "children tables match the folders",
              "T9": "generated SToST blocks match their register",
-             "T10": "READMEs with a role meet the README model"}
+             "T10": "READMEs with a role meet the README model",
+             "T11": "DEFINITIONS.md matches the folders and its rules"}
     bad["T9"] = stost_blocks(root)
     bad["T10"] = readme_model(root)
+    bad["T11"] = definitions(root)
     for k, v in bad.items():
         print(f"{'PASS' if not v else 'FAIL'} {k} {names[k]}" + (f": {len(v)}" if v else ""))
         for line in v[:20]:
