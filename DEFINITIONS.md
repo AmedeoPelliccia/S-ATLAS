@@ -750,38 +750,38 @@ Table 27. Chapter 030 — Ice and Rain Protection
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 030 | | | Ice and Rain Protection | |
-| | 030-000 | | General | |
-| | 030-100 | | Airfoil Anti Ice | |
-| | | 030-110 | Wing Anti Ice Electrothermal | |
-| | 030-200 | | Propulsion Module Inlet Anti Ice | |
-| | | 030-210 | Propulsion Module Anti Ice Electric | |
-| | 030-300 | | Pitot and Static | |
-| | | 030-310 | Integrated Pitot Static AOA Sensor Heating | |
-| | | 030-320 | Static Port Heating | |
-| | | 030-330 | TAT Sensor Heating | |
-| | 030-400 | | Windows Windshields and Doors | |
-| | | 030-410 | Windshield Wiper | |
-| | | 030-420 | Windshield Heating | |
-| | | 030-430 | Passenger Door Heating | |
-| | | 030-440 | EFVS Window Heating | |
-| | 030-500 | | Antennas and Radomes | |
-| | 030-600 | | Propellers and Rotors | |
-| | 030-700 | | Water Waste Line Freeze Protection | |
-| | | 030-710 | Potable Water Heating | |
-| | | 030-720 | Grey Water Heating | |
-| | | 030-730 | Recirculating WSP Valve Heating | |
-| | | 030-740 | Vacuum Waste Heating | |
-| | 030-800 | | Ice Detection | |
-| | | 030-810 | Ice Detector | |
-| | | 030-820 | Super Large Droplet Ice Detector | |
-| | 030-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 030-910 | Electrothermal Anti Ice Power Architecture | |
-| | | 030-920 | Bleedless Energy Integrated Ice Protection | |
-| | | 030-930 | Waste Heat Anti Icing | |
-| | | 030-950 | Bleedless Anti Ice Air Interface | |
-| | | 030-970 | Integrated Ice Detection and Protection Control | |
-| | | 030-980 | Delta | |
+| 030 | | | Ice and Rain Protection | Protection of surfaces, probes, windows, lines, antennas and rotors against ice and rain, and the detection of ice, with power and heat drawn from the energy system rather than from engine bleed. |
+| | 030-000 | | General | What applies to the chapter as a whole. |
+| | 030-100 | | Airfoil Anti Ice | Prevention of ice on the airfoils by heating. |
+| | | 030-110 | Wing Anti Ice Electrothermal | Electrothermal anti-icing of the wing. |
+| | 030-200 | | Propulsion Module Inlet Anti Ice | Prevention of ice at the inlets of the propulsion modules. |
+| | | 030-210 | Propulsion Module Anti Ice Electric | Electric anti-icing of the propulsion modules. |
+| | 030-300 | | Pitot and Static | Heating of the air data probes and ports. |
+| | | 030-310 | Integrated Pitot Static AOA Sensor Heating | Heating of the integrated pitot, static and angle-of-attack sensors. |
+| | | 030-320 | Static Port Heating | Heating of the static ports. |
+| | | 030-330 | TAT Sensor Heating | Heating of the total air temperature sensors. |
+| | 030-400 | | Windows Windshields and Doors | Protection of windows, windshields and doors against ice and rain. |
+| | | 030-410 | Windshield Wiper | The windshield wipers. |
+| | | 030-420 | Windshield Heating | Heating of the windshields. |
+| | | 030-430 | Passenger Door Heating | Heating of the passenger doors. |
+| | | 030-440 | EFVS Window Heating | Heating of the window of the enhanced flight vision system. |
+| | 030-500 | | Antennas and Radomes | Protection of antennas and radomes against ice. |
+| | 030-600 | | Propellers and Rotors | Protection of propellers and rotors against ice. |
+| | 030-700 | | Water Waste Line Freeze Protection | Protection of water and waste lines against freezing. |
+| | | 030-710 | Potable Water Heating | Heating of the potable water lines. |
+| | | 030-720 | Grey Water Heating | Heating of the grey water lines. |
+| | | 030-730 | Recirculating WSP Valve Heating | Heating of the recirculating service-panel valve. |
+| | | 030-740 | Vacuum Waste Heating | Heating of the vacuum waste lines. |
+| | 030-800 | | Ice Detection | Detection of ice. |
+| | | 030-810 | Ice Detector | The ice detectors. |
+| | | 030-820 | Super Large Droplet Ice Detector | Detection of icing by supercooled large droplets. |
+| | 030-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 030-910 | Electrothermal Anti Ice Power Architecture | The power architecture of electrothermal anti-icing, which replaces engine bleed, supplied from the high-voltage DC bus of `024-980`. |
+| | | 030-920 | Bleedless Energy Integrated Ice Protection | The bleedless, energy-integrated content of ice protection: electrothermal power, anti-icing with waste heat of the energy system, the bleedless air interface, and integrated detection and protection control. |
+| | | 030-930 | Waste Heat Anti Icing | Anti-icing with waste heat recovered from the energy system, coupled with `021-980` and `028-980`. |
+| | | 030-950 | Bleedless Anti Ice Air Interface | The interface of anti-icing with a bleedless air supply, coupled with `021-980`. |
+| | | 030-970 | Integrated Ice Detection and Protection Control | Integrated control of ice detection and protection in the bleedless, energy-integrated architecture. |
+| | | 030-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.4.2 Chapter [`031`](030-039_Protection-and-Mechanical-Systems/031_Indicating-and-Recording-Systems/README.md) — Indicating and Recording Systems
 
@@ -789,36 +789,36 @@ Table 28. Chapter 031 — Indicating and Recording Systems
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 031 | | | Indicating and Recording Systems | |
-| | 031-000 | | General | |
-| | 031-100 | | Instrument and Control Panels | |
-| | | 031-110 | Main Panel | |
-| | | 031-120 | Glareshield Panel | |
-| | | 031-130 | Lighting Panel | |
-| | | 031-140 | Pedestal Panel | |
-| | | 031-150 | Overhead Panel | |
-| | | 031-160 | Circuit Breaker Panel | |
-| | | 031-170 | Multifunction Panel | |
-| | 031-200 | | Independent Instruments | |
-| | | 031-210 | Clock | |
-| | | 031-220 | Chronometer | |
-| | 031-300 | | Recorders | |
-| | | 031-310 | Digital Voice Data Recorder | |
-| | | 031-320 | Quick Access Recorder | |
-| | 031-400 | | Central Computers | |
-| | | 031-410 | Modular Avionics Unit | |
-| | | 031-420 | ASCB Bus | |
-| | | 031-430 | General Purpose A429 Bus | |
-| | 031-500 | | Central Warning | |
-| | | 031-510 | Aural Warning | |
-| | | 031-520 | Master Warning Caution | |
-| | | 031-530 | Visual Warning Function CAS | |
-| | 031-600 | | Central Display | |
-| | | 031-610 | Displays | |
-| | | 031-620 | Cursor Control | |
-| | 031-700 | | Automatic Data Reporting Systems | |
-| | 031-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 031-980 | Delta | |
+| 031 | | | Indicating and Recording Systems | Panels and instruments, recorders, central computers, warning and displays, and automatic data reporting, with the indication and recording of the energy system. |
+| | 031-000 | | General | What applies to the chapter as a whole. |
+| | 031-100 | | Instrument and Control Panels | The instrument and control panels of the flight deck. |
+| | | 031-110 | Main Panel | The main instrument panel of the flight deck. |
+| | | 031-120 | Glareshield Panel | The glareshield panel. |
+| | | 031-130 | Lighting Panel | The panel of the lighting controls. |
+| | | 031-140 | Pedestal Panel | The pedestal panel. |
+| | | 031-150 | Overhead Panel | The overhead panel. |
+| | | 031-160 | Circuit Breaker Panel | The circuit breaker panel. |
+| | | 031-170 | Multifunction Panel | The multifunction panel. |
+| | 031-200 | | Independent Instruments | Instruments that work independently of the central systems. |
+| | | 031-210 | Clock | The clock. |
+| | | 031-220 | Chronometer | The chronometer. |
+| | 031-300 | | Recorders | The flight recorders: recorders of voice and flight data, and quick-access recorders. |
+| | | 031-310 | Digital Voice Data Recorder | The digital recorder of voice and flight data, with its underwater locator beacon and its sensors. |
+| | | 031-320 | Quick Access Recorder | The quick-access recorder of flight data. |
+| | 031-400 | | Central Computers | The central computers and the data buses that join them. |
+| | | 031-410 | Modular Avionics Unit | The modular avionics units. |
+| | | 031-420 | ASCB Bus | The avionics standard communication bus that joins the central computers. |
+| | | 031-430 | General Purpose A429 Bus | The general-purpose data buses to ARINC 429. |
+| | 031-500 | | Central Warning | Central warning of the crew: aural warning, master warning and caution, and crew alerting. |
+| | | 031-510 | Aural Warning | Aural warnings to the crew. |
+| | | 031-520 | Master Warning Caution | Master warning and caution. |
+| | | 031-530 | Visual Warning Function CAS | The visual warning function of the crew alerting system. |
+| | 031-600 | | Central Display | The central display system. |
+| | | 031-610 | Displays | The displays. |
+| | | 031-620 | Cursor Control | Cursor control of the displays. |
+| | 031-700 | | Automatic Data Reporting Systems | Automatic reporting of aircraft data to the ground. |
+| | 031-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 031-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: indication and recording of the energy system, namely energy state and health, high-voltage status, crew alerting for the energy system, and recording of its parameters for condition monitoring and the digital product passport. |
 
 #### 3.4.3 Chapter [`032`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/README.md) — Landing Gear
 
@@ -826,41 +826,41 @@ Table 29. Chapter 032 — Landing Gear
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 032 | | | Landing Gear | |
-| | 032-000 | | General Landing Gear | |
-| | 032-100 | | Main Landing Gear and Doors | |
-| | | 032-110 | Main Landing Gear Structure | |
-| | | 032-120 | Main Landing Gear Doors | |
-| | 032-200 | | Nose Landing Gear and Doors | |
-| | | 032-210 | Nose Landing Gear Structure | |
-| | | 032-220 | Nose Landing Gear Doors | |
-| | 032-300 | | Extension and Retraction | |
-| | | 032-310 | Main Gear Extension Retraction Electric EMA | |
-| | | 032-320 | Nose Gear Extension Retraction Electric EMA | |
-| | | 032-330 | Gear Extension Retraction Control | |
-| | | 032-340 | Emergency Free Fall Extension | |
-| | | 032-350 | Emergency Electrical Release | |
-| | 032-400 | | Wheels and Brakes | |
-| | | 032-410 | Main Brake Electric Brake by Wire | |
-| | | 032-440 | Emergency Parking Brake Electric | |
-| | | 032-470 | Brake Temperature Monitoring | |
-| | | 032-490 | Wheels Brakes and Tyres | |
-| | 032-500 | | Steering | |
-| | | 032-520 | Steering Hydraulic System Electric | |
-| | | 032-530 | Steering Electric Electronic Green Native Primary | |
-| | 032-600 | | Position and Warning | |
-| | | 032-610 | Landing Gear Indicating | |
-| | | 032-620 | Air Ground Weight on Wheels | |
-| | | 032-630 | Warning | |
-| | 032-700 | | Supplementary Gear | |
-| | 032-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 032-910 | Electric Gear Actuation Architecture | |
-| | | 032-920 | Electric Landing Gear Actuation Braking and Taxi | |
-| | | 032-930 | Electric Braking | |
-| | | 032-950 | Electric Nose Wheel Steering Integration | |
-| | | 032-970 | Gear and Brake Health Monitoring | |
-| | | 032-980 | Delta | |
-| | | 032-990 | Electric Taxi Drive | |
+| 032 | | | Landing Gear | The landing gear: main and nose gear and their doors, extension and retraction, wheels and brakes, steering, position and warning, supplementary gear, and electric actuation, braking and taxi drive. |
+| | 032-000 | | General Landing Gear | What applies to the chapter as a whole. |
+| | 032-100 | | Main Landing Gear and Doors | The main landing gear and its doors. |
+| | | 032-110 | Main Landing Gear Structure | The structure of the main landing gear. |
+| | | 032-120 | Main Landing Gear Doors | The doors of the main landing gear. |
+| | 032-200 | | Nose Landing Gear and Doors | The nose landing gear and its doors. |
+| | | 032-210 | Nose Landing Gear Structure | The structure of the nose landing gear. |
+| | | 032-220 | Nose Landing Gear Doors | The doors of the nose landing gear. |
+| | 032-300 | | Extension and Retraction | Extension and retraction of the landing gear. |
+| | | 032-310 | Main Gear Extension Retraction Electric EMA | Extension and retraction of the main gear by electro-mechanical actuators. |
+| | | 032-320 | Nose Gear Extension Retraction Electric EMA | Extension and retraction of the nose gear by electro-mechanical actuators. |
+| | | 032-330 | Gear Extension Retraction Control | Control of the extension and retraction of the gear. |
+| | | 032-340 | Emergency Free Fall Extension | Extension of the gear by free fall in an emergency. |
+| | | 032-350 | Emergency Electrical Release | Electrical release of the gear in an emergency. |
+| | 032-400 | | Wheels and Brakes | The wheels and brakes. |
+| | | 032-410 | Main Brake Electric Brake by Wire | The main brakes, electrically actuated and commanded by wire. |
+| | | 032-440 | Emergency Parking Brake Electric | The emergency and parking brake, electrically actuated. |
+| | | 032-470 | Brake Temperature Monitoring | Monitoring of the temperature of the brakes. |
+| | | 032-490 | Wheels Brakes and Tyres | The wheels, brakes and tyres as parts. |
+| | 032-500 | | Steering | Steering on the ground. |
+| | | 032-520 | Steering Hydraulic System Electric | The power system of steering, hydraulic where it is retained or electric. |
+| | | 032-530 | Steering Electric Electronic Green Native Primary | Electric and electronic steering, the primary green-native solution. |
+| | 032-600 | | Position and Warning | Indication of the position of the gear, and its warnings. |
+| | | 032-610 | Landing Gear Indicating | Indication of the landing gear. |
+| | | 032-620 | Air Ground Weight on Wheels | Sensing of the air and ground state from the weight on the wheels. |
+| | | 032-630 | Warning | The warnings of the landing gear. |
+| | 032-700 | | Supplementary Gear | Landing gear in addition to the main and nose gear. |
+| | 032-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 032-910 | Electric Gear Actuation Architecture | The architecture of electric actuation of the landing gear. |
+| | | 032-920 | Electric Landing Gear Actuation Braking and Taxi | Electric actuation, braking and taxiing of the landing gear as a whole. |
+| | | 032-930 | Electric Braking | Electric braking. |
+| | | 032-950 | Electric Nose Wheel Steering Integration | Integration of electric nose wheel steering. |
+| | | 032-970 | Gear and Brake Health Monitoring | Monitoring of the health of the gear and the brakes. |
+| | | 032-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
+| | | 032-990 | Electric Taxi Drive | Electric drive of the wheels for taxiing. |
 
 #### 3.4.4 Chapter [`033`](030-039_Protection-and-Mechanical-Systems/033_Lights/README.md) — Lights
 
@@ -868,42 +868,42 @@ Table 30. Chapter 033 — Lights
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 033 | | | Lights | |
-| | 033-000 | | General Lights | |
-| | 033-100 | | Flight Deck Lights | |
-| | | 033-110 | Flight Deck Lights | |
-| | | 033-120 | Instrument and Panel Lights | |
-| | | 033-150 | Flood Storm Lights | |
-| | 033-200 | | Passenger Cabin Lights | |
-| | | 033-210 | Cabin Lights | |
-| | | 033-220 | Airstair Lights | |
-| | | 033-230 | Warning Signs | |
-| | | 033-240 | Attendant Call Indicators | |
-| | | 033-250 | Reading Lights | |
-| | | 033-260 | Courtesy Lights | |
-| | | 033-270 | Wardrobe Stowage Lights | |
-| | | 033-280 | Lavatory Lights | |
-| | | 033-290 | Galley Lights | |
-| | 033-300 | | Cargo and Service Compartment Lights | |
-| | | 033-310 | Cargo Compartment Lights | |
-| | | 033-320 | Service Compartment Lights | |
-| | | 033-330 | Baggage Compartment Lights | |
-| | 033-400 | | External Lights | |
-| | | 033-410 | Landing Lights | |
-| | | 033-420 | Taxi Lights | |
-| | | 033-430 | Navigation Lights | |
-| | | 033-440 | Inspection Lights | |
-| | | 033-450 | Red Beacon | |
-| | | 033-460 | Logotype Lights | |
-| | | 033-470 | Strobe Lights | |
-| | 033-500 | | Emergency Lighting | |
-| | | 033-510 | Flashlight | |
-| | 033-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 033-910 | LED Native Lighting and Efficiency | |
-| | | 033-920 | LED Native Lighting and Energy Management | |
-| | | 033-930 | Lighting Electrical Load Management | |
-| | | 033-950 | Energy Independent Emergency Egress Marking Photoluminescent | |
-| | | 033-980 | Delta | |
+| 033 | | | Lights | The lights of the aircraft, inside and outside, and emergency lighting, with lighting that is LED-native and managed for energy. |
+| | 033-000 | | General Lights | What applies to the chapter as a whole. |
+| | 033-100 | | Flight Deck Lights | The lights of the flight deck. |
+| | | 033-110 | Flight Deck Lights | The general lights of the flight deck. |
+| | | 033-120 | Instrument and Panel Lights | The lighting of instruments and panels. |
+| | | 033-150 | Flood Storm Lights | The flood and storm lights of the flight deck. |
+| | 033-200 | | Passenger Cabin Lights | The lights of the passenger cabin. |
+| | | 033-210 | Cabin Lights | The general lighting of the cabin. |
+| | | 033-220 | Airstair Lights | The lights of the airstair. |
+| | | 033-230 | Warning Signs | The warning signs of the cabin. |
+| | | 033-240 | Attendant Call Indicators | The indicators of calls to the cabin attendants. |
+| | | 033-250 | Reading Lights | The reading lights. |
+| | | 033-260 | Courtesy Lights | The courtesy lights. |
+| | | 033-270 | Wardrobe Stowage Lights | The lights of wardrobes and stowage. |
+| | | 033-280 | Lavatory Lights | The lights of the lavatories. |
+| | | 033-290 | Galley Lights | The lights of the galleys. |
+| | 033-300 | | Cargo and Service Compartment Lights | The lights of the cargo and service compartments. |
+| | | 033-310 | Cargo Compartment Lights | The lights of the cargo compartments. |
+| | | 033-320 | Service Compartment Lights | The lights of the service compartments. |
+| | | 033-330 | Baggage Compartment Lights | The lights of the baggage compartments. |
+| | 033-400 | | External Lights | The external lights. |
+| | | 033-410 | Landing Lights | The landing lights. |
+| | | 033-420 | Taxi Lights | The taxi lights. |
+| | | 033-430 | Navigation Lights | The navigation lights. |
+| | | 033-440 | Inspection Lights | The lights for inspecting the exterior of the aircraft. |
+| | | 033-450 | Red Beacon | The red anti-collision beacon. |
+| | | 033-460 | Logotype Lights | The lights that illuminate the logotype. |
+| | | 033-470 | Strobe Lights | The strobe lights. |
+| | 033-500 | | Emergency Lighting | Emergency lighting. |
+| | | 033-510 | Flashlight | The flashlights carried for emergencies. |
+| | 033-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 033-910 | LED Native Lighting and Efficiency | LED-native lighting and its efficiency. |
+| | | 033-920 | LED Native Lighting and Energy Management | LED-native lighting and the management of its energy, as a whole. |
+| | | 033-930 | Lighting Electrical Load Management | Management of the electrical load of lighting. |
+| | | 033-950 | Energy Independent Emergency Egress Marking Photoluminescent | Photoluminescent marking of the emergency escape path, which needs no energy. |
+| | | 033-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.4.5 Chapter [`034`](030-039_Protection-and-Mechanical-Systems/034_Navigation/README.md) — Navigation
 
@@ -911,41 +911,41 @@ Table 31. Chapter 034 — Navigation
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 034 | | | Navigation | |
-| | 034-000 | | General Navigation | |
-| | 034-100 | | Flight Environment Data | |
-| | | 034-110 | Integrated Electronic Standby System | |
-| | | 034-130 | Integrated Pitot Static AOA System | |
-| | | 034-150 | Air Data Computing ADC TAT | |
-| | 034-200 | | Attitude and Direction | |
-| | | 034-230 | Standby Compass | |
-| | | 034-250 | Head Up Guidance System | |
-| | | 034-260 | Inertial Reference System Micro IRU | |
-| | | 034-270 | Enhanced Flight Vision System | |
-| | 034-300 | | Landing and Taxiing Aids | |
-| | | 034-310 | Radar Altimeter | |
-| | | 034-320 | VHF Nav VOR LOC Marker Glide Slope | |
-| | 034-400 | | Independent Position Determining | |
-| | | 034-410 | EGPWS Windshear | |
-| | | 034-420 | Weather Radar | |
-| | | 034-430 | TCAS | |
-| | | 034-440 | Lightning Sensor | |
-| | 034-500 | | Dependent Position Determining | |
-| | | 034-510 | DME | |
-| | | 034-520 | Transponder | |
-| | | 034-530 | ADF | |
-| | | 034-560 | GPS | |
-| | 034-600 | | Flight Management Computing | |
-| | | 034-610 | Flight Management System | |
-| | 034-700 | | Navigation Antennas and Radio Equipment Installation | |
-| | | 034-710 | Navigation Antennas | |
-| | | 034-720 | Modular Radio Cabinet MRC MMRC NIM | |
-| | 034-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 034-910 | Energy Aware FMS Range Reserve from Energy State | |
-| | | 034-920 | Energy Aware Navigation and Flight Management | |
-| | | 034-930 | Energy Optimal Trajectory Optimization Green Routing | |
-| | | 034-950 | Electric Taxi Navigation Guidance | |
-| | | 034-980 | Delta | |
+| 034 | | | Navigation | Navigation of the aircraft: flight environment data, attitude and direction, landing and taxiing aids, position determination, flight management and navigation equipment, with navigation and flight management aware of the energy state. |
+| | 034-000 | | General Navigation | What applies to the chapter as a whole. |
+| | 034-100 | | Flight Environment Data | Data on the flight environment: air data and their standby. |
+| | | 034-110 | Integrated Electronic Standby System | The integrated electronic standby instrument system. |
+| | | 034-130 | Integrated Pitot Static AOA System | The integrated pitot, static and angle-of-attack system. |
+| | | 034-150 | Air Data Computing ADC TAT | Air data computing, total air temperature included. |
+| | 034-200 | | Attitude and Direction | Attitude and direction of the aircraft. |
+| | | 034-230 | Standby Compass | The standby compass. |
+| | | 034-250 | Head Up Guidance System | The head-up guidance system. |
+| | | 034-260 | Inertial Reference System Micro IRU | The inertial reference system. |
+| | | 034-270 | Enhanced Flight Vision System | The enhanced flight vision system. |
+| | 034-300 | | Landing and Taxiing Aids | Aids for landing and taxiing. |
+| | | 034-310 | Radar Altimeter | The radar altimeter. |
+| | | 034-320 | VHF Nav VOR LOC Marker Glide Slope | VHF navigation: VOR, localizer, marker beacon and glide slope. |
+| | 034-400 | | Independent Position Determining | Determination of position independently of ground stations, and the detection of terrain, weather, traffic and lightning. |
+| | | 034-410 | EGPWS Windshear | Warning of proximity to terrain, and of windshear. |
+| | | 034-420 | Weather Radar | The weather radar. |
+| | | 034-430 | TCAS | Traffic alert and collision avoidance. |
+| | | 034-440 | Lightning Sensor | The lightning sensor. |
+| | 034-500 | | Dependent Position Determining | Determination of position that depends on ground or satellite stations. |
+| | | 034-510 | DME | Distance measuring equipment. |
+| | | 034-520 | Transponder | The transponder. |
+| | | 034-530 | ADF | The automatic direction finder. |
+| | | 034-560 | GPS | Satellite positioning. |
+| | 034-600 | | Flight Management Computing | Flight management computing. |
+| | | 034-610 | Flight Management System | The flight management system. |
+| | 034-700 | | Navigation Antennas and Radio Equipment Installation | The navigation antennas and the installation of radio equipment. |
+| | | 034-710 | Navigation Antennas | The navigation antennas. |
+| | | 034-720 | Modular Radio Cabinet MRC MMRC NIM | The modular radio cabinets and their modules. |
+| | 034-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 034-910 | Energy Aware FMS Range Reserve from Energy State | Flight management that computes range and reserves from the energy state. |
+| | | 034-920 | Energy Aware Navigation and Flight Management | Navigation and flight management aware of the energy state, as a whole. |
+| | | 034-930 | Energy Optimal Trajectory Optimization Green Routing | Optimization of the trajectory for energy, and routing for lower environmental impact. |
+| | | 034-950 | Electric Taxi Navigation Guidance | Guidance for taxiing with an electric drive. |
+| | | 034-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.4.6 Chapter [`035`](030-039_Protection-and-Mechanical-Systems/035_Oxygen/README.md) — Oxygen
 
@@ -953,19 +953,19 @@ Table 32. Chapter 035 — Oxygen
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 035 | | | Oxygen | |
-| | 035-000 | | General Oxygen | |
-| | 035-100 | | Crew Oxygen Cylinder Charging Valve Mask | |
-| | | 035-110 | Crew Control Indicating | |
-| | | 035-120 | Oxygen Cylinder Bay Ventilation | |
-| | 035-200 | | Passenger Cabin Oxygen Chemical Generator Gaseous | |
-| | | 035-210 | Passenger Control Indicating | |
-| | | 035-220 | Passenger Gaseous Oxygen System | |
-| | 035-300 | | Portable Oxygen Cylinder Mask PBE | |
-| | 035-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 035-910 | Zonal Segregation from Cryogenic Carrier and High Voltage Zones | |
-| | | 035-920 | Oxygen System Integration Safety | |
-| | | 035-980 | Delta | |
+| 035 | | | Oxygen | Oxygen for the crew and the passengers, portable oxygen and protective breathing equipment, and the segregation of oxygen from the zones of the energy carrier and of high voltage. |
+| | 035-000 | | General Oxygen | What applies to the chapter as a whole. |
+| | 035-100 | | Crew Oxygen Cylinder Charging Valve Mask | Oxygen for the crew: cylinders, charging, valves and masks. |
+| | | 035-110 | Crew Control Indicating | Control and indication of the crew oxygen. |
+| | | 035-120 | Oxygen Cylinder Bay Ventilation | Ventilation of the bay of the oxygen cylinders. |
+| | 035-200 | | Passenger Cabin Oxygen Chemical Generator Gaseous | Oxygen for the passenger cabin, from chemical generators or gaseous storage. |
+| | | 035-210 | Passenger Control Indicating | Control and indication of the passenger oxygen. |
+| | | 035-220 | Passenger Gaseous Oxygen System | The gaseous oxygen system of the passengers. |
+| | 035-300 | | Portable Oxygen Cylinder Mask PBE | Portable oxygen: cylinders, masks and protective breathing equipment. |
+| | 035-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 035-910 | Zonal Segregation from Cryogenic Carrier and High Voltage Zones | Segregation of oxygen from the zones of a cryogenic carrier and of high voltage. |
+| | | 035-920 | Oxygen System Integration Safety | The safety of the oxygen system in its integration with the aircraft. |
+| | | 035-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.4.7 Chapter [`036`](030-039_Protection-and-Mechanical-Systems/036_Pneumatic/README.md) — Pneumatic
 
@@ -973,22 +973,22 @@ Table 33. Chapter 036 — Pneumatic
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 036 | | | Pneumatic | |
-| | 036-000 | | General Pneumatic | |
-| | 036-100 | | Air Bleed Distribution | |
-| | | 036-110 | Engine Pneumatic Bleed System | |
-| | | 036-120 | APU Pneumatic Bleed System | |
-| | | 036-130 | Ground Air Supply HP | |
-| | | 036-140 | Bleed Control Overpressure HPSOV | |
-| | | 036-150 | Water Tank Pressurization | |
-| | 036-200 | | Pneumatic Indicating Bleed Leak Detection | |
-| | 036-300 | | Ozone Conversion | |
-| | 036-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 036-910 | Bleedless Doctrine No Engine APU Bleed Offtake | |
-| | | 036-920 | Bleedless Architecture and Function Migration | |
-| | | 036-930 | Function Migration Map | |
-| | | 036-950 | Residual Dedicated Pneumatic Provision | |
-| | | 036-980 | Delta | |
+| 036 | | | Pneumatic | Pneumatic air: bleed distribution, where an architecture keeps it, its indication and leak detection, ozone conversion, and the bleedless architecture and the migration of pneumatic functions. |
+| | 036-000 | | General Pneumatic | What applies to the chapter as a whole. |
+| | 036-100 | | Air Bleed Distribution | Distribution of bleed air, where an architecture takes it. |
+| | | 036-110 | Engine Pneumatic Bleed System | The bleed system of the propulsion engines, where they supply bleed. |
+| | | 036-120 | APU Pneumatic Bleed System | The bleed system of the auxiliary power unit, where it supplies bleed. |
+| | | 036-130 | Ground Air Supply HP | Supply of high-pressure air from the ground. |
+| | | 036-140 | Bleed Control Overpressure HPSOV | Control of bleed, and protection against overpressure by the high-pressure shutoff valve. |
+| | | 036-150 | Water Tank Pressurization | Pressurization of the water tank. |
+| | 036-200 | | Pneumatic Indicating Bleed Leak Detection | Indication of the pneumatic system, and detection of bleed leaks. |
+| | 036-300 | | Ozone Conversion | Conversion of ozone in the supplied air. |
+| | 036-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 036-910 | Bleedless Doctrine No Engine APU Bleed Offtake | The bleedless doctrine: no bleed is taken from the propulsion or the auxiliary power unit. |
+| | | 036-920 | Bleedless Architecture and Function Migration | The bleedless architecture and the migration of pneumatic functions to other chapters, as a whole. |
+| | | 036-930 | Function Migration Map | The map of where each pneumatic function migrates. |
+| | | 036-950 | Residual Dedicated Pneumatic Provision | A dedicated pneumatic provision that remains where a function still needs one. |
+| | | 036-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.4.8 Chapter [`037`](030-039_Protection-and-Mechanical-Systems/037_Vacuum/README.md) — Vacuum
 
@@ -996,16 +996,16 @@ Table 34. Chapter 037 — Vacuum
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 037 | | | Vacuum | |
-| | 037-000 | | General Vacuum | |
-| | 037-100 | | Vacuum Source Engine Driven Pump | |
-| | 037-200 | | Vacuum Distribution | |
-| | 037-300 | | Vacuum Indicating | |
-| | 037-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 037-910 | Electric Vacuum Source for Any Residual Need | |
-| | | 037-920 | Electric Vacuum Provision | |
-| | | 037-930 | Vacuum Waste Motive | |
-| | | 037-980 | Delta | |
+| 037 | | | Vacuum | Vacuum: its source, distribution and indication, and electric vacuum where a residual need remains. |
+| | 037-000 | | General Vacuum | What applies to the chapter as a whole. |
+| | 037-100 | | Vacuum Source Engine Driven Pump | The source of vacuum, an engine-driven pump where an architecture has one. |
+| | 037-200 | | Vacuum Distribution | Distribution of vacuum. |
+| | 037-300 | | Vacuum Indicating | Indication of vacuum. |
+| | 037-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 037-910 | Electric Vacuum Source for Any Residual Need | An electric source of vacuum for any residual need. |
+| | | 037-920 | Electric Vacuum Provision | Electric provision of vacuum, as a whole. |
+| | | 037-930 | Vacuum Waste Motive | Vacuum as the motive force of waste transport. |
+| | | 037-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.4.9 Chapter [`038`](030-039_Protection-and-Mechanical-Systems/038_Water-and-Waste/README.md) — Water and Waste
 
@@ -1013,16 +1013,16 @@ Table 35. Chapter 038 — Water and Waste
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 038 | | | Water and Waste | |
-| | 038-000 | | General | |
-| | 038-100 | | Potable | |
-| | 038-200 | | Wash | |
-| | 038-300 | | Waste Disposal | |
-| | 038-400 | | Air Supply | |
-| | 038-500 | | Fuel Cell Product Water Recovery | |
-| | 038-600 | | Quantity Indicating and Control | |
-| | 038-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 038-980 | Delta | |
+| 038 | | | Water and Waste | Potable and wash water, waste disposal, the air supply of the water system, recovery of product water from fuel cells, and quantity indication and control. |
+| | 038-000 | | General | What applies to the chapter as a whole. |
+| | 038-100 | | Potable | Potable water. |
+| | 038-200 | | Wash | Water for washing. |
+| | 038-300 | | Waste Disposal | Disposal of waste. |
+| | 038-400 | | Air Supply | The air supply of the water and waste systems. |
+| | 038-500 | | Fuel Cell Product Water Recovery | Recovery of the water that fuel cells produce, where the energy system has fuel cells. |
+| | 038-600 | | Quantity Indicating and Control | Indication and control of the quantities of water and waste. |
+| | 038-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 038-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.4.10 Chapter [`039`](030-039_Protection-and-Mechanical-Systems/039_Electrical-and-Electronic-Panels-and-Multipurpose-Components/README.md) — Electrical and Electronic Panels and Multipurpose Components
 
@@ -1030,15 +1030,15 @@ Table 36. Chapter 039 — Electrical and Electronic Panels and Multipurpose Comp
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 039 | | | Electrical and Electronic Panels and Multipurpose Components | |
-| | 039-000 | | General | |
-| | 039-200 | | Electrical and Electronic Equipment Racks | |
-| | 039-300 | | Multipurpose Components | |
-| | 039-400 | | Circuit Cards and Modules | |
-| | 039-500 | | Installation and Cooling | |
-| | 039-600 | | Identification and Configuration | |
-| | 039-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 039-980 | Delta | |
+| 039 | | | Electrical and Electronic Panels and Multipurpose Components | Electrical and electronic panels, racks, multipurpose components and circuit cards and modules, with their installation, cooling, identification and configuration. |
+| | 039-000 | | General | What applies to the chapter as a whole. |
+| | 039-200 | | Electrical and Electronic Equipment Racks | The racks of electrical and electronic equipment. |
+| | 039-300 | | Multipurpose Components | Components that serve more than one system. |
+| | 039-400 | | Circuit Cards and Modules | Circuit cards and modules. |
+| | 039-500 | | Installation and Cooling | Installation and cooling of electrical and electronic equipment. |
+| | 039-600 | | Identification and Configuration | Identification and configuration of electrical and electronic equipment. |
+| | 039-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 039-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 ### 3.5 Master range [`040–049`](040-049_Avionics-Information-Systems-and-APU/README.md) — Avionics Information Systems and APU
 
@@ -2712,10 +2712,20 @@ One row for each chapter that holds a definition: its state, the date of draftin
 | 027 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 027](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/027_Flight-Control) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `027-100`, `027-200`, `027-300`, `027-400`, `027-500`, `027-600`, `027-700` and `027-800`. |
 | 028 | proposed | 2026-12-09 | Plane 2. The worked example of `028-150` in `studies/stost/templates/examples`. Q-plus-A at `4da4efd`: the [doctrine of chapter 028](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/028_Energy-Carrier-Storage-and-Distribution) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `028-600`. |
 | 029 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 029](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/029_Actuation-and-Utility-Power) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 030 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 030](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/030_Ice-and-Rain-Protection) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `030-500` and `030-600`. |
+| 031 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 031](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/031_Indicating-and-Recording-Systems) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `031-120`, `031-130`, `031-140`, `031-150`, `031-160`, `031-170` and `031-700`. |
+| 032 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 032](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/032_Landing-Gear) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `032`, `032-100`, `032-110`, `032-120`, `032-200`, `032-210`, `032-220`, `032-300`, `032-310`, `032-320`, `032-330`, `032-340`, `032-350`, `032-400`, `032-410`, `032-440`, `032-470`, `032-490`, `032-500`, `032-520`, `032-530`, `032-600`, `032-610`, `032-620`, `032-630`, `032-700`, `032-910`, `032-920`, `032-930`, `032-950`, `032-970` and `032-990`. |
+| 033 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 033](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/033_Lights) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `033`, `033-100`, `033-110`, `033-120`, `033-150`, `033-200`, `033-210`, `033-220`, `033-230`, `033-240`, `033-250`, `033-260`, `033-270`, `033-280`, `033-290`, `033-300`, `033-310`, `033-320`, `033-330`, `033-400`, `033-410`, `033-420`, `033-430`, `033-440`, `033-450`, `033-460`, `033-470`, `033-500`, `033-510`, `033-910`, `033-920`, `033-930` and `033-950`. |
+| 034 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 034](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/034_Navigation) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `034`, `034-100`, `034-110`, `034-130`, `034-150`, `034-200`, `034-230`, `034-250`, `034-260`, `034-270`, `034-300`, `034-310`, `034-320`, `034-400`, `034-410`, `034-420`, `034-430`, `034-440`, `034-500`, `034-510`, `034-520`, `034-530`, `034-560`, `034-600`, `034-610`, `034-700`, `034-710`, `034-720`, `034-910`, `034-920`, `034-930` and `034-950`. |
+| 035 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 035](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/035_Oxygen) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `035`, `035-100`, `035-110`, `035-120`, `035-200`, `035-210`, `035-220`, `035-300`, `035-910` and `035-920`. |
+| 036 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 036](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/036_Pneumatic) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `036`, `036-100`, `036-110`, `036-120`, `036-130`, `036-140`, `036-150`, `036-200`, `036-300`, `036-910`, `036-920`, `036-930` and `036-950`. |
+| 037 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 037](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/037_Vacuum) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `037`, `037-100`, `037-200`, `037-300`, `037-910`, `037-920` and `037-930`. |
+| 038 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `038`, `038-100`, `038-200`, `038-300`, `038-400`, `038-500` and `038-600`. |
+| 039 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `039`, `039-200`, `039-300`, `039-400`, `039-500` and `039-600`. |
 
 ## Change log
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-09 | First issue: the breakdown of the tree, and the definitions of chapter 021 as a pilot |
-| 0.2.0 | 2026-12-09 | Definitions drafted for 25 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
+| 0.2.0 | 2026-12-09 | Definitions drafted for 35 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
