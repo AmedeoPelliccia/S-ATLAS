@@ -1,8 +1,8 @@
 ---
-document_id: S-ATLAS-NNN-NNN
-title: "NNN-NNN — Title"
-code: "NNN-NNN"
-level: chapter | group | subdivision
+document_id: S-ATLAS-CODE
+title: "CODE — Title"
+code: "CODE"
+level: band | master range | chapter | group | subdivision
 role: home
 profile: [activity]
 agnostic: true
@@ -11,7 +11,7 @@ version: "0.1.0"
 date: "YYYY-MM-DD"
 ---
 
-# NNN-NNN — Title
+# CODE — Title
 
 **Level** of its parent, linked as in the stub · **Role:** home · **Profile:** activity · **Status:** draft
 
@@ -21,10 +21,13 @@ date: "YYYY-MM-DD"
 
 ## 2. Boundaries
 
-*If a topic is not here, where is it, and what decides?*
+*If a topic is not here, where is it, and what decides? Which exclusions and implications follow, and when?*
 
 | Neighbour | What it holds | Condition that decides |
 |---|---|---|
+
+| Exclusion or implication | Condition that makes it true |
+|---|---|
 
 ## 3. Relations
 
@@ -71,11 +74,11 @@ date: "YYYY-MM-DD"
 
 ## Evidence and references
 
-*What supports this text? Tag each item with its plane.*
+*What supports this text? Tag each item with its plane. In the begin marker, set the node's code and the register and views paths, written from the repository root.*
 
 - Doctrine, plane 2: *the Q-plus-A text of the node, at its pinned commit.*
 
-<!-- SToST:begin node=NNN-NNN register=REGISTER-PATH views=VIEWS-PATH -->
+<!-- SToST:begin node=CODE register=REGISTER-PATH views=VIEWS-PATH -->
 <!-- SToST:end -->
 
 ## Change log
