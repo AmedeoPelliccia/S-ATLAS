@@ -1048,15 +1048,15 @@ Table 37. Chapter 040 — Multisystem
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 040 | | | Multisystem | |
-| | 040-000 | | General | |
-| | 040-100 | | Multisystem Functions | |
-| | 040-200 | | Cross System Interfaces | |
-| | 040-300 | | Shared Resources and Computing | |
-| | 040-400 | | System Integration and Coordination | |
-| | 040-500 | | Failure Propagation and Isolation | |
-| | 040-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 040-980 | Delta | |
+| 040 | | | Multisystem | Functions and interfaces that span more than one system: shared resources and computing, integration and coordination, and the propagation and isolation of failures. |
+| | 040-000 | | General | What applies to the chapter as a whole. |
+| | 040-100 | | Multisystem Functions | Functions that more than one system performs together. |
+| | 040-200 | | Cross System Interfaces | The interfaces between systems. |
+| | 040-300 | | Shared Resources and Computing | Resources and computing that systems share. |
+| | 040-400 | | System Integration and Coordination | Integration and coordination of systems. |
+| | 040-500 | | Failure Propagation and Isolation | Propagation of failures between systems, and their isolation. |
+| | 040-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 040-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.5.2 Chapter [`041`](040-049_Avionics-Information-Systems-and-APU/041_Mass-Balance-and-CG-Management/README.md) — Mass Balance and CG Management
 
@@ -1064,16 +1064,16 @@ Table 38. Chapter 041 — Mass Balance and CG Management
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 041 | | | Mass Balance and CG Management | |
-| | 041-000 | | General | |
-| | 041-100 | | Mass Properties Management | |
-| | 041-200 | | Centre of Gravity Control | |
-| | 041-300 | | Ballast and Trim Mass | |
-| | 041-400 | | Energy Carrier Quantity and CG | |
-| | 041-500 | | In Flight Transfer and Balance | |
-| | 041-600 | | Indicating and Crew Interface | |
-| | 041-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 041-980 | Delta | |
+| 041 | | | Mass Balance and CG Management | Management of mass properties and centre of gravity: control of the centre of gravity, ballast and trim mass, the effect of the quantity of energy carrier, transfer and balance in flight, and indication to the crew. |
+| | 041-000 | | General | What applies to the chapter as a whole. |
+| | 041-100 | | Mass Properties Management | Management of the mass properties of the aircraft. |
+| | 041-200 | | Centre of Gravity Control | Control of the position of the centre of gravity. |
+| | 041-300 | | Ballast and Trim Mass | Ballast and trim mass. |
+| | 041-400 | | Energy Carrier Quantity and CG | The quantity of energy carrier on board and its effect on the centre of gravity. |
+| | 041-500 | | In Flight Transfer and Balance | Transfer of mass in flight to keep the aircraft in balance. |
+| | 041-600 | | Indicating and Crew Interface | Indication of mass and balance, and its interface with the crew. |
+| | 041-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 041-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.5.3 Chapter [`042`](040-049_Avionics-Information-Systems-and-APU/042_Integrated-Modular-Avionics/README.md) — Integrated Modular Avionics
 
@@ -1081,59 +1081,59 @@ Table 39. Chapter 042 — Integrated Modular Avionics
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 042 | | | Integrated Modular Avionics | |
-| | 042-000 | | General | |
-| | 042-100 | | Core Processing Platform | |
-| | | 042-110 | Scope and Definitions | |
-| | | 042-120 | Processing Cabinets and Module Architecture | |
-| | | 042-130 | Platform Core Software and Partitioning Kernel | |
-| | | 042-140 | Platform Power Interfaces and Quality | |
-| | | 042-150 | Thermal Dissipation and Equipment Cooling Interfaces | |
-| | | 042-160 | Module Level Provisioning Installation and Growth | |
-| | | 042-170 | Interfaces and Boundaries | |
-| | | 042-180 | Evidence and Certification Data | |
-| | 042-200 | | Avionics Data Network | |
-| | | 042-210 | Scope and Definitions | |
-| | | 042-220 | Network Architecture and Topology | |
-| | | 042-230 | Deterministic Transport and Traffic Contracts | |
-| | | 042-240 | Switches and Network Devices | |
-| | | 042-250 | End Systems and Interface Points | |
-| | | 042-260 | Network Configuration and Data Loading | |
-| | | 042-270 | Time Distribution and Synchronization | |
-| | | 042-280 | Interfaces and Boundaries | |
-| | | 042-290 | Evidence and Certification Data | |
-| | 042-300 | | Remote Interface and IO Concentration | |
-| | | 042-310 | Scope and Definitions | |
-| | | 042-320 | Remote Unit Architecture and Installation Zones | |
-| | | 042-330 | Signal Acquisition Conditioning and Digitization | |
-| | | 042-340 | IO Concentration and Publication | |
-| | | 042-350 | Command Output and Effector Interfaces | |
-| | | 042-360 | Configuration and Data Loading | |
-| | | 042-370 | Built In Test and Health Reporting | |
-| | | 042-380 | Interfaces and Boundaries | |
-| | | 042-390 | Evidence and Certification Data | |
-| | 042-400 | | Hosted Function Partitioning and Configuration | |
-| | | 042-410 | Scope and Definitions | |
-| | | 042-420 | Partition Allocation and Hosting Plan | |
-| | | 042-430 | Resource Budgets and Guarantees | |
-| | | 042-440 | Interference Protection and Multicore Usage Domain | |
-| | | 042-450 | Configuration Data Set and Change Control | |
-| | | 042-460 | Incremental Acceptance and Roles | |
-| | | 042-470 | Machine Learning and Adaptive Hosted Functions | |
-| | | 042-480 | Interfaces and Boundaries | |
-| | | 042-490 | Evidence and Certification Data | |
-| | 042-500 | | Interfaces and Boundaries | |
-| | 042-600 | | Platform Health and Resource Management | |
-| | | 042-610 | Scope and Definitions | |
-| | | 042-620 | Health Monitoring Architecture | |
-| | | 042-630 | Fault Detection Isolation and Containment | |
-| | | 042-640 | Resource Monitoring and Margin Surveillance | |
-| | | 042-650 | Degraded Modes and Reconfiguration | |
-| | | 042-660 | Annunciation and Crew Interface Boundary | |
-| | | 042-670 | Maintenance Reporting and Prognostics Boundary | |
-| | | 042-690 | Evidence and Certification Data | |
-| | 042-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 042-980 | Delta | |
+| 042 | | | Integrated Modular Avionics | The integrated modular avionics: a shared computing platform that hosts avionics functions under guarantees of partitioning, with its data network, remote input and output, the governance of hosting, and the management of health and resources. |
+| | 042-000 | | General | What applies to the chapter as a whole: the architecture of the platform, the doctrine of partitioning and the standards of the platform. |
+| | 042-100 | | Core Processing Platform | The processing platform: cabinets and modules, the core software and partitioning kernel, power and cooling interfaces, and the provisioning of modules. |
+| | | 042-110 | Scope and Definitions | The scope and terms of the processing platform, such as cabinet and module. |
+| | | 042-120 | Processing Cabinets and Module Architecture | The set of processing cabinets and the architecture of their modules, with growth and spare provisions declared by configuration. |
+| | | 042-130 | Platform Core Software and Partitioning Kernel | The core software of the platform and its partitioning kernel, with time and space partitioning to the ARINC 653 service model. |
+| | | 042-140 | Platform Power Interfaces and Quality | The power interfaces of the platform and the power quality they declare to the electrical system. |
+| | | 042-150 | Thermal Dissipation and Equipment Cooling Interfaces | The heat dissipated by modules and cabinets, and their interfaces with equipment cooling. |
+| | | 042-160 | Module Level Provisioning Installation and Growth | Provisioning of modules: slot assignment, keying against wrong insertion, configuration, installation and growth. |
+| | | 042-170 | Interfaces and Boundaries | The interfaces and boundaries of the processing platform with the network and the other nodes. |
+| | | 042-180 | Evidence and Certification Data | The evidence and certification data of the processing platform: life-cycle data, hardware qualification data and the configuration index. |
+| | 042-200 | | Avionics Data Network | The deterministic avionics data network: architecture and topology, transport and traffic contracts, switches and end systems, configuration and data loading, and time distribution. |
+| | | 042-210 | Scope and Definitions | The scope and terms of the network, such as a deterministic network, one whose worst-case delivery properties are bounded. |
+| | | 042-220 | Network Architecture and Topology | The architecture and topology of the network, with its doctrine of redundant, independent planes. |
+| | | 042-230 | Deterministic Transport and Traffic Contracts | Deterministic transport and the traffic contracts it guarantees, on switched full-duplex deterministic Ethernet as the reference class. |
+| | | 042-240 | Switches and Network Devices | The switches and network devices: forwarding by loaded tables, policing of traffic contracts and filtering of domains. |
+| | | 042-250 | End Systems and Interface Points | The end systems and interface points of the network, hosted on the processing modules. |
+| | | 042-260 | Network Configuration and Data Loading | The configuration of the network and its loading as data: contract and forwarding tables, policing parameters and domain filters. |
+| | | 042-270 | Time Distribution and Synchronization | Distribution and synchronization of the platform time over the network. |
+| | | 042-280 | Interfaces and Boundaries | The interfaces and boundaries of the network with the platform and the other nodes. |
+| | | 042-290 | Evidence and Certification Data | The evidence and certification data of the network: analyses of determinism, checks of configuration consistency, and qualification. |
+| | 042-300 | | Remote Interface and IO Concentration | Remote interface units and the concentration of input and output: acquisition, conditioning and digitization of signals near their sources, publication to the network, and command outputs. |
+| | | 042-310 | Scope and Definitions | The scope and terms of remote input and output, such as the remote interface unit. |
+| | | 042-320 | Remote Unit Architecture and Installation Zones | The architecture of the remote units and their installation. |
+| | | 042-330 | Signal Acquisition Conditioning and Digitization | Acquisition, conditioning and digitization of signals. |
+| | | 042-340 | IO Concentration and Publication | Concentration of channels into network publications, grouped by the needs of consumers and by refresh class. |
+| | | 042-350 | Command Output and Effector Interfaces | Command outputs and the interfaces with effectors, with the safe state taken on the loss of a valid command. |
+| | | 042-360 | Configuration and Data Loading | The configuration of each remote unit and its loading as data: channel mapping, conditioning parameters, grouping of publications and safe states. |
+| | | 042-370 | Built In Test and Health Reporting | Built-in test of channels and units, and the reporting of their health. |
+| | | 042-380 | Interfaces and Boundaries | The interfaces and boundaries of remote input and output with the platform and the other nodes. |
+| | | 042-390 | Evidence and Certification Data | The evidence and certification data of remote input and output: accuracy and latency of channels, environmental qualification and test coverage. |
+| | 042-400 | | Hosted Function Partitioning and Configuration | The governance of hosting: allocation of partitions, resource budgets, protection against interference, the configuration data set and incremental acceptance. |
+| | | 042-410 | Scope and Definitions | The scope and terms of hosting, such as a hosted function: an application owned by its functional chapter and accepted for hosting here. |
+| | | 042-420 | Partition Allocation and Hosting Plan | Allocation of hosted functions to partitions and modules: the hosting plan. |
+| | | 042-430 | Resource Budgets and Guarantees | The resource budgets and guarantees under which every hosted function operates: time, memory, network contracts, and input and output. |
+| | | 042-440 | Interference Protection and Multicore Usage Domain | Protection against interference between hosted functions, and the usage domain of multicore processors. |
+| | | 042-450 | Configuration Data Set and Change Control | The configuration data set of hosting, generated from the plan and the budgets, and its change control. |
+| | | 042-460 | Incremental Acceptance and Roles | Incremental acceptance of the platform and of the hosted functions, and the roles in it. |
+| | | 042-470 | Machine Learning and Adaptive Hosted Functions | Hosting of machine-learning and adaptive functions, under governance aware of certification. |
+| | | 042-480 | Interfaces and Boundaries | The interfaces and boundaries of hosting with the platform and the other nodes. |
+| | | 042-490 | Evidence and Certification Data | The evidence and certification data of hosting: the hosting plan and its rationale, budget verification and interference analyses. |
+| | 042-500 | | Interfaces and Boundaries | The interfaces and boundaries of the integrated modular avionics as a whole. |
+| | 042-600 | | Platform Health and Resource Management | Guardianship of the integrated modular avionics in operation: health monitoring of platform, network and remote units, containment of faults, surveillance of resource margins, degraded modes and reconfiguration, and reporting. |
+| | | 042-610 | Scope and Definitions | The scope and terms of health management, such as health event and fault containment region. |
+| | | 042-620 | Health Monitoring Architecture | The architecture of health monitoring: the collection of built-in test results from modules, network and remote units. |
+| | | 042-630 | Fault Detection Isolation and Containment | Detection, isolation and containment of faults, with the coverage declared for each class of failure. |
+| | | 042-640 | Resource Monitoring and Margin Surveillance | Monitoring of resource use against its budgets, and surveillance of the margins. |
+| | | 042-650 | Degraded Modes and Reconfiguration | Degraded modes of the platform and its reconfiguration on qualified triggers. |
+| | | 042-660 | Annunciation and Crew Interface Boundary | The boundary with annunciation to the crew: what matters to operation now, against what matters to maintenance later. |
+| | | 042-670 | Maintenance Reporting and Prognostics Boundary | The boundary with maintenance reporting and prognostics: fault records, margin trends and reconfiguration history sent to the onboard maintenance system. |
+| | | 042-690 | Evidence and Certification Data | The evidence and certification data of health management: substantiation of detection coverage, and analyses of false and missed detection. |
+| | 042-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 042-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.5.4 Chapter [`043`](040-049_Avionics-Information-Systems-and-APU/043_Aircraft-Energy-Management-System/README.md) — Aircraft Energy Management System
 
@@ -1141,16 +1141,16 @@ Table 40. Chapter 043 — Aircraft Energy Management System
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 043 | | | Aircraft Energy Management System | |
-| | 043-000 | | General | |
-| | 043-100 | | Energy Management Functions | |
-| | 043-200 | | Source and Load Arbitration | |
-| | 043-300 | | Mission Energy Planning | |
-| | 043-400 | | Power Quality and Mode Management | |
-| | 043-500 | | Crew and Auto Flight Interfaces | |
-| | 043-600 | | Indicating and Recording | |
-| | 043-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 043-980 | Delta | |
+| 043 | | | Aircraft Energy Management System | Management of the energy of the aircraft as a whole: arbitration between sources and loads, planning of mission energy, power quality and modes, interfaces with the crew and auto flight, and indication and recording. |
+| | 043-000 | | General | What applies to the chapter as a whole. |
+| | 043-100 | | Energy Management Functions | The functions of energy management. |
+| | 043-200 | | Source and Load Arbitration | Arbitration between the energy sources and the loads. |
+| | 043-300 | | Mission Energy Planning | Planning of the energy of a mission. |
+| | 043-400 | | Power Quality and Mode Management | Management of power quality and of the operating modes of the energy system. |
+| | 043-500 | | Crew and Auto Flight Interfaces | The interfaces of energy management with the crew and with auto flight. |
+| | 043-600 | | Indicating and Recording | Indication and recording of energy management. |
+| | 043-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 043-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.5.5 Chapter [`044`](040-049_Avionics-Information-Systems-and-APU/044_Cabin-Systems/README.md) — Cabin Systems
 
@@ -1158,14 +1158,14 @@ Table 41. Chapter 044 — Cabin Systems
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 044 | | | Cabin Systems | |
-| | 044-000 | | General | |
-| | 044-100 | | Cabin Core System | |
-| | 044-200 | | Passenger Experience and Connectivity | |
-| | 044-300 | | External Communication and Broadband | |
-| | 044-400 | | Cabin Monitoring and Surveillance | |
-| | 044-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 044-980 | Delta | |
+| 044 | | | Cabin Systems | The cabin systems: the cabin core, passenger experience and connectivity, external communication and broadband, and cabin monitoring. |
+| | 044-000 | | General | What applies to the chapter as a whole: the architecture of cabin systems and their standards. |
+| | 044-100 | | Cabin Core System | The cabin core system: passenger address, cabin interphone, cabin management and attendant panels, and the core of the cabin network. |
+| | 044-200 | | Passenger Experience and Connectivity | Passenger experience and connectivity: in-flight entertainment, wireless streaming, integration of personal devices and power at the seats. |
+| | 044-300 | | External Communication and Broadband | The service equipment of cabin broadband and external communication; radios and antennas belong to `023`. |
+| | 044-400 | | Cabin Monitoring and Surveillance | Monitoring and surveillance of the cabin: video, surveillance of door areas and cabin sensors for the awareness of the crew. |
+| | 044-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 044-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: management of the electrical loads of the cabin and coordination of their shedding, and monitoring of the health of cabin systems. |
 
 #### 3.5.6 Chapter [`045`](040-049_Avionics-Information-Systems-and-APU/045_Onboard-Maintenance-Systems/README.md) — Onboard Maintenance Systems
 
@@ -1173,15 +1173,15 @@ Table 42. Chapter 045 — Onboard Maintenance Systems
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 045 | | | Onboard Maintenance Systems | |
-| | 045-000 | | General | |
-| | 045-100 | | Central Maintenance Function | |
-| | 045-200 | | Data Loading and Configuration Control | |
-| | 045-300 | | Condition Monitoring and Prognostics | |
-| | 045-400 | | Maintenance Data Interfaces and Reporting | |
-| | 045-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 045-910 | Maintenance Data Governance | |
-| | | 045-980 | Delta | |
+| 045 | | | Onboard Maintenance Systems | Onboard maintenance: the central maintenance function, data loading and configuration control, condition monitoring and prognostics, maintenance data interfaces and reporting, and the governance of maintenance data. |
+| | 045-000 | | General | What applies to the chapter as a whole: the architecture of onboard maintenance and its standards. |
+| | 045-100 | | Central Maintenance Function | The central maintenance function: correlation of faults, maintenance messages and the interfaces with member systems. |
+| | 045-200 | | Data Loading and Configuration Control | Loading of software and data, reporting of configuration, and control of loadable items. |
+| | 045-300 | | Condition Monitoring and Prognostics | Acquisition of parameters for health management, monitoring of usage, and prognostics of the energy carrier, actuation power and other systems. |
+| | 045-400 | | Maintenance Data Interfaces and Reporting | The interfaces for reporting to the ground and exchanging maintenance data; the air-ground bearers belong to `023` and `046`. |
+| | 045-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 045-910 | Maintenance Data Governance | Governance of maintenance data: records fit to serve as evidence, traceability over the life cycle, and the hooks of the digital product passport. |
+| | | 045-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.5.7 Chapter [`046`](040-049_Avionics-Information-Systems-and-APU/046_Information-Systems/README.md) — Information Systems
 
@@ -1189,16 +1189,16 @@ Table 43. Chapter 046 — Information Systems
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 046 | | | Information Systems | |
-| | 046-000 | | General | |
-| | 046-100 | | Flight Deck Information Systems | |
-| | 046-200 | | Air Ground Information Exchange | |
-| | 046-300 | | Onboard Servers and Networks | |
-| | 046-400 | | Passenger Cabin Information | |
-| | 046-500 | | Security Domains and Gateways | |
-| | 046-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 046-910 | Information Governance and Evidence | |
-| | | 046-980 | Delta | |
+| 046 | | | Information Systems | Information systems outside the avionics domain: flight deck information, air-ground information exchange, onboard servers and networks, passenger information, and the security domains and gateways between them. |
+| | 046-000 | | General | What applies to the chapter as a whole: the architecture of information systems and the doctrine of their domains. |
+| | 046-100 | | Flight Deck Information Systems | The information systems of the flight deck: the electronic flight bag and information services. |
+| | 046-200 | | Air Ground Information Exchange | The service layer and gateways of data link for exchanging operational and maintenance information; the radio bearers belong to `023`. |
+| | 046-300 | | Onboard Servers and Networks | Servers, storage and networks of the open-world domain, outside the avionics domain. |
+| | 046-400 | | Passenger Cabin Information | Information services and content delivery to the passengers. |
+| | 046-500 | | Security Domains and Gateways | Separation of the domains of aircraft control, airline information and passengers: gateways, data diodes and filtering. |
+| | 046-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 046-910 | Information Governance and Evidence | Governance of information and its evidence: logging, integrity, records and the evidence provisions of information systems. |
+| | | 046-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.5.8 Chapter [`047`](040-049_Avionics-Information-Systems-and-APU/047_Inerting-and-Protective-Atmospheres/README.md) — Inerting and Protective Atmospheres
 
@@ -1206,15 +1206,15 @@ Table 44. Chapter 047 — Inerting and Protective Atmospheres
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 047 | | | Inerting and Protective Atmospheres | |
-| | 047-000 | | General | |
-| | 047-100 | | Inert Gas Generation | |
-| | 047-200 | | Inert Gas Distribution | |
-| | 047-300 | | Protected Volume Interfaces | |
-| | 047-400 | | Atmosphere Monitoring and Indication | |
-| | 047-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 047-910 | Inerting Management | |
-| | | 047-980 | Delta | |
+| 047 | | | Inerting and Protective Atmospheres | Generation, distribution and monitoring of inert or protective atmospheres in protected volumes, and their management. |
+| | 047-000 | | General | What applies to the chapter as a whole: the doctrine of protective atmospheres, the register of protected volumes and the safety standards. |
+| | 047-100 | | Inert Gas Generation | Onboard generation of inert gas, and its service provisions. |
+| | 047-200 | | Inert Gas Distribution | Distribution of inert gas to the protected volumes: lines, valves and flow control. |
+| | 047-300 | | Protected Volume Interfaces | The interfaces with the protected volumes, such as the bays of the energy carrier: injection and purge provisions, and coordination of sealing. |
+| | 047-400 | | Atmosphere Monitoring and Indication | Sensing of the concentrations of oxygen and of flammable gas in the protected volumes, and indication and warning of the inerting state. |
+| | 047-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 047-910 | Inerting Management | Management of inerting: scheduling, mode logic and dispatch. |
+| | | 047-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.5.9 Chapter [`048`](040-049_Avionics-Information-Systems-and-APU/048_In-flight-Environmental-Monitoring-and-Contrail-Mitigation/README.md) — In flight Environmental Monitoring and Contrail Mitigation
 
@@ -1222,14 +1222,14 @@ Table 45. Chapter 048 — In flight Environmental Monitoring and Contrail Mitiga
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 048 | | | In flight Environmental Monitoring and Contrail Mitigation | |
-| | 048-000 | | General | |
-| | 048-100 | | Atmospheric Sensing | |
-| | 048-200 | | Contrail Prediction and Detection | |
-| | 048-500 | | Data Recording and Downlink | |
-| | 048-600 | | Crew and Auto Flight Interfaces | |
-| | 048-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 048-980 | Delta | |
+| 048 | | | In flight Environmental Monitoring and Contrail Mitigation | Monitoring of the atmosphere in flight and mitigation of contrails: atmospheric sensing, prediction and detection of contrails, recording and downlink of data, and the interfaces with the crew and auto flight. |
+| | 048-000 | | General | What applies to the chapter as a whole. |
+| | 048-100 | | Atmospheric Sensing | Sensing of the atmosphere in flight. |
+| | 048-200 | | Contrail Prediction and Detection | Prediction and detection of contrails. |
+| | 048-500 | | Data Recording and Downlink | Recording and downlink of environmental data. |
+| | 048-600 | | Crew and Auto Flight Interfaces | The interfaces of environmental monitoring with the crew and auto flight. |
+| | 048-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 048-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.5.10 Chapter [`049`](040-049_Avionics-Information-Systems-and-APU/049_Auxiliary-Power-Module/README.md) — Auxiliary Power Module
 
@@ -1237,17 +1237,17 @@ Table 46. Chapter 049 — Auxiliary Power Module
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 049 | | | Auxiliary Power Module | |
-| | 049-000 | | General | |
-| | 049-100 | | APM Power Unit | |
-| | 049-200 | | APM Energy Feed | |
-| | 049-300 | | APM Air and Exhaust | |
-| | 049-400 | | APM Thermal Management | |
-| | 049-500 | | APM Power Output and Conversion | |
-| | 049-600 | | APM Controls | |
-| | 049-700 | | APM Indicating | |
-| | 049-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 049-980 | Delta | |
+| 049 | | | Auxiliary Power Module | Airborne auxiliary power as a module, whatever its technology: power unit, energy feed, air and exhaust, thermal management, power output and conversion, controls and indication. |
+| | 049-000 | | General | What applies to the chapter as a whole: the architecture of the auxiliary power module, its variants by technology and its operating envelope. |
+| | 049-100 | | APM Power Unit | The core of the module that generates power, such as a fuel-cell stack or a battery and converter. |
+| | 049-200 | | APM Energy Feed | Supply of energy to the module: feed, regulation, isolation and shutoff; the storage and distribution of the carrier belong to `028`. |
+| | 049-300 | | APM Air and Exhaust | Air supply and exhaust of the module, and management of the water it produces, where it produces water. |
+| | 049-400 | | APM Thermal Management | Thermal management of the module: cooling loops, heat rejection and provisions for recovering waste heat. |
+| | 049-500 | | APM Power Output and Conversion | Conversion, protection and connection of the output of the module to the electrical network; distribution on the network belongs to `024`. |
+| | 049-600 | | APM Controls | Control of the module: control units, start and stop sequencing, and protective shutdown. |
+| | 049-700 | | APM Indicating | Indication of the parameters of the module, and its interface with crew alerting. |
+| | 049-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 049-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: management of the module, namely dispatch logic, state of health, and scheduling of its use for least energy. |
 
 ### 3.6 Master range [`050–059`](050-059_Primary-Structures-and-Programme-Interfaces/README.md) — Primary Structures and Programme Interfaces
 
@@ -2722,10 +2722,20 @@ One row for each chapter that holds a definition: its state, the date of draftin
 | 037 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 037](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/037_Vacuum) and the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `037`, `037-100`, `037-200`, `037-300`, `037-910`, `037-920` and `037-930`. |
 | 038 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `038`, `038-100`, `038-200`, `038-300`, `038-400`, `038-500` and `038-600`. |
 | 039 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 030–039](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/030-039_Protection-and-Mechanical-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `039`, `039-200`, `039-300`, `039-400`, `039-500` and `039-600`. |
+| 040 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `040`, `040-100`, `040-200`, `040-300`, `040-400` and `040-500`. |
+| 041 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `041`, `041-100`, `041-200`, `041-300`, `041-400`, `041-500` and `041-600`. |
+| 042 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 042](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/042_Integrated-Modular-Avionics) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `042-500`. |
+| 043 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `043`, `043-100`, `043-200`, `043-300`, `043-400`, `043-500` and `043-600`. |
+| 044 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 044](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/044_Cabin-Systems) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 045 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 045](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/045_Onboard-Maintenance-Systems) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 046 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 046](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/046_Information-Systems) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 047 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 047](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/047_Inerting-and-Protective-Atmospheres) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
+| 048 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `048`, `048-100`, `048-200`, `048-500` and `048-600`. |
+| 049 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 049](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/049_Auxiliary-Power-Module) and the [register of master range 040–049](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/040-049_Avionics-Information-Systems-and-APU/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 
 ## Change log
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-09 | First issue: the breakdown of the tree, and the definitions of chapter 021 as a pilot |
-| 0.2.0 | 2026-12-09 | Definitions drafted for 35 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
+| 0.2.0 | 2026-12-09 | Definitions drafted for 45 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
