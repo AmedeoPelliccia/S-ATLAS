@@ -851,7 +851,7 @@ Table 29. Chapter 032 — Landing Gear
 | | | 032-490 | Wheels Brakes and Tyres | The wheels, brakes and tyres as parts. | To be examined | To be examined |
 | | 032-500 | | Steering | Steering on the ground. | To be examined | To be examined |
 | | | 032-520 | Steering Hydraulic System Electric | The power system of steering, hydraulic where it is retained or electric. | To be examined | To be examined |
-| | | 032-530 | Steering Electric Electronic Green Native Primary | Electric and electronic steering, the primary green-native solution. | To be examined | To be examined |
+| | | 032-530 | Electric Nose Wheel Steering Control | Electric and electronic steering, the primary green-native solution. | To be examined | To be examined |
 | | 032-600 | | Position and Warning | Indication of the position of the gear, and its warnings. | To be examined | To be examined |
 | | | 032-610 | Landing Gear Indicating | Indication of the landing gear. | To be examined | To be examined |
 | | | 032-620 | Air Ground Weight on Wheels | Sensing of the air and ground state from the weight on the wheels. | To be examined | To be examined |

@@ -1,6 +1,6 @@
 ---
 document_id: S-ATLAS-032-530
-title: "032-530 — Steering Electric Electronic Green Native Primary"
+title: "032-530 — Electric Nose Wheel Steering Control"
 code: "032-530"
 level: subdivision
 agnostic: true
@@ -8,7 +8,7 @@ status: stub
 version: "0.0.0"
 ---
 
-# 032-530 — Steering Electric Electronic Green Native Primary
+# 032-530 — Electric Nose Wheel Steering Control
 
 **Subdivision** of group [`032-500`](../README.md) · **Status:** stub, not yet audited
 
