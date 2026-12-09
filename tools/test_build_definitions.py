@@ -1,9 +1,11 @@
 # Generated 2026-12-09 - Claude Opus 5.5 - tests of tools/build_definitions.py
 # Revised 2026-12-09 - Claude Opus 5.5 - the two columns generated from the SToST registers
 # Revised 2026-12-09 - Claude Opus 5.5 - routes, section 5
+# Revised 2026-12-09 - Claude Opus 5.5 - lifecycle stages, section 6
 """Run from the repository root: python3 -B tools/test_build_definitions.py"""
 import contextlib
 import io
+import re
 import pathlib
 import shutil
 import sys
@@ -59,6 +61,39 @@ class Definitions(unittest.TestCase):
         text = self.file.read_text(encoding="utf-8")
         self.assertIn("| | | 008-220 | Weighing Points | |", text)
         self.assertIn("| | 008-200 | | Levelling | Levelling of the aircraft. |", text)
+        self.assertEqual(bd.problems(self.root), [])
+
+    def test_the_stages_carry_the_names_of_agents_md(self):
+        row = next(line for line in (ROOT / "AGENTS.md").read_text(encoding="utf-8").split("\n")
+                   if line.startswith("| Stage |"))
+        named = [(code, name.strip()) for code, name in re.findall(r"`(LC-[A-N])` ([^·|]+)", row)]
+        self.assertEqual(named, [(code, name) for code, name, _, _ in bd.LIFECYCLE])
+
+    def test_the_moments_are_those_of_the_readme_model(self):
+        prp = sorted((ROOT / "studies").glob("SATLAS-RVW-PRP-002_*.md"))
+        if not prp:
+            self.skipTest("PRP-002 is not in this tree")
+        text = prp[-1].read_text(encoding="utf-8").split("### 8.2", 1)[1].split("\n### ", 1)[0]
+        moments = {}
+        for line in text.split("\n"):
+            c = bd.cells(line)
+            if c and c[0] not in ("Moment",) and not set(c[0]) <= set("-:"):
+                for code, name in re.findall(r"`(LC-[A-N])` ([^,`]+)", c[1]):
+                    moments[code] = (c[0], name.strip().rstrip(","))
+        self.assertEqual(moments, {code: (moment, name) for code, name, moment, _ in bd.LIFECYCLE})
+
+    def test_the_glossary_of_stages_is_generated(self):
+        self.define()
+        text = self.file.read_text(encoding="utf-8")
+        self.assertIn("## " + bd.SECTION_STAGES, text)
+        self.assertLess(text.index("## " + bd.SECTION_ROUTES), text.index("## " + bd.SECTION_STAGES))
+        self.assertLess(text.index("## " + bd.SECTION_STAGES), text.index("## " + bd.SECTION_LOG))
+        for code, name, moment, scope in bd.LIFECYCLE:
+            self.assertIn(f"| `{code}` | {name} | {moment} | {scope} |", text)
+            self.assertIsNone(bd.FORBIDDEN.search(f"{name} {moment} {scope}"), code)
+        self.edit("| `LC-I` | Installation and Interface |", "| `LC-I` | Installation |")
+        self.assertIn("differs", " ".join(bd.problems(self.root)))
+        self.apply()
         self.assertEqual(bd.problems(self.root), [])
 
     def test_a_definition_without_its_folder_stops_the_run(self):

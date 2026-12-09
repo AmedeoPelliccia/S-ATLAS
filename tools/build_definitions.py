@@ -2,6 +2,7 @@
 # Generated 2026-12-09 - Claude Opus 5.5 - DEFINITIONS.md: the breakdown of S-ATLAS with one short definition per node
 # Revised 2026-12-09 - Claude Opus 5.5 - two columns generated from the SToST registers, at the request of the authority
 # Revised 2026-12-09 - Claude Opus 5.5 - section 5, Routes, approved by the authority with the kind rule (SATLAS-RES-000-001)
+# Revised 2026-12-09 - Claude Opus 5.5 - section 6, Lifecycle stages, at the request of the authority
 """Writes DEFINITIONS.md, the breakdown of S-ATLAS with one short definition for each chapter, group and subdivision,
 laid out like the tables of S1000D Issue 7, Chap 8.2.5, with two more columns from the SToST registers. It writes
 only with --apply.
@@ -12,7 +13,8 @@ only with --apply.
 Codes, titles, levels and order come from the coded folders, read as tools/build_stubs.py reads them. The columns
 "Key stages and decisions" and "Reference sources · SToST" come from the SToST registers of the repository, found as
 lint T9 finds them and read with studies/stost/stost_check.py: the references recorded at the node itself, direct or
-inherited and reviewed, never the candidates a node only receives; then the routes of section 5. The file keeps what
+inherited and reviewed, never the candidates a node only receives; then the routes of section 5. Section 6, the
+lifecycle stages, comes from the constant LIFECYCLE of this script. The file keeps what
 only a person writes: the version, date and status of its front matter, every definition, the rows of its table of
 sources, its routes and the rows of its change log. Everything else is generated. A definition, a source row or a
 route whose code is not a folder of the tree stops the run: it is never dropped. --date is the date of a file written for the first time.
@@ -35,6 +37,7 @@ STATES = ("proposed", "ratified")
 SECTION_DEFS = "3. Definitions"
 SECTION_SOURCES = "4. Sources of the definitions"
 SECTION_ROUTES = "5. Routes"
+SECTION_STAGES = "6. Lifecycle stages"
 SECTION_LOG = "Change log"
 HEAD_TOP = "| Master range | Chapter | Title |"
 HEAD_DEFS = ("| Chapter | Group | Subdivision | Title | Definition | Key stages and decisions | "
@@ -43,7 +46,47 @@ HEAD_DEFS_V02 = "| Chapter | Group | Subdivision | Title | Definition |"  # vers
 HEAD_SOURCES = "| Chapter | State | Drafted | Sources |"
 HEAD_ROUTES = "| Code | Kind | Stage | Decision | Route |"
 KINDS = ("index", "pointer", "rule", "closure", "programme")
-STAGES = tuple(f"LC-{letter}" for letter in "ABCDEFGHIJKLMN")
+HEAD_STAGES = "| Stage | Name | Moment | Deliverable scope |"
+# The LC-letter stages: codes and names of AGENTS.md section 3, from the lifecycle model of Q-plus-A at 4da4efd
+# (02_LIFECYCLE_MODEL/README.md section 3); moments of PRP-002 section 8.2; the deliverable scope of the lifecycle
+# model, condensed. A change here is a change of the glossary in DEFINITIONS.md, section 6.
+LIFECYCLE = (
+    ("LC-A", "Conceptual Design", "Definition",
+     "First concept and first geometry, early proportions and feasibility, the initial requirements baseline and the "
+     "initial watch list of upgrades."),
+    ("LC-B", "Preliminary Design", "Definition",
+     "Main geometry, sizing of the architecture, preliminary interfaces, the major configuration decisions, and the "
+     "first logic of upgrade compatibility across controlled interfaces."),
+    ("LC-C", "Detailed Design", "Definition",
+     "Detailed product definition in CAD, material stack, consistency of the bill of materials with CAD, drawing "
+     "preparation, and the detailed alignment of the breakdown structures."),
+    ("LC-D", "Analysis / Verification Design", "Verification",
+     "Analysis-ready geometry, verification set-up, simulation models, test logic and the planning of requirements "
+     "verification."),
+    ("LC-E", "Release Candidate", "Definition",
+     "The engineering release candidate, before programme-level physical mock-up, qualification or certification "
+     "use. The development articles of a scoped maturation cycle do not wait for it."),
+    ("LC-F", "PMA and Wind Tunnel", "Verification",
+     "Physical mock-up article: physical, installation and aerodynamic mock-ups, wind-tunnel preparation, and the "
+     "development test articles of a scoped maturation cycle, from breadboard to test rig."),
+    ("LC-G", "Qualification", "Verification",
+     "Qualification test articles, qualification evidence, test reports and the records relevant to compliance."),
+    ("LC-H", "Hardware and Software Embodiment", "Realization",
+     "Hardware embodiment, digital configuration, software and data integration, and the binding of product data."),
+    ("LC-I", "Installation and Interface", "Realization",
+     "Installation closure, interface maturity, and readiness for integration in the aircraft or the system."),
+    ("LC-J", "Certification", "Verification",
+     "Certification configuration, compliance evidence and the artefacts that face the authority."),
+    ("LC-K", "First Flight and Industrialization", "Realization",
+     "First-flight configuration, manufacturing readiness and the transition to industrialization."),
+    ("LC-L", "Operations", "Use",
+     "In-service operational configuration, operations documentation, operator feedback and operational evidence."),
+    ("LC-M", "MRO and Continuous Airworthiness", "Use",
+     "Maintenance, repair and overhaul documentation, service bulletins and continued-airworthiness records."),
+    ("LC-N", "Nature Sustainment", "Retirement",
+     "Circular economy, retirement, reuse, disposal, recycling and environmental sustainment."),
+)
+STAGES = tuple(code for code, *_ in LIFECYCLE)
 CODE_LINK = re.compile(r"\[`(\d{3}(?:-\d{3})?)`\]\(([^)\s]+)\)")
 HEAD_LOG = "| Version | Date | Change |"
 FORBIDDEN = re.compile(r"\bTRL\b|\bLC-?0?\d{1,2}\b|\bG-ATLAS\b|\bCODE\b|YYYY-MM-DD|\|")
@@ -59,13 +102,15 @@ tables of definitions of a maintained SNS in S1000D Issue 7, Chap 8.2.5 \
 groups and subdivisions. Only the layout is taken; no text of S1000D is reproduced. [INDEX.md](INDEX.md) gives the \
 same tree with a link to every README.
 
-[`tools/build_definitions.py`](tools/build_definitions.py) writes the codes, titles and order from the folders and the \
-last two columns from the SToST registers and the routes of section 5, and lint T11 checks them. The definitions are written by hand in this file, \
+[`tools/build_definitions.py`](tools/build_definitions.py) writes the codes, titles and order from the folders, the \
+last two columns from the SToST registers and the routes of section 5, and the table of lifecycle stages of section \
+6; lint T11 checks them. The definitions are written by hand in this file, \
 their only home. Every definition is plane 2, doctrine of the authority, and stays proposed until it is ratified at \
 merge. A blank definition is not yet written.
 
 The last two columns say when a node is needed, to decide what, and which document to open. **Key stages and \
-decisions** gives each decision recorded at the node: its lifecycle stage and the question it answers, with the IDs \
+decisions** gives each decision recorded at the node: its lifecycle stage, which section 6 explains, and the \
+question it answers, with the IDs \
 of its references. **Reference sources · SToST** gives each reference: the type of document, the body that publishes \
 it and its identifier. Its ID opens the reference card in the views of its register, with the edition, the scope, the \
 official source, the limit and the evidence still needed. A finding on a reference follows it, such as the recognition \
@@ -100,6 +145,17 @@ its decision. Kinds: `index`, the node holds its children only, and the route op
 answers, and the route opens it; `rule`, the node holds an S-ATLAS rule itself; `closure`, the closure group of a \
 chapter; `programme`, the evidence of the programme answers, held downstream, and S-ATLAS holds no value. In a \
 route, a link whose text is a code opens the README of that code."""
+
+STAGES_INTRO = """\
+The stages that the column **Key stages and decisions** and section 5 name. They are the LC-letter stages of the \
+[lifecycle model of Q-plus-A](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/\
+README.md#3-controlled-lc-letter-stages) at `4da4efd`, section 3, with the names of [AGENTS.md](AGENTS.md#3-closed-\
+vocabularies), section 3. The moments group them as the README model does, \
+[PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md#82-moments-and-stages) section 8.2. \
+The deliverable scope condenses the column of the same name in the lifecycle model. Each stage is a deliverable layer \
+of the programme: its revisions keep its letter, and its own gate releases it. A node names only the stages in which \
+its question, its evidence or its home changes (PRP-002 section 8.1). There is one LC-letter axis: S-ATLAS writes no \
+numbered stage and no technology readiness level. The tool writes this table from its constant `LIFECYCLE`."""
 
 
 def nodes(root):
@@ -320,6 +376,8 @@ def render(root, kept, defs, sources, routes, log, day, columns=None):
     out += [row(sources[code]) for _, depth, code, _ in tree if depth == 2 and code in sources]
     out += ["", "## " + SECTION_ROUTES, "", ROUTES_INTRO, "", HEAD_ROUTES, "|---|---|---|---|---|"]
     out += [row(r) for r in routes]
+    out += ["", "## " + SECTION_STAGES, "", STAGES_INTRO, "", HEAD_STAGES, "|---|---|---|---|"]
+    out += [row([f"`{code}`", name, moment, scope]) for code, name, moment, scope in LIFECYCLE]
     out += ["", "## " + SECTION_LOG, "", HEAD_LOG, "|---|---|---|"] + [row(r) for r in log]
     return "\n".join(out) + "\n"
 
