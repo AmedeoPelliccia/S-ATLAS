@@ -8,7 +8,7 @@ Taxonomy S-ATLAS at `5246b891c6e7367fe83a1c7177d5f29faecd2edf`
 
 Use the reference in the last column to find the source edition, its scope, the limit of the evidence and any open finding.
 
-## S-ATLAS · S-ATLAS
+## S-ATLAS
 
 | Stage | Reader | Decision | Evidence needed | Home and reference |
 |---|---|---|---|---|

@@ -6,8 +6,9 @@ from datetime import date
 import difflib
 import hashlib
 import os
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import re
+import stat
 import sys
 import tempfile
 from urllib.parse import urlsplit
@@ -124,7 +125,7 @@ def validate(d):
     b = d["binding"]
     fields(b, "document_id version taxonomy revision index lifecycle lifecycle_revision lifecycle_source "
               "root stages profiles trial nodes roles node_pattern",
-           where="binding")
+           "readme_blocks", where="binding")
     texts(b, "document_id version taxonomy revision lifecycle lifecycle_revision root node_pattern", "binding")
     require(d["method"]["id"] != b["document_id"], "method and binding need distinct document IDs")
     for metadata, identity_key in ((d["method"], "id"), (b, "document_id")):
@@ -156,6 +157,9 @@ def validate(d):
     for node in nodes:
         lineage(nodes, node)
     subset(b["trial"], nodes, "trial")
+    if "readme_blocks" in b:  # READMEs that must carry a generated block; a block needs a trial node
+        require(subset(b["readme_blocks"], nodes, "readme_blocks", empty=True) <= set(b["trial"]),
+                "readme_blocks: every node must be a trial node")
     for key, question in d["questions"].items():
         fields(question, "text reader", where=key)
         words(question["text"], key)
@@ -253,6 +257,17 @@ def validate(d):
         k = (o["link"], o["node"])
         require(k not in overrides, f"duplicate override {k}")
         overrides[k] = o
+    for (key, node), o in overrides.items():
+        # Review order (SATLAS-RES-BRF-001 §4 step 4): an override acknowledges only events that the record above it
+        # on the branch, the reference or a nearer override, has acknowledged.
+        l = d["links"][key]
+        path = lineage(nodes, node)
+        above = set(l["seen"])
+        for ancestor in path[path.index(l["node"]) + 1:-1]:
+            if (key, ancestor) in overrides:
+                above &= set(overrides[(key, ancestor)]["seen"])
+        early = sorted(set(o["seen"]) - above)
+        require(not early, f"override {key} at {node} acknowledges {early} before the record above it on the branch")
     projected = {}
     for node in nodes:
         path = lineage(nodes, node)
@@ -292,18 +307,47 @@ def cell(value):
 
 
 def pending(d, link, key=None, node=None):
+    """Events of the link's source not acknowledged at node. Down the branch, each override keeps only the events it
+    acknowledges too, and only if its check is not older than the record above it; a later check above reopens it."""
     seen = set(link["seen"])
     if node is not None:
         path = lineage(d["binding"]["nodes"], node)
-        for override in d["overrides"]:
-            if override["link"] == key and override["node"] in path:
-                seen.intersection_update(override["seen"])
+        on_path = {o["node"]: o for o in d["overrides"] if o["link"] == key and o["node"] in path}
+        last = link["checked_on"]
+        for n in path[path.index(link["node"]) + 1:] if link["node"] in path else []:
+            if n in on_path:
+                o = on_path[n]
+                seen = seen.intersection(o["seen"]) if o["checked_on"] >= last else set()
+                last = max(last, o["checked_on"])
     return sorted(e for e, event in d["events"].items()
                   if event["source"] == link["source"] and e not in seen)
 
 
 def view_marker(binding):
     return f"<!-- SToST generated decision views | {binding['document_id']} -->"
+
+
+VIEW_REGISTRY = re.compile(r"Registry \[([^\]\n]+)\]\(<[^>\n]+>\) · SHA-256 `[0-9a-f]{64}`")
+
+
+def view_register(data):
+    """File name of the register that a generated view names in its header, or None."""
+    for line in data.decode("utf-8", errors="replace").split("\n")[:12]:
+        m = VIEW_REGISTRY.fullmatch(line)
+        if m:
+            return m.group(1)
+    return None
+
+
+def node_label(binding, node):
+    """Code and title of a node; the code alone when the title repeats it (the root of the band)."""
+    title = binding["nodes"][node]["title"]
+    return node if title == node else f"{node} · {title}"
+
+
+def heading_anchor(heading):
+    """Anchor that GitHub gives a Markdown heading: lower case, punctuation dropped, each space a hyphen."""
+    return re.sub(r"[^\w\- ]", "", heading.strip().lower()).replace(" ", "-")
 
 
 def view(d, projected, register_name, digest):
@@ -319,7 +363,7 @@ def view(d, projected, register_name, digest):
     cards = {}
     process = defaultdict(set)
     for n in b["trial"]:
-        lines += [f"## {n} · {b['nodes'][n]['title']}", "",
+        lines += [f"## {node_label(b, n)}", "",
                   "| Stage | Reader | Decision | Evidence needed | Home and reference |",
                   "|---|---|---|---|---|"]
         rows = sorted(projected[n].items(), key=lambda row: (b["stages"].index(row[0][0]), row[0][1:]))
@@ -370,10 +414,38 @@ def view(d, projected, register_name, digest):
 
 
 # README projection (added 2026-12-09 for S-ATLAS wave W1, Claude Opus 5.5). A README opts in with one pair of
-# markers; the lines between them are generated from the register and never edited by hand.
+# markers; the lines between them are generated from the register and never edited by hand. After the re-audit of
+# PR 5 (same day): marker paths are canonical, binding readme_blocks makes a block required, the bytes and the mode
+# of the file outside the block are kept, and open reviews of inherited rows are shown.
 README_BEGIN = re.compile(r"<!-- SToST:begin node=(\S+) register=(\S+) views=(\S+) -->")
 README_END = "<!-- SToST:end -->"
 README_NOTE = "<!-- Generated by stost_check.py --project-apply. Edit the register, not this block. -->"
+
+
+def bodies(text):
+    """Lines of text without their terminator: the pieces between newlines, less one closing carriage return."""
+    return [line[:-1] if line.endswith("\r") else line for line in text.split("\n")]
+
+
+def canonical(path):
+    """A marker path is written once: relative to the repository root, POSIX separators, no . or .. segments."""
+    p = PurePosixPath(path)
+    return (path == p.as_posix() and not p.is_absolute() and "\\" not in path
+            and all(part not in (".", "..") for part in p.parts))
+
+
+def markers(lines, where):
+    """Index of the begin and end markers, and the begin marker's groups, in a list of line bodies."""
+    begins = [i for i, line in enumerate(lines) if line.startswith("<!-- SToST:begin")]
+    ends = [i for i, line in enumerate(lines) if line == README_END]
+    require(len(begins) == 1 and len(ends) == 1 and begins[0] < ends[0],
+            f"{where}: one begin marker followed by one end marker required")
+    require(sum("<!-- SToST:" in line for line in lines) == 2, f"{where}: unexpected SToST marker")
+    m = README_BEGIN.fullmatch(lines[begins[0]])
+    require(m is not None, f"{where}: malformed begin marker")
+    require(canonical(m.group(2)) and canonical(m.group(3)),
+            f"{where}: marker paths must be written from the repository root, without ./ or .. segments")
+    return begins[0], ends[0], m.groups()
 
 
 def find_blocks(repo):
@@ -382,19 +454,11 @@ def find_blocks(repo):
     for readme in sorted(repo.rglob("README.md")):
         if ".git" in readme.relative_to(repo).parts:
             continue
-        text = readme.read_text(encoding="utf-8")
+        text = readme.read_bytes().decode("utf-8")
         if "<!-- SToST:" not in text:
             continue
-        lines = text.split("\n")
-        where = readme.relative_to(repo).as_posix()
-        begins = [i for i, line in enumerate(lines) if line.startswith("<!-- SToST:begin")]
-        ends = [i for i, line in enumerate(lines) if line == README_END]
-        require(len(begins) == 1 and len(ends) == 1 and begins[0] < ends[0],
-                f"{where}: one begin marker followed by one end marker required")
-        require(sum("<!-- SToST:" in line for line in lines) == 2, f"{where}: unexpected SToST marker")
-        m = README_BEGIN.fullmatch(lines[begins[0]])
-        require(m is not None, f"{where}: malformed begin marker")
-        blocks.append((readme, *m.groups()))
+        _, _, groups = markers(bodies(text), readme.relative_to(repo).as_posix())
+        blocks.append((readme, *groups))
     return blocks
 
 
@@ -425,29 +489,32 @@ def readme_block(d, projected, node, readme, register, views, repo):
             anchors[d["links"][key]["node"]].append(origin)
     for anchor in sorted(anchors, key=lambda a: len(lineage(b["nodes"], a))):
         count, reviewed = len(anchors[anchor]), anchors[anchor].count("inherited, reviewed")
-        title = b["nodes"][anchor]["title"]
-        label = anchor if title == anchor else f"{anchor} · {title}"
-        lines.append(f"Inherited from [{label}]({rel(b['nodes'][anchor]['path'])}): "
+        lines.append(f"Inherited from [{node_label(b, anchor)}]({rel(b['nodes'][anchor]['path'])}): "
                      f"{count} reference{'' if count == 1 else 's'}, {reviewed} reviewed at this node.")
     if anchors:
         lines.append("")
     for o in sorted((o for o in d["overrides"] if o["node"] == node), key=lambda o: o["link"]):
-        scope = d["links"][o["link"]]["scope"]
-        state = "suppressed" if not o["scope"] else "kept" if set(o["scope"]) == set(scope) else \
+        link = d["links"][o["link"]]
+        state = "suppressed" if not o["scope"] else "kept" if set(o["scope"]) == set(link["scope"]) else \
             "narrowed to " + ", ".join(o["scope"])
+        if o["scope"] and pending(d, link, o["link"], node):
+            state += " · review open"
         lines.append(f"- `{o['link']}` {state}: {cell(o['reason'])}")
     if any(o["node"] == node for o in d["overrides"]):
         lines.append("")
     notes = []
-    for _, (key, _, _) in direct:
+    for _, (key, _, origin) in rows:  # an event open anywhere along the branch stays visible here
         link = d["links"][key]
         items_open = [f"review open: `{e}`" for e in pending(d, link, key, node)]
-        items_open += [f"{g} open" for g in link["gaps"] if d["gaps"][g]["state"] == "open"]
+        if origin == "direct":
+            items_open += [f"{g} open" for g in link["gaps"] if d["gaps"][g]["state"] == "open"]
         if items_open:
             notes.append(f"- `{key}` · " + " · ".join(items_open))
     if notes:
         lines += ["**Open**", ""] + notes + [""]
-    lines.append(f"Register [{Path(register).name}]({rel(register)}) · Views [{Path(views).name}]({rel(views)})")
+    section = heading_anchor(node_label(b, node))  # the heading of the node's section in view()
+    lines.append(f"Register [{Path(register).name}]({rel(register)}) · "
+                 f"Views [{Path(views).name}]({rel(views)}#{section})")
     return lines
 
 
@@ -460,7 +527,7 @@ def project(register, repo):
     name = register.resolve().relative_to(repo).as_posix()
     expected_view = view(d, projected, register.name, hashlib.sha256(raw).hexdigest()).encode()
     nodes, trial = d["binding"]["nodes"], d["binding"]["trial"]
-    problems, changes = [], []
+    problems, changes, found = [], [], set()
     for readme, node, reg, views in find_blocks(repo):
         if reg != name:
             continue
@@ -468,6 +535,7 @@ def project(register, repo):
         if node not in nodes or nodes[node]["path"] != where:
             problems.append(f"{where}: node {node} does not have this README in the binding")
             continue
+        found.add(node)
         if node not in trial:
             problems.append(f"{where}: node {node} is not a trial node, so its views carry no cards")
             continue
@@ -475,25 +543,38 @@ def project(register, repo):
         if not target.is_file() or target.read_bytes() != expected_view:
             problems.append(f"{where}: {views} differs from the generated views; run --apply on it first")
             continue
-        text = readme.read_text(encoding="utf-8")
+        # Bytes outside the markers are kept as they are; the block takes the line ending of its begin marker.
+        text = readme.read_bytes().decode("utf-8")
         lines = text.split("\n")
-        start = next(i for i, line in enumerate(lines) if line.startswith("<!-- SToST:begin"))
-        end = lines.index(README_END)
-        new = "\n".join(lines[:start + 1] + readme_block(d, projected, node, where, reg, views, repo) + lines[end:])
+        start, end, _ = markers(bodies(text), where)
+        cr = "\r" if lines[start].endswith("\r") else ""
+        block = [line + cr for line in readme_block(d, projected, node, where, reg, views, repo)]
+        new = "\n".join(lines[:start + 1] + block + lines[end:])
         if new != text:
             changes.append((readme, text, new))
+    for node in sorted(set(d["binding"].get("readme_blocks", [])) - found, key=list(nodes).index):
+        problems.append(f"{nodes[node]['path']}: the block of node {node} is required (binding readme_blocks) "
+                        f"and missing; add its markers and run --project-apply")
     return problems, changes
 
 
 def write_atomic(dest, text):
-    with tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as tmp:
-        name = tmp.name
-        try:
-            tmp.write(text.encode())
-            tmp.close()
-            os.replace(name, dest)
-        finally:
-            Path(name).unlink(missing_ok=True)
+    """Replace dest in one step and keep its permission bits; a new file takes the default mode of the process."""
+    data = text.encode("utf-8") if isinstance(text, str) else text
+    if dest.exists():
+        mode = stat.S_IMODE(dest.stat().st_mode)
+    else:
+        mask = os.umask(0)
+        os.umask(mask)
+        mode = 0o666 & ~mask
+    fd, name = tempfile.mkstemp(dir=dest.parent, prefix=f".{dest.name}.")
+    try:
+        with os.fdopen(fd, "wb") as tmp:
+            tmp.write(data)
+        os.chmod(name, mode)
+        os.replace(name, dest)
+    finally:
+        Path(name).unlink(missing_ok=True)
 
 
 def main():
@@ -546,20 +627,19 @@ def main():
             dest = a.plan or a.apply
             require(dest.resolve() != a.register.resolve(), "use a distinct projection path")
             data = dest.read_bytes() if dest.exists() else b""
+            if dest.exists() and data != result.encode():
+                # An existing view is replaced only by the register that generated it: the binding ID of the first
+                # line and the register named in the header must both match (registers may share a binding).
+                require(data.startswith((view_marker(d["binding"]) + "\n").encode()),
+                        "target is not a generated view")
+                named = view_register(data)
+                require(named == a.register.name,
+                        f"target is the view of register {named}, not of {a.register.name}; nothing written")
             if a.plan:
                 sys.stdout.writelines(difflib.unified_diff(data.decode().splitlines(True), result.splitlines(True),
                                                           fromfile=str(dest), tofile="generated"))
             elif data != result.encode():
-                require(not dest.exists() or data.startswith((view_marker(d["binding"]) + "\n").encode()),
-                        "target is not a generated view")
-                with tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as tmp:
-                    name = tmp.name
-                    try:
-                        tmp.write(result.encode())
-                        tmp.close()
-                        os.replace(name, dest)
-                    finally:
-                        Path(name).unlink(missing_ok=True)
+                write_atomic(dest, result)
                 print("OK updated")
             else:
                 print("OK current")

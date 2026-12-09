@@ -124,5 +124,5 @@ Every chapter shares a set of external sources: the life-cycle and development p
 - `B19` · review open: `annex19-amdt2`
 - `B27` · G13 open
 
-Register [stost_band.yaml](studies/research/band/stost_band.yaml) · Views [stost_band_views.md](studies/research/band/stost_band_views.md)
+Register [stost_band.yaml](studies/research/band/stost_band.yaml) · Views [stost_band_views.md](studies/research/band/stost_band_views.md#s-atlas)
 <!-- SToST:end -->
