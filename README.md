@@ -2,6 +2,8 @@
 
 *A programme-agnostic architecture schema for sustainable aircraft.*
 
+> AI agents and automated contributors: read [AGENTS.md](AGENTS.md) first.
+
 ## What is S-ATLAS?
 
 S-ATLAS is the aircraft-focused band `000–099` of Q+ATLANTIDE. It classifies aircraft functions, structures, systems and information domains, together with the interfaces through which the aircraft is serviced, operated and supported throughout its life.
