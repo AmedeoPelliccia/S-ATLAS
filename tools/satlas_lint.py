@@ -18,7 +18,9 @@ Checks
   T8  a children table of a README written by hand lists every child folder, with the title of the folder,
       and a row that links points at the folder of its own code
   T9  every README block between SToST markers equals what studies/stost/stost_check.py --project-apply writes
-      from the register it names, and the views it links to are current (added 2026-12-09)
+      from the register it names, and the views it links to are current (added 2026-12-09); every register of the
+      repository (a .yaml file opening with format: and holding a binding:) is checked, so a block that its binding
+      lists in readme_blocks cannot go missing; marker paths are written from the root; register names are unique
 Exit status 0 when every check passes.
 """
 import os
@@ -73,10 +75,25 @@ def front(text):
 STOST = "studies/stost/stost_check.py"
 
 
+def stost_registers(root):
+    """Repository paths of the SToST registers: .yaml files whose first line opens with format: and with a binding:."""
+    found = []
+    for p in sorted(root.rglob("*.yaml")):
+        if ".git" in p.relative_to(root).parts:
+            continue
+        text = p.read_text(encoding="utf-8", errors="replace")
+        if text.startswith("format:") and re.search(r"(?m)^binding:", text):
+            found.append(p.relative_to(root).as_posix())
+    return found
+
+
 def stost_blocks(root):
-    """T9: README blocks between SToST markers equal their generated form. Loads the checker only when a README opts in."""
-    if not any("<!-- SToST:" in p.read_text(encoding="utf-8") for p in root.rglob("README.md")
-               if ".git" not in p.relative_to(root).parts):
+    """T9: README blocks between SToST markers equal their generated form, and every block a register requires exists.
+    Loads the checker when the repository holds a register or a README opts in."""
+    registers = stost_registers(root)
+    marked = any("<!-- SToST:" in p.read_text(encoding="utf-8") for p in root.rglob("README.md")
+                 if ".git" not in p.relative_to(root).parts)
+    if not registers and not marked:
         return []
     if not (root / STOST).is_file():
         return [f"{STOST} is missing"]
@@ -85,12 +102,15 @@ def stost_blocks(root):
     spec = importlib.util.spec_from_file_location("stost_check", root / STOST)
     st = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(st)
-    try:
-        registers = sorted({register for _, _, register, _ in st.find_blocks(root)})
-    except st.RegisterError as exc:
-        return [str(exc)]
     out = []
-    for register in registers:
+    names = [pathlib.PurePosixPath(r).name for r in registers]
+    out += [f"register file name {n} is used twice; a view names its register by file name"
+            for n in sorted({n for n in names if names.count(n) > 1})]
+    try:
+        named = {register for _, _, register, _ in st.find_blocks(root)}
+    except st.RegisterError as exc:
+        return out + [str(exc)]
+    for register in sorted(set(registers) | named):
         if not (root / register).is_file():
             out.append(f"{register}: the register named by a README is missing")
             continue
