@@ -7,13 +7,21 @@
 
 Checks on a README that declares a role (a draft or a reviewed README), and on every worked example
   C1  front matter: the fields of the model; a known level, role and status; a profile only for a home or a
-      template, from the eight profiles; agnostic: true; version x.y.z; date YYYY-MM-DD; document ID from the code
+      template, from the eight profiles; agnostic: true; version x.y.z; a real date YYYY-MM-DD; document ID from
+      the code; a closure is the group NNN-900 of a chapter; a subdivision is never an index
   C2  the title line and the header line agree with the front matter
-  C3  a home, a template or a closure has the sections of the common core, in order
-  C4  lifecycle rows name stages LC-A to LC-N only; no TRL and no stage numbers LC01-LC14 anywhere
-  C5  no placeholder and no question in italics of a template is left
+  C3  the level-2 sections of the role, in order: the common core for a home, a template or a closure, with
+      section 4 named after the primary profile, Record or Closure, and a subsection for each secondary profile
+      of a home; scope, children, children by moment and change log for an index. A pointer is free.
+  C4  the lifecycle section of a home, a template or a closure holds its table: the header of the model, a
+      separator, then rows whose stage cells name stages LC-A to LC-N; no TRL and no stage numbers such as LC01
+      anywhere, code spans included
+  C5  no placeholder outside code spans, no Title in the title, no question in italics of a template, no other
+      question in italics and no whole line in italics: AGENTS.md step 7 deletes each once it is answered
 Check on every README.md
-  C6  every SToST comment is a valid begin or end marker (studies/stost/stost_check.py)
+  C6  every comment that names SToST, in any letter case, is the begin marker, the end marker or the note that
+      studies/stost/stost_check.py writes
+Limit: an edited question or instruction of a template that is neither a question nor a whole line goes unseen.
 Exit status 0 when every file passes.
 """
 import argparse
@@ -35,17 +43,26 @@ LIFECYCLE = "| Stage | Reader or owner | Decision or activity | Information or e
 STAGE_CELL = re.compile(r"LC-[A-N](?:(?:–|,|and|to)LC-[A-N])*")
 PLACEHOLDER = re.compile(r"\b(?:CODE|PROFILE|REGISTER-PATH|VIEWS-PATH|NNN)\b|YYYY-MM-DD")
 CODE_SPAN = re.compile(r"`[^`\n]*`")
+STAR = re.compile(r"(?<!\*)\*([^*\n]+)\*(?!\*)")  # the italics of draft_readme.prompts()
+UNDERSCORE = re.compile(r"(?<![_\w])_([^_\n]+)_(?![_\w])")
+WHOLE_ITALIC = re.compile(r"\*(?!\*)[^*\n]+\*|_(?!_)[^_\n]+_")
+
+
+_MARKERS = []
 
 
 def stost_markers():
-    spec = importlib.util.spec_from_file_location("stost_check", ROOT / "studies/stost/stost_check.py")
-    st = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(st)
-    return st.README_BEGIN, st.README_END
+    """Begin pattern, end line and note line of studies/stost/stost_check.py, loaded when first needed (it needs PyYAML)."""
+    if not _MARKERS:
+        spec = importlib.util.spec_from_file_location("stost_check", ROOT / "studies/stost/stost_check.py")
+        st = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(st)
+        _MARKERS.extend([st.README_BEGIN, st.README_END, st.README_NOTE])
+    return _MARKERS
 
 
-BEGIN, END = stost_markers()
 PROMPTS = draft_readme.prompts()
+SECTION4 = {k.replace("-", " "): label for k, (label, _, _) in draft_readme.PROFILES.items()}
 
 
 def front(text):
@@ -62,11 +79,13 @@ def unquote(value):
 
 
 def check_markers(lines):
+    """C6: any comment that names SToST, in any letter case, is the begin marker, the end marker or the note."""
     out = []
     for n, line in enumerate(lines, 1):
-        if "<!--" in line and "SToST" in line:
+        if "<!--" in line and "stost" in line.casefold():
             body = line[:-1] if line.endswith("\r") else line
-            if not (BEGIN.fullmatch(body) or body == END):
+            begin, end, note = stost_markers()
+            if not (begin.fullmatch(body) or body in (end, note)):
                 out.append(f"C6 line {n}: a SToST comment that is not a valid marker: {body.strip()[:80]}")
     return out
 
@@ -94,8 +113,12 @@ def check(text, full=True):
         out.append("C1 agnostic must be true")
     if not re.fullmatch(r"\d+\.\d+\.\d+", unquote(fm.get("version", ""))):
         out.append("C1 version must read x.y.z")
-    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", unquote(fm.get("date", ""))):
-        out.append("C1 date must read YYYY-MM-DD")
+    if not draft_readme.valid_date(unquote(fm.get("date", ""))):
+        out.append("C1 date must be a real date written YYYY-MM-DD")
+    if role == "closure" and (level != "group" or not re.fullmatch(r"\d{3}-900", code)):
+        out.append("C1 the closure role belongs to the group NNN-900 of a chapter")
+    if role == "index" and level == "subdivision":
+        out.append("C1 a subdivision has no children, so it cannot be an index")
     if "document_id" in fm and unquote(fm["document_id"]) != f"S-ATLAS-{code}":
         out.append(f"C1 document_id must be S-ATLAS-{code}")
     profiles = []
@@ -111,6 +134,8 @@ def check(text, full=True):
     title = unquote(fm.get("title", ""))
     if not title.startswith(f"{code} — "):
         out.append(f"C2 the title must start with '{code} — '")
+    elif title.split(" — ", 1)[1].strip() == "Title":
+        out.append("C5 placeholder Title left in the title")
     body = text.split("\n---\n", 1)[1].split("\n") if "\n---\n" in text else []
     content = [line for line in body if line.strip()]
     if not content or content[0] != f"# {title}":
@@ -119,47 +144,86 @@ def check(text, full=True):
     if len(content) < 2 or not content[1].startswith(f"**{level.capitalize()}**") or not content[1].endswith(want):
         out.append(f"C2 the header line must start with '**{level.capitalize()}**' and end with '{want.strip()}'")
     heads = [line[3:] for line in lines if line.startswith("## ")]
+    out += check_sections(role, heads, profiles, lines)
+    if role in ("home", "template", "closure"):
+        out += check_lifecycle(lines, required=True)
+    else:
+        out += check_lifecycle(lines)
+    for n, line in enumerate(lines, 1):
+        if re.search(r"\bTRL\b|\bLC-?0?\d{1,2}\b", line):
+            out.append(f"C4 line {n}: TRL or a stage number; stages are LC-A to LC-N")
+        bare = CODE_SPAN.sub("", line)  # a code span may name a placeholder: 000-090 explains them
+        if not line.startswith("<!--") or "stost" in line.casefold():
+            m = PLACEHOLDER.search(bare)
+            if m:
+                out.append(f"C5 line {n}: placeholder {m.group(0)} left")
+        out += check_italics(n, line)
+    return out
+
+
+def check_italics(n, line):
+    """C5 on one line: italics are read as draft_readme.prompts() reads them, code spans kept, bold removed."""
+    out = []
+    plain = re.sub(r"\*\*[^*\n]+\*\*", "", line)
+    for seg in [m.strip() for m in STAR.findall(plain) + UNDERSCORE.findall(plain)]:
+        if seg in PROMPTS:
+            out.append(f"C5 line {n}: question of the template left: {seg[:70]}")
+        elif seg.endswith("?"):
+            out.append(f"C5 line {n}: a question in italics is left: {seg[:70]}")
+    if not out and WHOLE_ITALIC.fullmatch(line.strip()):
+        out.append(f"C5 line {n}: a line in italics is left; answer it, then delete it: {line.strip()[:70]}")
+    return out
+
+
+def check_sections(role, heads, profiles, lines):
+    """C3: the level-2 sections of the role in order, and section 4 named after the role or the primary profile."""
+    out = []
     if role in ("home", "template", "closure"):
         ok = len(heads) == len(CORE) and all(h.startswith(c) if c == "4. " else (h == c or h.startswith(c + ":"))
                                              for h, c in zip(heads, CORE))
         if not ok:
-            out.append("C3 the level-2 sections must be, in order: " + " · ".join(c.strip() for c in CORE))
-    out += check_lifecycle(lines)
-    for n, line in enumerate(lines, 1):
-        bare = CODE_SPAN.sub("", line)
-        if re.search(r"\bTRL\b|\bLC-?0?\d{1,2}\b", bare):
-            out.append(f"C4 line {n}: TRL or a stage number; stages are LC-A to LC-N")
-        if not line.startswith("<!--") or "SToST" in line:
-            m = PLACEHOLDER.search(bare)
-            if m:
-                out.append(f"C5 line {n}: placeholder {m.group(0)} left")
-        plain = re.sub(r"\*\*[^*\n]+\*\*", "", bare)
-        for seg in re.findall(r"(?<!\*)\*([^*\n]+)\*(?!\*)", plain):
-            if seg.strip() in PROMPTS:
-                out.append(f"C5 line {n}: question of the template left: {seg.strip()[:70]}")
+            return ["C3 the level-2 sections must be, in order: " + " · ".join(c.strip() for c in CORE)]
+        want = {"template": "Record", "closure": "Closure"}.get(role) or (SECTION4.get(profiles[0]) if profiles else None)
+        if want and heads[3] != f"4. {want}":
+            out.append(f"C3 section 4 must read '4. {want}'")
+        if role == "home":
+            for p in profiles[1:]:
+                if p in SECTION4 and f"### {SECTION4[p]}, secondary profile" not in lines:
+                    out.append(f"C3 the secondary profile {p} needs the subsection '### {SECTION4[p]}, secondary profile'")
+    elif role == "index":
+        want = ["1. Scope", "2. Children", "3. Children by moment", "Change log"]
+        if heads != want:
+            out.append("C3 the level-2 sections of an index must be, in order: " + " · ".join(want))
     return out
 
 
-def check_lifecycle(lines):
-    """C4 on the table of the section Lifecycle and information needs, whatever its number."""
-    out, inside, table = [], False, False
+def check_lifecycle(lines, required=False):
+    """C4 on the section Lifecycle and information needs, whatever its number: each table in it has the header of
+    the model, then a separator, then rows whose first cell names stages LC-A to LC-N. REQUIRED: a table must be there."""
+    out, inside, found, tables, row = [], False, False, 0, 0
     for n, line in enumerate(lines, 1):
         if line.startswith("## "):
             inside = "Lifecycle and information needs" in line
-            table = False
+            found, row = found or inside, 0
             continue
-        if not inside or not line.startswith("|"):
+        if not inside:
             continue
-        if not table:
-            table = True
+        if not line.startswith("|"):
+            row = 0
+            continue
+        row += 1
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if row == 1:
+            tables += 1
             if line.strip() != LIFECYCLE:
                 out.append(f"C4 line {n}: the lifecycle table header must be {LIFECYCLE}")
-            continue
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if set(cells[0]) <= {"-", ":"}:
-            continue
-        if not STAGE_CELL.fullmatch(re.sub(r"[`\s]", "", cells[0])):
+        elif row == 2:
+            if not all(re.fullmatch(r":?-+:?", c) for c in cells):
+                out.append(f"C4 line {n}: the second line of the lifecycle table must be its separator")
+        elif not STAGE_CELL.fullmatch(re.sub(r"[`\s]", "", cells[0])):
             out.append(f"C4 line {n}: the stage cell {cells[0]!r} must name stages LC-A to LC-N")
+    if required and found and not tables:
+        out.append("C4 the section Lifecycle and information needs has no table")
     return out
 
 
@@ -183,6 +247,8 @@ def main(argv):
     p.add_argument("paths", nargs="*", type=pathlib.Path)
     p.add_argument("--all", type=pathlib.Path, metavar="ROOT")
     a = p.parse_args(argv)
+    if not a.all and not a.paths:
+        p.error("give one or more paths, or --all ROOT")
     if a.all:
         problems = check_tree(a.all.resolve())
     else:

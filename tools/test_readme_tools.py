@@ -3,7 +3,9 @@
 import contextlib
 import io
 import pathlib
+import re
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -51,6 +53,9 @@ class Skeletons(unittest.TestCase):
                 problems = check_readme.check(text)
                 self.assertTrue(problems)
                 self.assertEqual(codes(problems), {"C5"}, problems)
+                for prompt in draft_readme.prompts():
+                    if f"*{prompt}*" in text:  # a prompt with a code span included
+                        self.assertTrue(any(prompt[:70] in x for x in problems), prompt)
                 self.assertEqual(check_readme.check(fill(text)), [])
 
     def test_a_skeleton_keeps_the_identity_of_the_stub(self):
@@ -193,6 +198,78 @@ agnostic: true
 
     def test_the_repository_passes(self):
         self.assertEqual(check_readme.check_tree(ROOT), [])
+
+
+class CheckerFindings(unittest.TestCase):
+    """The findings of the Sourcery review of PR #7 that were upheld, one test each."""
+
+    def filled(self, code="028-110", role="home", profiles=("system",)):
+        return fill(draft_readme.skeleton(ROOT, code, role, list(profiles), day="2026-12-09")[1])
+
+    def found(self, text, code):
+        problems = check_readme.check(text)
+        self.assertIn(code, codes(problems), problems)
+        return problems
+
+    def test_an_impossible_date_is_found(self):
+        self.found(self.filled().replace('date: "2026-12-09"', 'date: "2026-02-30"'), "C1")
+
+    def test_a_closure_is_a_group_and_an_index_is_no_subdivision(self):
+        text = self.filled("049-900", "closure", ()).replace("level: group", "level: subdivision")
+        self.assertTrue(any("closure role" in x for x in self.found(text, "C1")))
+        text = self.filled("008", "index", ()).replace("level: chapter", "level: subdivision")
+        self.assertTrue(any("cannot be an index" in x for x in self.found(text, "C1")))
+
+    def test_a_placeholder_title_is_found(self):
+        text = re.sub(r"028-110 — [^\"\n]+", "028-110 — Title", self.filled())
+        self.assertTrue(any("Title" in x for x in self.found(text, "C5")))
+
+    def test_section_4_follows_the_role_and_the_profile(self):
+        self.found(self.filled().replace("## 4. System", "## 4. Interface"), "C3")
+        self.found(self.filled("028-120", "template", ("information",)).replace("## 4. Record", "## 4. Data"), "C3")
+        text = self.filled("028-150", "home", ("system", "interface"))
+        self.found(text.replace("### Interface, secondary profile", "### Interface"), "C3")
+
+    def test_the_sections_of_an_index(self):
+        self.found(self.filled("008", "index", ()).replace("## 3. Children by moment", "## 3. Moments"), "C3")
+
+    def test_a_stage_number_in_a_code_span_is_found(self):
+        self.found(self.filled().replace("## 2. Boundaries", "Ready at `TRL 6`.\n\n## 2. Boundaries"), "C4")
+
+    def test_the_lifecycle_table(self):
+        text = self.filled()
+        table = "| Stage | Reader or owner | Decision or activity | Information or evidence | Home |\n|---|---|---|---|---|"
+        self.assertIn(table, text)
+        self.assertTrue(any("no table" in x for x in self.found(text.replace(table, "No table."), "C4")))
+        self.found(text.replace(table, table + "\n|  | Owner | Decision | Evidence | Home |"), "C4")
+        self.found(text.replace(table, table.split("\n")[0] + "\n| `LC-A` | Owner | Decision | Evidence | Home |"), "C4")
+        aligned = table.replace("|---|---|---|---|---|", "|:---|---|---:|:-:|-|") + "\n| `LC-A`–`LC-C` | Owner | Decision | Evidence | Home |"
+        self.assertEqual(check_readme.check(text.replace(table, aligned)), [])
+
+    def test_an_edited_question_is_found(self):
+        text = self.filled()
+        for line in ("*What does the node exchange with its neighbours?*", "_Which loads cross it?_",
+                     "*Note for the author: keep this short.*"):
+            with self.subTest(line=line):
+                self.found(text.replace("## 2. Boundaries", f"{line}\n\n## 2. Boundaries"), "C5")
+        cell = "| `LC-A` | *Who reads it?* | Decision | Evidence | Home |"
+        self.found(text.replace("|---|---|---|---|---|\n", f"|---|---|---|---|---|\n{cell}\n", 1), "C5")
+
+    def test_a_marker_in_any_letter_case_is_found(self):
+        self.assertEqual(codes(check_readme.check("<!-- stost:begin node=x -->\n", full=False)), {"C6"})
+        note = check_readme.stost_markers()[2]
+        self.assertEqual(check_readme.check(f"{note}\n", full=False), [])
+
+    def test_the_checker_needs_pyyaml_only_for_a_marker(self):
+        code = ("import sys; sys.modules['yaml'] = None; sys.path.insert(0, 'tools'); import check_readme; "
+                "print(len(check_readme.check('# Title\\n\\nText.\\n', full=False)))")
+        run = subprocess.run([sys.executable, "-B", "-c", code], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual((run.returncode, run.stdout.strip()), (0, "0"), run.stderr)
+
+    def test_the_checker_needs_a_path(self):
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as stop:
+            check_readme.main([])
+        self.assertEqual(stop.exception.code, 2)
 
 
 if __name__ == "__main__":
