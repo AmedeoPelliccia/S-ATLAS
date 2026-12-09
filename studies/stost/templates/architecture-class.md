@@ -47,10 +47,10 @@ date: "YYYY-MM-DD"
 
 *`090-600` defines the criteria once, for every class; while it is a stub, use these two, named by PRP-002 §7.*
 
-- **Definition and variants:** `NNN-100`.
-- **Integration constraints:** `NNN-300` structural, `NNN-400` propulsion, `NNN-500` systems; each constraint points at the node it affects.
-- **Certification basis considerations:** `NNN-800`.
-- **Plausibility evidence:** `NNN-960`.
+- **Definition and variants:** NNN-100.
+- **Integration constraints:** NNN-300 structural, NNN-400 propulsion, NNN-500 systems; each constraint points at the node it affects.
+- **Certification basis considerations:** NNN-800.
+- **Plausibility evidence:** NNN-960.
 
 *The criteria are those of every class of `091`–`097`; no programme value appears.*
 

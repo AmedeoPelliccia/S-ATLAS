@@ -21,6 +21,10 @@ Checks
       from the register it names, and the views it links to are current (added 2026-12-09); every register of the
       repository (a .yaml file opening with format: and holding a binding:) is checked, so a block that its binding
       lists in readme_blocks cannot go missing; marker paths are written from the root; register names are unique
+  T10 a README that declares a role, and every worked example, meets the README model (tools/check_readme.py): front
+      matter, title and header lines, sections in order, stages LC-A to LC-N, no placeholder or question of a template
+      left; every SToST comment of a README is a valid marker; the templates in studies/stost/templates equal what
+      tools/draft_readme.py writes (added 2026-12-09)
 Exit status 0 when every check passes.
 """
 import os
@@ -125,12 +129,19 @@ def stost_blocks(root):
     return out
 
 
+def readme_model(root):
+    """T10: the README model, the SToST comments of every README and the generated templates."""
+    import check_readme  # noqa: E402  (tools/, on the path above)
+    import draft_readme  # noqa: E402
+    return check_readme.check_tree(root) + draft_readme.stale_templates(root)
+
+
 def main(argv):
     root = pathlib.Path(argv[1]).resolve()
     deny = []
     if "--deny" in argv:
         deny = [w.strip() for w in pathlib.Path(argv[argv.index("--deny") + 1]).read_text(encoding="utf-8").splitlines() if w.strip()]
-    bad = {k: [] for k in ("T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9")}
+    bad = {k: [] for k in ("T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9", "T10")}
     coded = 0
     for d in sorted(p for p in root.rglob("*") if p.is_dir()):
         rel = d.relative_to(root)
@@ -217,8 +228,10 @@ def main(argv):
     names = {"T1": "grammar of coded folders", "T2": "one README per coded folder", "T3": "identity in the front matter",
              "T4": "relative links resolve", "T5": "no retired or denied word", "T6": "stubs match the folders",
              "T7": "the index matches the folders", "T8": "children tables match the folders",
-             "T9": "generated SToST blocks match their register"}
+             "T9": "generated SToST blocks match their register",
+             "T10": "READMEs with a role meet the README model"}
     bad["T9"] = stost_blocks(root)
+    bad["T10"] = readme_model(root)
     for k, v in bad.items():
         print(f"{'PASS' if not v else 'FAIL'} {k} {names[k]}" + (f": {len(v)}" if v else ""))
         for line in v[:20]:

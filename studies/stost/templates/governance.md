@@ -46,7 +46,7 @@ date: "YYYY-MM-DD"
 
 ## 5. Programme data
 
-*None: a governance node asks no programme data.*
+None: a governance node asks no programme data.
 
 ## 6. Sustainability
 
