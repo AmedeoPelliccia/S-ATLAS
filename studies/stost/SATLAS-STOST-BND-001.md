@@ -2,7 +2,7 @@
 
 | Document ID | Version | Date | Status | Language |
 |---|---|---|---|---|
-| `SATLAS-STOST-BND-001` | 0.4.0 | 2026-12-09 | Working candidate for authority review | English |
+| `SATLAS-STOST-BND-001` | 0.5.0 | 2026-12-09 | Working candidate for authority review | English |
 
 The method is [STOST-SPEC-001](STOST-SPEC-001.md). Start with the [decision views](stost_views.md) to use the pilot or the [register](stost_pilot.yaml) to review its evidence. The views carry this binding's ID and a representation label.
 
@@ -88,7 +88,7 @@ python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml --imp
 
 ## 6. README projection
 
-A README carries the references of its node in a generated block between two markers, with paths relative to the repository root:
+A README carries the references of its node in a generated block between two markers. Both paths are written from the repository root, with `/` as separator and without `./` or `..` segments; the checker refuses any other spelling:
 
 ```text
 <!-- SToST:begin node=<code> register=<register path> views=<views path> -->
@@ -100,18 +100,23 @@ A README carries the references of its node in a generated block between two mar
 | Rule | Content |
 |---|---|
 | One block | A README holds at most one block, for its own node: the binding path of the node must be that README |
-| Trial node | The node is a trial node of the register, so the generated views carry the card of every reference that the block links to |
-| Rows | The block lists the references anchored at the node, with reader, decision, evidence and home. Each reference links to its card in the views |
-| Inherited | Inherited references are summarised by the node that anchors them, with a link to that node's README. The node's overrides follow with their reason: kept, narrowed or suppressed |
-| Open | Open event reviews and open findings of the node's references are listed |
-| Outside the block | The text around the markers is written by hand, and the generator never changes it |
+| Required | The binding field `readme_blocks` lists the nodes whose README must carry a block. A listed README without it fails `--check-project` and lint T9, which checks every register of the repository |
+| Trial node | The node is a trial node of the register, so the generated views carry the card of every reference that the block links to. Every node of `readme_blocks` is a trial node; a trial node need not be listed while its README is a stub |
+| Rows | The block lists the references anchored at the node, with reader, decision, evidence and home. Each reference links to its card in the views, and the last line links to the node's section of the views |
+| Inherited | Inherited references are summarised by the node that anchors them, with a link to that node's README. The node's overrides follow with their reason: kept, narrowed or suppressed, marked `review open` while an event on the reference is not acknowledged at the node |
+| Open | The open event reviews of every row, direct or inherited, and the open findings of the node's own references are listed |
+| Outside the block | The text around the markers is written by hand. The generator keeps its bytes, line endings included, and the permission bits of the file; the block takes the line ending of its begin marker |
+| Views | `--apply` replaces an existing view only when its header names the same register file. Register file names are unique in the repository (lint T9) |
 
-The root README carries the common sources of the band in its section "Common sources by stage". Chapter READMEs do not repeat them.
+The root README carries the common sources of the band in its section "Common sources by stage". Chapter READMEs do not repeat them. The band register lists `S-ATLAS` in `readme_blocks`; W2 adds each trial node when it drafts that node's README, so `028-110`, `032-110` and `032-310` stay unlisted while their READMEs are stubs.
+
+**Review order.** The checker applies step 4 of the chapter research brief, SATLAS-RES-BRF-001 §4. An override acknowledges only the events that the record above it on the branch has acknowledged: the reference, or a nearer override. Its acknowledgement counts only while its check date is not older than the check date of that record. The register keeps one check date per record, so a later check above reopens the review below until the node checks again. This applies the rule of STOST-SPEC-001 that an outstanding review at the origin or in a branch review stays visible (A7).
 
 ## Revision
 
 | Version | Change |
 |---|---|
+| 0.5.0 | Section 6 after the re-audit of PR 5: the binding field `readme_blocks` makes a block required; marker paths are written from the repository root; inherited rows show their open reviews; the review order of overrides; the generator keeps the bytes and the mode of the README; the Views link opens the node's section; a view is replaced only by its own register. No rule of 0.4.0 changes otherwise |
 | 0.4.0 | Section 6: README projection by generated blocks, checked by lint T9. The root becomes a trial node of the band register. Section 5 states that `navigation` is not a README field and that root references are direct at the root. No rule of 0.3.0 changes otherwise |
 | 0.3.0 | Section 5: profiles of PRP-002, thirteen class-level roles and the node subset of the W1 band register. No rule of 0.2.0 changes, and the pilot register remains valid on 0.2.0 |
 | 0.2.0 | Binding of the SToST v0.2 pilot to S-ATLAS and the Q+ATLANTIDE lifecycle |
