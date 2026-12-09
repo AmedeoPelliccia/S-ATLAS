@@ -98,6 +98,8 @@ The three band cards that the proposal cites stay at the band root. None of them
 | [B21](../band/stost_band_views.md#b21) | LC-J, Which logic derives the scheduled maintenance tasks and intervals of this item? | system, structure | A new reference to its source at `001-200` LC-B |
 | [B27](../band/stost_band_views.md#b27) | LC-N, Which practices govern the disassembly, reuse and recycling of this item at retirement? | system, structure | A new reference to its source at `001-980` LC-N |
 
+A local reference to a band source does not repeat the band row. The source stays catalogued once and is reused by its key; the local row answers another decision, at its own stage, for its own reader and, for Regulation (EU) No 1321/2014, with a narrower scope. The checker refuses a true repeat: at a node, a row with the stage, decision and source of an inherited row is a *shadowed assertion*. Narrowing the band card instead is not available: B20, B21 and B27 do not reach the `information` profile, and an override keeps the stage and question of the card it narrows. Pull request 10 uses the same pattern at `000-980`, with its B70 and B71. README.md, *Common sources by stage*, says that a chapter lists *its own references* and the band references it narrows or suppresses, without saying whether its own references may cite a band source; section 11 asks the authority to settle the wording.
+
 The four homes with the profile `information` receive ten band references as candidates. None answers a decision of the chapter, so none is confirmed and the record plans no override; each stays a candidate, which the checker does not publish.
 
 | Candidate | Source | Stage and question | Why it stays a candidate |
@@ -124,7 +126,7 @@ Codes as in the band record: **V** verified on the page named; **V(c)** verified
 | [IMPS](https://www.easa.europa.eu/en/downloads/20998/en), *International MRB/MTB Process Standard* | Issue 02, 2022-10-01, the latest found. The minutes of the IMRBPB annual meeting of May 2025 announced Issue 03 for 2025; its publication was not found | EASA download of Issue 02 | Process standard | International (the IMRBPB authorities, EASA and the FAA among them) | V | `review-board`: Harmonised MRB and MTB process, up to the report |
 | [FAA AC 121-22D](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_121-22D.pdf), *Maintenance Review Boards, Maintenance Type Boards, and OEM/TCH Recommended Maintenance Procedures* | 2024-05-31; cancels AC 121-22C of 2012 | FAA PDF | Advisory circular | United States | V | `review-board`: MRB and MTB process in the US system, and the report as basis of the operator programme |
 | [EASA CM-MRB-001](https://www.easa.europa.eu/sites/default/files/dfu/EASA%20CM-MRB-001.pdf), *Maintenance Review Board Report / Maintenance Type Board Report development process* | Issue 01, 2019-02-08; whether a later issue exists was not checked | EASA PDF, through search excerpts | Certification memorandum | European Union | P | `review-board`: Development of MRB and MTB reports with EASA |
-| [AMC and GM to Part-M](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness), *AMC and GM to Annex I (Part-M) to Regulation (EU) No 1321/2014: Appendix I to AMC M.A.302 and AMC M.B.301(b), Content of the maintenance programme* | Edition not read: the EASA page refuses automated reading; section 6 read through excerpts | Excerpts of the EASA Easy Access Rules and of the UK CAA regulatory library | Acceptable means of compliance | European Union | P | `reliability-programme`: Reliability programmes of an aircraft maintenance programme |
+| [AMC and GM to Part-M](https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026005r), *AMC and GM to Annex I (Part-M) to Regulation (EU) No 1321/2014: Appendix I to AMC M.A.302 and AMC M.B.301(b), Content of the maintenance programme* | Issue 2, Amendment 10 (ED Decision 2026/005/R of 2026-07-03; file replaced on 2026-09-22), the latest found. Section 6.5 of Appendix I was read only in consolidated texts older than Amendments 9 and 10; whether they changed it was not checked | EASA pages of the AMC and of ED Decisions 2026/002/R and 2026/005/R; Appendix I through excerpts of the Easy Access Rules and of the UK CAA regulatory library | Acceptable means of compliance | European Union | P | `reliability-programme`: Reliability programmes of an aircraft maintenance programme |
 | [FAA AC 120-17B](https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/1035253), *Reliability Program Methods — Standards for Determining Time Limitations* | 2018-12-19, active; an editorially updated PDF is dated 2026-07-09 | FAA page and PDF | Advisory circular | United States | V | `reliability-programme`: Reliability program methods for time limitations |
 | [14 CFR Part 43](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-43/section-43.10), *Maintenance, Preventive Maintenance, Rebuilding, and Alteration* | Current text in the eCFR, up to date as of 2026-07-16 | eCFR | Regulation | United States | V | `llp-disposition`: Section 43.10, disposition of life-limited aircraft parts |
 | [Regulation (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542), *Batteries and waste batteries* | As amended, last by Regulation (EU) 2026/1738; consolidated text of 2026-08-13 | EUR-Lex consolidated text and amending acts, through search excerpts | Regulation | European Union | P | `batteries`: Sustainability, repurposing, remanufacturing and end of life of batteries |
@@ -149,11 +151,12 @@ Each decision with an external reference, by jurisdiction. *Not screened* means 
 | [`001-200`](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-200_Maintenance-Programme-Structure-MSG-3/README.md) | LC-M | Part-M M.A.302 (P) | FAA AC 121-22D, paragraph 1.1 (V) | — |
 | [`001-300`](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-300_Reliability-and-Condition-Monitoring-Policy/README.md) | LC-B, LC-L, LC-M | Part-M M.A.302 (g) and (h); Appendix I to AMC M.A.302 and AMC M.B.301(b), section 6.5 (P) | FAA AC 120-17B (V) | — |
 | [`001-980`](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/001-980_Delta/README.md) | LC-B | Regulation (EU) 2023/1542, batteries only (P) | Not screened | — |
-| [`001-980`](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/001-980_Delta/README.md) | LC-M | Part-M M.A.504; ML.A.504 under Part-ML (P) | 14 CFR 43.10 (V) | — |
+| [`001-980`](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/001-980_Delta/README.md) | LC-M | Part-M M.A.504; ML.A.504 under Part-ML (P). Found, not read: Regulation (EU) 2025/111 and ED Decision 2026/002/R | 14 CFR 43.10 (V) | — |
 | [`001-980`](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/001-980_Delta/README.md) | LC-N | No aircraft-specific end-of-life rule (finding G13) | Not screened | AFRA BMP Revision 5.2 (catalogued) |
 
 - **`001-200` LC-B.** The authorities use MSG-3 through the review-board process of LC-J, so its second jurisdiction is there.
 - **`001-980` LC-B.** Regulation (EU) 2023/1542 covers batteries only. The other storage and conversion technologies of the Delta were not screened, nor was the battery category that covers an aircraft storage module.
+- **`001-980` LC-M, found and not read.** Commission Implementing Regulation (EU) 2025/111 and ED Decision 2026/002/R (AMC and GM to Part-M, Issue 2, Amendment 9, 2026-02-03), which EASA describes as continuing airworthiness rules for electric- and hybrid-propulsion aircraft and other non-conventional aircraft. They bear on the storage and conversion components of the Delta. The revision of the Easy Access Rules of September 2025, the edition that the band register records for Regulation (EU) No 1321/2014, does not include Regulation (EU) 2025/111, as the EASA page says.
 
 ## 8. Routes
 
@@ -178,8 +181,10 @@ After the authority adopts this record and pull request 10 merges, one run on th
 - **Readers.** 2 new roles: support engineering lead, reliability programme lead.
 - **Sources.** 9 new sources, each with one scope; 2 new scopes on Regulation (EU) No 1321/2014; the A4A catalogue as locator of MSG-3.
 - **Questions and references.** 12 questions; references B72 to B91 (section 4). No override (section 5).
+- **Before registering B81, B83 and B86**, read section 6.5 of Appendix I in Issue 2, Amendment 10 of the AMC and GM to Part-M. If it cannot be read, the three wait, and `001-300` keeps its US references until then.
 - **Routes.** The 8 rows of section 8, in section 5 of DEFINITIONS.md.
-- **Generated.** The views of the band register and the columns of chapter 001 in DEFINITIONS.md. The README blocks wait for the READMEs: the seven READMEs are stubs, which take no generated block and are not edited by hand (AGENTS.md, section 4), so `readme_blocks` stays unchanged until the READMEs are built from the ratified text.
+- **Generated.** The views of the band register and the columns of chapter 001 in DEFINITIONS.md.
+- **README blocks, with the READMEs.** Each node with references joins `readme_blocks` when its README is built from the ratified text, as AGENTS.md section 2, step 8, orders it. Not before: the checker requires the block of every node in `readme_blocks`, and a stub that carries the markers no longer equals the stub that `tools/build_stubs.py` writes (lint T6).
 
 ## 10. Readers
 
@@ -194,13 +199,16 @@ The reader of each decision that carries a reference.
 
 ## 11. What changed and what stays open
 
-**Changed in 0.1.0.** First issue: the verdict on each row of the proposal (section 1); roles and profiles (section 2); local references in place of the band cards (sections 3 to 5); the second jurisdiction where it exists (section 7); index route opening every child (section 8); the registration plan (section 9).
+**Changed in 0.1.0.** First issue: the verdict on each row of the proposal (section 1); roles and profiles (section 2); local references in place of the band cards (sections 3 to 5); the second jurisdiction where it exists (section 7); index route opening every child (section 8); the registration plan (section 9). The review of pull request 11 applied: the edition of the AMC and GM to Part-M, the step at which the READMEs take their blocks, and why a local reference to a band source is not a repeat (sections 5, 6 and 9).
 
 **Open.**
 - Adoption by the authority, then the registration of section 9, after pull request 10.
 - On pull request 10: criterion (2) of PRP-002 §6.1 and its closure child, which `001` shares with `008`.
 - Editions: whether MSG-3 Revision 2025.1 and IMPS Issue 03 were published; the date of S3000L Issue 2.0; a later issue of CM-MRB-001.
 - Partly verified: M.A.302 (g) in the EU text, M.A.504, Appendix I to AMC M.A.302 section 6.5, CM-MRB-001 and Regulation (EU) 2023/1542, all read through excerpts.
+- Wording of README.md, *Common sources by stage*: whether a chapter's own references may cite a band source for a decision of its own (section 5). The same answer applies to `000-980` on pull request 10.
+- Section 6.5 of Appendix I in Amendment 10 of the AMC and GM to Part-M, before B81, B83 and B86.
+- Regulation (EU) 2025/111 and ED Decision 2026/002/R, found and not read: to screen for `001-980`, and an edition event for the band register, whose record of Regulation (EU) No 1321/2014 predates them.
 - Not screened: EU and US rules for the maintenance concept (`001-100`); US rules for battery recovery and for end of life (`001-980`); the storage and conversion technologies other than batteries.
 - The READMEs of chapter 001, to build from the ratified text.
 
@@ -208,4 +216,4 @@ The reader of each decision that carries a reference.
 
 | Version | Date | Change |
 |---|---|---|
-| 0.1.0 | 2026-12-09 | First issue: counter-proposal to the proposal of 2026-12-09 |
+| 0.1.0 | 2026-12-09 | First issue: counter-proposal to the proposal of 2026-12-09, with the review of pull request 11 |
