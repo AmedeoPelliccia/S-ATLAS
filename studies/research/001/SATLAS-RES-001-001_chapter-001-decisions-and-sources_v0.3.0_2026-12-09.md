@@ -3,11 +3,11 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-RES-001-001` |
-| Version | 0.2.0 |
+| Version | 0.3.0 |
 | Date | 2026-12-09 |
 | Author | Claude, at the request of the architecture authority |
 | Base | The proposal of 2026-12-09 for chapter 001, *Proposed entries for the two generated columns*, written on DEFINITIONS.md 0.3.0 at `5d8a818`. S-ATLAS `main` at `ed436a3`. The record of chapter 000, [SATLAS-RES-000-001 v0.2.0](https://github.com/AmedeoPelliccia/S-ATLAS/blob/c4e965eadbc70c456841c4cc58a6a359b1948b19/studies/research/000/SATLAS-RES-000-001_chapter-000-decisions-and-sources_v0.2.0_2026-12-09.md), on pull request 10 at `c4e965e`, for the route kinds and the numbering of the references. Brief [SATLAS-RES-BRF-001](../../../studies/research/SATLAS-RES-BRF-001_chapter-research-brief_v0.4.0_2026-12-09.md) 0.4.0 and README model [PRP-002](../../../studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md) 0.3.0 |
-| Status | Adopted by the authority on 2026-12-09, with corrections to B78, B85 and B88, applied in this version. Registered after pull request 10 merges (section 9). No README and no DEFINITIONS.md text changes |
+| Status | Adopted by the authority on 2026-12-09, with corrections to B78, B85 and B88 (version 0.2.0). Registered in this version: binding 0.7.0, references B72 to B91, and the columns of chapter 001 in DEFINITIONS.md 0.6.0 (section 9). No README changes |
 
 > **Planes.** The sources, their editions and what each covers are plane 1, each with its verification status (section 6). The decisions, stages, routes, roles, profiles, readers, the limits of the references and the verdicts on the proposal are plane 2, positions of this record. Nothing is plane 3.
 
@@ -20,7 +20,7 @@ The authority adopted the seven rows on 2026-12-09 and kept the local reference 
 - **B88.** Recital 15 of Regulation (EU) 2023/1542 places batteries for traction in aviation transport among the industrial batteries. For a starting battery, another on-board function or a module considered on its own, the function and the product decide the category; `001-980` stays neutral as to technology.
 - **B81, B83 and B86** were held until Amendment 10 of the AMC and GM to Part-M was checked. Its amending annex, like that of Amendment 9, leaves Appendix I unchanged, so the three are released (section 6).
 
-The count, kept from this chapter on: 12 decisions with sources, 20 planned references and 8 routes, 2 of which complete a decision that has sources. The reader finds 18 distinct questions.
+The count, kept from this chapter on: 12 decisions with sources, 20 references and 8 routes, 2 of which complete a decision that has sources. The reader finds 18 distinct questions.
 
 ## 1. Verdict on the proposal
 
@@ -60,7 +60,7 @@ As for chapter 000, the profile decides which band references a node receives as
 
 ## 3. Decisions and sources
 
-Each row as DEFINITIONS.md would show it after the registration. A decision gives its stage, its question and the IDs of its references; *route* marks a route of section 8. A source gives the type of document, the body that publishes it and its identifier, then the routes. The IDs are planned: B72 to B91 follow B71, the last reference of pull request 10, and change if that pull request changes before it merges.
+Each row as DEFINITIONS.md 0.6.0 shows it. A decision gives its stage, its question and the IDs of its references; *route* marks a route of section 8. A source gives the type of document, the body that publishes it and its identifier, then the routes. The IDs are registered: B72 to B91 follow B71, the last reference of chapter 000.
 
 | Node | Key stages and decisions | Reference sources · SToST |
 |---|---|---|
@@ -72,9 +72,9 @@ Each row as DEFINITIONS.md would show it after the registration. A decision give
 | [001-900 · Chapter Closure Evidence Glossary and Register](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/README.md) | **LC-E** — Can a reviewer retrieve the policy version, the evidence for each decision, its owner and the open items? (route)<br>**LC-M** — After an in-service change of the policy, do the decision record and the chapter register name the same revision? (route) | Route · closure · the chapter register follows [`000-050`](../../../000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) and the evidence links [`000-080`](../../../000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-080_Traceability-and-Evidence-Index/README.md); missing evidence is recorded against its decision<br>Route · closure · the chapter register follows [`000-050`](../../../000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) and the evidence links [`000-080`](../../../000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-080_Traceability-and-Evidence-Index/README.md) |
 | [001-980 · Delta](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/001-980_Delta/README.md) | **LC-A** — Which topic needs a Delta entry, and which node owns its detailed treatment? (route)<br>**LC-B** — Which storage or conversion components need a repair, reuse or recovery route designed in? (B88)<br>**LC-M** — Which condition, configuration and approved maintenance data govern the disposition of a removed unit? (B89, B90)<br>**LC-N** — Which identity, status, destination and custody evidence goes with a unit transferred to recovery or recycling? (B91, route) | **Regulation** · European Parliament and Council · Regulation (EU) 2023/1542 · B88<br>**Regulation** · European Commission · Regulation (EU) No 1321/2014 · B89<br>**Regulation** · Federal Aviation Administration · 14 CFR Part 43 · B90<br>**Industry best practice and accreditation basis** · Aircraft Fleet Recycling Association (AFRA) · AFRA BMP for Disassembly / AFRA BMP for Recycling · B91<br>Route · rule · the Delta is governed by [`000-050`](../../../000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md)<br>Route · pointer · energy-storage removal at aircraft retirement is at [`017-200`](../../../010-019_Ground-Handling-and-Servicing/017_End-of-Life-Disassembly-and-Recycling/017-200_Energy-Storage-Removal-and-Disposition/README.md) |
 
-## 4. The planned references
+## 4. The references
 
-What the registration would record for each reference: the locator, the coverage, the limit and the evidence that the programme holds. The kind is `frame` for a rule that frames the decision and `process` for a method that answers it.
+What the registration recorded for each reference: the locator, the coverage, the limit and the evidence that the programme holds. The kind is `frame` for a rule that frames the decision and `process` for a method that answers it.
 
 | ID | Decision | Source and locator | Kind | Covers | Stops at | Evidence | Status |
 |---|---|---|---|---|---|---|---|
@@ -184,17 +184,50 @@ The kinds of route are those of [SATLAS-RES-000-001 v0.2.0, section 7](https://g
 | [`001-980`](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/001-980_Delta/README.md) | rule | LC-A | Which topic needs a Delta entry, and which node owns its detailed treatment? | the Delta is governed by [`000-050`](../../../000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) |
 | [`001-980`](../../../000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/001-980_Delta/README.md) | pointer | LC-N | Which identity, status, destination and custody evidence goes with a unit transferred to recovery or recycling? | energy-storage removal at aircraft retirement is at [`017-200`](../../../010-019_Ground-Handling-and-Servicing/017_End-of-Life-Disassembly-and-Recycling/017-200_Energy-Storage-Removal-and-Disposition/README.md) |
 
-## 9. Registration plan
+## 9. Registration of 2026-12-09
 
-The authority adopted this record; once pull request 10 merges, one run on the band register, as the brief requires (R4):
+One run on the band register, as the brief requires (R4), from the data of this record, after the registration of chapter 000 (pull request 10):
 
-- **Binding 0.7.0**, with the 7 nodes of section 2 as trial nodes, with their profiles. The pin of S-ATLAS stays at `ed436a3`, where the seven nodes exist.
+- **Binding 0.7.0** ([SATLAS-STOST-BND-001](../../../studies/stost/SATLAS-STOST-BND-001.md) 0.7.0), with the 7 nodes of section 2 as trial nodes, with their profiles. The pin of S-ATLAS stays at `ed436a3`, where the seven nodes exist. No rule changes.
 - **Readers.** 2 new roles: support engineering lead, reliability programme lead.
-- **Sources.** 9 new sources, each with one scope; 2 new scopes on Regulation (EU) No 1321/2014; the A4A catalogue as locator of MSG-3.
-- **Questions and references.** 12 questions; references B72 to B91 (section 4). No override (section 5).
+- **Sources.** 9 new sources, each with one scope; 2 new scopes on Regulation (EU) No 1321/2014, whose locator records what this record read; the A4A catalogue in the locator of MSG-3.
+- **Questions and references.** 12 questions; references [B72](../band/stost_band_views.md#b72) to [B91](../band/stost_band_views.md#b91) (section 4). No override (section 5).
 - **Routes.** The 8 rows of section 8, in section 5 of DEFINITIONS.md.
-- **Generated.** The views of the band register and the columns of chapter 001 in DEFINITIONS.md.
-- **README blocks, with the READMEs.** Each node with references joins `readme_blocks` when its README is built from the ratified text, as AGENTS.md section 2, step 8, orders it. Not before: the checker requires the block of every node in `readme_blocks`, and a stub that carries the markers no longer equals the stub that `tools/build_stubs.py` writes (lint T6).
+- **Cards.** The locator leads the coverage of each card, as the band register writes it. Two fields of a card are not in the tables of this record and were set by rule, for the authority to confirm: the home of the evidence, by reader, and the check of each new source. Catalogued sources keep the check of their band card.
+- **Generated.** The views of the band register, and the columns of chapter 001 in DEFINITIONS.md 0.6.0, with its routes.
+- **README blocks, with the READMEs.** `readme_blocks` is unchanged. Each node with references joins it when its README is built from the ratified text, as AGENTS.md section 2, step 8, orders it: a stub that carries the markers no longer equals the stub that `tools/build_stubs.py` writes (lint T6).
+
+| Home of the evidence | Readers |
+|---|---|
+| Programme support analysis | support engineering lead |
+| Programme maintenance review board report | maintenance programme lead |
+| Operator maintenance programme | continuing airworthiness lead |
+| Operator reliability programme | reliability programme lead |
+| Programme design definition | storage systems designer |
+| Continuing airworthiness records | component disposition lead |
+| Programme end-of-life plan | end-of-life practitioner |
+
+| New source | Check |
+|---|---|
+| IEC 60300-3-14:2024 | Read the IEC webstore page. Confirm the edition in force and its stability date. |
+| ASD S3000L | Read the S-Series page of S3000L. Confirm the issue in force and its date. |
+| IMPS | Read the EASA page of the IMPS. Check whether Issue 03, announced by the IMRBPB, is published. |
+| FAA AC 121-22D | Read the FAA page of the circular. Confirm that it is active and not superseded. |
+| EASA CM-MRB-001 | Read the EASA page of the certification memorandum. Confirm the issue in force. |
+| AMC and GM to Part-M | Read the EASA page of the AMC and GM to Part-M and the latest amending ED Decision. Confirm Appendix I to AMC M.A.302. |
+| FAA AC 120-17B | Read the FAA page of the circular. Confirm that it is active and not superseded. |
+| 14 CFR Part 43 | Read Part 43 in the eCFR. Check the Federal Register for amendments to section 43.10. |
+| Regulation (EU) 2023/1542 | Read the EUR-Lex consolidated text and its amending acts. Check the delegated and implementing acts. |
+
+Replay from the root of the repository:
+
+```sh
+python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml
+python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml --check-view studies/research/band/stost_band_views.md
+python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml --check-project .
+python3 -B tools/build_definitions.py .
+python3 -B tools/satlas_lint.py .
+```
 
 ## 10. Readers
 
@@ -209,10 +242,11 @@ The reader of each decision that carries a reference.
 
 ## 11. What changed and what stays open
 
-**Changed in 0.2.0.** The corrections of the authority to B78, B85 and B88; the LC-J question of `001-200`; B81, B83 and B86 released after the check of Amendment 10; the count of questions (section *Adoption*).
+**Changed in 0.3.0.** The registration of section 9: binding 0.7.0, references B72 to B91, the routes and the columns of chapter 001 in DEFINITIONS.md 0.6.0, with the home and the check of each card set by rule. Version 0.2.0 applied the corrections of the authority to B78, B85 and B88, the LC-J question of `001-200`, the release of B81, B83 and B86 and the count of questions (section *Adoption*).
 
 **Open.**
-- The registration of section 9, once pull request 10 merges.
+- The merge order: pull requests 10, 13, 11, then 12, which registers chapter 032 on top of this one.
+- The homes and checks set at registration (section 9), for the authority to confirm.
 - On pull request 10: criterion (2) of PRP-002 §6.1 and its closure child, which `001` shares with `008`.
 - Editions: whether MSG-3 Revision 2025.1 and IMPS Issue 03 were published; the date of S3000L Issue 2.0.
 - Partly verified: M.A.302 (g) in the EU text, M.A.504, Appendix I to AMC M.A.302 section 6.5 and Regulation (EU) 2023/1542, read through excerpts; recital 15 was read on the Official Journal.
@@ -225,5 +259,6 @@ The reader of each decision that carries a reference.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.3.0 | 2026-12-09 | Registration: binding 0.7.0, references B72 to B91, 8 routes, DEFINITIONS.md 0.6.0; home and check of each card by rule |
 | 0.2.0 | 2026-12-09 | Adopted by the authority; corrections to B78, B85 and B88; B81, B83 and B86 released; the count of questions |
 | 0.1.0 | 2026-12-09 | First issue: counter-proposal to the proposal of 2026-12-09, with the review of pull request 11 |

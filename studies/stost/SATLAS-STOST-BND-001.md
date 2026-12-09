@@ -2,7 +2,7 @@
 
 | Document ID | Version | Date | Status | Language |
 |---|---|---|---|---|
-| `SATLAS-STOST-BND-001` | 0.6.0 | 2026-12-09 | D-S1–D-S8 ratified on 2026-12-09, with version 0.5.0 as working positions (R3). Version 0.6.0, chapter 000 in the band register, for review | English |
+| `SATLAS-STOST-BND-001` | 0.7.0 | 2026-12-09 | D-S1–D-S8 ratified on 2026-12-09, with version 0.5.0 as working positions (R3). Versions 0.6.0 and 0.7.0, chapters 000 and 001 in the band register, for review | English |
 
 The method is [STOST-SPEC-001](STOST-SPEC-001.md). Start with the [decision views](stost_views.md) to use the pilot or the [register](stost_pilot.yaml) to review its evidence. The views carry this binding's ID and a representation label.
 
@@ -69,15 +69,15 @@ The architecture authority ratified D-S1–D-S8 on 2026-12-09 (SATLAS-RVW-PRP-00
 
 ## 5. Band register
 
-Version 0.3.0 extends the binding for the band research of wave W1, recorded in [SATLAS-RES-BAND-001](../research/band/SATLAS-RES-BAND-001_common-sources_v0.5.0_2026-12-09.md). The [band register](../research/band/stost_band.yaml) and its [views](../research/band/stost_band_views.md) embed version 0.6.0, which adds chapter 000, recorded in [SATLAS-RES-000-001](../research/000/SATLAS-RES-000-001_chapter-000-decisions-and-sources_v0.2.0_2026-12-09.md). The pilot register stays on 0.2.0, valid and unchanged, with the digests that STOST-TEST-A6-001 certifies.
+Version 0.3.0 extends the binding for the band research of wave W1, recorded in [SATLAS-RES-BAND-001](../research/band/SATLAS-RES-BAND-001_common-sources_v0.5.0_2026-12-09.md). The [band register](../research/band/stost_band.yaml) and its [views](../research/band/stost_band_views.md) embed version 0.7.0. Version 0.6.0 adds chapter 000, recorded in [SATLAS-RES-000-001](../research/000/SATLAS-RES-000-001_chapter-000-decisions-and-sources_v0.2.0_2026-12-09.md); version 0.7.0 adds chapter 001, recorded in [SATLAS-RES-001-001](../research/001/SATLAS-RES-001-001_chapter-001-decisions-and-sources_v0.3.0_2026-12-09.md). The pilot register stays on 0.2.0, valid and unchanged, with the digests that STOST-TEST-A6-001 certifies.
 
 | Change | Content |
 |---|---|
 | Profiles | The eight profiles of PRP-002 v0.3.0 (D1): system, structure, function, interface, activity, information, governance and architecture class. `navigation` stays as the profile of index nodes until C12 is decided, because the validator requires one profile per node. It is a value of the register, not a README field: index, pointer and closure READMEs carry no profile, as PRP-002 provides |
-| Roles | Thirteen class-level roles for process and frame decisions: systems engineering, requirements, development assurance, safety assessment, configuration, product data, modelling and simulation credibility, certification, production quality, safety management, continuing airworthiness, maintenance programme and technical publications. The thirty roles of 0.2.0 keep their IDs and labels. Version 0.6.0 adds four readers for chapter 000: terminology lead, aircraft performance lead, cabin design lead and economics analyst |
-| Nodes | The band register embeds the root, ranges `000-009`, `020-029` and `030-039`, the 26 nodes of chapter `000`, and the lineages of `028-110`, `032-110` and `032-310`. Version 0.6.0 pins S-ATLAS at `ed436a3`, where they all resolve: `000-090` does not exist at `5246b89`, which the pilot register keeps |
-| Trial nodes | The root `S-ATLAS`, whose README carries the common sources (§6); the 26 nodes of chapter `000`, `000-060` among them, with the roles and profiles of SATLAS-RES-000-001 §2, which the authority accepted for the trial; and `028-110`, `032-110` and `032-310`, where W2 starts. Below the root, profiles are working assumptions for the view |
-| References | Band references sit at the root, inherit explicitly and carry a profile filter, so index and governance nodes below the root receive none. At the root they are direct whatever their filter, because the filter governs inheritance only; the root README shows them (§6). Chapter 000 adds references B29 to B71 at its own nodes, and the first overrides of the band register: the review of the ten candidates of the template branch at `000-400`, and their confirmation at `000-470` and `000-480` |
+| Roles | Thirteen class-level roles for process and frame decisions: systems engineering, requirements, development assurance, safety assessment, configuration, product data, modelling and simulation credibility, certification, production quality, safety management, continuing airworthiness, maintenance programme and technical publications. The thirty roles of 0.2.0 keep their IDs and labels. Version 0.6.0 adds four readers for chapter 000: terminology lead, aircraft performance lead, cabin design lead and economics analyst. Version 0.7.0 adds two for chapter 001: support engineering lead and reliability programme lead |
+| Nodes | The band register embeds the root, ranges `000-009`, `020-029` and `030-039`, the 26 nodes of chapter `000`, the 7 nodes of chapter `001`, and the lineages of `028-110`, `032-110` and `032-310`. Version 0.6.0 pins S-ATLAS at `ed436a3`, where they all resolve: `000-090` does not exist at `5246b89`, which the pilot register keeps |
+| Trial nodes | The root `S-ATLAS`, whose README carries the common sources (§6); the 26 nodes of chapter `000`, `000-060` among them, with the roles and profiles of SATLAS-RES-000-001 §2, which the authority accepted for the trial; the 7 nodes of chapter `001`, with those of SATLAS-RES-001-001 §2; and `028-110`, `032-110` and `032-310`, where W2 starts. Below the root, profiles are working assumptions for the view |
+| References | Band references sit at the root, inherit explicitly and carry a profile filter, so index and governance nodes below the root receive none. At the root they are direct whatever their filter, because the filter governs inheritance only; the root README shows them (§6). Chapter 000 adds references B29 to B71 at its own nodes, and the first overrides of the band register: the review of the ten candidates of the template branch at `000-400`, and their confirmation at `000-470` and `000-480`. Chapter 001 adds references B72 to B91, without overrides |
 
 ```sh
 python3 studies/stost/stost_check.py studies/research/band/stost_band.yaml
@@ -116,6 +116,7 @@ The root README carries the common sources of the band in its section "Common so
 
 | Version | Change |
 |---|---|
+| 0.7.0 | Section 5: chapter 001 joins the band register (SATLAS-RES-001-001 v0.3.0): its 7 nodes as trial nodes, two reader roles, nine sources, two scopes of Regulation (EU) No 1321/2014 and the A4A catalogue as locator of MSG-3, references B72 to B91. The pin stays at `ed436a3`. No rule changes |
 | 0.6.0 | Section 5: chapter 000 joins the band register (SATLAS-RES-000-001 v0.2.0): its 26 nodes as trial nodes, four reader roles, the pin of S-ATLAS at `ed436a3`, references B29 to B71 and the first overrides. No rule changes |
 | 0.5.2 | Sections 5 and 6: `000-060` and its lineage join the band register; `000-060` is a trial node with a README block, for reference B28 to S1000D Issue 7. No rule changes |
 | 0.5.1 | Status after ratification: D-S1–D-S8 on 2026-12-09 (§4) and version 0.5.0 as working positions through R3 of SATLAS-RES-BRF-001. Section 5 cites PRP-002 v0.3.0. No rule changes: registers built on 0.5.0 remain valid |
