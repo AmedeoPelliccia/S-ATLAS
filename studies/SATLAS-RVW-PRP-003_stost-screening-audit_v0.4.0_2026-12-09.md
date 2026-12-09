@@ -3,12 +3,12 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-RVW-PRP-003` |
-| Version | 0.3.0 |
-| Date | 2026-12-08 |
+| Version | 0.4.0 |
+| Date | 2026-12-09 |
 | Author | Claude, at the request of the architecture authority. The inputs are the screening "S-ATLAS — Standard, guide e lacune lungo il ciclo di vita" v0.1 and the SToST (Standard of Standard) proposal that came with it. Both were written by another model |
 | Base | **Screening**: v0.1, sha256 `3deb27a4…5bea`. **Tree**: S-ATLAS PR #3 at `5246b89`, with 1,868 coded folders and lint T1–T8 passing. **Lifecycle**: Q-plus-A `02_LIFECYCLE_MODEL/README.md`, version 0.7.1, revision I, at `4da4efd`. **Editorial model**: `SATLAS-RVW-PRP-002` v0.2.0 |
 | Web checks | 2026-12-08, on public pages only. For standards behind a paywall only the catalogue page was read, never a clause. Some pages came back as stored copies; the copy date is given where the tool reported one. Version 0.2.0 adds the re-checks of `SATLAS-AUD-ARB-003`, made the same day. Version 0.3.0 adds ETSO-C179b and the public trail of DO-160H |
-| Status | Proposal. Nothing is ratified. §10 lists the decisions and the position this audit takes on each. Sections 6–8 are implemented, with accepted deviations, by SToST v0.1; see `SATLAS-AUD-ARB-003`. Version 0.3.0 aligns §6.5 and D-S4 with the accepted inheritance rule |
+| Status | Decisions D-S1–D-S8 ratified by the architecture authority on 2026-12-09, with the positions recorded in §10. The link model of §6, as SToST v0.2 implements it, is in force for the first release. Sections 6–8 are implemented, with accepted deviations, by SToST v0.1; see `SATLAS-AUD-ARB-003` |
 
 > **Planes.** Plane 1 covers the external sources of §§4–5: their scope as their publishers declare it, and the facts checked about them. Plane 2 covers S-ATLAS, the LC-letter stages, the editorial model, and every rule in §§6–9, all of which are proposals of this document. The gap candidates in §5 are plane-1 observations that are not yet verified; they are not plane-3 hypotheses. This document has no plane 3.
 
@@ -192,7 +192,7 @@ The kind is recorded on the link, not on the source, because a large source can 
 
 ### 6.3 Key and record
 
-The key is `(node, stage, decision)`. The record merges the "first rule" of the relayed proposal with the catalogue fields of the screening's §3.1. Its fields are:
+The key is `(node, stage, question)`: a decision is the node, the stage and the stable ID of the question, and a reference is a decision with the ID of one source and of its edition (D-S1). Two standards can then answer the same question, and each keeps its own scope. The record merges the "first rule" of the relayed proposal with the catalogue fields of the screening's §3.1. Its fields are:
 
 - `node`: an S-ATLAS code at any level (range, chapter, group, subdivision, subject).
 - `stages`: LC letters.
@@ -423,18 +423,18 @@ links:
 | KNOT/KNU when a gap blocks a decision | Agree | Downstream, grouped by S-ATLAS chapter |
 | Two outcomes of closure | Agree | "Closed for a programme" lives downstream, never in the S-ATLAS register |
 
-## 10. Decisions requested
+## 10. Decisions
 
-| # | Decision | Position of this audit |
-|---|---|---|
-| D-S1 | Link key | node × stage × decision |
-| D-S2 | Kinds of source | Process, product class and frame; the kind is recorded on the link |
-| D-S3 | Pertinence and applicability | The register states pertinence. Applicability is decided downstream. A condition narrows a link only through the source's declared scope |
-| D-S4 | Inheritance and defaults | Explicit inheritance, enabled at the node of origin, with a profile filter and restrictions carried down the branch. Profiles suggest where to look; a row needs a decision and evidence (§6.5, aligned in 0.3.0) |
-| D-S5 | Types of gap | Add "edition recognition" and "change of legal status" |
-| D-S6 | Trial nodes | `012-110`, `000-470`, `028-110` |
-| D-S7 | Home and format | The method is written neutral. The trial goes in S-ATLAS `studies/`, with a YAML register and a deterministic validator. The final home is decided after the trial |
-| D-S8 | Perimeter | Civil aviation first. Unmanned and space nodes are an explicit later decision |
+| # | Decision | Position of this audit | Ratified by the authority, 2026-12-09 |
+|---|---|---|---|
+| D-S1 | Link key | node × stage × decision | A decision is node × stage × stable question ID. A reference is a decision with the ID of a source and of its edition. Two standards can then answer the same question, and each keeps its own scope |
+| D-S2 | Kinds of source | Process, product class and frame; the kind is recorded on the link | `process`, `product-class` and `frame`. The kind is assigned on the reference: the same document can frame one decision and give a precise technical criterion to another |
+| D-S3 | Pertinence and applicability | The register states pertinence. Applicability is decided downstream. A condition narrows a link only through the source's declared scope | SToST states which part of the question a source covers and where it stops. The programme documents the applicability to the product, the edition adopted and the evidence needed, within the field of the mandatory rules |
+| D-S4 | Inheritance and defaults | Explicit inheritance, enabled at the node of origin, with a profile filter and restrictions carried down the branch. Profiles suggest where to look; a row needs a decision and evidence (§6.5, aligned in 0.3.0) | Explicit only, enabled at the origin. The child receives a candidate reference and may keep, narrow or exclude it, with a reason. Restrictions follow the branch |
+| D-S5 | Types of gap | Add "edition recognition" and "change of legal status" | The seven types of the pilot: regulatory question, standard in development, technical evidence, search limit, interoperability, edition recognition and legal status change. Type and outcome are distinct: a refuted hypothesis stays traceable and leaves the count of open gaps |
+| D-S6 | Trial nodes | `012-110`, `000-470`, `028-110` | `012-110` for servicing and the ground interface, `000-470` for the environmental objectives and `028-110` for the quality of the stored carrier. The A6 record documents that the final reader found source, owner, evidence and limit in all three scenarios |
+| D-S7 | Home and format | The method is written neutral. The trial goes in S-ATLAS `studies/`, with a YAML register and a deterministic validator. The final home is decided after the trial | SToST stays in the S-ATLAS repository for the first release: method and validator in `studies/stost/`, the neutral method `STOST-SPEC-001`, and the S-ATLAS application identified by `SATLAS-STOST-BND-001`. Node `000-090` is the reader's entry: it explains the method and opens the eight templates. The YAML registers feed the views. An independent home is considered when a second taxonomy actually adopts the method |
+| D-S8 | Perimeter | Civil aviation first. Unmanned and space nodes are an explicit later decision | First application: crewed civil aviation. The extensions to uncrewed civil aircraft and to space each need an explicit decision |
 
 ## 11. What changed and what remains open
 
@@ -447,6 +447,8 @@ links:
 - The link model and the trial design.
 
 **Changed in version 0.2.0.** The anchor of G4 is right (E2); G1 and G2 are restated (E3, E5); G8 is dated; G9 is refuted; G10 gains its replacement act; M2 names the ETSO editions. Details in `SATLAS-AUD-ARB-003` §8.
+
+**Changed in version 0.4.0.** The authority ratified D-S1 to D-S8 on 2026-12-09 (§10); §6.3 states the key with the stable question ID, and a reference with a source and its edition.
 
 **Changed in version 0.3.0.** §6.2, §6.5, §7.3 (A4), §9 and D-S4 follow the explicit inheritance accepted in `SATLAS-AUD-ARB-003` §5 and implemented in SToST v0.1 §1.3. M2 records ETSO-C179b. §11 records the public trail of DO-160H.
 
@@ -463,8 +465,7 @@ links:
 - Whether ASTM F3239/F3239M-26a covers propulsion batteries.
 - DO-160H: not published in the public trail read. RTCA expected publication in autumn 2026, and the motion to close its final review was on the agenda of the SC-135 meeting of 2026-08-31 to 2026-09-03. The second model cites an RTCA plan of 24 September giving March 2027; that plan was not seen here [S54, S55].
 - The ISO 10007 link.
-- The perimeter (M13).
-- The decisions D-S1 to D-S8.
+- The perimeter beyond crewed civil aviation (M13, D-S8).
 
 ## Sources
 
@@ -533,3 +534,4 @@ links:
 | 0.1.0 | 2026-12-08 | First issue: audit of the screening v0.1 and the SToST link model, proposed for a trial |
 | 0.2.0 | 2026-12-08 | Corrections from the arbitration of SToST v0.1 (`SATLAS-AUD-ARB-003` §8): the anchor of G4, G1, G2, G8, G9 refuted, the replacement act for G10, M2, §6.4 and §8 |
 | 0.3.0 | 2026-12-08 | Explicit inheritance aligned (§6.2, §6.5, §7.3, §9, D-S4) as accepted in `SATLAS-AUD-ARB-003` §5; ETSO-C179b verified (M2); public trail of DO-160H (§11) |
+| 0.4.0 | 2026-12-09 | D-S1–D-S8 ratified by the authority, with its positions (§10); §6.3 states the key as node, stage and stable question ID, and a reference as a decision with a source and its edition |
