@@ -1,7 +1,7 @@
 ---
 document_id: SATLAS-DEF-001
 title: "S-ATLAS — Breakdown and Definitions"
-version: "0.1.0"
+version: "0.2.0"
 date: "2026-12-09"
 status: proposed
 agnostic: true
@@ -145,32 +145,32 @@ Table 2. Chapter 000 — General
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 000 | | | General | |
-| | 000-000 | | General Introduction | |
-| | | 000-010 | Scope and Definitions | |
-| | | 000-020 | Purpose and Mission | |
-| | | 000-030 | Programme and Product Agnosticism | |
-| | | 000-040 | How to Use This Architecture and Data Set | |
-| | | 000-050 | Numbering and Structure Orientation | |
-| | | 000-060 | Standards Alignment ATA iSpec 2200 | |
-| | | 000-070 | Document Control and Configuration | |
-| | | 000-080 | Traceability and Evidence Index | |
-| | | 000-090 | SToST and Node README Templates | |
-| | 000-100 | | Applicability and Effectivity Boundary | |
-| | 000-200 | | Identification and Designation | |
-| | 000-300 | | Vocabulary Units and Reference Frames | |
-| | 000-400 | | Top Level Aircraft Requirements Template | |
-| | | 000-410 | Safety Objectives | |
-| | | 000-420 | Mission Payload and Cabin | |
-| | | 000-430 | Range Reserves and Alternate | |
-| | | 000-440 | Cruise Point and Block Time | |
-| | | 000-450 | Field Performance and Airport Compatibility | |
-| | | 000-460 | Energy Carrier and Ground Infrastructure | |
-| | | 000-470 | Environmental Objectives and Well to Wake | |
-| | | 000-480 | Certification Basis and Special Conditions | |
-| | | 000-490 | Economics Operations and Maintenance | |
-| | 000-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 000-980 | Delta | |
+| 000 | | | General | What S-ATLAS is and how it is used: orientation, the boundary of applicability and effectivity, identification, vocabulary and reference frames, and the template of top-level aircraft requirements. |
+| | 000-000 | | General Introduction | Orientation to S-ATLAS: what the schema is and why it exists, how it is numbered, how it aligns with external standards, how it is controlled and how each subdivision ties to evidence. |
+| | | 000-010 | Scope and Definitions | The scope of master range 000–009 and the controlled vocabulary used across it and, by reference, across the band. |
+| | | 000-020 | Purpose and Mission | Why S-ATLAS exists: one programme-neutral architectural standard that any programme instantiates without changing it. |
+| | | 000-030 | Programme and Product Agnosticism | The principle that no node assumes an energy carrier, an airframe geometry, a propulsion architecture or a programme: every slot is a function, a limit, a zone or an interval. |
+| | | 000-040 | How to Use This Architecture and Data Set | How a reader finds and uses a node of S-ATLAS: the paths of the repository and its indices. |
+| | | 000-050 | Numbering and Structure Orientation | How S-ATLAS names a function by the folder that holds it: the levels, the grammar of codes, the closure groups and the Delta. |
+| | | 000-060 | Standards Alignment ATA iSpec 2200 | How S-ATLAS aligns with, extends and differs from ATA 100, iSpec 2200 and S1000D. |
+| | | 000-070 | Document Control and Configuration | How the content of S-ATLAS is controlled in version, change and configuration under the SSOT+PUB doctrine. |
+| | | 000-080 | Traceability and Evidence Index | The index of traceability and evidence of group `000-000`: the parent requirement and the evidence of each subdivision. |
+| | | 000-090 | SToST and Node README Templates | What SToST is and which README template a node takes, with the entry to the proposals of the method and the templates. |
+| | 000-100 | | Applicability and Effectivity Boundary | The boundary between the agnostic schema and the applicability and effectivity that a programme declares downstream. |
+| | 000-200 | | Identification and Designation | Identification and designation of the aircraft and its items. |
+| | 000-300 | | Vocabulary Units and Reference Frames | The vocabulary, the units of measure and the reference frames used across S-ATLAS. |
+| | 000-400 | | Top Level Aircraft Requirements Template | A guide and template for the top-level aircraft requirements of a programme: mission, payload, range, field performance, speed and objectives, each line a requirement record of the programme instance. |
+| | | 000-410 | Safety Objectives | What the aircraft must not do to the people on board and on the ground, stated before any other objective and never traded against one. |
+| | | 000-420 | Mission Payload and Cabin | What the aircraft carries and on which missions, cabin comfort and accessibility included. |
+| | | 000-430 | Range Reserves and Alternate | How far the aircraft flies with which payload, and what it keeps in reserve. |
+| | | 000-440 | Cruise Point and Block Time | At which speed and altitude the aircraft cruises, and how long the reference sectors take. |
+| | | 000-450 | Field Performance and Airport Compatibility | From which airports the aircraft operates and how it fits them. |
+| | | 000-460 | Energy Carrier and Ground Infrastructure | Which energy carriers a programme admits or excludes, and what they need on the ground; the template chooses none. |
+| | | 000-470 | Environmental Objectives and Well to Wake | The objectives for climate, community noise, emissions in the landing and take-off cycle, local air quality, circularity and end of life, each with a metric, a threshold and a verification. |
+| | | 000-480 | Certification Basis and Special Conditions | The specification against which the aircraft is certified, and what that specification does not yet cover. |
+| | | 000-490 | Economics Operations and Maintenance | What the aircraft costs to operate and to maintain and how it is operated: reliability and dispatch, growth and family potential. |
+| | 000-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 000-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: the framing of sustainability and of the life cycle, and the digital product passport. |
 
 #### 3.1.2 Chapter [`001`](000-009_General-Information-and-Service/001_Maintenance-Policy/README.md) — Maintenance Policy
 
@@ -178,13 +178,13 @@ Table 3. Chapter 001 — Maintenance Policy
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 001 | | | Maintenance Policy | |
-| | 001-000 | | Maintenance Policy General | |
-| | 001-100 | | Maintenance Concept and Philosophy | |
-| | 001-200 | | Maintenance Programme Structure MSG 3 | |
-| | 001-300 | | Reliability and Condition Monitoring Policy | |
-| | 001-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 001-980 | Delta | |
+| 001 | | | Maintenance Policy | The policy that governs the maintenance of the product: its concept and philosophy, the structure of the maintenance programme and the monitoring of reliability and condition. |
+| | 001-000 | | Maintenance Policy General | What applies to the chapter as a whole. |
+| | 001-100 | | Maintenance Concept and Philosophy | The concept and philosophy of maintenance on which a programme builds its maintenance. |
+| | 001-200 | | Maintenance Programme Structure MSG 3 | The structure of the scheduled maintenance programme, developed with the MSG-3 analysis. |
+| | 001-300 | | Reliability and Condition Monitoring Policy | The policy for monitoring reliability and condition in service, and for acting on what the monitoring shows. |
+| | 001-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 001-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: green maintenance and circularity of energy-storage and energy-conversion components, by technology. |
 
 #### 3.1.3 Chapter [`002`](000-009_General-Information-and-Service/002_Operations/README.md) — Operations
 
@@ -192,17 +192,17 @@ Table 4. Chapter 002 — Operations
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 002 | | | Operations | |
-| | 002-000 | | Operations Information General | |
-| | 002-100 | | Operating Limitations General | |
-| | | 002-110 | Scope and Definitions | |
-| | | 002-120 | General Operating Limitations | |
-| | | 002-130 | Environmental and Weather Limitations | |
-| | | 002-140 | Traceability and Evidence Links | |
-| | 002-200 | | Crew Roles and Responsibilities | |
-| | 002-300 | | Operational Envelope and Mission Profiles | |
-| | 002-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 002-980 | Delta | |
+| 002 | | | Operations | Information for operating the aircraft: operating limitations, the roles of the crew, and the operational envelope and mission profiles. |
+| | 002-000 | | Operations Information General | What applies to the chapter as a whole. |
+| | 002-100 | | Operating Limitations General | The classes of operating limitation that every programme instantiates, as neutral slots whose values are bound downstream. |
+| | | 002-110 | Scope and Definitions | The boundary of the operating limitations: which classes of limit are standardised here and which are left to the binding of a programme. |
+| | | 002-120 | General Operating Limitations | The architecture-neutral categories of operating limitation, such as speed and load-factor limits; values are those of the programme. |
+| | | 002-130 | Environmental and Weather Limitations | The neutral categories of environmental and weather constraint on operation, which a programme may tighten or extend for its energy carrier. |
+| | | 002-140 | Traceability and Evidence Links | The mapping of the operating limitations from this schema to the publications of a programme, and the links to impact studies. |
+| | 002-200 | | Crew Roles and Responsibilities | The roles and responsibilities of the crew in operation. |
+| | 002-300 | | Operational Envelope and Mission Profiles | The operational envelope of the aircraft and its reference mission profiles. |
+| | 002-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 002-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: energy and emissions in operation, such as the scheduling of charging and the well-to-wake pathway of the energy carrier. |
 
 #### 3.1.4 Chapter [`003`](000-009_General-Information-and-Service/003_Support/README.md) — Support
 
@@ -210,13 +210,13 @@ Table 5. Chapter 003 — Support
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 003 | | | Support | |
-| | 003-000 | | Support General | |
-| | 003-100 | | Ground Support Equipment Interfaces General | |
-| | 003-200 | | Maintenance and Support Facilities | |
-| | 003-300 | | Safety Zones and Hazard Management General | |
-| | 003-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 003-980 | Delta | |
+| 003 | | | Support | Support of the aircraft on the ground: interfaces with ground support equipment, maintenance and support facilities, and safety zones and hazards. |
+| | 003-000 | | Support General | What applies to the chapter as a whole. |
+| | 003-100 | | Ground Support Equipment Interfaces General | The interfaces between the aircraft and ground support equipment. |
+| | 003-200 | | Maintenance and Support Facilities | The facilities in which the aircraft is maintained and supported. |
+| | 003-300 | | Safety Zones and Hazard Management General | The safety zones around the aircraft on the ground and the management of the hazards within them. |
+| | 003-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 003-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: ground infrastructure for replenishing the energy carrier, such as a high-power charging or a cryogenic refuelling interface. |
 
 #### 3.1.5 Chapter [`004`](000-009_General-Information-and-Service/004_Airworthiness-Limitations/README.md) — Airworthiness Limitations
 
@@ -224,13 +224,13 @@ Table 6. Chapter 004 — Airworthiness Limitations
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 004 | | | Airworthiness Limitations | |
-| | 004-000 | | Airworthiness Limitations General ALS | |
-| | 004-100 | | Structural Airworthiness Limitations | |
-| | 004-200 | | Systems Airworthiness Limitations | |
-| | 004-300 | | Certification Maintenance Requirements CMR | |
-| | 004-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 004-980 | Delta | |
+| 004 | | | Airworthiness Limitations | The airworthiness limitations of the product: limitations of the structure and of systems, and certification maintenance requirements. |
+| | 004-000 | | Airworthiness Limitations General ALS | What applies to the airworthiness limitations section as a whole. |
+| | 004-100 | | Structural Airworthiness Limitations | The airworthiness limitations that apply to the structure. |
+| | 004-200 | | Systems Airworthiness Limitations | The airworthiness limitations that apply to systems. |
+| | 004-300 | | Certification Maintenance Requirements CMR | Certification maintenance requirements: the scheduled tasks that the certification of systems requires. |
+| | 004-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 004-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: airworthiness limitations of the energy carrier and of its storage, by carrier. |
 
 #### 3.1.6 Chapter [`005`](000-009_General-Information-and-Service/005_Time-Limits-and-Maintenance-Checks/README.md) — Time Limits and Maintenance Checks
 
@@ -238,13 +238,13 @@ Table 7. Chapter 005 — Time Limits and Maintenance Checks
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 005 | | | Time Limits and Maintenance Checks | |
-| | 005-000 | | Time Limits General | |
-| | 005-100 | | Time Limits and Life Limited Parts | |
-| | 005-200 | | Scheduled Maintenance Checks | |
-| | 005-500 | | Unscheduled and Conditional Inspections | |
-| | 005-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 005-980 | Delta | |
+| 005 | | | Time Limits and Maintenance Checks | The time limits of parts and the scheduled and unscheduled maintenance checks of the aircraft. |
+| | 005-000 | | Time Limits General | What applies to the chapter as a whole. |
+| | 005-100 | | Time Limits and Life Limited Parts | Time limits, and the parts whose life is limited. |
+| | 005-200 | | Scheduled Maintenance Checks | The scheduled maintenance checks and their intervals. |
+| | 005-500 | | Unscheduled and Conditional Inspections | The inspections that an event or a condition calls for, outside the schedule. |
+| | 005-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 005-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: inspection and health intervals of energy-storage components, by carrier. |
 
 #### 3.1.7 Chapter [`006`](000-009_General-Information-and-Service/006_Dimensions-and-Areas/README.md) — Dimensions and Areas
 
@@ -252,13 +252,13 @@ Table 8. Chapter 006 — Dimensions and Areas
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 006 | | | Dimensions and Areas | |
-| | 006-000 | | Dimensions and Areas General | |
-| | 006-100 | | Principal Dimensions | |
-| | 006-200 | | Stations Zones and Major Areas | |
-| | 006-300 | | Access Doors and Panels | |
-| | 006-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 006-980 | Delta | |
+| 006 | | | Dimensions and Areas | The principal dimensions of the aircraft, its stations, zones and major areas, and its access doors and panels. |
+| | 006-000 | | Dimensions and Areas General | What applies to the chapter as a whole. |
+| | 006-100 | | Principal Dimensions | The principal dimensions of the aircraft. |
+| | 006-200 | | Stations Zones and Major Areas | The reference stations, zones and major areas of the aircraft; a zone states effectivity, not the home of a topic. |
+| | 006-300 | | Access Doors and Panels | The doors and panels that give access for maintenance and inspection, and their identification. |
+| | 006-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 006-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: the geometry of each configuration and the zoning of the energy carrier, keep-out areas included. |
 
 #### 3.1.8 Chapter [`007`](000-009_General-Information-and-Service/007_Lifting-and-Shoring/README.md) — Lifting and Shoring
 
@@ -266,13 +266,13 @@ Table 9. Chapter 007 — Lifting and Shoring
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 007 | | | Lifting and Shoring | |
-| | 007-000 | | Lifting and Shoring General | |
-| | 007-100 | | Jacking Points and Procedures | |
-| | 007-200 | | Shoring Points and Procedures | |
-| | 007-500 | | Ground Stability and Wind Limits | |
-| | 007-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 007-980 | Delta | |
+| 007 | | | Lifting and Shoring | Lifting, jacking and shoring of the aircraft, and its stability on the ground. |
+| | 007-000 | | Lifting and Shoring General | What applies to the chapter as a whole. |
+| | 007-100 | | Jacking Points and Procedures | The jacking points and the procedures for jacking the aircraft. |
+| | 007-200 | | Shoring Points and Procedures | The shoring points and the procedures for shoring the aircraft. |
+| | 007-500 | | Ground Stability and Wind Limits | The stability of the aircraft on the ground while it is lifted or shored, and the wind limits that apply. |
+| | 007-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 007-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: lifting load paths that depend on the configuration, by geometry. |
 
 #### 3.1.9 Chapter [`008`](000-009_General-Information-and-Service/008_Levelling-and-Weighing/README.md) — Levelling and Weighing
 
@@ -280,13 +280,13 @@ Table 10. Chapter 008 — Levelling and Weighing
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 008 | | | Levelling and Weighing | |
-| | 008-000 | | Levelling and Weighing General | |
-| | 008-100 | | Weighing and Balancing | |
-| | 008-200 | | Levelling | |
-| | 008-300 | | Weight and Balance Reference Data | |
-| | 008-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 008-980 | Delta | |
+| 008 | | | Levelling and Weighing | Levelling and weighing of the aircraft, and its weight and balance reference data. |
+| | 008-000 | | Levelling and Weighing General | What applies to the chapter as a whole. |
+| | 008-100 | | Weighing and Balancing | Weighing of the aircraft and determination of its centre of gravity. |
+| | 008-200 | | Levelling | Bringing the aircraft to its reference attitude for weighing, rigging and checks. |
+| | 008-300 | | Weight and Balance Reference Data | The reference data of weight and balance that other nodes and the programme use. |
+| | 008-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 008-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: the effects of the energy carrier on mass and centre of gravity, such as mass distribution and boil-off, by carrier. |
 
 #### 3.1.10 Chapter [`009`](000-009_General-Information-and-Service/009_Towing-and-Taxiing/README.md) — Towing and Taxiing
 
@@ -294,12 +294,12 @@ Table 11. Chapter 009 — Towing and Taxiing
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 009 | | | Towing and Taxiing | |
-| | 009-000 | | Towing and Taxiing General | |
-| | 009-100 | | Towing Procedures and Limits | |
-| | 009-200 | | Taxiing Procedures and Limits | |
-| | 009-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 009-980 | Delta | |
+| 009 | | | Towing and Taxiing | Towing and taxiing of the aircraft on the ground. |
+| | 009-000 | | Towing and Taxiing General | What applies to the chapter as a whole. |
+| | 009-100 | | Towing Procedures and Limits | Towing of the aircraft and its limits. |
+| | 009-200 | | Taxiing Procedures and Limits | Taxiing of the aircraft and its limits. |
+| | 009-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 009-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: ground movement with an electric drive or with a hazardous energy carrier on board, and its safety, by carrier. |
 
 ### 3.2 Master range [`010–019`](010-019_Ground-Handling-and-Servicing/README.md) — Ground Handling and Servicing
 
@@ -309,13 +309,13 @@ Table 12. Chapter 010 — Parking Mooring Storage and Return to Service
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 010 | | | Parking Mooring Storage and Return to Service | |
-| | 010-000 | | General | |
-| | 010-100 | | Parking and Storage | |
-| | 010-200 | | Mooring | |
-| | 010-300 | | Return to Service | |
-| | 010-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 010-980 | Delta | |
+| 010 | | | Parking Mooring Storage and Return to Service | Parking, mooring and storage of the aircraft and its return to service, with the state of the energy carrier during storage. |
+| | 010-000 | | General | What applies to the chapter as a whole. |
+| | 010-100 | | Parking and Storage | Parking and storage of the aircraft: normal and prolonged parking, and parking in adverse weather. |
+| | 010-200 | | Mooring | Mooring of the aircraft on the ground. |
+| | 010-300 | | Return to Service | Return of the aircraft to service after parking or storage. |
+| | 010-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 010-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: preservation of the state of the energy carrier during storage, control of its losses and boil-off, and re-activation of the energy system for return to service. |
 
 #### 3.2.2 Chapter [`011`](010-019_Ground-Handling-and-Servicing/011_Placards-and-Markings/README.md) — Placards and Markings
 
@@ -323,21 +323,21 @@ Table 13. Chapter 011 — Placards and Markings
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 011 | | | Placards and Markings | |
-| | 011-000 | | General | |
-| | 011-100 | | Exterior Colour Schemes and Markings | |
-| | 011-200 | | Exterior Placards and Markings | |
-| | | 011-210 | Fuselage Placards | |
-| | | 011-230 | Landing Gear Placards | |
-| | | 011-250 | Wing Placards | |
-| | | 011-260 | Propulsion Module and Pylon Placards | |
-| | 011-300 | | Interior Placards | |
-| | | 011-310 | Cockpit Placards and Markings | |
-| | | 011-320 | Passenger Cabin Placards and Markings | |
-| | | 011-330 | Cargo Compartment Placards and Markings | |
-| | 011-600 | | Emergency and Rescue Markings | |
-| | 011-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 011-980 | Delta | |
+| 011 | | | Placards and Markings | Placards and markings of the aircraft, exterior and interior, with the hazard placards of the energy carrier. |
+| | 011-000 | | General | What applies to the chapter as a whole. |
+| | 011-100 | | Exterior Colour Schemes and Markings | The exterior colour schemes and markings of the aircraft. |
+| | 011-200 | | Exterior Placards and Markings | The placards and markings on the exterior of the aircraft. |
+| | | 011-210 | Fuselage Placards | The placards and markings on the fuselage. |
+| | | 011-230 | Landing Gear Placards | The placards and markings on the landing gear. |
+| | | 011-250 | Wing Placards | The placards and markings on the wing: energy-system placards, the wing-to-fuselage fairing, jack points and safety points. |
+| | | 011-260 | Propulsion Module and Pylon Placards | The placards and markings on the propulsion modules and pylons: servicing of energy and lubricant, hoisting points, cowls and housings, thrust and reverse devices, inlets and pylons. |
+| | 011-300 | | Interior Placards | The placards and markings inside the aircraft. |
+| | | 011-310 | Cockpit Placards and Markings | The placards and markings of the flight deck. |
+| | | 011-320 | Passenger Cabin Placards and Markings | The placards and markings of the passenger cabin. |
+| | | 011-330 | Cargo Compartment Placards and Markings | The placards and markings of the cargo compartments. |
+| | 011-600 | | Emergency and Rescue Markings | The markings that guide emergency services and rescue to and into the aircraft. |
+| | 011-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 011-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: hazard placards for high voltage, cryogenic and low-temperature hazards and flammable or asphyxiant gases, and the markings of emergency energy isolation. |
 
 #### 3.2.3 Chapter [`012`](010-019_Ground-Handling-and-Servicing/012_Servicing/README.md) — Servicing
 
@@ -345,23 +345,23 @@ Table 14. Chapter 012 — Servicing
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 012 | | | Servicing | |
-| | 012-000 | | General | |
-| | 012-100 | | Replenishing | |
-| | | 012-110 | Energy Carrier Servicing | |
-| | | 012-120 | Hydraulic Servicing | |
-| | | 012-130 | Lubricant and Thermal Fluid Servicing | |
-| | | 012-140 | Water Waste Servicing | |
-| | | 012-150 | Gaseous Servicing | |
-| | 012-200 | | Scheduled Servicing | |
-| | | 012-210 | Lubricating Servicing | |
-| | | 012-220 | Cleaning Servicing | |
-| | | 012-240 | Disinfect Servicing | |
-| | | 012-250 | Airframe Servicing | |
-| | 012-300 | | Unscheduled Servicing | |
-| | | 012-310 | Cold Weather Servicing | |
-| | 012-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 012-980 | Delta | |
+| 012 | | | Servicing | Servicing of the aircraft: replenishing its energy carrier, fluids and gases, scheduled and unscheduled servicing, and the conditioning of the energy carrier on the ground. |
+| | 012-000 | | General | What applies to the chapter as a whole. |
+| | 012-100 | | Replenishing | Replenishing the consumable fluids, gases and energy carrier of the aircraft. |
+| | | 012-110 | Energy Carrier Servicing | Servicing of the energy carrier: transfer in and out, draining and venting, and indication of its quantity and state. |
+| | | 012-120 | Hydraulic Servicing | Servicing of the hydraulic fluid. |
+| | | 012-130 | Lubricant and Thermal Fluid Servicing | Servicing of lubricants and thermal fluids: those of the propulsion and auxiliary power modules, the coolant of power electronics and generators, and the fluids of thermal management. |
+| | | 012-140 | Water Waste Servicing | Servicing of potable water and waste. |
+| | | 012-150 | Gaseous Servicing | Servicing of the gases carried on board. |
+| | 012-200 | | Scheduled Servicing | Servicing at scheduled intervals. |
+| | | 012-210 | Lubricating Servicing | Scheduled lubrication. |
+| | | 012-220 | Cleaning Servicing | Scheduled cleaning. |
+| | | 012-240 | Disinfect Servicing | Scheduled disinfection. |
+| | | 012-250 | Airframe Servicing | Scheduled servicing of the airframe. |
+| | 012-300 | | Unscheduled Servicing | Servicing that an event or a condition calls for, outside the schedule. |
+| | | 012-310 | Cold Weather Servicing | Servicing in cold weather. |
+| | 012-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 012-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: thermal pre-conditioning of the energy carrier, scheduled replenishment management, energy import and export with the ground grid, and a check of the health of the energy system on the ground. |
 
 #### 3.2.4 Chapter [`017`](010-019_Ground-Handling-and-Servicing/017_End-of-Life-Disassembly-and-Recycling/README.md) — End of Life Disassembly and Recycling
 
@@ -369,16 +369,16 @@ Table 15. Chapter 017 — End of Life Disassembly and Recycling
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 017 | | | End of Life Disassembly and Recycling | |
-| | 017-000 | | General | |
-| | 017-100 | | Disassembly Sequence and Safe State | |
-| | 017-200 | | Energy Storage Removal and Disposition | |
-| | 017-300 | | Material Separation and Recovery | |
-| | 017-400 | | Hazardous Substance Handling | |
-| | 017-500 | | Reuse and Second Life Pathways | |
-| | 017-600 | | Recycling and Waste Routes | |
-| | 017-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 017-980 | Delta | |
+| 017 | | | End of Life Disassembly and Recycling | The end of life of the aircraft: disassembly to a safe state, removal of energy storage, recovery of materials, handling of hazardous substances, reuse and recycling. |
+| | 017-000 | | General | What applies to the chapter as a whole. |
+| | 017-100 | | Disassembly Sequence and Safe State | The sequence of disassembly and the safe state of the aircraft before and during it. |
+| | 017-200 | | Energy Storage Removal and Disposition | Removal of the energy storage from a retired aircraft, and what becomes of it. |
+| | 017-300 | | Material Separation and Recovery | Separation of the materials of a retired aircraft and their recovery. |
+| | 017-400 | | Hazardous Substance Handling | Handling of the hazardous substances of a retired aircraft. |
+| | 017-500 | | Reuse and Second Life Pathways | The pathways for reusing parts and giving components a second life. |
+| | 017-600 | | Recycling and Waste Routes | The routes for recycling the materials and disposing of the waste. |
+| | 017-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 017-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.2.5 Chapter [`018`](010-019_Ground-Handling-and-Servicing/018_Vibration-Noise-and-Community-Noise/README.md) — Vibration Noise and Community Noise
 
@@ -386,16 +386,16 @@ Table 16. Chapter 018 — Vibration Noise and Community Noise
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 018 | | | Vibration Noise and Community Noise | |
-| | 018-000 | | General | |
-| | 018-100 | | Airframe Vibration | |
-| | 018-200 | | Propulsor and Drivetrain Vibration | |
-| | 018-300 | | Interior Noise | |
-| | 018-400 | | Exterior and Community Noise | |
-| | 018-500 | | Noise Abatement Operating Provisions | |
-| | 018-600 | | Measurement and Monitoring | |
-| | 018-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 018-980 | Delta | |
+| 018 | | | Vibration Noise and Community Noise | Vibration of the airframe, the propulsors and the drivetrains, interior noise and exterior and community noise, with the provisions for noise abatement and for measurement and monitoring. |
+| | 018-000 | | General | What applies to the chapter as a whole. |
+| | 018-100 | | Airframe Vibration | Vibration of the airframe. |
+| | 018-200 | | Propulsor and Drivetrain Vibration | Vibration of the propulsors and the drivetrains. |
+| | 018-300 | | Interior Noise | Noise inside the aircraft. |
+| | 018-400 | | Exterior and Community Noise | Noise outside the aircraft and the noise heard by the community. |
+| | 018-500 | | Noise Abatement Operating Provisions | The provisions of the aircraft for operating with reduced noise. |
+| | 018-600 | | Measurement and Monitoring | Measurement and monitoring of vibration and noise. |
+| | 018-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 018-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 ### 3.3 Master range [`020–029`](020-029_Core-Aircraft-Systems/README.md) — Core Aircraft Systems
 
@@ -405,32 +405,32 @@ Table 17. Chapter 020 — Standard Maintenance Practices
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 020 | | | Standard Maintenance Practices | |
-| | 020-000 | | General | |
-| | 020-100 | | General Maintenance Practices | |
-| | | 020-110 | Component Data | |
-| | 020-200 | | Flight Controls Maintenance Practices | |
-| | 020-300 | | Consumables | |
-| | 020-400 | | Electrostatic Discharge and Static Grounding | |
-| | 020-500 | | Installation Practices | |
-| | | 020-510 | Clamping | |
-| | | 020-520 | Electrical Connector Mating | |
-| | | 020-530 | Assembly Practices | |
-| | 020-600 | | Maintenance Practices | |
-| | | 020-670 | Preventive Maintenance | |
-| | 020-700 | | Tooling and Special Tools | |
-| | | 020-710 | Tooling | |
-| | 020-800 | | Electrical Wiring and Connector Practices | |
-| | | 020-810 | Wire and Cable Identification | |
-| | | 020-820 | Electrical Components Maintenance Practices | |
-| | | 020-830 | Electrical Components Maintenance Practices Junction Modules | |
-| | | 020-840 | Modular Plug Connector | |
-| | | 020-850 | Soldering Procedures | |
-| | | 020-860 | Harness Ties | |
-| | | 020-870 | Harness and Electrical Connector Cleaning | |
-| | | 020-880 | EWIS Components Inspections | |
-| | 020-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 020-980 | Delta | |
+| 020 | | | Standard Maintenance Practices | Maintenance practices that apply to more than one system of the airframe: general, flight-control, installation and wiring practices, consumables, electrostatic protection and tooling, with the practices for high-energy systems. |
+| | 020-000 | | General | What applies to the chapter as a whole. |
+| | 020-100 | | General Maintenance Practices | General maintenance practices: torque, safetying, tubing, screws, bearings, clamps and grease. |
+| | | 020-110 | Component Data | Component data of coaxial, triaxial and quadrax connectors. |
+| | 020-200 | | Flight Controls Maintenance Practices | Maintenance practices for flight controls. |
+| | 020-300 | | Consumables | The consumable materials used in maintenance. |
+| | 020-400 | | Electrostatic Discharge and Static Grounding | Protection against electrostatic discharge, and static grounding. |
+| | 020-500 | | Installation Practices | Installation practices for parts and wiring. |
+| | | 020-510 | Clamping | Clamping practices. |
+| | | 020-520 | Electrical Connector Mating | Mating of electrical connectors. |
+| | | 020-530 | Assembly Practices | Assembly practices of wiring: wire termination, splices, stripping and spare wire. |
+| | 020-600 | | Maintenance Practices | Practices for maintaining parts and wiring in service. |
+| | | 020-670 | Preventive Maintenance | Preventive maintenance practices. |
+| | 020-700 | | Tooling and Special Tools | The tools and special tools that maintenance practices need. |
+| | | 020-710 | Tooling | Tooling of wiring: crimpers and tools for inserting and removing contacts. |
+| | 020-800 | | Electrical Wiring and Connector Practices | Practices for electrical wiring and connectors. |
+| | | 020-810 | Wire and Cable Identification | Identification of wires and cables. |
+| | | 020-820 | Electrical Components Maintenance Practices | Maintenance practices for electrical components: degaussing, mounting trays, antenna covers and bonding. |
+| | | 020-830 | Electrical Components Maintenance Practices Junction Modules | Maintenance practices for junction modules. |
+| | | 020-840 | Modular Plug Connector | Maintenance practices for modular plug connectors. |
+| | | 020-850 | Soldering Procedures | Soldering procedures. |
+| | | 020-860 | Harness Ties | Harness ties. |
+| | | 020-870 | Harness and Electrical Connector Cleaning | Cleaning of harnesses and electrical connectors. |
+| | | 020-880 | EWIS Components Inspections | Inspections and checks of the components of the electrical wiring interconnection system. |
+| | 020-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 020-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: standard practices for high-voltage wiring, safe handling of energy-storage components, cryogenic lines and composite tanks, and high-current bonding and grounding. |
 
 #### 3.3.2 Chapter [`021`](020-029_Core-Aircraft-Systems/021_Air-Conditioning-Environmental-Control/README.md) — Air Conditioning Environmental Control
 
@@ -471,17 +471,17 @@ Table 19. Chapter 022 — Auto Flight
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 022 | | | Auto Flight | |
-| | 022-000 | | General | |
-| | 022-100 | | Autopilot | |
-| | | 022-110 | Flight Guidance and Control System | |
-| | 022-200 | | Speed Attitude Correction | |
-| | 022-300 | | Autothrust Power Management | |
-| | | 022-310 | Autothrust Function | |
-| | 022-400 | | System Monitor | |
-| | 022-500 | | Aerodynamic Load Alleviating | |
-| | 022-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 022-980 | Delta | |
+| 022 | | | Auto Flight | Automatic guidance and control of flight: autopilot, speed and attitude correction, autothrust, monitoring and the alleviation of aerodynamic loads. |
+| | 022-000 | | General | What applies to the chapter as a whole. |
+| | 022-100 | | Autopilot | Automatic control of the flight path and the attitude of the aircraft. |
+| | | 022-110 | Flight Guidance and Control System | The flight guidance and control system: the guidance panel, the autopilot and trim controls, and the servos and cables of the control surfaces. |
+| | 022-200 | | Speed Attitude Correction | Automatic correction of the speed and the attitude of the aircraft. |
+| | 022-300 | | Autothrust Power Management | Automatic command of power or thrust, independent of the energy source. |
+| | | 022-310 | Autothrust Function | The autothrust function: a command of power or thrust that does not depend on the energy source. |
+| | 022-400 | | System Monitor | Monitoring of the auto flight system. |
+| | 022-500 | | Aerodynamic Load Alleviating | Automatic alleviation of the aerodynamic loads on the airframe. |
+| | 022-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 022-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.3.4 Chapter [`023`](020-029_Core-Aircraft-Systems/023_Communications/README.md) — Communications
 
@@ -489,32 +489,32 @@ Table 20. Chapter 023 — Communications
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 023 | | | Communications | |
-| | 023-000 | | General | |
-| | 023-100 | | Speech Communications | |
-| | | 023-110 | HF Communication System | |
-| | | 023-120 | VHF Communication System | |
-| | | 023-140 | V UHF Communication System | |
-| | | 023-150 | SATCOM System | |
-| | 023-200 | | Data Transmission and Automatic Calling | |
-| | | 023-210 | SELCAL | |
-| | | 023-220 | Wireless Aircraft Data Link | |
-| | | 023-230 | Wireless Gatelink System | |
-| | | 023-240 | Communication Management Function | |
-| | | 023-250 | CPDLC | |
-| | 023-300 | | Passenger Address and Entertainment | |
-| | 023-400 | | Interphone | |
-| | 023-500 | | Audio Integrating | |
-| | | 023-510 | Airborne Audio System | |
-| | | 023-520 | Ramp Interphone | |
-| | | 023-530 | Audio and Video Monitoring | |
-| | 023-600 | | Static Discharging | |
-| | | 023-610 | Static Dischargers | |
-| | 023-700 | | Communication Antennas | |
-| | | 023-710 | Communication Antennas | |
-| | 023-800 | | Integrated Automatic Tuning | |
-| | 023-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 023-980 | Delta | |
+| 023 | | | Communications | Communication of the aircraft by speech and data, audio integration, static discharging, antennas and the tuning of radios. |
+| | 023-000 | | General | What applies to the chapter as a whole. |
+| | 023-100 | | Speech Communications | Voice communication with stations outside the aircraft. |
+| | | 023-110 | HF Communication System | Communication by high-frequency radio. |
+| | | 023-120 | VHF Communication System | Communication by very-high-frequency radio. |
+| | | 023-140 | V UHF Communication System | Communication by very- and ultra-high-frequency radio. |
+| | | 023-150 | SATCOM System | Communication by satellite, telephony included. |
+| | 023-200 | | Data Transmission and Automatic Calling | Transmission of data and automatic calling between the aircraft and the ground. |
+| | | 023-210 | SELCAL | Selective calling of the aircraft from the ground. |
+| | | 023-220 | Wireless Aircraft Data Link | The wireless data link of the aircraft. |
+| | | 023-230 | Wireless Gatelink System | Wireless exchange of data with the ground at the gate. |
+| | | 023-240 | Communication Management Function | Management of the communication radios and data links. |
+| | | 023-250 | CPDLC | Communication between controller and pilot by data link. |
+| | 023-300 | | Passenger Address and Entertainment | Announcements to the passengers and their entertainment. |
+| | 023-400 | | Interphone | Voice communication between stations on board. |
+| | 023-500 | | Audio Integrating | Integration of the audio of the communication and navigation systems for the crew. |
+| | | 023-510 | Airborne Audio System | The audio system that gives the crew the audio of communication and navigation. |
+| | | 023-520 | Ramp Interphone | Voice communication between the flight deck and the ground crew at stations around the aircraft. |
+| | | 023-530 | Audio and Video Monitoring | Monitoring of audio and video on board. |
+| | 023-600 | | Static Discharging | Discharge of static electricity from the airframe to the atmosphere. |
+| | | 023-610 | Static Dischargers | The static dischargers of the airframe. |
+| | 023-700 | | Communication Antennas | The antennas that serve the communication systems. |
+| | | 023-710 | Communication Antennas | The communication antennas and their installation. |
+| | 023-800 | | Integrated Automatic Tuning | Automatic, integrated tuning of the radios. |
+| | 023-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 023-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 #### 3.3.5 Chapter [`024`](020-029_Core-Aircraft-Systems/024_Electrical-Power/README.md) — Electrical Power
 
@@ -522,36 +522,36 @@ Table 21. Chapter 024 — Electrical Power
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 024 | | | Electrical Power | |
-| | 024-000 | | General | |
-| | 024-100 | | Generator Drive | |
-| | 024-200 | | Primary Power Generation | |
-| | | 024-210 | Generation Source Drive and Conditioning | |
-| | | 024-220 | Auxiliary Power Generation | |
-| | | 024-230 | Emergency Backup Power | |
-| | | 024-240 | Power Electronics Inversion | |
-| | | 024-250 | AC Conversion | |
-| | 024-300 | | DC Power Sourcing | |
-| | | 024-310 | DC Rectification | |
-| | | 024-330 | DC DC Conversion | |
-| | | 024-360 | Aircraft Energy Storage | |
-| | 024-400 | | External Ground Power | |
-| | | 024-410 | External DC Power | |
-| | | 024-420 | External AC Power | |
-| | 024-500 | | AC Electrical Load Distribution | |
-| | | 024-510 | AC Power Distribution | |
-| | | 024-520 | AC Circuit Breakers | |
-| | | 024-540 | AC Electrical Outlets | |
-| | 024-600 | | DC Electrical Load Distribution | |
-| | | 024-610 | DC Power Distribution | |
-| | | 024-640 | DC Circuit Breakers | |
-| | | 024-660 | DC Electrical Outlets | |
-| | 024-700 | | Electrical Wiring Harnesses | |
-| | | 024-710 | Multi System Harness 01 | |
-| | | 024-720 | Multi System Harness 02 | |
-| | | 024-730 | Wing Harness | |
-| | 024-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 024-980 | Delta | |
+| 024 | | | Electrical Power | Generation, storage, conversion and distribution of electrical power for the systems of the aircraft, from any energy source; the power of propulsion belongs to `070–079`. |
+| | 024-000 | | General | What applies to the chapter as a whole: the control panel, circuit breakers, relay supports and multi-system harnesses. |
+| | 024-100 | | Generator Drive | The drives that turn generators, where the architecture has them. |
+| | 024-200 | | Primary Power Generation | Generation of primary electrical power, whatever the technology of its source: output and control of the source, the generation control unit and the line contactor. |
+| | | 024-210 | Generation Source Drive and Conditioning | Conditioning of the power of the generation source, by rectifying or inverting it, and its interface with thermal management. |
+| | | 024-220 | Auxiliary Power Generation | Auxiliary electrical power from a source other than the primary one, with its control and contactors. |
+| | | 024-230 | Emergency Backup Power | Emergency and backup electrical power, from a battery or a ram-air turbine. |
+| | | 024-240 | Power Electronics Inversion | Inversion of DC into AC power by static inverters. |
+| | | 024-250 | AC Conversion | Conversion of AC power by converters. |
+| | 024-300 | | DC Power Sourcing | The sources of DC power for the systems. |
+| | | 024-310 | DC Rectification | Rectification of AC into DC power by transformer rectifier units. |
+| | | 024-330 | DC DC Conversion | Conversion between DC voltages. |
+| | | 024-360 | Aircraft Energy Storage | The batteries that store energy for the systems of the aircraft, apart from the storage of propulsion. |
+| | 024-400 | | External Ground Power | Supply of electrical power to the aircraft from a ground source. |
+| | | 024-410 | External DC Power | Supply of DC power from a ground source. |
+| | | 024-420 | External AC Power | Supply of AC power from a ground source. |
+| | 024-500 | | AC Electrical Load Distribution | Distribution of AC power to the loads. |
+| | | 024-510 | AC Power Distribution | Distribution of AC power through power distribution assemblies. |
+| | | 024-520 | AC Circuit Breakers | The circuit breakers of AC circuits. |
+| | | 024-540 | AC Electrical Outlets | The AC electrical outlets. |
+| | 024-600 | | DC Electrical Load Distribution | Distribution of DC power to the loads. |
+| | | 024-610 | DC Power Distribution | Distribution of DC power through power distribution assemblies. |
+| | | 024-640 | DC Circuit Breakers | The circuit breakers of DC circuits. |
+| | | 024-660 | DC Electrical Outlets | The DC electrical outlets. |
+| | 024-700 | | Electrical Wiring Harnesses | The wiring harnesses of electrical power. |
+| | | 024-710 | Multi System Harness 01 | A wiring harness that serves several systems; the first of two such nodes. |
+| | | 024-720 | Multi System Harness 02 | A wiring harness that serves several systems; the second of two such nodes. |
+| | | 024-730 | Wing Harness | The wiring harness of the wing. |
+| | 024-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 024-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: the high-voltage DC architecture of systems power and its power electronics, conversion from the bus of propulsion, recovery of regenerated power, management of the energy storage of systems and high-power ground charging; the bus and storage of propulsion belong to `070–079`. |
 
 #### 3.3.6 Chapter [`025`](020-029_Core-Aircraft-Systems/025_Equipment-Furnishings/README.md) — Equipment Furnishings
 
@@ -559,59 +559,59 @@ Table 22. Chapter 025 — Equipment Furnishings
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 025 | | | Equipment Furnishings | |
-| | 025-000 | | General and Composite Material Practices | |
-| | 025-100 | | Cockpit | |
-| | | 025-110 | Cockpit Seats | |
-| | | 025-120 | Cockpit Linings | |
-| | | 025-130 | Cockpit Consoles | |
-| | | 025-140 | Cockpit Floor Finishing | |
-| | 025-200 | | Passenger Cabin | |
-| | | 025-210 | Passenger Cabin Seats | |
-| | | 025-220 | Passenger Cabin Ceiling | |
-| | | 025-230 | Passenger Cabin Sidewall Panels | |
-| | | 025-240 | Passenger Cabin Floor Finish | |
-| | | 025-250 | Flight Attendant Panels | |
-| | | 025-260 | Closets Wardrobes | |
-| | | 025-270 | Partitions | |
-| | | 025-280 | Racks and Consoles | |
-| | | 025-290 | Cabin Tables | |
-| | 025-300 | | Galleys | |
-| | | 025-310 | Forward Galleys | |
-| | | 025-340 | Aft Galleys | |
-| | | 025-360 | Galley Electrical System | |
-| | | 025-370 | Galley Inserts | |
-| | | 025-380 | Bar | |
-| | 025-400 | | Lavatories | |
-| | | 025-410 | Forward Lavatories | |
-| | | 025-420 | Aft Lavatories | |
-| | | 025-430 | Toilet Unit | |
-| | | 025-440 | Lavatory Door Assembly | |
-| | | 025-450 | Lavatory Waste Disposal Door | |
-| | | 025-460 | Lavatory Items | |
-| | | 025-470 | Mid Lavatories | |
-| | | 025-480 | VIP Lavatories | |
-| | 025-500 | | Additional Compartments | |
-| | | 025-510 | Doors Compartments | |
-| | | 025-520 | Miscellaneous Compartment | |
-| | | 025-530 | Aft Baggage Compartment | |
-| | 025-600 | | Emergency | |
-| | | 025-610 | ELT System | |
-| | | 025-620 | Emergency Miscellaneous Equipment | |
-| | | 025-630 | Portable ELT System | |
-| | | 025-650 | Emergency Evacuation Slide System | |
-| | | 025-660 | Life Rafts System | |
-| | | 025-670 | Flight Attendant Demonstration Kit | |
-| | 025-700 | | Accessory Compartments | |
-| | 025-800 | | Insulation | |
-| | | 025-810 | Cockpit and Passenger Cabin Insulation | |
-| | | 025-820 | Sound Dampener System | |
-| | | 025-830 | Noise Treatment Felt System | |
-| | | 025-840 | Smoke Seal System | |
-| | | 025-850 | Soft Blue Sound Dampener System | |
-| | | 025-860 | Vibration Damper System | |
-| | 025-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 025-980 | Delta | |
+| 025 | | | Equipment Furnishings | Equipment and furnishings of the flight deck and the cabin, galleys, lavatories and compartments, emergency equipment and insulation. |
+| | 025-000 | | General and Composite Material Practices | What applies to the chapter as a whole, with the practices for repairing the composite and decorative materials of furnishings: damage assessment, core and ply repair, laminates, inserts, sealing and finishing. |
+| | 025-100 | | Cockpit | The furnishings of the flight deck and their laminate, honeycomb and polycarbonate parts. |
+| | | 025-110 | Cockpit Seats | The seats of the pilots and observers, with their actuators, headrests and controls. |
+| | | 025-120 | Cockpit Linings | The linings of the flight deck: ceiling, sidewalls, windshield surround, glareshield and bulkhead. |
+| | | 025-130 | Cockpit Consoles | The consoles of the flight deck, on each side and aft. |
+| | | 025-140 | Cockpit Floor Finishing | The floor finish of the flight deck. |
+| | 025-200 | | Passenger Cabin | The furnishings of the passenger cabin: overhead bins, stowage and closets, and monuments. |
+| | | 025-210 | Passenger Cabin Seats | The passenger seats and their parts: tables, headrests, armrests and legrests. |
+| | | 025-220 | Passenger Cabin Ceiling | The ceiling of the passenger cabin: passenger service units and their structure, ceiling panels and bins. |
+| | | 025-230 | Passenger Cabin Sidewall Panels | The sidewall panels of the passenger cabin. |
+| | | 025-240 | Passenger Cabin Floor Finish | The floor finish of the passenger cabin. |
+| | | 025-250 | Flight Attendant Panels | The control panels of the cabin crew, forward and aft, and their relays. |
+| | | 025-260 | Closets Wardrobes | Closets and wardrobes, where a programme fits them. |
+| | | 025-270 | Partitions | The partitions of the cabin: the flight deck bulkhead, its windscreens and the class dividers. |
+| | | 025-280 | Racks and Consoles | Racks and consoles of the cabin, such as equipment racks and workstations. |
+| | | 025-290 | Cabin Tables | Cabin, conference and executive tables, where a programme fits them. |
+| | 025-300 | | Galleys | The galleys, their equipment and their waste receptacles. |
+| | | 025-310 | Forward Galleys | The galleys in the forward part of the cabin. |
+| | | 025-340 | Aft Galleys | The galleys in the aft part of the cabin. |
+| | | 025-360 | Galley Electrical System | The electrical system of the galleys: control module and relays. |
+| | | 025-370 | Galley Inserts | The equipment inserted in the galleys, such as ovens, beverage makers, chillers, refrigerators and microwave ovens. |
+| | | 025-380 | Bar | A bar unit, where a programme fits one. |
+| | 025-400 | | Lavatories | The lavatories and their equipment. |
+| | | 025-410 | Forward Lavatories | The lavatories in the forward part of the cabin, crew lavatories included. |
+| | | 025-420 | Aft Lavatories | The lavatories in the aft part of the cabin. |
+| | | 025-430 | Toilet Unit | The toilet units and their shrouds, accessible versions included. |
+| | | 025-440 | Lavatory Door Assembly | The doors of the lavatories and their latches. |
+| | | 025-450 | Lavatory Waste Disposal Door | The doors of the waste disposal of the lavatories. |
+| | | 025-460 | Lavatory Items | The fittings of the lavatories, such as soap dispensers and mirrors. |
+| | | 025-470 | Mid Lavatories | The lavatories in the middle part of the cabin. |
+| | | 025-480 | VIP Lavatories | The lavatories of a VIP cabin, showers included, where a programme fits them. |
+| | 025-500 | | Additional Compartments | Compartments of the cabin other than galleys and lavatories. |
+| | | 025-510 | Doors Compartments | The doors of the compartments. |
+| | | 025-520 | Miscellaneous Compartment | Compartments with no other home in the chapter. |
+| | | 025-530 | Aft Baggage Compartment | The furnishings of the aft baggage compartment: bulkheads, linings, carpet, nets and shelves. |
+| | 025-600 | | Emergency | The emergency equipment of the aircraft. |
+| | | 025-610 | ELT System | The emergency locator transmitter system: the transmitter, its remote switch, antenna and battery, and its interface with navigation. |
+| | | 025-620 | Emergency Miscellaneous Equipment | Emergency equipment with no other home in the chapter, such as first-aid kits, flotation devices and defibrillators. |
+| | | 025-630 | Portable ELT System | The portable emergency locator transmitter. |
+| | | 025-650 | Emergency Evacuation Slide System | The evacuation slides and their systems. |
+| | | 025-660 | Life Rafts System | The life rafts and their systems. |
+| | | 025-670 | Flight Attendant Demonstration Kit | The kit with which the cabin crew demonstrates the safety equipment. |
+| | 025-700 | | Accessory Compartments | The furnishings of the accessory compartments. |
+| | 025-800 | | Insulation | Thermal and acoustic insulation of the flight deck and the cabin. |
+| | | 025-810 | Cockpit and Passenger Cabin Insulation | The insulation of the flight deck and the passenger cabin. |
+| | | 025-820 | Sound Dampener System | Sound dampening of the cabin. |
+| | | 025-830 | Noise Treatment Felt System | The felt that treats noise in the cabin. |
+| | | 025-840 | Smoke Seal System | The seals that stop smoke between compartments. |
+| | | 025-850 | Soft Blue Sound Dampener System | Sound dampening with a soft dampening material. |
+| | | 025-860 | Vibration Damper System | The dampers that reduce the vibration transmitted to the cabin. |
+| | 025-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 025-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: sustainable, recyclable and bio-based cabin materials, lightweight furnishings, the circularity and digital product passport of cabin materials, and the energy efficiency of galleys and inserts. |
 
 #### 3.3.7 Chapter [`026`](020-029_Core-Aircraft-Systems/026_Fire-Protection/README.md) — Fire Protection
 
@@ -619,27 +619,27 @@ Table 23. Chapter 026 — Fire Protection
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 026 | | | Fire Protection | |
-| | 026-000 | | General | |
-| | 026-100 | | Fire Smoke Detection | |
-| | | 026-110 | Propulsion Module Fire Overheat Detection | |
-| | | 026-120 | Auxiliary Power Module Fire Overheat Detection | |
-| | | 026-130 | Passenger Cabin Smoke Detection | |
-| | | 026-140 | Lavatory Smoke Detection | |
-| | | 026-150 | Cargo Compartment Smoke Detection | |
-| | | 026-160 | Recirculation Bay Smoke Detection | |
-| | | 026-170 | Landing Gear Bay Fire Detection | |
-| | | 026-180 | Electronic Equipment Rack Smoke Detection | |
-| | 026-200 | | Fire Extinguishing | |
-| | | 026-210 | Propulsion Module Fire Extinguishing | |
-| | | 026-220 | Auxiliary Power Module Fire Extinguishing | |
-| | | 026-230 | Cargo Compartment Fire Extinguishing | |
-| | | 026-240 | Portable Fire Extinguishing | |
-| | | 026-250 | Lavatory Auto Discharge Fire Extinguishing | |
-| | | 026-260 | Monument Auto Discharge Fire Extinguishing | |
-| | 026-300 | | Explosion Suppression | |
-| | 026-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 026-980 | Delta | |
+| 026 | | | Fire Protection | Detection of fire, smoke and overheat, fire extinguishing and explosion suppression, with the fire protection of the energy system. |
+| | 026-000 | | General | What applies to the chapter as a whole, the test of the system included. |
+| | 026-100 | | Fire Smoke Detection | Detection of fire and smoke, with the detector panel and the audible alert. |
+| | | 026-110 | Propulsion Module Fire Overheat Detection | Detection of fire and overheat in the propulsion modules. |
+| | | 026-120 | Auxiliary Power Module Fire Overheat Detection | Detection of fire and overheat in the auxiliary power module. |
+| | | 026-130 | Passenger Cabin Smoke Detection | Detection of smoke in the passenger cabin. |
+| | | 026-140 | Lavatory Smoke Detection | Detection of smoke in the lavatories. |
+| | | 026-150 | Cargo Compartment Smoke Detection | Detection of smoke in the cargo compartments. |
+| | | 026-160 | Recirculation Bay Smoke Detection | Detection of smoke in the bay of the recirculation equipment. |
+| | | 026-170 | Landing Gear Bay Fire Detection | Detection of fire in the landing gear bays. |
+| | | 026-180 | Electronic Equipment Rack Smoke Detection | Detection of smoke in the electronic equipment racks, with its test panel and cooling indication. |
+| | 026-200 | | Fire Extinguishing | Extinguishing of fire, with the extinguisher control panel. |
+| | | 026-210 | Propulsion Module Fire Extinguishing | Extinguishing of fire in the propulsion modules, with an agent and a method suited to the energy carrier. |
+| | | 026-220 | Auxiliary Power Module Fire Extinguishing | Extinguishing of fire in the auxiliary power module. |
+| | | 026-230 | Cargo Compartment Fire Extinguishing | Extinguishing of fire in the cargo compartments: bottles, discharge lines and nozzles, and controls. |
+| | | 026-240 | Portable Fire Extinguishing | The portable fire extinguishers. |
+| | | 026-250 | Lavatory Auto Discharge Fire Extinguishing | Automatic discharge of an extinguisher in the lavatories. |
+| | | 026-260 | Monument Auto Discharge Fire Extinguishing | Automatic discharge of an extinguisher in cabin monuments. |
+| | 026-300 | | Explosion Suppression | Prevention and suppression of explosions. |
+| | 026-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 026-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: fire protection of the energy system, safety-critical, namely detection of thermal runaway in energy storage, suppression and containment of its propagation, detection of leaks and fires of a flammable gaseous carrier, and protection against high-voltage arc faults. |
 
 #### 3.3.8 Chapter [`027`](020-029_Core-Aircraft-Systems/027_Flight-Control/README.md) — Flight Control
 
@@ -647,46 +647,46 @@ Table 24. Chapter 027 — Flight Control
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 027 | | | Flight Control | |
-| | 027-000 | | General | |
-| | 027-100 | | Aileron | |
-| | | 027-110 | Aileron Mechanical Components | |
-| | | 027-120 | Aileron Powered Actuation | |
-| | | 027-130 | Aileron Electrical System | |
-| | | 027-140 | Aileron Trim | |
-| | 027-200 | | Rudder | |
-| | | 027-210 | Rudder Mechanical Components | |
-| | | 027-220 | Rudder Powered Actuation | |
-| | | 027-230 | Rudder Electrical System | |
-| | | 027-240 | Rudder Trim | |
-| | 027-300 | | Elevator | |
-| | | 027-310 | Elevator Mechanical Components | |
-| | | 027-320 | Elevator Powered Actuation | |
-| | | 027-330 | Elevator Electrical System | |
-| | 027-400 | | Horizontal Stabilizer | |
-| | | 027-410 | Horizontal Stabilizer Mechanical Components | |
-| | | 027-430 | Horizontal Stabilizer Electrical System | |
-| | 027-500 | | Flap | |
-| | | 027-510 | Flap Mechanical Drive Line | |
-| | | 027-530 | Flap Electrical System | |
-| | 027-600 | | Spoilers and Air Brakes | |
-| | | 027-610 | Ground Spoiler Mechanical Components | |
-| | | 027-620 | Ground Spoiler Powered Actuation | |
-| | | 027-630 | Ground Spoiler Electrical System | |
-| | | 027-640 | Multifunction Spoiler Mechanical Components | |
-| | | 027-650 | Multifunction Spoiler Powered Actuation | |
-| | | 027-660 | Multifunction Spoiler Electrical System | |
-| | | 027-670 | Ventral Air Brake Mechanical Components | |
-| | | 027-680 | Ventral Air Brake Powered Actuation | |
-| | | 027-690 | Ventral Air Brake Electrical System | |
-| | 027-700 | | Flight Control System Functions and Protection | |
-| | | 027-710 | Flight Controls Electrical System | |
-| | | 027-720 | Stall Warning and Protection | |
-| | 027-800 | | Slat | |
-| | | 027-810 | Slat Mechanical Components | |
-| | | 027-830 | Slat Electrical System | |
-| | 027-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 027-980 | Delta | |
+| 027 | | | Flight Control | Control of the aircraft about its axes and of its lift and drag: the surfaces with their mechanical, powered and electrical parts, trim, flaps and slats, spoilers and air brakes, and the functions and protections of flight control. |
+| | 027-000 | | General | What applies to the chapter as a whole, with the wiring harness and the fault indication of flight controls. |
+| | 027-100 | | Aileron | Roll control by the ailerons. |
+| | | 027-110 | Aileron Mechanical Components | The mechanical components of aileron control: yoke, cables, feel unit, torque tube, sectors, pulleys, override and disconnect, and the surface. |
+| | | 027-120 | Aileron Powered Actuation | Powered actuation of the ailerons, hydraulic or electric as the programme binds it. |
+| | | 027-130 | Aileron Electrical System | The electrical system of the ailerons: the surface position sensors. |
+| | | 027-140 | Aileron Trim | Trim of the ailerons and its actuator. |
+| | 027-200 | | Rudder | Yaw control by the rudder. |
+| | | 027-210 | Rudder Mechanical Components | The mechanical components of rudder control: pedals, damper, feel unit and the surface. |
+| | | 027-220 | Rudder Powered Actuation | Powered actuation of the rudder, hydraulic or electric as the programme binds it. |
+| | | 027-230 | Rudder Electrical System | The electrical system of the rudder: position sensors, pedal adjustment and hinge-moment limiting. |
+| | | 027-240 | Rudder Trim | Trim of the rudder and its actuator. |
+| | 027-300 | | Elevator | Pitch control by the elevators. |
+| | | 027-310 | Elevator Mechanical Components | The mechanical components of elevator control: control column, damper, feel unit, torque tube, disconnect, rods and the surface. |
+| | | 027-320 | Elevator Powered Actuation | Powered actuation of the elevators, hydraulic or electric as the programme binds it. |
+| | | 027-330 | Elevator Electrical System | The electrical system of the elevators: position sensors, thrust compensation and tail-strike avoidance. |
+| | 027-400 | | Horizontal Stabilizer | Pitch trim by the horizontal stabilizer. |
+| | | 027-410 | Horizontal Stabilizer Mechanical Components | The mechanical components of the horizontal stabilizer: trim actuator, surface and automatic configuration trim. |
+| | | 027-430 | Horizontal Stabilizer Electrical System | The electrical system of the horizontal stabilizer: actuator control electronics, the pitch-trim switch and the actuator motor. |
+| | 027-500 | | Flap | Lift augmentation by the flaps. |
+| | | 027-510 | Flap Mechanical Drive Line | The mechanical drive line of the flaps: power-drive unit, actuators, gearboxes, torque tubes, supports, panels, rollers and skew detection. |
+| | | 027-530 | Flap Electrical System | The electrical system of the flaps: control lever, actuator control electronics, motor, and position and skew sensors. |
+| | 027-600 | | Spoilers and Air Brakes | Lift dumping and drag by spoilers and air brakes. |
+| | | 027-610 | Ground Spoiler Mechanical Components | The mechanical components of the ground spoilers: panels and sensor targets. |
+| | | 027-620 | Ground Spoiler Powered Actuation | Powered actuation of the ground spoilers, hydraulic or electric as the programme binds it. |
+| | | 027-630 | Ground Spoiler Electrical System | The electrical system of the ground spoilers: the proximity sensors. |
+| | | 027-640 | Multifunction Spoiler Mechanical Components | The mechanical components of the multifunction spoilers: the panels. |
+| | | 027-650 | Multifunction Spoiler Powered Actuation | Powered actuation of the multifunction spoilers, hydraulic or electric as the programme binds it. |
+| | | 027-660 | Multifunction Spoiler Electrical System | The electrical system of the multifunction spoilers: position sensors and the speed-brake handle. |
+| | | 027-670 | Ventral Air Brake Mechanical Components | The mechanical components of the ventral air brake: the panel. |
+| | | 027-680 | Ventral Air Brake Powered Actuation | Powered actuation of the ventral air brake, hydraulic or electric as the programme binds it. |
+| | | 027-690 | Ventral Air Brake Electrical System | The electrical system of the ventral air brake: position sensor and command relay. |
+| | 027-700 | | Flight Control System Functions and Protection | The functions of the flight control system and its protections of the flight envelope. |
+| | | 027-710 | Flight Controls Electrical System | The electrical system of flight controls: flight control modules, actuator control electronics, the trim panel and the backup power of fly-by-wire. |
+| | | 027-720 | Stall Warning and Protection | Warning of and protection against stall, by stick shaker and stick pusher. |
+| | 027-800 | | Slat | Lift augmentation by the slats. |
+| | | 027-810 | Slat Mechanical Components | The mechanical components of the slats: power-drive unit, actuators, gearboxes, torque tubes, supports, panels and skew detection. |
+| | | 027-830 | Slat Electrical System | The electrical system of the slats: skew and position sensors, motor and harness. |
+| | 027-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 027-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: the more-electric architecture of flight-control actuation, electro-hydrostatic and electro-mechanical, and the supply of actuator power from the high-voltage DC bus of `024-980`. |
 
 #### 3.3.9 Chapter [`028`](020-029_Core-Aircraft-Systems/028_Energy-Carrier-Storage-and-Distribution/README.md) — Energy Carrier Storage and Distribution
 
@@ -694,29 +694,29 @@ Table 25. Chapter 028 — Energy Carrier Storage and Distribution
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 028 | | | Energy Carrier Storage and Distribution | |
-| | 028-000 | | General | |
-| | 028-100 | | Energy Carrier Storage | |
-| | | 028-110 | Primary Storage Unit | |
-| | | 028-120 | Storage Venting Conditioning | |
-| | | 028-130 | Auxiliary Storage Unit | |
-| | | 028-140 | Auxiliary Storage Venting Conditioning | |
-| | | 028-150 | Energy Carrier Terminal Vent Path | |
-| | 028-200 | | Energy Carrier Distribution | |
-| | | 028-210 | Propulsion Feed Delivery | |
-| | | 028-220 | Auxiliary Power Feed Delivery | |
-| | | 028-230 | Pressure Replenishment | |
-| | | 028-240 | Gravity Manual Replenishment | |
-| | | 028-250 | Energy Pump Converter Wiring Connectors | |
-| | | 028-260 | Energy Transfer and Balancing | |
-| | 028-400 | | Energy Carrier Quantity and State Indication | |
-| | | 028-410 | Electrical Quantity State Indication SoC | |
-| | | 028-420 | Direct Level Indication | |
-| | | 028-430 | Energy Carrier Temperature Indication | |
-| | | 028-440 | Low Energy Level Warning | |
-| | 028-600 | | Leak and Permeation Detection | |
-| | 028-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 028-980 | Delta | |
+| 028 | | | Energy Carrier Storage and Distribution | Storage of the energy carrier, its delivery to propulsion and auxiliary power, its replenishment, transfer and balancing, the indication of its quantity and state, and the detection of its leaks, whatever the carrier. |
+| | 028-000 | | General | What applies to the chapter as a whole. |
+| | 028-100 | | Energy Carrier Storage | Storage of the energy carrier on board: the primary and auxiliary storage units, their venting and conditioning, and the terminal vent path. |
+| | | 028-110 | Primary Storage Unit | The primary unit that stores the energy carrier on board. |
+| | | 028-120 | Storage Venting Conditioning | Venting and conditioning of the primary storage. |
+| | | 028-130 | Auxiliary Storage Unit | An auxiliary unit that stores the energy carrier in addition to the primary storage. |
+| | | 028-140 | Auxiliary Storage Venting Conditioning | Venting and conditioning of the auxiliary storage. |
+| | | 028-150 | Energy Carrier Terminal Vent Path | The terminal segment of the venting route, from the aircraft-side interface of the storage venting to the discharge outside. |
+| | 028-200 | | Energy Carrier Distribution | Distribution of the energy carrier from storage to its users, with its replenishment, transfer and balancing. |
+| | | 028-210 | Propulsion Feed Delivery | Delivery of the energy carrier from storage to propulsion. |
+| | | 028-220 | Auxiliary Power Feed Delivery | Delivery of the energy carrier to the auxiliary power source. |
+| | | 028-230 | Pressure Replenishment | Replenishment of the energy carrier under pressure from a ground source, or its equivalent for the carrier. |
+| | | 028-240 | Gravity Manual Replenishment | Replenishment of the energy carrier by gravity or by hand, where the carrier allows it. |
+| | | 028-250 | Energy Pump Converter Wiring Connectors | The wiring and connectors of the pumps and converters that move the energy carrier. |
+| | | 028-260 | Energy Transfer and Balancing | Transfer of the energy carrier between storage units, and the balancing of their contents. |
+| | 028-400 | | Energy Carrier Quantity and State Indication | Indication of the quantity and state of the energy carrier: electrical state of charge, direct level, temperature and low-level warning. |
+| | | 028-410 | Electrical Quantity State Indication SoC | Indication of the electrical quantity and state of the energy carrier, the state of charge included. |
+| | | 028-420 | Direct Level Indication | Direct indication of the level of the energy carrier, read on the storage. |
+| | | 028-430 | Energy Carrier Temperature Indication | Indication of the temperature of the energy carrier. |
+| | | 028-440 | Low Energy Level Warning | Warning of a low level of the energy carrier. |
+| | 028-600 | | Leak and Permeation Detection | Detection of leaks of the energy carrier and of its permeation through the walls of storage and lines. |
+| | 028-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 028-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]: management of the energy carrier with no fuel analogue, safety-critical, namely cell and module management, monitoring of state of health, control of cryogenic boil-off, protection in charge and discharge, and the interface with thermal management. |
 
 #### 3.3.10 Chapter [`029`](020-029_Core-Aircraft-Systems/029_Actuation-and-Utility-Power/README.md) — Actuation and Utility Power
 
@@ -724,23 +724,23 @@ Table 26. Chapter 029 — Actuation and Utility Power
 
 | Chapter | Group | Subdivision | Title | Definition |
 |---|---|---|---|---|
-| 029 | | | Actuation and Utility Power | |
-| | 029-000 | | General | |
-| | 029-100 | | Main Power Generation | |
-| | | 029-110 | Primary Power Systems | |
-| | | 029-120 | Tertiary Power System | |
-| | | 029-130 | Ground Service Connections | |
-| | 029-300 | | Indicating | |
-| | | 029-310 | Pressure State Indicating | |
-| | | 029-320 | Quantity Indicating | |
-| | | 029-330 | Temperature Indicating | |
-| | 029-900 | | Chapter Closure Evidence Glossary and Register | |
-| | | 029-910 | Distributed Electric Actuation Power | |
-| | | 029-920 | Distributed Electric Actuation and Utility Power | |
-| | | 029-930 | Local EHA Hydraulic Loop | |
-| | | 029-950 | Utility Actuation Electric Power | |
-| | | 029-970 | Actuation Power Conditioning from HVDC | |
-| | | 029-980 | Delta | |
+| 029 | | | Actuation and Utility Power | Power for actuation and utilities: its generation, from a central hydraulic system or from distributed electric power, its ground connections and its indication. |
+| | 029-000 | | General | What applies to the chapter as a whole. |
+| | 029-100 | | Main Power Generation | Generation of the main power for actuation, whatever its medium. |
+| | | 029-110 | Primary Power Systems | The primary systems that supply actuation power, a retained hydraulic circuit included. |
+| | | 029-120 | Tertiary Power System | The tertiary system that supplies actuation power, a retained backup circuit included. |
+| | | 029-130 | Ground Service Connections | The ground connections for servicing and testing the actuation power systems. |
+| | 029-300 | | Indicating | Indication of the state of the actuation power systems: pressure, quantity and temperature. |
+| | | 029-310 | Pressure State Indicating | Indication of the pressure or state of the actuation power systems. |
+| | | 029-320 | Quantity Indicating | Indication of the quantity held in the actuation power systems, where they hold a fluid. |
+| | | 029-330 | Temperature Indicating | Indication of the temperature of the actuation power systems. |
+| | 029-900 | | Chapter Closure Evidence Glossary and Register | The closure group of the chapter: its classes of evidence, its glossary and its register, as `000-050` defines it. |
+| | | 029-910 | Distributed Electric Actuation Power | Electric power distributed to the flight-control actuators, electro-hydrostatic and electro-mechanical, from the high-voltage DC bus. |
+| | | 029-920 | Distributed Electric Actuation and Utility Power | Distributed electric power for actuation and utilities as a whole: power drawn from the high-voltage DC bus of `024-980` and conditioned for flight-control actuation (`027-980`) and for utility actuation such as landing gear, brakes and doors. |
+| | | 029-930 | Local EHA Hydraulic Loop | A local hydraulic loop of an electro-hydrostatic actuator, or a single backup circuit, where a programme retains one; empty in a fully more-electric configuration. |
+| | | 029-950 | Utility Actuation Electric Power | Electric power for utility actuation, drawn from the high-voltage DC bus. |
+| | | 029-970 | Actuation Power Conditioning from HVDC | Conditioning of actuation power from the high-voltage DC bus of systems power. |
+| | | 029-980 | Delta | Topics of the chapter that ATA does not cover, tagged [G]. |
 
 ### 3.4 Master range [`030–039`](030-039_Protection-and-Mechanical-Systems/README.md) — Protection and Mechanical Systems
 
@@ -2687,10 +2687,35 @@ One row for each chapter that holds a definition: its state, the date of draftin
 
 | Chapter | State | Drafted | Sources |
 |---|---|---|---|
+| 000 | proposed | 2026-12-09 | Plane 2. The READMEs of `000`, `000-000`, `000-010`, `000-020`, `000-030`, `000-040`, `000-050`, `000-060`, `000-070`, `000-080`, `000-090`, `000-400`, `000-410`, `000-420`, `000-430`, `000-440`, `000-450`, `000-460`, `000-470`, `000-480` and `000-490` in this repository, which the definitions follow. Q-plus-A at `4da4efd`: the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `000-100`, `000-200` and `000-300`. |
+| 001 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 001](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/001_Maintenance-Policy) and the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `001-100`, `001-200` and `001-300`. |
+| 002 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 002](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/002_Operations) and the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `002-200` and `002-300`. |
+| 003 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 003](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/003_Support) and the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `003-100`, `003-200` and `003-300`. |
+| 004 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 004](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/004_Airworthiness-Limitations) and the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `004-100`, `004-200` and `004-300`. |
+| 005 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 005](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/005_Time-Limits-and-Maintenance-Checks) and the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `005-100`, `005-200` and `005-500`. |
+| 006 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 006](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/006_Dimensions-and-Areas) and the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `006-100`, `006-200` and `006-300`. |
+| 007 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 007](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/007_Lifting-and-Shoring) and the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `007-100`, `007-200` and `007-500`. |
+| 008 | proposed | 2026-12-09 | Plane 2. The worked example of `008-200` in `studies/stost/templates/examples`. Q-plus-A at `4da4efd`: the [doctrine of chapter 008](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/008_Levelling-and-Weighing) and the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `008-100` and `008-300`. |
+| 009 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 009](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/009_Towing-and-Taxiing) and the [register of master range 000–009](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/000-009_General-Information-and-Service/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `009-100` and `009-200`. |
+| 010 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 010](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/010_Parking-Mooring-Storage-and-Return-to-Service) and the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `010-200` and `010-300`. |
+| 011 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 011](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/011_Placards-and-Markings) and the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `011-100`, `011-200`, `011-210`, `011-230`, `011-300`, `011-310`, `011-320`, `011-330` and `011-600`. |
+| 012 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 012](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/012_Servicing) and the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `012-100`, `012-120`, `012-140`, `012-150`, `012-200`, `012-210`, `012-220`, `012-240`, `012-250`, `012-300` and `012-310`. |
+| 017 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `017`, `017-100`, `017-200`, `017-300`, `017-400`, `017-500` and `017-600`. |
+| 018 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [register of master range 010–019](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/010-019_Ground-Handling-and-Servicing/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `018`, `018-100`, `018-200`, `018-300`, `018-400`, `018-500` and `018-600`. |
+| 020 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 020](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/020_Standard-Maintenance-Practices) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `020-200`, `020-300`, `020-400`, `020-500`, `020-510`, `020-520`, `020-600`, `020-670`, `020-700`, `020-800`, `020-810`, `020-850`, `020-860` and `020-870`. |
 | 021 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [README of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md) §1, §4 and notes c-2110, c-2150, c-2151 and c-2162; the [README of chapter 021](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/021_Air-Conditioning-Environmental-Control/README.md) and those of its nodes `021-100`, `021-510` and `021-900`, whose content the Delta `021-980` holds. [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for `021-000`, `021-900` and `021-980`. Heritage names and configuration details of the source left out. |
+| 022 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 022](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/022_Auto-Flight) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `022-100`, `022-200`, `022-400` and `022-500`. |
+| 023 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 023](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/023_Communications) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `023-100`, `023-110`, `023-120`, `023-140`, `023-200`, `023-210`, `023-220`, `023-230`, `023-240`, `023-250`, `023-300`, `023-400`, `023-500`, `023-510`, `023-520`, `023-530`, `023-600`, `023-610`, `023-700`, `023-710` and `023-800`. |
+| 024 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 024](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/024_Electrical-Power) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `024-100`, `024-300`, `024-330`, `024-400`, `024-410`, `024-420`, `024-500`, `024-520`, `024-540`, `024-600`, `024-640`, `024-660` and `024-700`. |
+| 025 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 025](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/025_Equipment-Furnishings) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `025-140`, `025-230`, `025-240`, `025-310`, `025-340`, `025-400`, `025-450`, `025-470`, `025-500`, `025-510`, `025-520`, `025-600`, `025-630`, `025-650`, `025-660`, `025-670`, `025-700`, `025-800`, `025-810`, `025-820`, `025-830`, `025-840`, `025-850` and `025-860`. |
+| 026 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 026](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/026_Fire-Protection) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `026-130`, `026-150`, `026-160`, `026-170`, `026-240`, `026-260` and `026-300`. |
+| 027 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 027](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/027_Flight-Control) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `027-100`, `027-200`, `027-300`, `027-400`, `027-500`, `027-600`, `027-700` and `027-800`. |
+| 028 | proposed | 2026-12-09 | Plane 2. The worked example of `028-150` in `studies/stost/templates/examples`. Q-plus-A at `4da4efd`: the [doctrine of chapter 028](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/028_Energy-Carrier-Storage-and-Distribution) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. From the title and the place in the tree only: `028-600`. |
+| 029 | proposed | 2026-12-09 | Plane 2. Q-plus-A at `4da4efd`: the [doctrine of chapter 029](https://github.com/AmedeoPelliccia/q-plus-a/tree/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/029_Actuation-and-Utility-Power) and the [register of master range 020–029](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q%2BATLANTIDE/000-099_S-ATLAS/020-029_Core-Aircraft-Systems/README.md). [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) for the general group, the closure group and the Delta. |
 
 ## Change log
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1.0 | 2026-12-09 | First issue: the breakdown of the tree, and the definitions of chapter 021 as a pilot |
+| 0.2.0 | 2026-12-09 | Definitions drafted for 25 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
