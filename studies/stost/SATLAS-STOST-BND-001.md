@@ -69,7 +69,7 @@ D-S1–D-S8 are working positions for this pilot. They cover decision identity, 
 
 ## 5. Band register
 
-Version 0.3.0 extends the binding for the band research of wave W1, recorded in [SATLAS-RES-BAND-001](../research/band/SATLAS-RES-BAND-001_common-sources_v0.3.0_2026-12-09.md). The [band register](../research/band/stost_band.yaml) and its [views](../research/band/stost_band_views.md) embed this version. The pilot register stays on 0.2.0, valid and unchanged, with the digests that STOST-TEST-A6-001 certifies.
+Version 0.3.0 extends the binding for the band research of wave W1, recorded in [SATLAS-RES-BAND-001](../research/band/SATLAS-RES-BAND-001_common-sources_v0.4.0_2026-12-09.md). The [band register](../research/band/stost_band.yaml) and its [views](../research/band/stost_band_views.md) embed this version. The pilot register stays on 0.2.0, valid and unchanged, with the digests that STOST-TEST-A6-001 certifies.
 
 | Change | Content |
 |---|---|
