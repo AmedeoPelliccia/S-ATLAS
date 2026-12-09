@@ -7,7 +7,7 @@ group: "000-000"
 role: pointer
 agnostic: true
 status: draft
-version: "0.1.0"
+version: "0.1.1"
 date: "2026-12-09"
 ---
 
@@ -15,7 +15,7 @@ date: "2026-12-09"
 
 **Subdivision** of group [`000-000`](../README.md) · **Role:** pointer · **Status:** draft
 
-The SToST method and the README templates live in `studies/`, as proposals not yet ratified. This page says what SToST is and which template to take.
+The SToST method and the README model, ratified by the authority on 2026-12-09, live in `studies/`, with the README templates. This page says what SToST is and which template to take.
 
 ## What SToST is
 
@@ -39,7 +39,7 @@ Example: the root README lists the [references common to the whole band](../../.
 
 ## Profiles and templates
 
-A home README answers the question of its profile. Take the template of the node's primary profile. A mixed node with children gives each profile to the child that is its home and keeps scope, boundaries and the shared core; a mixed leaf adds the minimal sections of its secondary profile, or a pointer to their home.
+A home README answers the question of its profile. Take the template of the node's primary profile. A mixed node with children gives each profile to the child that is its home and keeps scope, boundaries and the shared core; a mixed leaf takes a secondary profile only when it brings a question that the primary does not answer, and then adds its minimal sections or a pointer to their home.
 
 | Profile | Question the README answers | Example node | Template |
 |---|---|---|---|
@@ -60,4 +60,4 @@ Index and pointer READMEs need no template: an index lists its children, a point
 2. Replace each line in italics with the answer. State the need; values and applicability belong to the programme.
 3. Record each external source in the SToST register. In the begin marker, set the node's code and the paths of the register and views, written from the repository root. Then run `python3 studies/stost/stost_check.py <register> --project-apply .` to write the block.
 
-Sources of this page, all plane 2 and not ratified: [method](../../../../studies/stost/STOST-SPEC-001.md) · [S-ATLAS binding](../../../../studies/stost/SATLAS-STOST-BND-001.md) · [README model](../../../../studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md) · [research brief](../../../../studies/research/SATLAS-RES-BRF-001_chapter-research-brief_v0.4.0_2026-12-09.md)
+Sources of this page, all plane 2, ratified by the authority on 2026-12-09: [method](../../../../studies/stost/STOST-SPEC-001.md) · [S-ATLAS binding](../../../../studies/stost/SATLAS-STOST-BND-001.md) · [README model](../../../../studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md) · [research brief](../../../../studies/research/SATLAS-RES-BRF-001_chapter-research-brief_v0.4.0_2026-12-09.md)
