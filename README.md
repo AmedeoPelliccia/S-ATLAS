@@ -78,7 +78,7 @@ To document a node, start from [`000-090` — SToST and Node README Templates](0
 | [`080–089`](080-089_Alternative-and-Quantum-Propulsion/README.md) | Alternative and Quantum Propulsion |
 | [`090–099`](090-099_Type-Specific-Architectures-and-Expansion/README.md) | Type-Specific Architectures and Expansion |
 
-[INDEX.md](INDEX.md) lists every folder of the tree, with a link to its README.
+[INDEX.md](INDEX.md) lists every folder of the tree, with a link to its README. [DEFINITIONS.md](DEFINITIONS.md) gives each chapter, group and subdivision a short definition, one table per chapter in the layout of S1000D Issue 7, Chap 8.2.5; the definitions are proposed and written chapter by chapter.
 
 S-ATLAS is a Q+ATLANTIDE schema. ASD S-Series specifications are separate publications.
 

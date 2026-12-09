@@ -4,6 +4,8 @@ Every coded folder of this repository, with a link to its README. [`tools/build_
 
 1869 coded folders: 10 master ranges, 95 chapters, 803 groups and 961 subdivisions. 1838 of them are stubs, not yet audited.
 
+A short definition of every chapter, group and subdivision, one table per chapter: [DEFINITIONS.md](DEFINITIONS.md).
+
 Up: [S-ATLAS](README.md)
 
 <details>

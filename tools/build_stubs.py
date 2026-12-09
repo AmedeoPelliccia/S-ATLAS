@@ -34,7 +34,7 @@ import subprocess
 import sys
 import urllib.parse
 
-VERSION = "0.3.0"
+VERSION = "0.3.1"
 SOURCE_REPO = "https://github.com/AmedeoPelliccia/q-plus-a/tree"
 SOURCE_BAND = "01_OPTIONS_ARCHITECTURE/01-03_TECHNOLOGIES/01-03-01_Q+ATLANTIDE/000-099_S-ATLAS"
 TITLE = r"[A-Za-z0-9][A-Za-z0-9-]*"
@@ -188,6 +188,8 @@ def build_index(root):
             "[`tools/build_stubs.py`](tools/build_stubs.py) writes this file from the folders: do not edit it by hand.", "",
             f"{folders} coded folders: {len(ranges)} master ranges, {total['chapter']} chapters, {total['group']} groups "
             f"and {total['subdivision']} subdivisions. {stubs} of them are stubs, not yet audited.", "",
+            "A short definition of every chapter, group and subdivision, one table per chapter: "
+            "[DEFINITIONS.md](DEFINITIONS.md).", "",
             "Up: [S-ATLAS](README.md)", ""]
     return "\n".join(head + body)
 

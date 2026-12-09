@@ -1,0 +1,188 @@
+# Generated 2026-12-09 - Claude Opus 5.5 - tests of tools/build_definitions.py
+# Revised 2026-12-09 - Claude Opus 5.5 - the two columns generated from the SToST registers
+"""Run from the repository root: python3 -B tools/test_build_definitions.py"""
+import contextlib
+import io
+import pathlib
+import shutil
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import build_definitions as bd  # noqa: E402
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+PARTS = ("000-009_General-Information-and-Service", "008_Levelling-and-Weighing", "008-200_Levelling",
+         "008-210_Levelling-Points")
+
+
+class Definitions(unittest.TestCase):
+    def setUp(self):
+        self.root = pathlib.Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.root)
+        self.root.joinpath(*PARTS).mkdir(parents=True)
+        self.file = self.root / bd.FILE
+
+    def apply(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return bd.main([str(self.root), "--apply", "--date", "2026-12-09"])
+
+    def edit(self, old, new):
+        text = self.file.read_text(encoding="utf-8")
+        self.assertEqual(text.count(old), 1, old)
+        self.file.write_text(text.replace(old, new), encoding="utf-8")
+
+    def define(self):
+        self.apply()
+        self.edit("| | 008-200 | | Levelling | |", "| | 008-200 | | Levelling | Levelling of the aircraft. |")
+        self.edit("| Chapter | State | Drafted | Sources |\n|---|---|---|---|\n",
+                  "| Chapter | State | Drafted | Sources |\n|---|---|---|---|\n| 008 | proposed | 2026-12-09 | Doctrine |\n")
+
+    def test_the_repository_file_is_current(self):
+        self.assertEqual(bd.problems(ROOT), [])
+
+    def test_a_run_keeps_what_a_person_wrote(self):
+        self.define()
+        self.edit('version: "0.1.0"', 'version: "0.2.0"')
+        before = self.file.read_text(encoding="utf-8")
+        self.apply()
+        self.assertEqual(self.file.read_text(encoding="utf-8"), before)
+        self.assertEqual(bd.problems(self.root), [])
+
+    def test_a_new_folder_adds_a_blank_row_and_keeps_the_rest(self):
+        self.define()
+        self.root.joinpath(*PARTS[:3], "008-220_Weighing-Points").mkdir()
+        self.assertIn("differs", " ".join(bd.problems(self.root)))
+        self.apply()
+        text = self.file.read_text(encoding="utf-8")
+        self.assertIn("| | | 008-220 | Weighing Points | |", text)
+        self.assertIn("| | 008-200 | | Levelling | Levelling of the aircraft. |", text)
+        self.assertEqual(bd.problems(self.root), [])
+
+    def test_a_definition_without_its_folder_stops_the_run(self):
+        self.define()
+        self.root.joinpath(*PARTS).rmdir()
+        self.root.joinpath(*PARTS[:3]).rmdir()
+        with self.assertRaises(SystemExit) as stop:
+            self.apply()
+        self.assertIn("008-200", str(stop.exception))
+        self.assertNotIn("008-210", str(stop.exception))  # a blank row holds nothing to lose
+        self.assertIn("Levelling of the aircraft.", self.file.read_text(encoding="utf-8"))
+
+    def test_a_pipe_in_a_definition_stops_the_run(self):
+        self.define()
+        self.edit("Levelling of the aircraft. |", "Levelling | of the aircraft. |")
+        with self.assertRaises(SystemExit):
+            self.apply()
+
+    def test_the_rules_of_a_definition_are_checked(self):
+        self.define()
+        self.edit("Levelling of the aircraft.", "Levelling of the aircraft at TRL 6.")
+        self.assertTrue(any("'TRL'" in p for p in bd.problems(self.root)))
+        self.edit("| 008 | proposed | 2026-12-09 | Doctrine |\n", "")
+        self.assertTrue(any("no row in section 4" in p for p in bd.problems(self.root)))
+
+    def test_a_source_row_needs_a_state_a_date_and_a_definition(self):
+        self.define()
+        self.edit("| 008 | proposed | 2026-12-09 |", "| 008 | draft | 2026-02-30 |")
+        self.assertTrue(any("needs a state" in p for p in bd.problems(self.root)))
+        self.edit("Levelling of the aircraft. |", "|")
+        self.assertTrue(any("no definition" in p for p in bd.problems(self.root)))
+
+    def test_an_escaped_pipe_in_a_definition_is_reported(self):
+        self.define()
+        self.edit("Levelling of the aircraft.", r"Levelling \| of the aircraft.")
+        self.assertTrue(any("holds '|'" in p for p in bd.problems(self.root)))
+
+    def test_without_a_register_every_node_is_to_be_examined(self):
+        self.define()
+        self.assertIn("| | 008-200 | | Levelling | Levelling of the aircraft. | To be examined | To be examined |",
+                      self.file.read_text(encoding="utf-8"))
+
+    def test_a_file_of_version_0_2_0_is_read_and_rewritten(self):
+        self.define()
+        current = self.file.read_text(encoding="utf-8")
+        old = current.replace(bd.HEAD_DEFS + "\n|---|---|---|---|---|---|---|", bd.HEAD_DEFS_V02 + "\n|---|---|---|---|---|")
+        old = old.replace(" | To be examined | To be examined |", " |")
+        self.assertNotIn("| To be examined |", old)  # the rows have five cells again
+        self.file.write_text(old, encoding="utf-8")
+        self.apply()
+        self.assertEqual(self.file.read_text(encoding="utf-8"), current)
+
+
+class Columns(unittest.TestCase):
+    """The last two columns, from a copy of the pilot register on a tree that holds its nodes."""
+    PILOT = ("studies/stost/stost_check.py", "studies/stost/stost_pilot.yaml", "studies/stost/stost_views.md")
+
+    def setUp(self):
+        self.root = pathlib.Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.root)
+        for rel in self.PILOT:
+            (self.root / rel).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(ROOT / rel, self.root / rel)
+        register = self.root / self.PILOT[1]
+        st = bd.checker(self.root)
+        for node in st.yaml.safe_load(register.read_text(encoding="utf-8"))["binding"]["nodes"].values():
+            if node["path"] != "README.md":
+                (self.root / node["path"]).parent.mkdir(parents=True, exist_ok=True)
+        self.file = self.root / bd.FILE
+        self.apply()
+
+    def apply(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return bd.main([str(self.root), "--apply", "--date", "2026-12-09"])
+
+    def cells(self, code):
+        rows = [c for c in map(bd.cells, self.file.read_text(encoding="utf-8").split("\n")) if c and code in c[:3]]
+        self.assertEqual(len(rows), 1, code)
+        return rows[0]
+
+    def test_decisions_and_references_of_a_node(self):
+        row = self.cells("012-110")
+        self.assertEqual(len(row), 7)
+        self.assertIn("**LC-B** — Which provisions should the design reserve for replenishment interfaces? (S01)", row[5])
+        self.assertIn("**LC-I** — Who defines the ramp safety zone and verifies the interface with the airport? (S03)",
+                      row[5])
+        self.assertEqual(row[5].count("**LC-I**"), 2)  # two questions at one stage stay two
+        self.assertIn("**Joint industry report** · EUROCAE / SAE International · EUROCAE ER-034 / SAE AIR8466 · "
+                      "[S01](studies/stost/stost_views.md#s01)", row[6])
+        self.assertIn("[S02](studies/stost/stost_views.md#s02) · finding G2 open", row[6])
+        self.assertEqual(bd.problems(self.root), [])
+
+    def test_a_candidate_stays_out_and_a_reviewed_inheritance_shows(self):
+        self.assertNotIn("E01", " ".join(self.cells("000-470")))
+        row = self.cells("028-110")
+        self.assertIn("(P01)", row[5])
+        self.assertIn("[P01](studies/stost/stost_views.md#p01) · from `028-100`", row[6])
+        self.assertIn("(P02, P03)", row[5])
+
+    def test_a_node_without_decisions_is_to_be_examined(self):
+        self.assertEqual(self.cells("012-100")[5:], [bd.TO_EXAMINE, bd.TO_EXAMINE])
+        row = self.cells("024-360")
+        self.assertEqual(row[5], bd.TO_EXAMINE)
+        self.assertTrue(row[6].startswith("Open finding G4a, technical evidence: "))
+
+    def test_a_change_of_the_register_is_seen(self):
+        register = self.root / self.PILOT[1]
+        text = register.read_text(encoding="utf-8")
+        old = "Which provisions should the design reserve for replenishment interfaces?"
+        self.assertEqual(text.count(old), 1)
+        register.write_text(text.replace(old, "Which provisions should the design reserve for the interface?"),
+                            encoding="utf-8")
+        self.assertIn("differs", " ".join(bd.problems(self.root)))
+        self.apply()
+        self.assertIn("reserve for the interface? (S01)", self.cells("012-110")[5])
+        self.assertEqual(bd.problems(self.root), [])
+
+    def test_a_node_of_a_register_missing_from_the_tree_is_reported(self):
+        node = self.root / "010-019_Ground-Handling-and-Servicing/012_Servicing/012-100_Replenishing/012-110_Energy-Carrier-Servicing"
+        node.rmdir()
+        self.assertTrue(any("at 012-110, which is not a node of the tree" in p for p in bd.problems(self.root)))
+
+    def test_a_cell_splits_only_on_pipes_that_are_not_escaped(self):
+        self.assertEqual(bd.cells(r"| a \| b | c |"), [r"a \| b", "c"])
+
+
+if __name__ == "__main__":
+    unittest.main()
