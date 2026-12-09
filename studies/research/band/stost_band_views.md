@@ -3,7 +3,7 @@
 
 Document ID `SATLAS-STOST-BND-001` · Version `0.5.0` · Generated views · Draft
 Method `STOST-SPEC-001` v0.2.1 · Snapshot 2026-12-09
-Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `70b1d3f2c38538e91a3bdab56fdc1442fab24841a976e2b88240ebe5dca48aea`
+Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `6303afcba2442cfccb165e22e14208c619eb48d1984703814d88dd1b710735be`
 Taxonomy S-ATLAS at `5246b891c6e7367fe83a1c7177d5f29faecd2edf`
 
 Use the reference in the last column to find the source edition, its scope, the limit of the evidence and any open finding.

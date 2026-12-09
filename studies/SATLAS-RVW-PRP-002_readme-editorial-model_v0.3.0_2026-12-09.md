@@ -3,12 +3,12 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-RVW-PRP-002` |
-| Version | 0.2.0 |
-| Date | 2026-12-08 |
+| Version | 0.3.0 |
+| Date | 2026-12-09 |
 | Author | Claude, at the request of the architecture authority, on the audit brief "Modello editoriale dei README" and its lifecycle addendum |
 | Base | **Pilot**: S-ATLAS, branch of PR #2 at `bbbcbb7` (range `000–009`, 101 coded folders: 71 stubs, 20 READMEs written by hand, 10 range READMEs). **Full tree**: the tree prepared with N3, sha256 `6e8ad4ed…2ab3`, derived from the v2.3 tree (sha256 `c495cc89…a5e5`) and published as stubs in PR #3 at `5246b89`: 1,868 coded folders, lint T1–T8 passing. **Source text**: Q-plus-A at `4da4efd`. **Lifecycle**: Q-plus-A `02_LIFECYCLE_MODEL/README.md`, version 0.7.1, revision I, at `4da4efd` |
 | Figures | From read-only scripts run on those revisions, kept outside this repository |
-| Status | Proposal. The audit of 2026-12-08 recommends a trial in the pilot; nothing is ratified. §12 lists the decisions with the position of the audit |
+| Status | Decisions D1–D7 ratified by the architecture authority on 2026-12-09, with the positions recorded in §12; the rules they settle are in force. The trial of §13 stays open, and the editorial checks A5 and A7–A9 of §11.1 become binding only after it |
 
 > **Planes.** Plane 1, named only as concepts and never by clause: the data module, information set, DMRL and BREX of S1000D; the safety-assessment process of ARP4754B and ARP4761A; the numbering form of ATA iSpec 2200. The LC-letter stages, the C-GROWTH loops and the publication classes P0–P2 are the doctrine of the authority (plane 2), quoted from the lifecycle README. Everything else is a plane-2 proposal. There is no plane 3.
 
@@ -160,10 +160,10 @@ date: "<YYYY-MM-DD>"
 ```
 
 The fields `role` and `profile` are new (§12, decision D2), and each serves a check:
-- `role` decides how a node is accepted (§6.2);
-- `profile` decides which sections are required. It is required only where the node holds content of its own, meaning where the role is home or template. It is a list whose first item is the primary profile, so a mixed leaf shows its secondary contribution: `profile: [system, interface]` for `028-150`.
+- `role` decides how a node is accepted (§6.2); every README has exactly one;
+- `profile` decides which sections are required. It is required only where the node holds content of its own, meaning where the role is home or template. It is a list whose first item is the primary profile, so a mixed leaf shows its secondary contribution: `profile: [system, interface]` for `028-150`. A second profile is added only when it brings a question that the first does not answer.
 
-An index (`008`) or a pointer (`000-100`) has no profile. The template covers every level: the band README is the home of the band rules (role home, profile governance) and also an index; a master range README is an index. Node READMEs carry no glossary; they link to the home of each term (§9.3).
+An index (`008`), a pointer (`000-100`) or a closure has no profile, and its README may stay short. The template covers every level: the band README is the home of the band rules (role home, profile governance) and also an index; a master range README is an index. Node READMEs carry no glossary; they link to the home of each term (§9.3).
 
 | § | Section | Reader's question | Minimum content | A pointer is enough when |
 |---|---|---|---|---|
@@ -212,7 +212,7 @@ flowchart TD
 
 ### 6.2 Acceptance per role
 
-The status `reviewed` (decision D6) is reached in a different way for each role:
+The statuses (decision D6): `stub` is a placeholder, `draft` is written content, and `reviewed` is a review documented as the role requires. A green lint alone never assigns `reviewed`. The review passes in a different way for each role:
 
 | Role | The README passes when |
 |---|---|
@@ -245,7 +245,7 @@ The **audit grid** is complete: one row per LC-letter stage in which the node is
 | Stage | Reader or owner | Decision or activity | Information or evidence | Home |
 |---|---|---|---|---|
 
-The **README** publishes only the rows that help the reader. A row is added when changing stage changes the question, the evidence required, or the home to turn to. **Two stages share a row only when the reader seeks the same answer and can use the same pointer. A common home alone is not enough.** The programme publication, for example, is the home both of the evidence that releases an instruction and of the instruction itself, yet the two readers ask different questions (§8.4). Rows that change nothing merge with their neighbour or stay in the grid. The README describes the **need**. The programme provides the configuration, the values, the revisions and the evidence actually reached: its LC-letter deliverables, with their pinned source sets (`QPLUS-LC-SSOT-PIN-001`).
+The **README** publishes only the rows that help the reader. A row is added when changing stage changes the question, the evidence required, or the home to turn to. **Two stages share a row only when the reader seeks the same answer and can use the same pointer. A common home alone is not enough.** The programme publication, for example, is the home both of the evidence that releases an instruction and of the instruction itself, yet the two readers ask different questions (§8.4). Rows that change nothing merge with their neighbour or stay in the grid. The README describes the **need**. The programme provides the configuration, the values, the revisions and the evidence actually reached: its LC-letter deliverables, with their pinned source sets (`QPLUS-LC-SSOT-PIN-001`). No S-ATLAS README writes TRL: the programme records it for the technology it chooses (decision D5).
 
 ### 8.2 Moments and stages
 
@@ -337,14 +337,14 @@ The rules apply in this order:
 | Part of | Composition in the product | Downstream, in the PBS. S-ATLAS states composition only between classes | — |
 | Realizes | A system realizes a function | The README of the system | The function lists its realizers by code (checkable) |
 | Interfaces with | An exchange between two homes | The interface node, or the governing side | The other side points to it |
-| Instance of (proposed) | A PBS item instantiates an S-ATLAS class | Downstream, in the PBS record | — |
+| Classified under | A PBS item is classified at an S-ATLAS address (`classified_under` in data) | Downstream, in the PBS record | — |
 
 The same rule applies to the rest:
-- **Terms:** band-wide terms in `000-010`, chapter terms in the closure group `NNN-900`; node READMEs link to them.
+- **Terms:** band-wide terms in `000-010`, chapter terms in the closure group `NNN-900`; node READMEs link to them. A statement of what a code covers is not a term definition, and it does not replace the glossary entry of a reused term (decision D3).
 - **Programme data:** each item is listed once, in the node that needs it.
 - **Sustainability mechanism:** stated where it originates; the other nodes point to it.
 
-In Q-plus-A, `realizes` names both the functional allocation and the link from a PBS station to an S-ATLAS address: decision D4.
+In Q-plus-A, `realizes` names both the functional allocation and the link from a PBS station to an S-ATLAS address. Decision D4 separates them: `realizes` answers which function an item realizes, and `classified_under` answers where a PBS item is classified in S-ATLAS. One item can carry both. The name enters the vocabulary of Q+ATLANTIDE.
 
 ### 9.4 Schema and programme
 
@@ -440,20 +440,20 @@ Carrier class; discharge flows in normal and failure cases; outlet location (sta
 
 ### 11.1 Automatable checks
 
-The proposed checks come after the trial of §13 (decision D7). Codes, links and admitted stages can be checked by a machine; telling the validation of an instruction from its execution needs technical judgment.
+Decision D7: the rules are in force, and the new editorial checks become binding after the trial of §13 on the four READMEs. A lint number is given when a check enters the lint. In the series of pull requests that follows this document, T9 checks the projection of SToST registers into READMEs, and T10 checks the structure of a README with a role, which covers A4 and A6. This table is updated before any further check is introduced. Codes, links and admitted stages can be checked by a machine; telling the validation of an instruction from its execution needs technical judgment.
 
 
-| Id | Check | Lint today | Proposed |
+| Id | Check | Lint today | Assigned (D7) |
 |---|---|---|---|
 | A1 | Front matter: identity, level, code equal to the folder, digit-only codes in double quotes | T3 | — |
 | A2 | Children tables equal the folders, with links to the right folder; stubs and index regenerate | T6, T7, T8 | — |
-| A3 | Relative links resolve; no retired or denied word | T4, T5 | T5 also refuses LC01–LC14 |
-| A4 | `role` declared; `profile` declared where the role is home or template; the sections of the role and of the primary profile present, sustainability included where §7 asks for it | — | T9 (needs D2) |
-| A5 | Every code cited in boundaries, relations and lifecycle rows exists in the tree | — | T10 |
+| A3 | Relative links resolve; no retired or denied word | T4, T5 | T5 also refusing LC01–LC14: after the trial |
+| A4 | `role` declared; `profile` declared where the role is home or template; the sections of the role and of the primary profile present, sustainability included where §7 asks for it | — | T10 |
+| A5 | Every code cited in boundaries, relations and lifecycle rows exists in the tree | — | After the trial |
 | A6 | Lifecycle rows name valid LC-letter stages, `LC-A`–`LC-N` | — | T10 |
-| A7 | An interface row naming side B is answered by side B | — | T11 |
-| A8 | A term is defined in one home | — | T12 |
-| A9 | Numbers with units in a schema README are flagged for review (a warning, not a failure) | — | T13 |
+| A7 | An interface row naming side B is answered by side B | — | After the trial |
+| A8 | A term is defined in one home | — | After the trial |
+| A9 | Numbers with units in a schema README are flagged for review (a warning, not a failure) | — | After the trial |
 
 ### 11.2 Technical judgment
 
@@ -492,17 +492,19 @@ Today's stubs fail both instances, because they carry no boundary table. Passing
 
 ## 12. Decisions for the authority
 
-| Id | Decision | Position of the audit, 2026-12-08 |
-|---|---|---|
-| D1 | Adopt the eight profiles and the five roles; a mixed node is a composition (§9.1) | Adopt them in the pilot |
-| D2 | Add to the front matter `role` (always) and `profile` (only where the role is home or template: a list, the primary first). `level` covers band and master range too. Both fields are new, and the authority asked for essentials only: each serves a check (§6, §6.2) | Correct before adopting; done in 0.2.0 |
-| D3 | Give each term one home: band terms in `000-010`, chapter terms in `NNN-900`. This removes the repeated rows from the audited READMEs of `000-000`: 30 terms are defined more than once today | Adopt |
-| D4 | Keep `realizes` for functional allocation, and give its own name to the link from a PBS item to an S-ATLAS address. Candidates: "instance of", which follows the doctrine "classes scale with the grid, instances with the programme"; "classified under", the wording of the audit. The name and the migration belong to the vocabulary of Q+ATLANTIDE, later | Accept the distinction; decide the name in the Q+ATLANTIDE vocabulary |
-| D5 | Use the LC-letter stages of the lifecycle README v0.7.1 §3, the complete grid in the audit, and in the README only the rows that pass §8.1. No TRL in S-ATLAS READMEs | Adopt, with the rule on shared rows (§8.1) |
-| D6 | Status values: `stub`, `draft`, `reviewed`; acceptance per role (§6.2) | Adopt `reviewed` with acceptance per role |
-| D7 | Add lint checks T9–T13 after the trial of §13 | After the trial on a small sample |
+| Id | Decision | Position of the audit, 2026-12-08 | Ratified by the authority, 2026-12-09 |
+|---|---|---|---|
+| D1 | Adopt the eight profiles and the five roles; a mixed node is a composition (§9.1) | Adopt them in the pilot | Eight profiles for content: system, structure, function, interface, activity, information, governance, architecture class. Five roles for what the README offers the reader: index, home, template, pointer, closure. For example, `000-090` has the role pointer: it helps the reader choose the right template |
+| D2 | Add to the front matter `role` (always) and `profile` (only where the role is home or template: a list, the primary first). `level` covers band and master range too. Both fields are new, and the authority asked for essentials only: each serves a check (§6, §6.2) | Correct before adopting; done in 0.2.0 | One role per README. For a home or a template, `profile` is a list with the primary profile first; a second profile is added only when it brings a question that the first does not answer. The other three roles may stay short |
+| D3 | Give each term one home: band terms in `000-010`, chapter terms in `NNN-900`. This removes the repeated rows from the audited READMEs of `000-000`: 30 terms are defined more than once today | Adopt | One authoritative home per term: band terms in `000-010`, chapter terms in the chapter's `NNN-900`. The definitions of the breakdown can then state what each code covers, and leave to the glossary the definition of reused terms |
+| D4 | Keep `realizes` for functional allocation, and give its own name to the link from a PBS item to an S-ATLAS address. Candidates: "instance of", which follows the doctrine "classes scale with the grid, instances with the programme"; "classified under", the wording of the audit. The name and the migration belong to the vocabulary of Q+ATLANTIDE, later | Accept the distinction; decide the name in the Q+ATLANTIDE vocabulary | `classified under` (`classified_under` in data) answers where a PBS item is classified. `realizes` keeps the answer to which function it realizes. One item can carry both relations. The name enters the vocabulary of Q+ATLANTIDE |
+| D5 | Use the LC-letter stages of the lifecycle README v0.7.1 §3, the complete grid in the audit, and in the README only the rows that pass §8.1. No TRL in S-ATLAS READMEs | Adopt, with the rule on shared rows (§8.1) | Only `LC-A` to `LC-N`. A README carries a row when the question, the evidence or the useful pointer changes, so a servicing node can serve both the designer who prepares the interface and the operator who uses it. TRL is recorded in the programme, for the technology it chooses |
+| D6 | Status values: `stub`, `draft`, `reviewed`; acceptance per role (§6.2) | Adopt `reviewed` with acceptance per role | `stub` is a placeholder, `draft` is written content, `reviewed` is a review documented as the role requires: for an index the reader finds the right child; for a home, the technical answer. A green lint alone does not assign `reviewed` |
+| D7 | Add lint checks T9–T13 after the trial of §13 | After the trial on a small sample | The rules are approved now; the new editorial checks become binding after the trial on the four READMEs. In the series of pull requests, T9 already checks the SToST projection and T10 the structure of READMEs. PRP-002 records these assignments before further checks are introduced |
 
 ## 13. What changed and what stays open
+
+**Changed in 0.3.0.** The authority ratified D1–D7 on 2026-12-09 (§12), and the text applies them: one role per README and the rule for a second profile (§6); the meaning of the statuses, and no `reviewed` from a green lint alone (§6.2); TRL left to the programme (§8.1); `classified_under` and the homes of terms (§9.3); the lint assignments (§11.1).
 
 **Changed in 0.2.0**, on the audit of 2026-12-08:
 - the rule on shared rows (§8.1);
@@ -525,7 +527,7 @@ The result to report is the choice the reader actually made, the sentence that g
 - the reader must not have seen this model.
 
 **Open.**
-- Decisions D1–D7.
+- The trial of the four READMEs, after which the checks A5 and A7–A9 become binding (D7).
 - Two placements are still undecided:
   - the home of the maintenance information model (`059-300` or a subdivision of it);
   - the home of the propulsive storage module.
@@ -550,3 +552,4 @@ The result to report is the choice the reader actually made, the sentence that g
 |---|---|---|
 | 0.1.0 | 2026-12-08 | First issue, on the audit brief and its lifecycle addendum |
 | 0.2.0 | 2026-12-08 | Audit of 0.1.0 applied: shared rows, `012-110` and `028-110`, digital twin, front matter and levels, acceptance per role, positions on D1–D7, the trial |
+| 0.3.0 | 2026-12-09 | D1–D7 ratified by the authority, with its positions (§12), and applied in §6, §6.2, §8.1, §9.3, §11.1 and §13 |

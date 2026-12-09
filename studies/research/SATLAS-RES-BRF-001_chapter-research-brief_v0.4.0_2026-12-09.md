@@ -3,11 +3,11 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-RES-BRF-001` |
-| Version | 0.3.0 |
+| Version | 0.4.0 |
 | Date | 2026-12-09 |
 | Author | Claude, for wave W1 of the README plan approved by the architecture authority on 2026-12-08 |
-| Base | README model `SATLAS-RVW-PRP-002` v0.2.0. SToST method `STOST-SPEC-001` 0.2.1 and binding `SATLAS-STOST-BND-001` 0.5.0. Band register [`SATLAS-RES-BAND-001`](band/SATLAS-RES-BAND-001_common-sources_v0.3.0_2026-12-09.md) v0.3.0. Lifecycle: Q-plus-A `02_LIFECYCLE_MODEL/README.md` at `4da4efd`. S-ATLAS at `main` `234445e` |
-| Status | Proposal. The authority approved the wave plan; this brief and its decisions (§13) are not ratified |
+| Base | README model `SATLAS-RVW-PRP-002` v0.3.0. SToST method `STOST-SPEC-001` 0.2.1 and binding `SATLAS-STOST-BND-001` 0.5.0. Band register [`SATLAS-RES-BAND-001`](band/SATLAS-RES-BAND-001_common-sources_v0.4.0_2026-12-09.md) v0.4.0. Lifecycle: Q-plus-A `02_LIFECYCLE_MODEL/README.md` at `4da4efd`. S-ATLAS at `main` `234445e` |
+| Status | Ratified by the architecture authority on 2026-12-09: decisions R1–R7, with the positions of §13. The wave plan was approved on 2026-12-08 |
 
 > **Planes.** The brief is a method, plane 2. Plane-1 sources enter a research only through the register, each with its edition and status. The doctrine of each node is the authority's text in Q-plus-A (plane 2). A research never presents plane 2 or 3 as plane 1.
 
@@ -55,8 +55,8 @@ The run records the revision of every input in its research record, and none of 
 |---|---|---|
 | The chapter tree and its stubs | S-ATLAS revision named in the run | Nodes, levels, titles, children |
 | The source text of each node in Q-plus-A | `4da4efd`, linked from each stub | Doctrine and the starting point of each draft |
-| README model PRP-002 | v0.2.0 | Roles, profiles, common core, lifecycle criterion, audit checklist |
-| SToST method and binding | 0.2.1 and 0.4.0 | Register format and vocabulary |
+| README model PRP-002 | v0.3.0 | Roles, profiles, common core, lifecycle criterion, audit checklist |
+| SToST method and binding | 0.2.1 and 0.5.0 | Register format and vocabulary |
 | Band register | `SATLAS-RES-BAND-001` | Common sources: reused, never re-researched |
 | Pilot register | `studies/stost/` | Sources already checked for `012-110`, `000-470` and `028-110` |
 | Lifecycle model | `4da4efd` | Stages `LC-A` to `LC-N` and their names |
@@ -107,7 +107,7 @@ It records each query with its date and result.
 
 ## 7. README drafts
 
-- **Model.** Follow the common core of PRP-002 §6. Set `status: draft`. Set the front-matter field `role`, and `profile` only for homes and templates: PRP-002 gives index, pointer and closure READMEs no profile. Both fields are pending decision D2.
+- **Model.** Follow the common core of PRP-002 §6. Set `status: draft`. Set the front-matter field `role`, and `profile` only for homes and templates: PRP-002 gives index, pointer and closure READMEs no profile. Both fields follow decision D2 of PRP-002 v0.3.0: one role per README, and for a home or a template a second profile only when it brings a question that the first does not answer.
 - **Starting point.** Start from the Q-plus-A text of the node. Keep its doctrine and mark its plane.
 - **Programme-agnostic.** The draft contains no programme name, applicability, effectivity or value. A programme example points downstream.
 - **Lifecycle table.** Only rows that pass PRP-002 §8.1. A row backed by an external source cites its SToST reference by ID; the generated block carries the details.
@@ -198,24 +198,25 @@ State what you did not verify. Do not ratify anything.
 
 ## 13. Decisions for the authority
 
-| ID | Decision | Position of this brief |
-|---|---|---|
-| R1 | Adopt this brief for W2, with `028` and `032` as pilots | Yes; revise after W2 with its measures |
-| R2 | The band's common sources live in the root README, section "Common sources by stage". A node README does not repeat them: its generated block summarises them in one line and lists its overrides | Yes |
-| R3 | Binding 0.3.0: PRP-002 profiles and thirteen class-level roles | Yes, as working positions |
-| R4 | W2 edits the band register one run at a time. Before W3 runs chapters in parallel, decide how the register is partitioned, for instance per-chapter fragments assembled by a tool (new SToST request C17) | Serial in W2; decide C17 before W3 |
-| R5 | Profile filters of the band references; for instance structure nodes do not inherit ARP4754B or ARP4761A | Yes, subject to W2 |
-| R6 | A draft README takes `status: draft` and version 0.1.0; `reviewed` follows PRP-002 §6.2 | Yes |
-| R7 | README projection: generated blocks between SToST markers, written by `--project-apply` and checked by lint T9 (binding §6) | Yes |
+| ID | Decision | Position of this brief | Ratified by the authority, 2026-12-09 |
+|---|---|---|---|
+| R1 | Adopt this brief for W2, with `028` and `032` as pilots | Yes; revise after W2 with its measures | Yes; revise after W2 with its measures |
+| R2 | The band's common sources live in the root README, section "Common sources by stage". A node README does not repeat them: its generated block summarises them in one line and lists its overrides | Yes | Yes |
+| R3 | Binding 0.3.0: PRP-002 profiles and thirteen class-level roles | Yes, as working positions | Yes, as working positions. The binding is now 0.5.0, which also carries the README projection, the required blocks and the review order |
+| R4 | W2 edits the band register one run at a time. Before W3 runs chapters in parallel, decide how the register is partitioned, for instance per-chapter fragments assembled by a tool (new SToST request C17) | Serial in W2; decide C17 before W3 | Serial in W2; decide C17 before W3 |
+| R5 | Profile filters of the band references; for instance structure nodes do not inherit ARP4754B or ARP4761A | Yes, subject to W2 | Yes, subject to W2 |
+| R6 | A draft README takes `status: draft` and version 0.1.0; `reviewed` follows PRP-002 §6.2 | Yes | Yes |
+| R7 | README projection: generated blocks between SToST markers, written by `--project-apply` and checked by lint T9 (binding §6) | Yes | Yes |
 
 ## 14. What changed and what stays open
+
+**Changed in 0.4.0.** The authority ratified decisions R1–R7 on 2026-12-09 with the positions of §13; through R3 it ratifies binding 0.5.0 as working positions. PRP-002 v0.3.0, with D1–D7 ratified, replaces v0.2.0 as the README model, and §7 states the two front-matter fields under D2. The inputs of §3 name binding 0.5.0 instead of 0.4.0. The band record is at 0.4.0.
 
 **Changed in 0.3.0.** The re-audit of pull request 5 is arbitrated in SATLAS-AUD-ARB-005. Step 4 gains the date order of acknowledgements, and the README of the node shows the open reviews of inherited references. A drafted README joins `readme_blocks`, so lint T9 requires its block. Binding 0.5.0.
 
 **Changed in 0.2.0.** The review of pull request 5 is arbitrated in SATLAS-AUD-ARB-004: profile only for homes and templates; no inherited reference kept over an unacknowledged event; counts that include the range READMEs. The README projection is new: generated blocks, lint T9, and the root README for the common sources.
 
 **Open.**
-- Decisions R1–R7.
 - C12, about `navigation` as a profile, which W2 meets on every index node.
 - C17, partitioning before W3.
 - C18, a verification status in the source records.
@@ -226,6 +227,7 @@ State what you did not verify. Do not ratify anything.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.4.0 | 2026-12-09 | Decisions R1–R7 ratified by the authority (§13); PRP-002 v0.3.0 in the base, §3 and §7; binding 0.5.0 in §3 |
 | 0.3.0 | 2026-12-09 | Re-audit of pull request 5 arbitrated (SATLAS-AUD-ARB-005): date order of acknowledgements in §4, required README blocks in §7, §9, §11 and §12 |
 | 0.2.0 | 2026-12-09 | Review of pull request 5 arbitrated (SATLAS-AUD-ARB-004). README projection by generated blocks: §4, §7, §9, §11, §12, R2 and R7 |
 | 0.1.0 | 2026-12-08 | First issue, for audit |
