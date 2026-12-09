@@ -3,12 +3,12 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-RES-BAND-001` |
-| Version | 0.3.0 |
+| Version | 0.4.0 |
 | Date | 2026-12-09 |
 | Author | Claude, for wave W1 of the README plan approved by the architecture authority on 2026-12-08 |
 | Base | S-ATLAS at `5246b89`, the binding pin, and `main` at `234445e`. SToST method `STOST-SPEC-001` 0.2.1. Binding `SATLAS-STOST-BND-001` 0.5.0. Lifecycle: Q-plus-A `02_LIFECYCLE_MODEL/README.md` at `4da4efd` |
 | Register | [`stost_band.yaml`](stost_band.yaml), with generated views in [`stost_band_views.md`](stost_band_views.md) |
-| Status | Research record for audit. Nothing here is ratified |
+| Status | Research record. Ratified by the authority on 2026-12-09 with decisions R1–R7 of SATLAS-RES-BRF-001 (§8); the items of §10 stay open |
 
 > **Planes.** Plane 1: each source, its edition and status as read on 2026-12-08, or on 2026-12-09 for the sources checked again after the re-audit of PR 5 (§10), and what its publisher or authority states. Plane 2: the selection rule, the twenty questions, the roles, the profile filters and the wording of the findings; these are proposals. Plane 3: none.
 
@@ -110,7 +110,7 @@ Each finding records the searches that could have disproved it (§5).
 | `iso15288` | ISO/IEC/IEEE 15288:2023, edition 2 | V | process | `LC-A` life-cycle processes | — |
 | `iso29148` | ISO/IEC/IEEE 29148:2018, edition 2, confirmed in 2024 | V | process | `LC-A` requirements | Edition 3 is at DIS stage |
 | `s1000d` | S1000D, Issue 6 | V | process | `LC-A` information architecture | No longer the latest issue: event `s1000d-issue7`, review open (§8) |
-| `s1000d-7` | S1000D, Issue 7 | V(c) | process | Event `s1000d-issue7` only | S-Series news on a stored copy; the issue a programme adopts is its own choice |
+| `s1000d-7` | S1000D, Issue 7, 2026-07-16 | V(c) | process | Event `s1000d-issue7` only | Issue date and publishers read on the title page of the specification (search log, row 20); the release rests on S-Series news on a stored copy; the issue a programme adopts is its own choice |
 | `ispec2200` | ATA iSpec 2200, Revision 2025.1 | V | process | `LC-A` information architecture | S-ATLAS codes are not ATA chapters |
 | `lca` | ISO 14040:2006, base edition | C | process | `LC-A` LCA boundary | Carried from the pilot register |
 | `arp4754b` | SAE ARP4754B / EUROCAE ED-79B, 2023-12-20 | V | process | `LC-B` development assurance | Event `air4757` |
@@ -221,6 +221,7 @@ Searches 1 to 12 ran on 2026-12-08 and searches 13 to 23 on 2026-12-09, after th
 | 17 | Annex 19 | Fetch: ICAO catalogue, Supplement No. 11, stored copy | Annex 19, third edition, November 2025 |
 | 18 | Annex 19 | Fetch: ICAO APAC presentation of 2025, page 33 | Amendment 2 adopted on 2025-06-23, applicable on 2026-11-26 |
 | 19 | NASA | Fetch: PDF of NASA-STD-7009B, stored copy of 2026-12-08 | Revision B of 2024-03-05; Change 1 of 2016-12-07 belongs to Revision A |
+| 20 | S1000D | Read: title page of the specification, on the copy supplied by the authority, 2026-12-09 | `S1000D-B6865-01000-00`, Issue No. 7, dated 2026-07-16. Publishers: ASD, AIA and the ATA e-Business Program |
 | 20 | G11 | Fetch: EASA MOC-5 SC-VTOL, Issue 2 | Section 10(b) recognises ED-79B/ARP4754B for the aircraft and systems of FDAL A to D |
 | 21 | G11 | Fetch: FAA Transport Airplane Issues List, first quarter of 2026, stored copy of 2026-12-07 | Item T-0321: AC 20-174 addresses required aspects of ARP4754B |
 | 22 | G12 | Fetch: EUR-Lex PDF of Regulation (EU) 2024/1781, from character 100,000 | Articles 1(2), 5(7) and 18(3); aircraft are not named among the exclusions |
@@ -244,7 +245,7 @@ The register embeds `SATLAS-STOST-BND-001` at 0.5.0. The pilot register stays at
 
 | Change | Content |
 |---|---|
-| Profiles | The eight profiles of PRP-002 v0.2.0. `navigation` stays as the profile of index nodes until C12 is decided, because the validator requires one profile per node. It is a register value, not a README field |
+| Profiles | The eight profiles of PRP-002 v0.3.0 (D1). `navigation` stays as the profile of index nodes until C12 is decided, because the validator requires one profile per node. It is a register value, not a README field |
 | Roles | Thirteen class-level roles for process and frame decisions. All thirty roles of 0.2.0 are kept with the same IDs and labels |
 | Nodes | Eleven nodes: the root, ranges `020-029` and `030-039`, the lineage of `028-110`, and the lineages of `032-110` and `032-310`. They resolve identically at `5246b89` and at `main` (`234445e`) |
 | Trial nodes | The root `S-ATLAS`, whose README carries the common sources, and `028-110` (system), `032-110` (structure) and `032-310` (system). The profiles of the last three are working assumptions for the view; W2 assigns profiles under PRP-002 |
@@ -258,6 +259,8 @@ The register embeds `SATLAS-STOST-BND-001` at 0.5.0. The pilot register stays at
 - **Binding 0.5.0.** The new roles, the profiles, the README projection and the required blocks are working positions for ratification.
 - **Review order.** An override acknowledges an event only after the band reference has, and a later check of the band reference reopens the review below (binding §6). Confirm, or ask for a finer rule: per-event acknowledgement dates would change the format of STOST-SPEC-001.
 
+**Ratified on 2026-12-09.** The authority confirmed decisions R1–R7 of SATLAS-RES-BRF-001 with the brief's positions. They settle four of the points above: the profile filters (R5), the READMEs (R2), binding 0.5.0 as working positions (R3) and its review order (R1, brief §4 step 4; R3, binding §6). The S1000D point stays with the band review.
+
 ## 9. What W2 receives
 
 | Trial node | Profile | Candidates | Not inherited |
@@ -269,6 +272,8 @@ The register embeds `SATLAS-STOST-BND-001` at 0.5.0. The pilot register stays at
 For each candidate, W2 records an override: keep, narrow or suppress. Then it adds the chapter's own references. When it drafts the README of a trial node, it adds the node to `readme_blocks`.
 
 ## 10. What changed and what stays open
+
+**Changed in 0.4.0.** Ratified with decisions R1–R7 of SATLAS-RES-BRF-001 (§8). S1000D Issue 7: the issue date, 2026-07-16, and the three publishers are read on the title page of the specification (search log, row 20). The profiles cite PRP-002 v0.3.0.
 
 **Changed in 0.3.0.** The re-audit of pull request 5 is arbitrated in SATLAS-AUD-ARB-005. Corrected source cards: NASA-STD-7009B (Revision B; Change 1 belongs to Revision A), Annex 19 (third edition) and S1000D (Issue 6 is no longer the latest). Issue 7 is catalogued with its publication event. G11 records the perimeters found and those still to verify, G12 closes on a delegated act and not on the working plan, and ISO/IEC 17025 has a current status. Binding 0.5.0 makes the root block required.
 
@@ -285,7 +290,7 @@ For each candidate, W2 records an override: keep, narrow or suppress. Then it ad
   - the two store listings of Annex 16, Volume III;
   - the AS9102C transition.
 - SToST requests C12, `navigation` as a profile, and C18, a verification status in the source records.
-- Ratification of everything here.
+- The publisher of the Issue 6 card (`s1000d`), still the S1000D Steering Committee: check it on the title page of Issue 6.
 
 ## Sources
 
@@ -307,6 +312,7 @@ The register gives the URL of each source. Pages read only for the refutation se
 
 | Version | Date | Change |
 |---|---|---|
+| 0.4.0 | 2026-12-09 | Ratified with decisions R1–R7 of SATLAS-RES-BRF-001 (§8); S1000D Issue 7: issue date and publishers read on the title page of the specification (§3, search log row 20); profiles cite PRP-002 v0.3.0 |
 | 0.3.0 | 2026-12-09 | Re-audit of pull request 5 arbitrated (SATLAS-AUD-ARB-005): source cards of NASA-STD-7009B, Annex 19 and S1000D corrected; S1000D Issue 7 and its event; G11 perimeters; G12 closure; ISO/IEC 17025 status; binding 0.5.0 |
 | 0.2.0 | 2026-12-09 | Review of pull request 5 arbitrated (SATLAS-AUD-ARB-004); search log; README projection of the root |
 | 0.1.0 | 2026-12-08 | First issue, for audit |
