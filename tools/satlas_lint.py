@@ -25,7 +25,8 @@ Checks
       matter, title and header lines, sections in order, stages LC-A to LC-N, no placeholder or question of a template
       left; every SToST comment of a README is a valid marker; the templates in studies/stost/templates equal what
       tools/draft_readme.py writes (added 2026-12-09)
-  T11 DEFINITIONS.md equals what tools/build_definitions.py writes from the folders and from the definitions it holds;
+  T11 DEFINITIONS.md equals what tools/build_definitions.py writes from the folders, from the SToST registers and
+      from the definitions it holds;
       no definition holds TRL, a stage number or a placeholder; each chapter with a definition has its source row,
       with a state, a date and its sources (added 2026-12-09)
 Exit status 0 when every check passes.

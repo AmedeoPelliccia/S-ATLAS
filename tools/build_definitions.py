@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
 # Generated 2026-12-09 - Claude Opus 5.5 - DEFINITIONS.md: the breakdown of S-ATLAS with one short definition per node
+# Revised 2026-12-09 - Claude Opus 5.5 - two columns generated from the SToST registers, at the request of the authority
 """Writes DEFINITIONS.md, the breakdown of S-ATLAS with one short definition for each chapter, group and subdivision,
-laid out like the tables of S1000D Issue 7, Chap 8.2.5. It writes only with --apply.
+laid out like the tables of S1000D Issue 7, Chap 8.2.5, with two more columns from the SToST registers. It writes
+only with --apply.
 
     python3 -B tools/build_definitions.py ROOT                          # plan: say whether the file would change
     python3 -B tools/build_definitions.py ROOT --apply [--date DATE]    # write DEFINITIONS.md
 
-Codes, titles, levels and order come from the coded folders, read as tools/build_stubs.py reads them. The file keeps
-what only a person writes: the version, date and status of its front matter, every definition, the rows of its table
-of sources and the rows of its change log. Everything else is generated. A definition or a source row whose code is
-not a folder of the tree stops the run: it is never dropped. --date is the date of a file written for the first time.
+Codes, titles, levels and order come from the coded folders, read as tools/build_stubs.py reads them. The columns
+"Key stages and decisions" and "Reference sources · SToST" come from the SToST registers of the repository, found as
+lint T9 finds them and read with studies/stost/stost_check.py: the references recorded at the node itself, direct or
+inherited and reviewed, never the candidates a node only receives. The file keeps what only a person writes: the
+version, date and status of its front matter, every definition, the rows of its table of sources and the rows of its
+change log. Everything else is generated. A definition or a source row whose code is not a folder of the tree stops
+the run: it is never dropped. --date is the date of a file written for the first time.
 """
 import argparse
+from collections import defaultdict
 from datetime import date
 import pathlib
 import re
@@ -29,10 +35,16 @@ SECTION_DEFS = "3. Definitions"
 SECTION_SOURCES = "4. Sources of the definitions"
 SECTION_LOG = "Change log"
 HEAD_TOP = "| Master range | Chapter | Title |"
-HEAD_DEFS = "| Chapter | Group | Subdivision | Title | Definition |"
+HEAD_DEFS = ("| Chapter | Group | Subdivision | Title | Definition | Key stages and decisions | "
+             "Reference sources · SToST |")
+HEAD_DEFS_V02 = "| Chapter | Group | Subdivision | Title | Definition |"  # version 0.2.0 of the file, read once
 HEAD_SOURCES = "| Chapter | State | Drafted | Sources |"
 HEAD_LOG = "| Version | Date | Change |"
-FORBIDDEN = re.compile(r"\bTRL\b|\bLC-?0?\d{1,2}\b|\bG-ATLAS\b|\bCODE\b|YYYY-MM-DD")
+FORBIDDEN = re.compile(r"\bTRL\b|\bLC-?0?\d{1,2}\b|\bG-ATLAS\b|\bCODE\b|YYYY-MM-DD|\|")
+PIPE = re.compile(r"(?<!\\)\|")
+STOST = "studies/stost/stost_check.py"
+SHOWN = ("direct", "inherited, reviewed")  # a candidate is not yet a decision of the node (D-S4)
+TO_EXAMINE = "To be examined"
 
 INTRO = """\
 Every chapter, group and subdivision of S-ATLAS, with a short definition of what it covers. The layout follows the \
@@ -41,9 +53,21 @@ tables of definitions of a maintained SNS in S1000D Issue 7, Chap 8.2.5 \
 groups and subdivisions. Only the layout is taken; no text of S1000D is reproduced. [INDEX.md](INDEX.md) gives the \
 same tree with a link to every README.
 
-[`tools/build_definitions.py`](tools/build_definitions.py) writes the codes, titles and order from the folders, and \
-lint T11 checks them. The definitions are written by hand in this file, their only home. Every definition is plane 2, \
-doctrine of the authority, and stays proposed until it is ratified at merge. A blank definition is not yet written."""
+[`tools/build_definitions.py`](tools/build_definitions.py) writes the codes, titles and order from the folders and the \
+last two columns from the SToST registers, and lint T11 checks them. The definitions are written by hand in this file, \
+their only home. Every definition is plane 2, doctrine of the authority, and stays proposed until it is ratified at \
+merge. A blank definition is not yet written.
+
+The last two columns say when a node is needed, to decide what, and which document to open. **Key stages and \
+decisions** gives each decision recorded at the node: its lifecycle stage and the question it answers, with the IDs \
+of its references. **Reference sources · SToST** gives each reference: the type of document, the body that publishes \
+it and its identifier. Its ID opens the reference card in the views of its register, with the edition, the scope, the \
+official source, the limit and the evidence still needed. A finding on a reference follows it, such as the recognition \
+of an edition by an authority, which is not the body that publishes it. The common sources of the band reach every \
+node as candidates: they are listed once, in the [root README](README.md#common-sources-by-stage), and appear here \
+only where a node keeps or narrows them. "To be examined" marks a node whose own decisions are not yet researched: \
+the place to contribute. A reference names a plane-1 document; that it bears on the decision is plane 2, and \
+applicability belongs to the programme."""
 
 RULES = """\
 1. One sentence, two at most: what the node covers at its level, a function, a subject or a record, and its boundary.
@@ -55,7 +79,10 @@ already binds it.
 5. Draft from the doctrine of the node, which the source line of its stub opens, and record the sources in section 4. \
 A definition drafted without a doctrine source says so there. Never copy the text of S1000D, ATA or any other standard.
 6. Current terms only: S-ATLAS, Energy-Carrier, stages LC-A to LC-N; no TRL. No `|` inside a definition.
-7. A node's README expands its definition and agrees with it. Report a disagreement; do not settle it in either file."""
+7. A node's README expands its definition and agrees with it. Report a disagreement; do not settle it in either file.
+8. One home per term (decision D3): a definition says what its code covers and does not define the terms it uses. A \
+band term is defined in `000-010`, a chapter term in the chapter's `NNN-900`.
+9. The last two columns are generated: to change them, change the SToST register and run the tool."""
 
 
 def nodes(root):
@@ -71,11 +98,11 @@ def nodes(root):
 
 
 def cells(line):
-    """The cells of a table row, or None when the line is not one."""
+    """The cells of a table row, split on the pipes that are not escaped, or None when the line is not one."""
     s = line.strip()
     if len(s) < 2 or not (s.startswith("|") and s.endswith("|")):
         return None
-    return [c.strip() for c in s[1:-1].split("|")]
+    return [c.strip() for c in PIPE.split(s[1:-1])]
 
 
 def row(values):
@@ -99,9 +126,9 @@ def parse(text):
         c = cells(line)
         if c is None or all(re.fullmatch(r":?-+:?", x) for x in c):
             continue
-        if section == SECTION_DEFS and line.strip() != HEAD_DEFS:
-            if len(c) != 5:
-                raise SystemExit(f"STOP: {FILE} line {n}: a row of the definitions has {len(c)} cells, not 5")
+        if section == SECTION_DEFS and line.strip() not in (HEAD_DEFS, HEAD_DEFS_V02):
+            if len(c) not in (5, 7):
+                raise SystemExit(f"STOP: {FILE} line {n}: a row of the definitions has {len(c)} cells, not 7")
             code = next((x for x in c[:3] if x), "")
             if code in defs:
                 raise SystemExit(f"STOP: {FILE} line {n}: {code} has two rows")
@@ -117,8 +144,86 @@ def parse(text):
     return kept, defs, sources, log
 
 
-def render(root, kept, defs, sources, log, day):
-    """The whole file, from the folders and from what the file keeps."""
+def checker(root):
+    """The SToST checker of the repository, loaded from its file as lint T9 loads it."""
+    import importlib.util
+    sys.dont_write_bytecode = True
+    spec = importlib.util.spec_from_file_location("stost_check", root / STOST)
+    st = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(st)
+    return st
+
+
+def views_of(root, register, st):
+    """(repository path, text) of the generated views that name the register, or (None, "")."""
+    name = pathlib.PurePosixPath(register).name
+    for p in sorted((root / register).parent.glob("*.md")):
+        if st.view_register(p.read_bytes()) == name:
+            return p.relative_to(root).as_posix(), p.read_text(encoding="utf-8")
+    return None, ""
+
+
+def flat(text):
+    """One line, with its pipes escaped, for a table cell."""
+    return " ".join(str(text).split()).replace("|", r"\|")
+
+
+def stost_columns(root):
+    """({code: decisions cell}, {code: sources cell}, problems) from every SToST register of the repository."""
+    import satlas_lint  # noqa: E402  (tools/, on the path above); the register discovery of lint T9
+    registers = satlas_lint.stost_registers(root)
+    if not registers:
+        return {}, {}, []
+    if not (root / STOST).is_file():
+        raise SystemExit(f"STOP: {STOST} is missing; the SToST registers cannot be read")
+    st = checker(root)
+    decisions, references, findings, problems = defaultdict(dict), defaultdict(list), defaultdict(list), []
+    tree = {code for _, _, code, _ in nodes(root)}
+    for register in registers:
+        try:
+            d = st.yaml.safe_load((root / register).read_text(encoding="utf-8"))
+            projected = st.validate(d)
+        except (OSError, UnicodeError, st.yaml.YAMLError, st.RegisterError) as exc:
+            raise SystemExit(f"STOP: {register}: {exc}; lint T9 reports it")
+        b = d["binding"]
+        views, text = views_of(root, register, st)
+        cards = set(re.findall(r"(?m)^### (\S+)$", text))
+        for node, resolved in projected.items():
+            shown = sorted(((b["stages"].index(stage), question, source), key, origin)
+                           for (stage, question, source), (key, _, origin) in resolved.items() if origin in SHOWN)
+            found = [g for g, gap in d["gaps"].items() if node in gap["nodes"]]
+            if (shown or found) and node not in tree and node != b["root"]:
+                problems.append(f"{FILE}: {register} records references or findings at {node}, which is not a node "
+                                f"of the tree")
+            attached = set()
+            for (index, question, _), key, origin in shown:
+                link, stage = d["links"][key], b["stages"][index]
+                s = d["sources"][link["source"]]
+                decisions[node].setdefault((index, register, question), [stage, d["questions"][question]["text"], []])
+                decisions[node][(index, register, question)][2].append(key)
+                target = f"{views}#{st.heading_anchor(key)}" if views and key in cards else register
+                item = f"**{flat(s['type'])}** · {flat(s['publisher'])} · {flat(' / '.join(s['identifiers']))} · [{key}]({target})"
+                if origin != "direct":
+                    item += f" · from `{link['node']}`"
+                for gap_id in link["gaps"]:
+                    gap = d["gaps"][gap_id]
+                    label = "recognition" if gap["type"] == "edition-recognition" else "finding"
+                    item += f" · {label} {gap_id} {gap['state']}"
+                    attached.add(gap_id)
+                references[node].append(((index, register, question, key), item))
+            for gap_id, gap in sorted(d["gaps"].items()):
+                if node in gap["nodes"] and gap["state"] == "open" and gap_id not in attached:
+                    findings[node].append(f"Open finding {gap_id}, {gap['type'].replace('-', ' ')}: {flat(gap['question'])}")
+    left = {code: "<br>".join(f"**{stage}** — {flat(question)} ({', '.join(sorted(keys))})"
+                              for _, (stage, question, keys) in sorted(items.items()))
+            for code, items in decisions.items()}
+    right = {code: "<br>".join([item for _, item in sorted(references.get(code, []))] + findings.get(code, []))
+             for code in set(references) | set(findings)}
+    return left, right, problems
+
+
+def render(root, kept, defs, sources, log, day, columns=None):
+    """The whole file, from the folders, from the SToST registers and from what the file keeps."""
     tree = nodes(root)
     codes = {code: depth for _, depth, code, _ in tree}
     stray = sorted(code for code, text in defs.items() if text and codes.get(code, 1) < 2)  # a blank row goes
@@ -128,6 +233,11 @@ def render(root, kept, defs, sources, log, day):
     stray = sorted(code for code in sources if codes.get(code) != 2)
     if stray:
         raise SystemExit(f"STOP: {FILE} has source rows for codes that are not chapters of the tree: {', '.join(stray)}")
+    left, right, _ = columns if columns is not None else stost_columns(root)
+
+    def line(values, code):
+        return row(values + [defs.get(code, ""), left.get(code, TO_EXAMINE), right.get(code, TO_EXAMINE)])
+
     version, when, status = kept.get("version", "0.1.0"), kept.get("date", day), kept.get("status", "proposed")
     log = log or [["0.1.0", when, "First issue: the breakdown of the tree; no definition yet"]]
     out = ["---", f"document_id: {DOC_ID}", f'title: "{TITLE}"', f'version: "{version}"', f'date: "{when}"',
@@ -148,12 +258,12 @@ def render(root, kept, defs, sources, log, day):
         elif depth == 2:
             number, chapters = number + 1, chapters + 1
             out += [f"#### 3.{ranges}.{chapters} Chapter [`{code}`]({rel}/README.md) — {title}", "",
-                    f"Table {number}. Chapter {code} — {title}", "", HEAD_DEFS, "|---|---|---|---|---|",
-                    row([code, "", "", title, defs.get(code, "")])]
+                    f"Table {number}. Chapter {code} — {title}", "", HEAD_DEFS, "|---|---|---|---|---|---|---|",
+                    line([code, "", "", title], code)]
             for _, d, c, t in tree[i + 1:]:
                 if d <= 2:
                     break
-                out.append(row(["", c, "", t, defs.get(c, "")] if d == 3 else ["", "", c, t, defs.get(c, "")]))
+                out.append(line(["", c, "", t] if d == 3 else ["", "", c, t], c))
             out.append("")
     out += ["## " + SECTION_SOURCES, "",
             "One row for each chapter that holds a definition: its state, the date of drafting and the sources, "
@@ -163,7 +273,7 @@ def render(root, kept, defs, sources, log, day):
     return "\n".join(out) + "\n"
 
 
-def build(root, day=None):
+def build(root, day=None, columns=None):
     """(path, text as it stands or None, text to write)."""
     path = root / FILE
     old = path.read_text(encoding="utf-8") if path.is_file() else None
@@ -171,18 +281,21 @@ def build(root, day=None):
     if not draft_readme.valid_date(day):
         raise SystemExit(f"STOP: the date {day} is not a real date written YYYY-MM-DD")
     kept, defs, sources, log = parse(old or "")
-    return path, old, render(root, kept, defs, sources, log, day)
+    return path, old, render(root, kept, defs, sources, log, day, columns)
 
 
 def problems(root):
     """T11: the file is what this script writes, and its definitions and sources follow its rules."""
     try:
-        path, old, new = build(root, "2000-01-01")
+        columns = stost_columns(root)
+        path, old, new = build(root, "2000-01-01", columns)
     except SystemExit as stop:
         return [str(stop)]
     if old is None:
         return [f"{FILE}: missing; run python3 -B tools/build_definitions.py . --apply"]
-    out = [] if old == new else [f"{FILE}: differs from what tools/build_definitions.py writes; run it with --apply"]
+    out = list(columns[2])
+    if old != new:
+        out.append(f"{FILE}: differs from what tools/build_definitions.py writes; run it with --apply")
     kept, defs, sources, _ = parse(old)
     if kept.get("status") not in STATES:
         out.append(f"{FILE}: status must be one of {', '.join(STATES)}")
