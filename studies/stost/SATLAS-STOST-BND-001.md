@@ -2,7 +2,7 @@
 
 | Document ID | Version | Date | Status | Language |
 |---|---|---|---|---|
-| `SATLAS-STOST-BND-001` | 0.9.0 | 2026-12-10 | D-S1–D-S8 ratified on 2026-12-09, with version 0.5.0 as working positions (R3). Versions 0.6.0 to 0.8.0, chapters 000, 001 and 032 in the band register; version 0.9.0, the names of the stages; for review | English |
+| `SATLAS-STOST-BND-001` | 0.9.1 | 2026-12-10 | D-S1–D-S8 ratified on 2026-12-09, with version 0.5.0 as working positions (R3). Versions 0.6.0 to 0.8.0, chapters 000, 001 and 032 in the band register; version 0.9.0, the names of the stages; version 0.9.1, the README block of `032-110`; for review | English |
 
 The method is [STOST-SPEC-001](STOST-SPEC-001.md). Start with the [decision views](stost_views.md) to use the pilot or the [register](stost_pilot.yaml) to review its evidence. The views carry this binding's ID and a representation label.
 
@@ -69,7 +69,7 @@ The architecture authority ratified D-S1–D-S8 on 2026-12-09 (SATLAS-RVW-PRP-00
 
 ## 5. Band register
 
-Version 0.3.0 extends the binding for the band research of wave W1, recorded in [SATLAS-RES-BAND-001](../research/band/SATLAS-RES-BAND-001_common-sources_v0.5.0_2026-12-09.md). The [band register](../research/band/stost_band.yaml) and its [views](../research/band/stost_band_views.md) embed version 0.9.0. Version 0.6.0 adds chapter 000, recorded in [SATLAS-RES-000-001](../research/000/SATLAS-RES-000-001_chapter-000-decisions-and-sources_v0.2.0_2026-12-09.md); version 0.7.0 adds chapter 001, recorded in [SATLAS-RES-001-001](../research/001/SATLAS-RES-001-001_chapter-001-decisions-and-sources_v0.3.0_2026-12-09.md); version 0.8.0 adds chapter 032, recorded in [SATLAS-RES-032-001](../research/032/SATLAS-RES-032-001_chapter-032-decisions-and-sources_v0.3.0_2026-12-09.md). The pilot register stays on 0.2.0, valid and unchanged, with the digests that STOST-TEST-A6-001 certifies.
+Version 0.3.0 extends the binding for the band research of wave W1, recorded in [SATLAS-RES-BAND-001](../research/band/SATLAS-RES-BAND-001_common-sources_v0.5.0_2026-12-09.md). The [band register](../research/band/stost_band.yaml) and its [views](../research/band/stost_band_views.md) embed version 0.9.1. Version 0.6.0 adds chapter 000, recorded in [SATLAS-RES-000-001](../research/000/SATLAS-RES-000-001_chapter-000-decisions-and-sources_v0.2.0_2026-12-09.md); version 0.7.0 adds chapter 001, recorded in [SATLAS-RES-001-001](../research/001/SATLAS-RES-001-001_chapter-001-decisions-and-sources_v0.3.0_2026-12-09.md); version 0.8.0 adds chapter 032, recorded in [SATLAS-RES-032-001](../research/032/SATLAS-RES-032-001_chapter-032-decisions-and-sources_v0.3.0_2026-12-09.md). The pilot register stays on 0.2.0, valid and unchanged, with the digests that STOST-TEST-A6-001 certifies.
 
 | Change | Content |
 |---|---|
@@ -109,7 +109,7 @@ A README carries the references of its node in a generated block between two mar
 | Outside the block | The text around the markers is written by hand. The generator keeps its bytes, line endings included, and the permission bits of the file; the block takes the line ending of its begin marker |
 | Views | `--apply` replaces an existing view only when its header names the same register file. Register file names are unique in the repository (lint T9) |
 
-The root README carries the common sources of the band in its section "Common sources by stage". Chapter READMEs do not repeat them. The band register lists `S-ATLAS` and `000-060` in `readme_blocks`; W2 adds each trial node when it drafts that node's README, so `028-110`, `032-110` and `032-310` stay unlisted while their READMEs are stubs. The README of `000-060` is written by hand: its block was added on 2026-12-09 at the request of the authority, for B28.
+The root README carries the common sources of the band in its section "Common sources by stage". Chapter READMEs do not repeat them. The band register lists `S-ATLAS`, `000-060` and `032-110` in `readme_blocks`; W2 adds each trial node when it drafts that node's README, so `028-110` and `032-310` stay unlisted while their READMEs are stubs. The README of `000-060` is written by hand: its block was added on 2026-12-09 at the request of the authority, for B28. The README of `032-110` was drafted from its stub under the README model on 2026-12-10, and its block joined with it.
 
 **Review order.** The checker applies step 4 of the chapter research brief, SATLAS-RES-BRF-001 §4. An override acknowledges only the events that the record above it on the branch has acknowledged: the reference, or a nearer override. Its acknowledgement counts only while its check date is not older than the check date of that record. The register keeps one check date per record, so a later check above reopens the review below until the node checks again. This applies the rule of STOST-SPEC-001 that an outstanding review at the origin or in a branch review stays visible (A7).
 
@@ -117,6 +117,7 @@ The root README carries the common sources of the band in its section "Common so
 
 | Version | Change |
 |---|---|
+| 0.9.1 | Section 6: `032-110` joins `readme_blocks`, as its README is drafted from the stub under PRP-002 (W2). No rule changes: a register built on 0.9.0 remains valid |
 | 0.9.0 | Section 5: the binding names the stages (`stage_names`), and README blocks show the name in their second column, at the request of the authority. A register without the field keeps the five columns, so the pilot register is unchanged. No other rule changes |
 | 0.8.0 | Section 5: chapter 032 joins the band register (SATLAS-RES-032-001 v0.3.0): its 35 nodes as trial nodes, `032-300` with the profile `system`, two reader roles, seven sources, three scopes each of 14 CFR Part 25 and CS-25, references B92 to B213 and three confirmations of band references. The pin moves to `ec49915`. No rule changes |
 | 0.7.0 | Section 5: chapter 001 joins the band register (SATLAS-RES-001-001 v0.3.0): its 7 nodes as trial nodes, two reader roles, nine sources, two scopes of Regulation (EU) No 1321/2014 and the A4A catalogue as locator of MSG-3, references B72 to B91. The pin stays at `ed436a3`. No rule changes |

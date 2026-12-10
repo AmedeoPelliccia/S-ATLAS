@@ -1,9 +1,9 @@
 <!-- SToST generated decision views | SATLAS-STOST-BND-001 -->
 # SToST decision views
 
-Document ID `SATLAS-STOST-BND-001` · Version `0.9.0` · Generated views · Draft
+Document ID `SATLAS-STOST-BND-001` · Version `0.9.1` · Generated views · Draft
 Method `STOST-SPEC-001` v0.2.1 · Snapshot 2026-12-09
-Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `8cb610b657af52b401c2db0d9ca0a794f882a920f7f32d525021ef1fc9fa1309`
+Registry [stost_band.yaml](<stost_band.yaml>) · SHA-256 `13923c59c814899cc1bd57286b94fe899595680db02a795213414da98c7f75d3`
 Taxonomy S-ATLAS at `ec49915f2e759d96e6d54544da5e4e5b2069899e`
 
 Use the reference in the last column to find the source edition, its scope, the limit of the evidence and any open finding.

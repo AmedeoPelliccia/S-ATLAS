@@ -2,7 +2,7 @@
 
 Every coded folder of this repository, with a link to its README. [`tools/build_stubs.py`](tools/build_stubs.py) writes this file from the folders: do not edit it by hand.
 
-1869 coded folders: 10 master ranges, 95 chapters, 803 groups and 961 subdivisions. 1838 of them are stubs, not yet audited.
+1869 coded folders: 10 master ranges, 95 chapters, 803 groups and 961 subdivisions. 1837 of them are stubs, not yet audited.
 
 A short definition of every chapter, group and subdivision, one table per chapter: [DEFINITIONS.md](DEFINITIONS.md).
 
@@ -526,7 +526,7 @@ Up: [S-ATLAS](README.md)
 - [`032`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/README.md) Landing Gear
   - [`032-000`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-000_General-Landing-Gear/README.md) General Landing Gear
   - [`032-100`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-100_Main-Landing-Gear-and-Doors/README.md) Main Landing Gear and Doors
-    - [`032-110`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-100_Main-Landing-Gear-and-Doors/032-110_Main-Landing-Gear-Structure/README.md) Main Landing Gear Structure
+    - [`032-110`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-100_Main-Landing-Gear-and-Doors/032-110_Main-Landing-Gear-Structure/README.md) Main Landing Gear Structure · draft
     - [`032-120`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-100_Main-Landing-Gear-and-Doors/032-120_Main-Landing-Gear-Doors/README.md) Main Landing Gear Doors
   - [`032-200`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-200_Nose-Landing-Gear-and-Doors/README.md) Nose Landing Gear and Doors
     - [`032-210`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-200_Nose-Landing-Gear-and-Doors/032-210_Nose-Landing-Gear-Structure/README.md) Nose Landing Gear Structure
