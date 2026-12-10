@@ -203,6 +203,8 @@ The SToST reference of this node, generated from the band register:
 | Stage | Reader | Decision | Evidence needed | Home and reference |
 |---|---|---|---|---|
 | LC-A | Technical publications lead | Which standard numbering system do the data modules of the programme use, and how are the S-ATLAS codes mapped to it? | Programme business rules that name the SNS used and map each S-ATLAS code that a data module carries. | Programme publication architecture · [B28 · S1000D](../../../../studies/research/band/stost_band_views.md#b28) |
+| LC-C | Technical publications lead | For a pair of codes, do the S-ATLAS meaning and the external meaning coincide, overlap or differ? | The alignment table of 000-060, with a verdict for each pair of codes: same meaning, overlap or different. | S-ATLAS 000-060 · [B31 · ATA iSpec 2200](../../../../studies/research/band/stost_band_views.md#b31) |
+| LC-C | Technical publications lead | For a pair of codes, do the S-ATLAS meaning and the external meaning coincide, overlap or differ? | The alignment table of 000-060, with a verdict for each pair of codes: same meaning, overlap or different. | S-ATLAS 000-060 · [B30 · S1000D](../../../../studies/research/band/stost_band_views.md#b30) |
 
 Register [stost_band.yaml](../../../../studies/research/band/stost_band.yaml) · Views [stost_band_views.md](../../../../studies/research/band/stost_band_views.md#000-060--standards-alignment-ata-ispec-2200)
 <!-- SToST:end -->

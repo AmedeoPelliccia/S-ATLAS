@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Generated 2026-12-09 - Claude Opus 5.5 - DEFINITIONS.md: the breakdown of S-ATLAS with one short definition per node
 # Revised 2026-12-09 - Claude Opus 5.5 - two columns generated from the SToST registers, at the request of the authority
+# Revised 2026-12-09 - Claude Opus 5.5 - section 5, Routes, approved by the authority with the kind rule (SATLAS-RES-000-001)
 """Writes DEFINITIONS.md, the breakdown of S-ATLAS with one short definition for each chapter, group and subdivision,
 laid out like the tables of S1000D Issue 7, Chap 8.2.5, with two more columns from the SToST registers. It writes
 only with --apply.
@@ -11,10 +12,10 @@ only with --apply.
 Codes, titles, levels and order come from the coded folders, read as tools/build_stubs.py reads them. The columns
 "Key stages and decisions" and "Reference sources · SToST" come from the SToST registers of the repository, found as
 lint T9 finds them and read with studies/stost/stost_check.py: the references recorded at the node itself, direct or
-inherited and reviewed, never the candidates a node only receives. The file keeps what only a person writes: the
-version, date and status of its front matter, every definition, the rows of its table of sources and the rows of its
-change log. Everything else is generated. A definition or a source row whose code is not a folder of the tree stops
-the run: it is never dropped. --date is the date of a file written for the first time.
+inherited and reviewed, never the candidates a node only receives; then the routes of section 5. The file keeps what
+only a person writes: the version, date and status of its front matter, every definition, the rows of its table of
+sources, its routes and the rows of its change log. Everything else is generated. A definition, a source row or a
+route whose code is not a folder of the tree stops the run: it is never dropped. --date is the date of a file written for the first time.
 """
 import argparse
 from collections import defaultdict
@@ -33,12 +34,17 @@ TITLE = "S-ATLAS — Breakdown and Definitions"
 STATES = ("proposed", "ratified")
 SECTION_DEFS = "3. Definitions"
 SECTION_SOURCES = "4. Sources of the definitions"
+SECTION_ROUTES = "5. Routes"
 SECTION_LOG = "Change log"
 HEAD_TOP = "| Master range | Chapter | Title |"
 HEAD_DEFS = ("| Chapter | Group | Subdivision | Title | Definition | Key stages and decisions | "
              "Reference sources · SToST |")
 HEAD_DEFS_V02 = "| Chapter | Group | Subdivision | Title | Definition |"  # version 0.2.0 of the file, read once
 HEAD_SOURCES = "| Chapter | State | Drafted | Sources |"
+HEAD_ROUTES = "| Code | Kind | Stage | Decision | Route |"
+KINDS = ("index", "pointer", "rule", "closure", "programme")
+STAGES = tuple(f"LC-{letter}" for letter in "ABCDEFGHIJKLMN")
+CODE_LINK = re.compile(r"\[`(\d{3}(?:-\d{3})?)`\]\(([^)\s]+)\)")
 HEAD_LOG = "| Version | Date | Change |"
 FORBIDDEN = re.compile(r"\bTRL\b|\bLC-?0?\d{1,2}\b|\bG-ATLAS\b|\bCODE\b|YYYY-MM-DD|\|")
 PIPE = re.compile(r"(?<!\\)\|")
@@ -54,7 +60,7 @@ groups and subdivisions. Only the layout is taken; no text of S1000D is reproduc
 same tree with a link to every README.
 
 [`tools/build_definitions.py`](tools/build_definitions.py) writes the codes, titles and order from the folders and the \
-last two columns from the SToST registers, and lint T11 checks them. The definitions are written by hand in this file, \
+last two columns from the SToST registers and the routes of section 5, and lint T11 checks them. The definitions are written by hand in this file, \
 their only home. Every definition is plane 2, doctrine of the authority, and stays proposed until it is ratified at \
 merge. A blank definition is not yet written.
 
@@ -65,8 +71,9 @@ it and its identifier. Its ID opens the reference card in the views of its regis
 official source, the limit and the evidence still needed. A finding on a reference follows it, such as the recognition \
 of an edition by an authority, which is not the body that publishes it. The common sources of the band reach every \
 node as candidates: they are listed once, in the [root README](README.md#common-sources-by-stage), and appear here \
-only where a node keeps or narrows them. "To be examined" marks a node whose own decisions are not yet researched: \
-the place to contribute. A reference names a plane-1 document; that it bears on the decision is plane 2, and \
+only where a node keeps or narrows them. A decision that no reference answers may carry a route of section 5, \
+marked *route*: the page that answers it, or the evidence of the programme. "To be examined" marks a node with \
+neither a reference nor a route, whose own decisions are not yet researched: the place to contribute. A reference names a plane-1 document; that it bears on the decision is plane 2, and \
 applicability belongs to the programme."""
 
 RULES = """\
@@ -82,7 +89,17 @@ A definition drafted without a doctrine source says so there. Never copy the tex
 7. A node's README expands its definition and agrees with it. Report a disagreement; do not settle it in either file.
 8. One home per term (decision D3): a definition says what its code covers and does not define the terms it uses. A \
 band term is defined in `000-010`, a chapter term in the chapter's `NNN-900`.
-9. The last two columns are generated: to change them, change the SToST register and run the tool."""
+9. The last two columns are generated: to change them, change the SToST register or the routes of section 5, and run \
+the tool."""
+
+ROUTES_INTRO = """\
+Decisions that no SToST reference answers, one row each, written by hand. The route names the page of this \
+repository that holds the answer, or says that the evidence of the programme holds it. The tool shows each route in \
+the last two columns of its node, after the references; a route with the stage and the question of a reference joins \
+its decision. Kinds: `index`, the node holds its children only, and the route opens them; `pointer`, another page \
+answers, and the route opens it; `rule`, the node holds an S-ATLAS rule itself; `closure`, the closure group of a \
+chapter; `programme`, the evidence of the programme answers, held downstream, and S-ATLAS holds no value. In a \
+route, a link whose text is a code opens the README of that code."""
 
 
 def nodes(root):
@@ -110,7 +127,7 @@ def row(values):
 
 
 def parse(text):
-    """(front matter kept, definitions by code, source rows by chapter, change log rows) of the file as it stands."""
+    """(front matter kept, definitions by code, source rows by chapter, routes, change log rows) of the file."""
     kept = {}
     m = re.match(r"---\n(.*?)\n---\n", text, re.S)
     if m:
@@ -118,7 +135,7 @@ def parse(text):
             key, _, value = line.partition(":")
             if key.strip() in ("version", "date", "status"):
                 kept[key.strip()] = value.strip().strip('"')
-    defs, sources, log, section = {}, {}, [], None
+    defs, sources, routes, log, section = {}, {}, [], [], None
     for n, line in enumerate(text.split("\n"), 1):
         if line.startswith("## "):
             section = line[3:].strip()
@@ -137,11 +154,15 @@ def parse(text):
             if len(c) != 4 or c[0] in sources:
                 raise SystemExit(f"STOP: {FILE} line {n}: a source row has 4 cells and one chapter")
             sources[c[0]] = c
+        elif section == SECTION_ROUTES and line.strip() != HEAD_ROUTES:
+            if len(c) != 5:
+                raise SystemExit(f"STOP: {FILE} line {n}: a route has 5 cells: code, kind, stage, decision, route")
+            routes.append(c)
         elif section == SECTION_LOG and line.strip() != HEAD_LOG:
             if len(c) != 3:
                 raise SystemExit(f"STOP: {FILE} line {n}: a change log row has 3 cells")
             log.append(c)
-    return kept, defs, sources, log
+    return kept, defs, sources, routes, log
 
 
 def checker(root):
@@ -169,7 +190,8 @@ def flat(text):
 
 
 def stost_columns(root):
-    """({code: decisions cell}, {code: sources cell}, problems) from every SToST register of the repository."""
+    """({code: decisions}, {code: sources cell items}, problems) from every SToST register of the repository; a
+    decision is [stage index, stage, question, IDs of its references]."""
     import satlas_lint  # noqa: E402  (tools/, on the path above); the register discovery of lint T9
     registers = satlas_lint.stost_registers(root)
     if not registers:
@@ -214,15 +236,35 @@ def stost_columns(root):
             for gap_id, gap in sorted(d["gaps"].items()):
                 if node in gap["nodes"] and gap["state"] == "open" and gap_id not in attached:
                     findings[node].append(f"Open finding {gap_id}, {gap['type'].replace('-', ' ')}: {flat(gap['question'])}")
-    left = {code: "<br>".join(f"**{stage}** — {flat(question)} ({', '.join(sorted(keys))})"
-                              for _, (stage, question, keys) in sorted(items.items()))
+    left = {code: [[index, stage, flat(question), sorted(keys)]
+                   for (index, _, _), (stage, question, keys) in sorted(items.items())]
             for code, items in decisions.items()}
-    right = {code: "<br>".join([item for _, item in sorted(references.get(code, []))] + findings.get(code, []))
+    right = {code: [item for _, item in sorted(references.get(code, []))] + findings.get(code, [])
              for code in set(references) | set(findings)}
     return left, right, problems
 
 
-def render(root, kept, defs, sources, log, day, columns=None):
+def with_routes(left, right, routes):
+    """The two cells of each node: its decisions and references, then its routes. A route with the stage and the
+    question of a decision joins it."""
+    decisions = {code: [list(entry) for entry in entries] for code, entries in left.items()}
+    sources = {code: list(items) for code, items in right.items()}
+    for code, kind, stage, decision, route in routes:
+        entries = decisions.setdefault(code, [])
+        same = [e for e in entries if e[1] == stage and e[2] == decision]
+        if same:
+            same[0][3] = same[0][3] + ["route"]
+        else:
+            entries.append([STAGES.index(stage) if stage in STAGES else len(STAGES), stage, decision, ["route"]])
+        sources.setdefault(code, []).append(f"Route · {kind} · {route}")
+    cells_left = {code: "<br>".join(f"**{stage}** — {text} ({', '.join(keys)})"
+                                    for _, stage, text, keys in sorted(entries, key=lambda e: e[0]))
+                  for code, entries in decisions.items() if entries}
+    cells_right = {code: "<br>".join(items) for code, items in sources.items() if items}
+    return cells_left, cells_right
+
+
+def render(root, kept, defs, sources, routes, log, day, columns=None):
     """The whole file, from the folders, from the SToST registers and from what the file keeps."""
     tree = nodes(root)
     codes = {code: depth for _, depth, code, _ in tree}
@@ -233,7 +275,14 @@ def render(root, kept, defs, sources, log, day, columns=None):
     stray = sorted(code for code in sources if codes.get(code) != 2)
     if stray:
         raise SystemExit(f"STOP: {FILE} has source rows for codes that are not chapters of the tree: {', '.join(stray)}")
+    stray = sorted({r[0] for r in routes if codes.get(r[0], 1) < 2})
+    if stray:
+        raise SystemExit(f"STOP: {FILE} has routes for codes that are not chapters, groups or subdivisions of the "
+                         f"tree: {', '.join(stray)}; move or delete each by hand")
+    order = {code: i for i, (_, _, code, _) in enumerate(tree)}
+    routes = sorted(routes, key=lambda r: (order[r[0]], STAGES.index(r[2]) if r[2] in STAGES else len(STAGES)))
     left, right, _ = columns if columns is not None else stost_columns(root)
+    left, right = with_routes(left, right, routes)
 
     def line(values, code):
         return row(values + [defs.get(code, ""), left.get(code, TO_EXAMINE), right.get(code, TO_EXAMINE)])
@@ -269,6 +318,8 @@ def render(root, kept, defs, sources, log, day, columns=None):
             "One row for each chapter that holds a definition: its state, the date of drafting and the sources, "
             "each with its plane.", "", HEAD_SOURCES, "|---|---|---|---|"]
     out += [row(sources[code]) for _, depth, code, _ in tree if depth == 2 and code in sources]
+    out += ["", "## " + SECTION_ROUTES, "", ROUTES_INTRO, "", HEAD_ROUTES, "|---|---|---|---|---|"]
+    out += [row(r) for r in routes]
     out += ["", "## " + SECTION_LOG, "", HEAD_LOG, "|---|---|---|"] + [row(r) for r in log]
     return "\n".join(out) + "\n"
 
@@ -280,8 +331,8 @@ def build(root, day=None, columns=None):
     day = day or date.today().isoformat()
     if not draft_readme.valid_date(day):
         raise SystemExit(f"STOP: the date {day} is not a real date written YYYY-MM-DD")
-    kept, defs, sources, log = parse(old or "")
-    return path, old, render(root, kept, defs, sources, log, day, columns)
+    kept, defs, sources, routes, log = parse(old or "")
+    return path, old, render(root, kept, defs, sources, routes, log, day, columns)
 
 
 def problems(root):
@@ -296,7 +347,7 @@ def problems(root):
     out = list(columns[2])
     if old != new:
         out.append(f"{FILE}: differs from what tools/build_definitions.py writes; run it with --apply")
-    kept, defs, sources, _ = parse(old)
+    kept, defs, sources, routes, _ = parse(old)
     if kept.get("status") not in STATES:
         out.append(f"{FILE}: status must be one of {', '.join(STATES)}")
     if not draft_readme.valid_date(kept.get("date", "")):
@@ -315,6 +366,26 @@ def problems(root):
     for chapter, c in sorted(sources.items()):
         if c[1] not in STATES or not draft_readme.valid_date(c[2]) or not c[3]:
             out.append(f"{FILE}: the source row of {chapter} needs a state ({', '.join(STATES)}), a date and sources")
+    readme = {code: f"{rel}/README.md" for rel, _, code, _ in nodes(root)}
+    seen = set()
+    for code, kind, stage, decision, route in routes:
+        where = f"{FILE}: the route of {code} at {stage}"
+        if kind not in KINDS:
+            out.append(f"{where} has kind {kind!r}, not one of {', '.join(KINDS)}")
+        if stage not in STAGES:
+            out.append(f"{where} names no stage from LC-A to LC-N")
+        if not decision.endswith("?") or not route:
+            out.append(f"{where} needs a decision written as a question and a route")
+        for text in (decision, route):
+            m = FORBIDDEN.search(text)
+            if m:
+                out.append(f"{where} holds {m.group(0)!r}")
+        for target_code, target in CODE_LINK.findall(route):
+            if readme.get(target_code) not in (target, target.rstrip("/") + "/README.md"):
+                out.append(f"{where} links {target_code} to {target}, not to the README of {target_code}")
+        if (code, stage, decision) in seen:
+            out.append(f"{where} repeats the decision {decision!r}")
+        seen.add((code, stage, decision))
     return out
 
 

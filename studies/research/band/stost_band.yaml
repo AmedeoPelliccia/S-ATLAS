@@ -3,20 +3,20 @@ method:
   id: STOST-SPEC-001
   version: 0.2.1
 snapshot: '2026-12-09'
-reviewer: W1 band research, SATLAS-RES-BAND-001 v0.5.0, 2026-12-09
+reviewer: W1 band research, SATLAS-RES-BAND-001 v0.5.0, 2026-12-09; chapter 000 research, SATLAS-RES-000-001 v0.2.0, 2026-12-09
 binding:
   document_id: SATLAS-STOST-BND-001
-  version: 0.5.0
+  version: 0.6.0
   taxonomy: S-ATLAS
-  revision: 5246b891c6e7367fe83a1c7177d5f29faecd2edf
-  index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/5246b891c6e7367fe83a1c7177d5f29faecd2edf/INDEX.md
+  revision: ed436a3c7f2880196cef98847cb026a21fc3f81a
+  index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/ed436a3c7f2880196cef98847cb026a21fc3f81a/INDEX.md
   lifecycle: Q+ATLANTIDE
   lifecycle_revision: 4da4efdd4c93ce17c1077e63b512dda141aa0e87
   lifecycle_source: https://github.com/AmedeoPelliccia/Q-plus-A/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/README.md
   root: S-ATLAS
   stages: [LC-A, LC-B, LC-C, LC-D, LC-E, LC-F, LC-G, LC-H, LC-I, LC-J, LC-K, LC-L, LC-M, LC-N]
   profiles: [system, structure, function, interface, activity, information, governance, architecture class, navigation]
-  trial: [S-ATLAS, '000-060', '028-110', '032-110', '032-310']
+  trial: [S-ATLAS, '000', '000-000', '000-010', '000-020', '000-030', '000-040', '000-050', '000-060', '000-070', '000-080', '000-090', '000-100', '000-200', '000-300', '000-400', '000-410', '000-420', '000-430', '000-440', '000-450', '000-460', '000-470', '000-480', '000-490', '000-900', '000-980', '028-110', '032-110', '032-310']
   readme_blocks: [S-ATLAS, '000-060']
   nodes:
     S-ATLAS:
@@ -39,10 +39,125 @@ binding:
       title: General Introduction
       path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/README.md
       profiles: [navigation]
+    '000-010':
+      parent: '000-000'
+      title: Scope and Definitions
+      path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-010_Scope-and-Definitions/README.md
+      profiles: [governance]
+    '000-020':
+      parent: '000-000'
+      title: Purpose and Mission
+      path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-020_Purpose-and-Mission/README.md
+      profiles: [governance]
+    '000-030':
+      parent: '000-000'
+      title: Programme and Product Agnosticism
+      path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-030_Programme-and-Product-Agnosticism/README.md
+      profiles: [governance]
+    '000-040':
+      parent: '000-000'
+      title: How to Use This Architecture and Data Set
+      path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-040_How-to-Use-This-Architecture-and-Data-Set/README.md
+      profiles: [governance]
+    '000-050':
+      parent: '000-000'
+      title: Numbering and Structure Orientation
+      path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md
+      profiles: [governance]
     '000-060':
       parent: '000-000'
       title: Standards Alignment ATA iSpec 2200
       path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-060_Standards-Alignment-ATA-iSpec-2200/README.md
+      profiles: [governance]
+    '000-070':
+      parent: '000-000'
+      title: Document Control and Configuration
+      path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-070_Document-Control-and-Configuration/README.md
+      profiles: [governance]
+    '000-080':
+      parent: '000-000'
+      title: Traceability and Evidence Index
+      path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-080_Traceability-and-Evidence-Index/README.md
+      profiles: [governance]
+    '000-090':
+      parent: '000-000'
+      title: SToST and Node README Templates
+      path: 000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-090_SToST-and-Node-README-Templates/README.md
+      profiles: [navigation]
+    '000-100':
+      parent: '000'
+      title: Applicability and Effectivity Boundary
+      path: 000-009_General-Information-and-Service/000_General/000-100_Applicability-and-Effectivity-Boundary/README.md
+      profiles: [governance]
+    '000-200':
+      parent: '000'
+      title: Identification and Designation
+      path: 000-009_General-Information-and-Service/000_General/000-200_Identification-and-Designation/README.md
+      profiles: [governance]
+    '000-300':
+      parent: '000'
+      title: Vocabulary Units and Reference Frames
+      path: 000-009_General-Information-and-Service/000_General/000-300_Vocabulary-Units-and-Reference-Frames/README.md
+      profiles: [governance]
+    '000-400':
+      parent: '000'
+      title: Top Level Aircraft Requirements Template
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/README.md
+      profiles: [information]
+    '000-410':
+      parent: '000-400'
+      title: Safety Objectives
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-410_Safety-Objectives/README.md
+      profiles: [information]
+    '000-420':
+      parent: '000-400'
+      title: Mission Payload and Cabin
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-420_Mission-Payload-and-Cabin/README.md
+      profiles: [information]
+    '000-430':
+      parent: '000-400'
+      title: Range Reserves and Alternate
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-430_Range-Reserves-and-Alternate/README.md
+      profiles: [information]
+    '000-440':
+      parent: '000-400'
+      title: Cruise Point and Block Time
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-440_Cruise-Point-and-Block-Time/README.md
+      profiles: [information]
+    '000-450':
+      parent: '000-400'
+      title: Field Performance and Airport Compatibility
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-450_Field-Performance-and-Airport-Compatibility/README.md
+      profiles: [information]
+    '000-460':
+      parent: '000-400'
+      title: Energy Carrier and Ground Infrastructure
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-460_Energy-Carrier-and-Ground-Infrastructure/README.md
+      profiles: [information]
+    '000-470':
+      parent: '000-400'
+      title: Environmental Objectives and Well to Wake
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-470_Environmental-Objectives-and-Well-to-Wake/README.md
+      profiles: [information]
+    '000-480':
+      parent: '000-400'
+      title: Certification Basis and Special Conditions
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-480_Certification-Basis-and-Special-Conditions/README.md
+      profiles: [information]
+    '000-490':
+      parent: '000-400'
+      title: Economics Operations and Maintenance
+      path: 000-009_General-Information-and-Service/000_General/000-400_Top-Level-Aircraft-Requirements-Template/000-490_Economics-Operations-and-Maintenance/README.md
+      profiles: [information]
+    '000-900':
+      parent: '000'
+      title: Chapter Closure Evidence Glossary and Register
+      path: 000-009_General-Information-and-Service/000_General/000-900_Chapter-Closure-Evidence-Glossary-and-Register/README.md
+      profiles: [navigation]
+    '000-980':
+      parent: '000-900'
+      title: Delta
+      path: 000-009_General-Information-and-Service/000_General/000-900_Chapter-Closure-Evidence-Glossary-and-Register/000-980_Delta/README.md
       profiles: [governance]
     '020-029':
       parent: S-ATLAS
@@ -138,6 +253,10 @@ binding:
     continuing-airworthiness-lead: Continuing airworthiness lead
     maintenance-programme-lead: Maintenance programme lead
     technical-publications-lead: Technical publications lead
+    terminology-lead: Terminology lead
+    aircraft-performance-lead: Aircraft performance lead
+    cabin-design-lead: Cabin design lead
+    economics-analyst: Economics analyst
   node_pattern: S-ATLAS|0[0-9]{2}(?:-0[0-9]9|-[0-9]{2}0)?
 sources:
   iso15288:
@@ -376,11 +495,12 @@ sources:
     edition: Issue 7
     access: publisher_scope
     url: https://www.s-series.org/news-and-events/news/s1000d-issue-7-now-available-on-s1000dorg/
-    locator: The title page of the specification, read on the copy supplied by the authority on 2026-12-09, gives S1000D-B6865-01000-00, Issue No. 7, dated 2026-07-16, with ASD, AIA and the ATA e-Business Program as publishers. On the same copy, Chap 8.2.5 (DMC-S1000D-A-50-50-0000-00A-017A-D) holds the maintained SNS for air vehicles, engines and equipment, and its Table 51 defines system 68, integrated flight and propulsion controls. On 2026-12-09 the authority reported that the official catalogue identifies Issue 7 as current; that catalogue was not read in this session. S-Series news item dated 10 September 2026 in the search index; the stored copy read shows no date. The S1000D Steering Committee released Issue 7, free to download from s1000d.org, with changes to the standard numbering system, the XML schemas, the data dictionary and the default BREX. The s1000d.org data dictionaries page lists the S1000D 7 Data Dictionary dated 2026-8-27. A change of the first digit marks a major revision (users.s1000d.org). The catalogue entry cited by the re-audit of PR 5 could not be read from this session.
+    locator: The title page of the specification, read on the copy supplied by the authority on 2026-12-09, gives S1000D-B6865-01000-00, Issue No. 7, dated 2026-07-16, with ASD, AIA and the ATA e-Business Program as publishers. On the same copy, Chap 8.2.5 (DMC-S1000D-A-50-50-0000-00A-017A-D) holds the maintained SNS for air vehicles, engines and equipment, and its Table 51 defines system 68, integrated flight and propulsion controls. On 2026-12-09 the authority reported that the official catalogue identifies Issue 7 as current; that catalogue was not read in this session. S-Series news item dated 10 September 2026 in the search index; the stored copy read shows no date. The S1000D Steering Committee released Issue 7, free to download from s1000d.org, with changes to the standard numbering system, the XML schemas, the data dictionary and the default BREX. The s1000d.org data dictionaries page lists the S1000D 7 Data Dictionary dated 2026-8-27. A change of the first digit marks a major revision (users.s1000d.org). The catalogue entry cited by the re-audit of PR 5 could not be read from this session. For chapter 000, Chap 4.14 (applicability) and Chap 3.9.5.3 (applicability cross-reference data module) were read on the same copy.
     checked_on: '2026-12-09'
     scopes:
       data-modules: Data modules, common source database and business rules for technical publications
       maintained-sns: Maintained SNS for air vehicles, engines and equipment, Chap 8.2.5
+      applicability: Applicability and its cross-reference data modules, Chap 4.14 and Chap 3.9.5.3
     excerpt: https://s1000d.org/?page_id=1003
   lca:
     identifiers: [ISO 14040:2006]
@@ -470,11 +590,12 @@ sources:
     edition: As amended; EASA Easy Access Rules, revision from November 2025
     access: publisher_scope
     url: https://www.easa.europa.eu/en/document-library/general-publications/easy-access-rules-initial-airworthiness
-    locator: EASA page of the Easy Access Rules, revision from November 2025, which incorporates among others Delegated Regulations (EU) 2024/1108 and 2025/1065 and Implementing Regulations (EU) 2024/1110 and 2025/2293. Delegated Regulation (EU) 2026/56 of 23 October 2025 amends the certificate of airworthiness provisions; check the EUR-Lex consolidated text for the state in force.
-    checked_on: '2026-12-08'
+    locator: EASA page of the Easy Access Rules, revision from November 2025, which incorporates among others Delegated Regulations (EU) 2024/1108 and 2025/1065 and Implementing Regulations (EU) 2024/1110 and 2025/2293. Delegated Regulation (EU) 2026/56 of 23 October 2025 amends the certificate of airworthiness provisions; check the EUR-Lex consolidated text for the state in force. For chapter 000, Subpart Q was read on a stored copy of an Easy Access Rules page older than Delegated Regulation (EU) 2024/1108, which retitles it to cover control and monitoring units; 21.A.801(a) asks for the manufacturer's name, the product designation and the serial number.
+    checked_on: '2026-12-09'
     scopes:
       type-certification: Type certification and design organisation approval
       production: Production organisation approval and release of products and parts
+      identification: Identification of products, parts and appliances, Subpart Q (21.A.801, 21.A.804)
   part21-us:
     identifiers: [14 CFR Part 21]
     title: Certification Procedures for Products and Articles
@@ -511,10 +632,11 @@ sources:
     edition: Consolidated text of 2026-02-22
     access: official_text
     url: https://eur-lex.europa.eu/eli/reg/2012/965/2026-02-22/eng/pdf
-    locator: EUR-Lex consolidated PDF. The EASA Easy Access Rules for Air Operations, Revision 24 of March 2026, add the AMC and GM.
-    checked_on: '2026-12-08'
+    locator: EUR-Lex consolidated PDF. The EASA Easy Access Rules for Air Operations, Revision 24 of March 2026, add the AMC and GM. For chapter 000, CAT.OP.MPA.180 to 182 were read through EASA excerpts on 2026-12-09.
+    checked_on: '2026-12-09'
     scopes:
       operations: Requirements on air operations and operators
+      energy-scheme: Fuel/energy scheme, planning and in-flight replanning policy and aerodrome selection policy, CAT.OP.MPA.180 to 182
   annex19:
     identifiers: [ICAO Annex 19]
     title: Safety Management
@@ -542,6 +664,170 @@ sources:
     checked_on: '2026-12-08'
     scopes:
       co2: Certification of aeroplane CO2 emissions
+  iso704:
+    identifiers: [ISO 704:2022]
+    title: Terminology work — Principles and methods
+    publisher: ISO
+    jurisdiction: International
+    type: Method standard
+    edition: Edition 4, 2022-07
+    access: publisher_scope
+    url: https://www.iso.org/standard/79077.html
+    locator: 'ISO catalogue page: published, edition 4 of July 2022, which replaced ISO 704:2009. The presentation of terminological entries in standards is left to ISO 10241-1 and ISO 10241-2.'
+    checked_on: '2026-12-09'
+    scopes:
+      terminology: 'Principles and methods for preparing terminologies: concepts, definitions and designations'
+  cfr45:
+    identifiers: [14 CFR Part 45]
+    title: Identification and Registration Marking
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Regulation
+    edition: Current text in the eCFR; Subpart B read as current to 2026-10-01
+    access: official_text
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-45
+    locator: eCFR, an authoritative but unofficial edition of the CFR. Subpart B, marking of products and articles, sections 45.10 to 45.16, read on a stored copy of 2026-10-03 that shows the text current to 2026-10-01. Subpart C, nationality and registration marks, sections 45.21 to 45.33, read through eCFR excerpts on 2026-12-09; Amendment 45-32 of 24 July 2025 is its latest change seen.
+    checked_on: '2026-12-09'
+    scopes:
+      identification: Marking of products and articles and their identification data, Subpart B
+      registration-marks: Nationality and registration marks of U.S.-registered aircraft, Subpart C
+  annex7:
+    identifiers: [ICAO Annex 7]
+    title: Aircraft Nationality and Registration Marks
+    publisher: International Civil Aviation Organization
+    jurisdiction: International (ICAO Contracting States)
+    type: Standards and Recommended Practices
+    edition: Sixth edition, July 2012, with Amendment 7 of 18 July 2022
+    access: publisher_scope
+    url: https://store.icao.int/en/annex-7-aircraft-nationality-registration-marks
+    locator: ICAO store pages of the sixth edition (order number AN 7) and of Amendment 7 dated 18 July 2022. The standards reach an aircraft through the law of its State of registry.
+    checked_on: '2026-12-09'
+    scopes:
+      registration-marks: Nationality, common and registration marks, the register and the certificate of registration
+  si-brochure:
+    identifiers: [SI Brochure]
+    title: The International System of Units (SI)
+    publisher: Bureau International des Poids et Mesures (BIPM)
+    jurisdiction: International
+    type: Measurement reference
+    edition: 9th edition (2019), version 4.01, June 2026
+    access: official_text
+    url: https://www.bipm.org/en/si-brochure-9
+    locator: 'BIPM page of the 9th edition: version 4.01 of June 2026 revises the description of the non-SI units in use and makes editorial changes; BIPM news of 2026-06-04, DOI 10.59161/AUEZ1291. The numbers in the download links are not the version of the brochure.'
+    checked_on: '2026-12-09'
+    scopes:
+      units: Definitions of the SI units and prefixes and the rules for writing quantity values
+    excerpt: https://www.bipm.org/en/-/2026-06-04-updated-si-brochure-clarifies-the-status-of-non-si-units
+  iso1151-1:
+    identifiers: [ISO 1151-1:1988]
+    title: 'Flight dynamics — Concepts, quantities and symbols — Part 1: Aircraft motion relative to the air'
+    publisher: ISO
+    jurisdiction: International
+    type: Concepts and symbols standard
+    edition: Edition 4, 1988-04, last confirmed in 2024
+    access: publisher_scope
+    url: https://www.iso.org/standard/5699.html
+    locator: ISO catalogue page. Edition 5 is a working draft (ISO/WD 1151-1, catalogue number 95378) that will replace it.
+    checked_on: '2026-12-09'
+    scopes:
+      flight-axes: Axis systems, angles, velocities, forces and moments of aircraft motion relative to the air
+  part25-us:
+    identifiers: [14 CFR Part 25]
+    title: 'Airworthiness Standards: Transport Category Airplanes'
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Regulation
+    edition: Annual edition of 2025-01-01
+    access: official_text
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25
+    locator: 'Read in the annual edition of the CFR of 2025-01-01 on govinfo: sections 25.105, 25.113 and 25.125 of Subpart B and section 25.1309 of Subpart F. The eCFR link gives the current text. Amendment 25-152 (Federal Register of 27 August 2024) revised the rules on system safety assessment. FAA Notice No. 26-09, a proposal to amend Part 25, was scheduled for publication on 2026-06-26; its effect on these sections was not checked.'
+    checked_on: '2026-12-09'
+    scopes:
+      field-performance: 'Subpart B, take-off and landing performance: sections 25.105, 25.113 and 25.125'
+      systems-safety: Section 25.1309, equipment, systems and installations
+  cs25:
+    identifiers: [CS-25]
+    title: Certification Specifications and Acceptable Means of Compliance for Large Aeroplanes
+    publisher: European Union Aviation Safety Agency
+    jurisdiction: European Union
+    type: Certification specification
+    edition: Amendment 28, 15 December 2023 (ED Decision 2023/021/R)
+    access: official_text
+    url: https://easa.europa.eu/en/document-library/certification-specifications/reg/initial-airworthiness-and-environmental-protection
+    locator: 'EASA list of certification specifications: Amendment 28 is the latest amendment of CS-25 listed, and its file was replaced on 20 November 2025 for a correction. Its title page and table of contents, read on the EASA PDF, list CS 25.105, 25.113, 25.125 and 25.1309. NPA 2026-03, a regular update of CS-25, is a proposal.'
+    checked_on: '2026-12-09'
+    scopes:
+      field-performance: 'Book 1, Subpart B, take-off and landing: CS 25.105, 25.113 and 25.125'
+      systems-safety: CS 25.1309, equipment, systems and installations
+    excerpt: https://www.easa.europa.eu/mt/downloads/139073/en
+  reg1107:
+    identifiers: [Regulation (EC) No 1107/2006]
+    title: Rights of disabled persons and persons with reduced mobility when travelling by air
+    publisher: European Parliament and Council
+    jurisdiction: European Union
+    type: Regulation
+    edition: OJ L 204, 26.7.2006, corrected by OJ L 26, 26.1.2013
+    access: public_excerpt
+    url: https://eur-lex.europa.eu/eli/reg/2006/1107/oj
+    locator: EUR-Lex gives the act as in force, with a consolidated version of 2006-08-15. Article 10 and Annex II, assistance by air carriers, read through excerpts of EUR-Lex and legislation.gov.uk.
+    checked_on: '2026-12-09'
+    scopes:
+      prm-assistance: Assistance by air carriers to disabled persons and persons with reduced mobility, Article 10 and Annex II
+  apdf:
+    identifiers: [EUROCONTROL-SPEC-175]
+    title: EUROCONTROL Specification for Operational ANS Performance Monitoring — Airport Operator Data Flow
+    publisher: EUROCONTROL
+    jurisdiction: International (EUROCONTROL Member States)
+    type: Data specification
+    edition: Edition 1.0, published 2019-01-15
+    access: official_text
+    url: https://www.eurocontrol.int/publication/eurocontrol-specification-operational-ans-performance-monitoring
+    locator: EUROCONTROL publication page and the PDF of edition 1.0. AOBT and AIBT are data items of the flow. The indicator documents of the Performance Review Unit cite the specification as EUROCONTROL-SPEC-175.
+    checked_on: '2026-12-09'
+    scopes:
+      block-times: Actual off-block and in-block times, AOBT and AIBT
+    excerpt: https://www.eurocontrol.int/sites/default/files/content/documents/single-sky/specifications/EUROCONTROL%20Specification%20APDF%20Edition%201.0%20final%20web.pdf
+  adr-dsn:
+    identifiers: [CS-ADR-DSN]
+    title: Certification Specifications and Guidance Material for Aerodrome Design
+    publisher: European Union Aviation Safety Agency
+    jurisdiction: European Union
+    type: Certification specification
+    edition: Issue 7, 16 May 2025 (ED Decision 2025/004/R)
+    access: official_text
+    url: https://www.easa.europa.eu/en/document-library/certification-specifications/cs-adr-dsn-issue-7
+    locator: EASA page of Issue 7, whose file was replaced on 16 June 2025 for corrections; the Easy Access Rules for Aerodromes give it as applicable since 24 May 2025. CS ADR-DSN.A.005 and Table A-1, the aerodrome reference code, read on the PDF of Issue 7.
+    checked_on: '2026-12-09'
+    scopes:
+      aerodrome-reference-code: 'Aerodrome reference code: a code number from the aeroplane reference field length and a code letter from the wingspan'
+    excerpt: https://www.easa.europa.eu/en/downloads/141978/en
+  ac150-5300-13b:
+    identifiers: [FAA AC 150/5300-13B]
+    title: Airport Design
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Advisory circular
+    edition: Change 1, 2024-08-16, with the errata of 2025-04-03
+    access: official_text
+    url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1040834
+    locator: 'FAA page: active, issued 2024-08-16. Table 1-1, aircraft approach category, and Table 1-2, airplane design group, read on a stored copy of the consolidated PDF with errata, retrieved 2026-12-08. The FAA list of advisory circulars required for AIP-funded and PFC-approved projects names it. An FAA page (document 1042233) describes a draft revision.'
+    checked_on: '2026-12-09'
+    scopes:
+      airport-design-code: Aircraft approach category, airplane design group and runway design code
+    excerpt: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC-150-5300-13B-Airport-Design-Chg1-w-errata.pdf
+  eurocontrol-si:
+    identifiers: [EUROCONTROL Standard Inputs for Economic Analyses]
+    title: Standard Inputs for Economic Analyses
+    publisher: EUROCONTROL
+    jurisdiction: International (EUROCONTROL Member States)
+    type: Economic reference data
+    edition: Edition 10.0, May 2024
+    access: official_text
+    url: https://www.eurocontrol.int/publication/standard-inputs-eurocontrol-cost-benefit-analyses-edition-8
+    locator: 'EUROCONTROL publication page, which lists edition 10. Section 12, aircraft operating costs, read on the PDF of edition 10.0 (stored copy of 2026-12-09): its values are per flight hour, cycle, seat-kilometre and tonne-kilometre, none per block hour. The online version is at release 10.0.3.'
+    checked_on: '2026-12-09'
+    scopes:
+      operating-costs: Aircraft operating costs and their denominators, section 12
 events:
   air4757:
     source: arp4754b
@@ -625,6 +911,99 @@ questions:
     reader: continuing-airworthiness-lead
   end-of-life:
     text: Which practices govern the disassembly, reuse and recycling of this item at retirement?
+    reader: end-of-life-practitioner
+  band-terms:
+    text: Which concept does a band term designate, and where is it defined once?
+    reader: terminology-lead
+  code-pair:
+    text: For a pair of codes, do the S-ATLAS meaning and the external meaning coincide, overlap or differ?
+    reader: technical-publications-lead
+  controlled-configuration:
+    text: Which item, revision and change request make up the controlled configuration?
+    reader: configuration-manager
+  release-baseline:
+    text: Which baseline is authorised for release, and where is its approval recorded?
+    reader: configuration-manager
+  evidence-trace:
+    text: Which requirement and owner does each evidence entry trace?
+    reader: requirements-lead
+  evidence-retrieval:
+    text: Can a reviewer retrieve the exact evidence revision used at release?
+    reader: configuration-manager
+  applicability-conditions:
+    text: Which applicability conditions must the programme declare for its variants?
+    reader: configuration-manager
+  applicability-record:
+    text: Which record tells the maintainer that an instruction applies to the serviced item?
+    reader: technical-publications-lead
+  identity-levels:
+    text: How are a type, an item design and a serialised item told apart?
+    reader: configuration-manager
+  release-identification:
+    text: Which identification data must a product carry at release?
+    reader: production-quality-lead
+  registration-marks:
+    text: Which marks identify the registered aircraft in service?
+    reader: operating-procedures-lead
+  quantity-definition:
+    text: Which quantity, unit and reference frame define a parameter?
+    reader: systems-engineering-lead
+  result-reproduction:
+    text: Can a verifier reproduce a result from the declared axes, origin, signs and conversions?
+    reader: simulation-credibility-lead
+  requirement-attributes:
+    text: Does each aircraft-level requirement carry its rationale, source, measurable objective and verification method?
+    reader: requirements-lead
+  approved-requirement-set:
+    text: Which version of the requirement set is approved?
+    reader: configuration-manager
+  safety-objectives:
+    text: Which hazards and failure conditions set the aircraft-level safety objectives and their derived requirements?
+    reader: safety-assessment-lead
+  safety-objective-closure:
+    text: Which evidence closes each safety objective under the certification basis?
+    reader: safety-assessment-lead
+  mission-payload:
+    text: Which mission, payload and occupancy must the cabin support?
+    reader: requirements-lead
+  prm-assistance:
+    text: Which assistance to passengers with reduced mobility must the cabin layout allow?
+    reader: cabin-design-lead
+  range-scenario:
+    text: For which payload, destination, alternate and reserve scenario is the range stated?
+    reader: aircraft-performance-lead
+  planning-check:
+    text: Does the fuel/energy scheme of the operator confirm the range scenario in flight planning?
+    reader: operating-procedures-lead
+  block-time-end-points:
+    text: Between which time end points is the stated block time counted?
+    reader: aircraft-performance-lead
+  observed-block-time:
+    text: Which observed off-block and in-block times compare with the stated block time?
+    reader: operator-reporting-lead
+  aerodrome-code:
+    text: Which aerodrome reference code and runway characteristics bound the aircraft?
+    reader: aircraft-performance-lead
+  field-distances:
+    text: Which take-off and landing distances result at the stated mass, temperature and altitude?
+    reader: aircraft-performance-lead
+  special-conditions:
+    text: Which novel features may need special conditions?
+    reader: certification-lead
+  tc-basis:
+    text: Which type-certification basis has the authority established?
+    reader: certification-lead
+  cost-indicators:
+    text: Which cost and dispatch indicators are compared, and per which denominator?
+    reader: economics-analyst
+  maintenance-cost-drivers:
+    text: Which scheduled tasks and intervals explain maintenance cost and dispatch?
+    reader: maintenance-programme-lead
+  product-passport:
+    text: Which product information could a digital product passport require, and does an ecodesign act reach aircraft items?
+    reader: environmental-analysis-lead
+  end-of-life-records:
+    text: Which end-of-life records must remain retrievable?
     reader: end-of-life-practitioner
 links:
   B01:
@@ -1129,7 +1508,822 @@ links:
     checked_on: '2026-12-09'
     seen: []
     gaps: []
-overrides: []
+  B29:
+    node: '000-010'
+    stage: LC-A
+    decision: band-terms
+    source: iso704
+    kind: process
+    scope: [terminology]
+    owner: [terminology-lead]
+    covers: 'Principles and methods of terminology work: how objects, concepts, definitions and designations relate, and how definitions are written.'
+    stops_at: A method for writing terms and definitions. It supplies no band term; S-ATLAS defines each once, at 000-010 (D3).
+    evidence: The band terms of 000-010, each with its concept, definition and designation.
+    home: S-ATLAS 000-010
+    check: Read the ISO catalogue page. Confirm the edition in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B30:
+    node: '000-060'
+    stage: LC-C
+    decision: code-pair
+    source: s1000d-7
+    kind: process
+    scope: [maintained-sns]
+    owner: [technical-publications-lead]
+    covers: 'Chap 8.2.5: the titles and definitions of the systems and subsystems of the maintained SNS, against which an S-ATLAS code is compared.'
+    stops_at: The verdict on a pair is a decision of the alignment at 000-060; the fit is of form only (000-060, section 4.1).
+    evidence: 'The alignment table of 000-060, with a verdict for each pair of codes: same meaning, overlap or different.'
+    home: S-ATLAS 000-060
+    check: Read Chap 8.2.5 of the issue adopted, and the table of each system compared.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B31:
+    node: '000-060'
+    stage: LC-C
+    decision: code-pair
+    source: ispec2200
+    kind: process
+    scope: [maintenance-information]
+    owner: [technical-publications-lead]
+    covers: The industry numbering of aircraft systems in iSpec 2200, against which an S-ATLAS code is compared.
+    stops_at: S-ATLAS codes are not ATA chapters; a comparison is a cross-reference only (B23).
+    evidence: 'The alignment table of 000-060, with a verdict for each pair of codes: same meaning, overlap or different.'
+    home: S-ATLAS 000-060
+    check: Read the A4A catalogue page. Confirm the revision used for the comparison.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B32:
+    node: '000-070'
+    stage: LC-C
+    decision: controlled-configuration
+    source: iso10007
+    kind: process
+    scope: [configuration]
+    owner: [configuration-manager]
+    covers: 'Configuration identification and change control: the items, their revisions and the change requests that make up a configuration.'
+    stops_at: Guidance only, applied here to the documents of S-ATLAS. The configuration of a programme belongs to its own plan.
+    evidence: The list of controlled S-ATLAS documents, with their revisions and the change requests that changed them.
+    home: S-ATLAS document control
+    check: Read the ISO catalogue page. Confirm the edition in force; edition 4 is in preparation.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B33:
+    node: '000-070'
+    stage: LC-E
+    decision: release-baseline
+    source: iso10007
+    kind: process
+    scope: [configuration]
+    owner: [configuration-manager]
+    covers: Baselines, their approval and configuration status accounting.
+    stops_at: 'Guidance only. Who approves a release of S-ATLAS is decided by its governance: the authority ratifies at merge.'
+    evidence: The released baseline of S-ATLAS with its approval record.
+    home: S-ATLAS document control
+    check: Read the ISO catalogue page. Confirm the edition in force; edition 4 is in preparation.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B34:
+    node: '000-080'
+    stage: LC-A
+    decision: evidence-trace
+    source: iso29148
+    kind: process
+    scope: [requirements]
+    owner: [requirements-lead]
+    covers: Traceability of requirements to their sources, owners and verification information.
+    stops_at: The standard describes the information items; the evidence index records the link of each entry.
+    evidence: An evidence index whose entries each name the requirement and the owner they trace.
+    home: S-ATLAS evidence index
+    check: Read the ISO catalogue page. Confirm the edition in force; edition 3 is at enquiry stage.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B35:
+    node: '000-080'
+    stage: LC-E
+    decision: evidence-retrieval
+    source: iso10007
+    kind: process
+    scope: [configuration]
+    owner: [configuration-manager]
+    covers: 'Configuration status accounting: the record that lets a reviewer retrieve the exact revision of each item of a baseline.'
+    stops_at: Guidance only.
+    evidence: For each released baseline, the evidence revisions it used, retrievable by a reviewer.
+    home: S-ATLAS evidence index
+    check: Read the ISO catalogue page. Confirm the edition in force; edition 4 is in preparation.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B36:
+    node: '000-100'
+    stage: LC-B
+    decision: applicability-conditions
+    source: s1000d-7
+    kind: process
+    scope: [applicability]
+    owner: [configuration-manager]
+    covers: Chap 4.14, applicability, and Chap 3.9.5.3, the applicability cross-reference data module that declares the conditions for a product.
+    stops_at: The specification gives the mechanism; the conditions and their values belong to the programme. The declaration grammar of S-ATLAS is at 059-200.
+    evidence: The applicability conditions that the programme declares for its variants.
+    home: Programme publication architecture
+    check: Read Chap 4.14 and Chap 3.9.5.3 of the issue adopted.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B37:
+    node: '000-100'
+    stage: LC-M
+    decision: applicability-record
+    source: s1000d-7
+    kind: process
+    scope: [applicability]
+    owner: [technical-publications-lead]
+    covers: The applicability statements of data modules and their evaluation against the configuration of the serviced item.
+    stops_at: The mechanism only; actual effectivity is data of the programme.
+    evidence: The applicability statements of the maintenance data modules and the product configuration that evaluates them.
+    home: Programme publication architecture
+    check: Read Chap 4.14 and Chap 3.9.5.3 of the issue adopted.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B38:
+    node: '000-200'
+    stage: LC-C
+    decision: identity-levels
+    source: part21-eu
+    kind: frame
+    scope: [identification]
+    owner: [configuration-manager]
+    covers: 'Subpart Q: the identification data of a product, among them the manufacturer''s name, the product designation and the serial number, and the identification of parts and appliances.'
+    stops_at: EU frame, for products, parts and appliances under Part 21. Designations and numbers are the programme's.
+    evidence: 'The identification scheme of the programme: type designation, part numbers and serial numbers.'
+    home: Programme configuration management plan
+    check: Read Part 21 in the EASA Easy Access Rules and the EUR-Lex consolidated text, as amended by Delegated Regulation (EU) 2024/1108.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B39:
+    node: '000-200'
+    stage: LC-C
+    decision: identity-levels
+    source: cfr45
+    kind: frame
+    scope: [identification]
+    owner: [configuration-manager]
+    covers: 'Subpart B: the marking of products and articles and their identification data, among them the model designation and the serial number.'
+    stops_at: US frame. Designations and numbers are the programme's.
+    evidence: 'The identification scheme of the programme: type designation, part numbers and serial numbers.'
+    home: Programme configuration management plan
+    check: Read Part 45 in the eCFR and the latest annual edition of the CFR.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B40:
+    node: '000-200'
+    stage: LC-K
+    decision: release-identification
+    source: part21-eu
+    kind: frame
+    scope: [identification]
+    owner: [production-quality-lead]
+    covers: The fireproof identification plate of a product and the marking of parts and appliances (21.A.801, 21.A.804).
+    stops_at: EU frame.
+    evidence: The identification plate and part marking of the released product, as its approved data require.
+    home: Programme production records
+    check: Read Part 21 in the EASA Easy Access Rules and the EUR-Lex consolidated text, as amended by Delegated Regulation (EU) 2024/1108.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B41:
+    node: '000-200'
+    stage: LC-K
+    decision: release-identification
+    source: cfr45
+    kind: frame
+    scope: [identification]
+    owner: [production-quality-lead]
+    covers: The identification plate and data required at manufacture, and the marking of parts (sections 45.10 to 45.16).
+    stops_at: US frame.
+    evidence: The identification plate and part marking of the released product, as its approved data require.
+    home: Programme production records
+    check: Read Part 45 in the eCFR and the latest annual edition of the CFR.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B42:
+    node: '000-200'
+    stage: LC-L
+    decision: registration-marks
+    source: annex7
+    kind: frame
+    scope: [registration-marks]
+    owner: [operating-procedures-lead]
+    covers: 'Nationality, common and registration marks: their use, location, size and characters, the register and the certificate of registration.'
+    stops_at: International standards, applied through the law of the State of registry, which the programme chooses. In the EU no Union act sets the marks; the Member State of registry does.
+    evidence: The registration and marks of each aircraft in its State of registry.
+    home: Operator records
+    check: Read the ICAO store page. Confirm the edition and the latest amendment.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B43:
+    node: '000-200'
+    stage: LC-L
+    decision: registration-marks
+    source: cfr45
+    kind: frame
+    scope: [registration-marks]
+    owner: [operating-procedures-lead]
+    covers: 'Subpart C: display, location and size of the nationality and registration marks (sections 45.21 to 45.33).'
+    stops_at: U.S.-registered aircraft only.
+    evidence: The registration and marks of each aircraft in its State of registry.
+    home: Operator records
+    check: Read Part 45 in the eCFR and the latest annual edition of the CFR.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B44:
+    node: '000-300'
+    stage: LC-B
+    decision: quantity-definition
+    source: si-brochure
+    kind: process
+    scope: [units]
+    owner: [systems-engineering-lead]
+    covers: The SI units and prefixes and the rules for writing quantity values; version 4.01 revises the description of non-SI units.
+    stops_at: Units only; the reference frame of a parameter is declared separately.
+    evidence: The parameters of the programme, each with its quantity, unit and reference frame.
+    home: Programme data dictionary
+    check: Read the BIPM page of the 9th edition. Confirm the latest version.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B45:
+    node: '000-300'
+    stage: LC-B
+    decision: quantity-definition
+    source: iso1151-1
+    kind: process
+    scope: [flight-axes]
+    owner: [systems-engineering-lead]
+    covers: Axis systems, angles, velocities, forces and moments of aircraft motion relative to the air, with their symbols.
+    stops_at: Motion relative to the air only; the structural datum of the programme and other frames are declared separately. Edition 5 is a working draft.
+    evidence: The parameters of the programme, each with its quantity, unit and reference frame.
+    home: Programme data dictionary
+    check: Read the ISO catalogue page. Confirm the edition and the state of the working draft.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B46:
+    node: '000-300'
+    stage: LC-D
+    decision: result-reproduction
+    source: si-brochure
+    kind: process
+    scope: [units]
+    owner: [simulation-credibility-lead]
+    covers: The units and conversion rules that a verifier applies to reproduce a result.
+    stops_at: Units only.
+    evidence: The declared units and conversions of each result submitted as evidence.
+    home: Programme verification records
+    check: Read the BIPM page of the 9th edition. Confirm the latest version.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B47:
+    node: '000-300'
+    stage: LC-D
+    decision: result-reproduction
+    source: iso1151-1
+    kind: process
+    scope: [flight-axes]
+    owner: [simulation-credibility-lead]
+    covers: The axes, origins and sign conventions that a verifier applies to reproduce a flight dynamics result.
+    stops_at: Motion relative to the air only. Edition 5 is a working draft.
+    evidence: The declared axes, origin and signs of each result submitted as evidence.
+    home: Programme verification records
+    check: Read the ISO catalogue page. Confirm the edition and the state of the working draft.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B48:
+    node: '000-400'
+    stage: LC-A
+    decision: requirement-attributes
+    source: iso29148
+    kind: process
+    scope: [requirements]
+    owner: [requirements-lead]
+    covers: The characteristics of a well-formed requirement and the attributes it carries, rationale, source and verification method among them.
+    stops_at: The standard sets the form; the requirements and their values belong to the record of the programme.
+    evidence: The TLAR record of the programme, each requirement with its rationale, source, measurable objective and verification method.
+    home: Programme TLAR record
+    check: Read the ISO catalogue page. Confirm the edition in force; edition 3 is at enquiry stage.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B49:
+    node: '000-400'
+    stage: LC-E
+    decision: approved-requirement-set
+    source: iso10007
+    kind: process
+    scope: [configuration]
+    owner: [configuration-manager]
+    covers: Baseline approval and status accounting, applied to the requirement set.
+    stops_at: Guidance only; the approval authority is the programme's.
+    evidence: The approved version of the TLAR record and its approval record.
+    home: Programme configuration management plan
+    check: Read the ISO catalogue page. Confirm the edition in force; edition 4 is in preparation.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B50:
+    node: '000-410'
+    stage: LC-B
+    decision: safety-objectives
+    source: arp4761a
+    kind: process
+    scope: [safety-assessment]
+    owner: [safety-assessment-lead]
+    covers: The aircraft-level functional hazard assessment and the derivation of safety objectives and requirements.
+    stops_at: A recommended practice; its acceptance depends on the certification basis decided at 000-480.
+    evidence: The aircraft functional hazard assessment, with the safety objectives and derived requirements.
+    home: Programme safety assessment
+    check: Read the SAE scope. Confirm the edition used.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B51:
+    node: '000-410'
+    stage: LC-J
+    decision: safety-objective-closure
+    source: arp4761a
+    kind: process
+    scope: [safety-assessment]
+    owner: [safety-assessment-lead]
+    covers: The safety assessment evidence that shows each objective met.
+    stops_at: A recommended practice; its acceptance depends on the certification basis decided at 000-480.
+    evidence: The aircraft safety assessment, with the closure of each objective.
+    home: Programme compliance record
+    check: Read the SAE scope. Confirm the edition accepted in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B52:
+    node: '000-410'
+    stage: LC-J
+    decision: safety-objective-closure
+    source: cs25
+    kind: product-class
+    scope: [systems-safety]
+    owner: [safety-assessment-lead]
+    covers: CS 25.1309, equipment, systems and installations, for large aeroplanes certified by EASA.
+    stops_at: EU, large aeroplanes; it applies where the certification basis decided at 000-480 names it.
+    evidence: Compliance with CS 25.1309, recorded under the certification basis.
+    home: Programme compliance record
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B53:
+    node: '000-410'
+    stage: LC-J
+    decision: safety-objective-closure
+    source: part25-us
+    kind: product-class
+    scope: [systems-safety]
+    owner: [safety-assessment-lead]
+    covers: Section 25.1309, equipment, systems and installations, for transport category airplanes certified by the FAA.
+    stops_at: US, transport category; it applies where the certification basis decided at 000-480 names it.
+    evidence: Compliance with section 25.1309, recorded under the certification basis.
+    home: Programme compliance record
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B54:
+    node: '000-420'
+    stage: LC-A
+    decision: mission-payload
+    source: iso29148
+    kind: process
+    scope: [requirements]
+    owner: [requirements-lead]
+    covers: Elicitation and writing of stakeholder requirements, applied to mission, payload and occupancy.
+    stops_at: The values belong to the programme.
+    evidence: The mission, payload and occupancy requirements of the TLAR record.
+    home: Programme TLAR record
+    check: Read the ISO catalogue page. Confirm the edition in force; edition 3 is at enquiry stage.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B55:
+    node: '000-420'
+    stage: LC-B
+    decision: prm-assistance
+    source: reg1107
+    kind: frame
+    scope: [prm-assistance]
+    owner: [cabin-design-lead]
+    covers: 'Article 10 and Annex II: the assistance that air carriers give to disabled persons and persons with reduced mobility.'
+    stops_at: Obligations of air carriers within its scope, not a design rule; the cabin layout that allows them is the programme's.
+    evidence: Cabin layout criteria that show how the assistance of Annex II can be given.
+    home: Programme cabin definition
+    check: Read the EUR-Lex text and any later amendment.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B56:
+    node: '000-430'
+    stage: LC-A
+    decision: range-scenario
+    source: airops
+    kind: frame
+    scope: [energy-scheme]
+    owner: [aircraft-performance-lead]
+    covers: 'CAT.OP.MPA.180 to 182: the fuel/energy scheme, the planning and in-flight replanning policy and the selection of aerodromes, which a range scenario has to carry.'
+    stops_at: EU commercial air transport by aeroplane. The scheme chosen and the values belong to the programme and its operators.
+    evidence: 'The range scenario of the TLAR record: payload, destination, alternate and reserves, with the scheme it assumes.'
+    home: Programme TLAR record
+    check: Read the EUR-Lex consolidated text and the EASA Easy Access Rules for Air Operations.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B57:
+    node: '000-430'
+    stage: LC-L
+    decision: planning-check
+    source: airops
+    kind: frame
+    scope: [energy-scheme]
+    owner: [operating-procedures-lead]
+    covers: The fuel/energy scheme and planning policy of the operator, which check a planned flight.
+    stops_at: EU commercial air transport by aeroplane; the operator applies it.
+    evidence: Flight planning cases of the operator compared with the range scenario.
+    home: Operator documentation
+    check: Read the EUR-Lex consolidated text and the EASA Easy Access Rules for Air Operations.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B58:
+    node: '000-440'
+    stage: LC-A
+    decision: block-time-end-points
+    source: apdf
+    kind: process
+    scope: [block-times]
+    owner: [aircraft-performance-lead]
+    covers: The data items AOBT and AIBT, actual off-block and in-block time, which bound a block time.
+    stops_at: A data specification for performance monitoring. It defines the end points, not the planned block time, which comes from the performance analysis of the programme.
+    evidence: The definition of the stated block time, from off-block to in-block.
+    home: Programme TLAR record
+    check: Read the EUROCONTROL publication page. Confirm the edition.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B59:
+    node: '000-440'
+    stage: LC-L
+    decision: observed-block-time
+    source: apdf
+    kind: process
+    scope: [block-times]
+    owner: [operator-reporting-lead]
+    covers: The AOBT and AIBT that airport operators report.
+    stops_at: Airports in the data flow only.
+    evidence: Observed off-block and in-block times compared with the stated block time.
+    home: Operator reporting
+    check: Read the EUROCONTROL publication page. Confirm the edition.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B60:
+    node: '000-450'
+    stage: LC-A
+    decision: aerodrome-code
+    source: adr-dsn
+    kind: product-class
+    scope: [aerodrome-reference-code]
+    owner: [aircraft-performance-lead]
+    covers: 'CS ADR-DSN.A.005 and Table A-1: the aerodrome reference code, a code number from the aeroplane reference field length and a code letter from the wingspan.'
+    stops_at: EU aerodromes under Regulation (EU) 2018/1139. The suitability of a runway needs its local data.
+    evidence: The aerodrome reference code of the aircraft and the runway characteristics it needs.
+    home: Programme TLAR record
+    check: Read the EASA page of CS-ADR-DSN. Confirm the issue in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B61:
+    node: '000-450'
+    stage: LC-A
+    decision: aerodrome-code
+    source: ac150-5300-13b
+    kind: product-class
+    scope: [airport-design-code]
+    owner: [aircraft-performance-lead]
+    covers: Table 1-1, aircraft approach category, and Table 1-2, airplane design group, which with the approach visibility make up the runway design code.
+    stops_at: US airports. An advisory circular, required for projects funded through the Airport Improvement Program. The suitability of a runway needs its local data.
+    evidence: The aerodrome reference code of the aircraft and the runway characteristics it needs.
+    home: Programme TLAR record
+    check: Read the FAA page of the advisory circular. Confirm the change in force and any draft revision.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B62:
+    node: '000-450'
+    stage: LC-D
+    decision: field-distances
+    source: cs25
+    kind: product-class
+    scope: [field-performance]
+    owner: [aircraft-performance-lead]
+    covers: 'CS 25.105, 25.113 and 25.125: take-off, take-off distance and take-off run, and landing.'
+    stops_at: EU, large aeroplanes. The demonstration follows the certification basis decided at 000-480.
+    evidence: Take-off and landing distances at the stated mass, temperature and altitude.
+    home: Programme performance analysis
+    check: Read the EASA list of CS-25 amendments. Confirm the amendment named in the certification basis.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B63:
+    node: '000-450'
+    stage: LC-D
+    decision: field-distances
+    source: part25-us
+    kind: product-class
+    scope: [field-performance]
+    owner: [aircraft-performance-lead]
+    covers: 'Sections 25.105, 25.113 and 25.125: takeoff, takeoff distance and takeoff run, and landing.'
+    stops_at: US, transport category. The demonstration follows the certification basis decided at 000-480.
+    evidence: Take-off and landing distances at the stated mass, temperature and altitude.
+    home: Programme performance analysis
+    check: Read Part 25 in the eCFR. Check the Federal Register for amendments and proposals to the sections named.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B64:
+    node: '000-480'
+    stage: LC-B
+    decision: special-conditions
+    source: part21-eu
+    kind: frame
+    scope: [type-certification]
+    owner: [certification-lead]
+    covers: Point 21.B.75, special conditions.
+    stops_at: EU frame; the Agency prescribes the special conditions.
+    evidence: The novel features of the design and the special conditions proposed or prescribed.
+    home: Programme certification plan
+    check: Read Part 21 in the EASA Easy Access Rules and the EUR-Lex consolidated text, as amended by Delegated Regulation (EU) 2024/1108.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B65:
+    node: '000-480'
+    stage: LC-B
+    decision: special-conditions
+    source: part21-us
+    kind: frame
+    scope: [type-certification]
+    owner: [certification-lead]
+    covers: Section 21.16, special conditions.
+    stops_at: US frame, where the FAA certifies or validates.
+    evidence: The novel features of the design and the special conditions proposed or prescribed.
+    home: Programme certification plan
+    check: Read Part 21 in the eCFR.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B66:
+    node: '000-480'
+    stage: LC-J
+    decision: tc-basis
+    source: part21-eu
+    kind: frame
+    scope: [type-certification]
+    owner: [certification-lead]
+    covers: Point 21.B.80, the type-certification basis for a type-certificate or a restricted type-certificate.
+    stops_at: EU frame; the Agency establishes the basis.
+    evidence: The type-certification basis that the Agency established, with its amendment levels.
+    home: Programme certification plan
+    check: Read Part 21 in the EASA Easy Access Rules and the EUR-Lex consolidated text, as amended by Delegated Regulation (EU) 2024/1108.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B67:
+    node: '000-480'
+    stage: LC-J
+    decision: tc-basis
+    source: part21-us
+    kind: frame
+    scope: [type-certification]
+    owner: [certification-lead]
+    covers: Section 21.17, the designation of applicable regulations.
+    stops_at: US frame, where the FAA certifies or validates.
+    evidence: The certification basis agreed with the FAA.
+    home: Programme certification plan
+    check: Read Part 21 in the eCFR.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B68:
+    node: '000-490'
+    stage: LC-A
+    decision: cost-indicators
+    source: eurocontrol-si
+    kind: process
+    scope: [operating-costs]
+    owner: [economics-analyst]
+    covers: Section 12, aircraft operating costs, with values per flight hour, cycle, seat-kilometre and tonne-kilometre.
+    stops_at: European reference values for economic analyses of air traffic management. None is per block hour; the programme chooses its denominators.
+    evidence: The cost and dispatch indicators of the TLAR record, with their denominators.
+    home: Programme economic analysis
+    check: Read the EUROCONTROL publication page and the online version. Confirm the edition.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B69:
+    node: '000-490'
+    stage: LC-M
+    decision: maintenance-cost-drivers
+    source: msg3
+    kind: process
+    scope: [scheduled-maintenance]
+    owner: [maintenance-programme-lead]
+    covers: The decision logic that derives scheduled maintenance tasks and intervals.
+    stops_at: It develops the initial programme; observed removals and labour come from operator data.
+    evidence: The scheduled tasks and intervals that explain maintenance cost and dispatch.
+    home: Programme maintenance review board report
+    check: Read the IMRBPB issue papers page and check the A4A catalogue for the current revision.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B70:
+    node: '000-980'
+    stage: LC-C
+    decision: product-passport
+    source: espr
+    kind: frame
+    scope: [ecodesign]
+    owner: [environmental-analysis-lead]
+    covers: The framework for ecodesign requirements and the digital product passport, which delegated acts set per product group.
+    stops_at: No delegated act whose scope covers aircraft or aircraft parts was found (G12).
+    evidence: Legal review of whether a delegated act or a product passport reaches the item.
+    home: Programme environmental dossier
+    check: Read the EUR-Lex text and the current working plan. Search for delegated acts whose scope covers aircraft parts.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: [G12]
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B71:
+    node: '000-980'
+    stage: LC-N
+    decision: end-of-life-records
+    source: afra
+    kind: process
+    scope: [disassembly, recycling]
+    owner: [end-of-life-practitioner]
+    covers: Industry best practice for the disassembly of aircraft, the management of removed parts and the recycling of materials.
+    stops_at: An industry practice used for accreditation, not a regulation (G13).
+    evidence: The end-of-life records that the programme keeps retrievable.
+    home: Programme end-of-life plan
+    check: Read the AFRA page. Confirm the revision in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: [G13]
+    reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+overrides:
+  - node: '000-400'
+    link: B01
+    scope: []
+    reason: The record states aircraft-level requirements. The life-cycle processes and their tailoring are decided in the systems engineering management plan, the home of B01; ISO/IEC/IEEE 29148 answers the requirements decision of this node (B48).
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-400'
+    link: B08
+    scope: [configuration]
+    reason: 'The requirement set is a configuration item: its identification and change control follow the configuration management of the programme.'
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-400'
+    link: B09
+    scope: [configuration]
+    reason: The same functions as B08 under another standard; the programme names the one it applies.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-400'
+    link: B12
+    scope: [airworthiness]
+    reason: The record holds the certification basis (000-480); the legal frame of certification bounds every aircraft-level requirement. Confirmed at 000-480.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-400'
+    link: B13
+    scope: [type-certification]
+    reason: The EU route to the type-certificate. Confirmed at 000-480, where the basis is recorded.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-400'
+    link: B14
+    scope: [type-certification]
+    reason: The US route, where the FAA certifies or validates. Confirmed at 000-480.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-400'
+    link: B18
+    scope: [operations]
+    reason: The record states the type of operation that the requirements assume. 000-430 cites the fuel/energy scheme of the same regulation directly (B56, B57), so no section confirms B18.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-400'
+    link: B22
+    scope: []
+    reason: The record holds requirements, not technical publications. The specification of the publications is decided in the publication architecture of the programme; the alignment is at 000-060.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-400'
+    link: B23
+    scope: []
+    reason: The record holds requirements, not maintenance information. The standard for that information is decided in the publication architecture of the programme; the alignment is at 000-060.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-400'
+    link: B25
+    scope: [lca]
+    reason: The record states the environmental objective, whose functional unit and boundary are the subject of B25. Confirmed at 000-470.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-470'
+    link: B25
+    scope: [lca]
+    reason: The functional unit and comparison boundary of the objective author, apart from the boundary of the CORSIA method that E07 of the pilot register gives the life-cycle analyst.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-480'
+    link: B12
+    scope: [airworthiness]
+    reason: The essential requirements frame the certification basis that this section records.
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-480'
+    link: B13
+    scope: [type-certification]
+    reason: 'EU type certification: the section records the basis that the Agency establishes and its special conditions (B64, B66).'
+    checked_on: '2026-12-09'
+    seen: []
+  - node: '000-480'
+    link: B14
+    scope: [type-certification]
+    reason: US design approval, where the FAA certifies or validates (B65, B67).
+    checked_on: '2026-12-09'
+    seen: []
 gaps:
   G11:
     type: edition-recognition
