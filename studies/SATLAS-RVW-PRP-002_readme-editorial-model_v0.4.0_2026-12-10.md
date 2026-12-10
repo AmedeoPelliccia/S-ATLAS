@@ -3,12 +3,12 @@
 | Field | Value |
 |---|---|
 | Document ID | `SATLAS-RVW-PRP-002` |
-| Version | 0.3.0 |
-| Date | 2026-12-09 |
+| Version | 0.4.0 |
+| Date | 2026-12-10 |
 | Author | Claude, at the request of the architecture authority, on the audit brief "Modello editoriale dei README" and its lifecycle addendum |
 | Base | **Pilot**: S-ATLAS, branch of PR #2 at `bbbcbb7` (range `000–009`, 101 coded folders: 71 stubs, 20 READMEs written by hand, 10 range READMEs). **Full tree**: the tree prepared with N3, sha256 `6e8ad4ed…2ab3`, derived from the v2.3 tree (sha256 `c495cc89…a5e5`) and published as stubs in PR #3 at `5246b89`: 1,868 coded folders, lint T1–T8 passing. **Source text**: Q-plus-A at `4da4efd`. **Lifecycle**: Q-plus-A `02_LIFECYCLE_MODEL/README.md`, version 0.7.1, revision I, at `4da4efd` |
 | Figures | From read-only scripts run on those revisions, kept outside this repository |
-| Status | Decisions D1–D7 ratified by the architecture authority on 2026-12-09, with the positions recorded in §12; the rules they settle are in force. The trial of §13 stays open, and the editorial checks A5 and A7–A9 of §11.1 become binding only after it |
+| Status | Decisions D1–D7 ratified by the architecture authority on 2026-12-09, and D8 decided on 2026-12-10, with the positions recorded in §12; the rules they settle are in force. The trial of §13 stays open, and the editorial checks A5 and A7–A9 of §11.1 become binding only after it |
 
 > **Planes.** Plane 1, named only as concepts and never by clause: the data module, information set, DMRL and BREX of S1000D; the safety-assessment process of ARP4754B and ARP4761A; the numbering form of ATA iSpec 2200. The LC-letter stages, the C-GROWTH loops and the publication classes P0–P2 are the doctrine of the authority (plane 2), quoted from the lifecycle README. Everything else is a plane-2 proposal. There is no plane 3.
 
@@ -236,6 +236,23 @@ The statuses (decision D6): `stub` is a placeholder, `draft` is written content,
 | Architecture class | What defines the class, what does it change elsewhere, and how does it compare? | `091` (T) | Discriminating features against the criteria of `090-600` (geometry family; energy-carrier class where it defines the class); pointers to the definition (`091-100`), the constraints per range (`091-300`–`091-500`), the plausibility evidence (`091-960`) and the certification considerations (`091-800`) | The criteria are the same as those of the other classes, `092`–`097`; every constraint points at the node it affects; no programme value appears | — |
 | *Template (role)* | What must my programme fill? | `000-400` (P) | Record structure, field rules, basis of a value, verification, location of the instance | Every field has a purpose, a basis and a verification; no value appears; the instance location is stated | — |
 
+### 7.1 Stages to examine first
+
+Decision D8. The profile orients the author of a README toward the stages to examine first. The type of object and the decisions that belong to it decide which stages the README publishes, by the criterion of §8.1. One node can have several key stages, each with its own decision, owner and expected evidence. This is consistent with [STOST-SPEC-001](stost/STOST-SPEC-001.md) §2: profiles suggest stages to examine, and a published row requires an actual decision, evidence and owner.
+
+The basis is the count of the [band register](research/band/stost_band.yaml) at binding 0.8.0, on `main` at `f4ed5f0`: 105 decisions with sources linked directly to 50 nodes of chapters 000, 001 and 032, a pair of US and EU sources counting once. Where the register holds no decision of a profile, the row rests on the editorial examples of this document, and says so.
+
+| Profile | Stages to examine first | Guidance for the author | Basis |
+|---|---|---|---|
+| `system` | `LC-B`, `LC-C`, `LC-D`, `LC-G`, `LC-I`, `LC-M` | Boundary, flows and interfaces at `LC-B`–`LC-C`; behaviour shown at `LC-D` and `LC-G`; installation and integration at `LC-I`, which weigh as much as design; fault isolation and replacement at `LC-M` | Register: 24 nodes, 50 decisions, chapter 032; `LC-I` 17, as many as `LC-B` and `LC-C` together |
+| `structure` | Load-bearing parts: `LC-D`, `LC-G`, then `LC-C`, `LC-M` · doors and closures: `LC-C`, `LC-I` | For a leg such as `032-110`, start from the loads and the tests (`LC-D`, `LC-G`); open `LC-A` too while the transfer of loads from the leg to the structure is still to be chosen. For doors, start from the geometry and the installation clearances (`LC-C`, `LC-I`) | Register: 5 nodes, 10 decisions, chapter 032 |
+| `function` | `LC-A`, `LC-B`, `LC-D`, `LC-J` | Statement and allocation at `LC-A`–`LC-B`; failure conditions planned at `LC-D` for the downstream assessment; compliance at `LC-J` | Editorial examples only: `077-720` (§4.2) |
+| `interface` | `LC-B`, `LC-C`, `LC-I` | Both sides defined at `LC-B`–`LC-C`; interface maturity at `LC-I` | Register: one node, `032-950` (`LC-I`); editorial example `042-660` (§4.2) |
+| `activity` | `LC-B`–`LC-C`; `LC-D`, `LC-G` where feasibility must be shown; `LC-J`–`LC-K`; `LC-L`–`LC-M` | For servicing, four decisions stand apart: prepare the interface, show the activity feasible, release the instruction and execute it | Editorial examples only: `012-110` (§8.4), `008-200` (§10.1) |
+| `information` | The stage where the information originates or is approved, then the stages that use or update it | Ask in which stage the information originates or is approved, and in which stages it is used or updated. `LC-A` is frequent, not universal | Register: 12 nodes, 28 decisions, chapters 000 and 001; `LC-A` at 7 of the 12 nodes |
+| `governance` | The stages in which the rule changes a decision or requires evidence | Ask in which stage the rule changes a decision or requires evidence. A rule valid for the whole life cycle, such as numbering, can have a complete README without LC rows | Register: 8 nodes, 16 decisions over nine stages, chapter 000; editorial examples `000-050` and `059-200`, without rows (§4.2) |
+| `architecture class` | `LC-A`, `LC-B`, `LC-J` | Selection among classes at `LC-A`; constraints of the class on the ranges it affects at `LC-B`; certification considerations at `LC-J` | Editorial examples only: `091` (§4.2) |
+
 ## 8. Lifecycle view
 
 ### 8.1 The grid and the criterion for a row
@@ -245,7 +262,7 @@ The **audit grid** is complete: one row per LC-letter stage in which the node is
 | Stage | Reader or owner | Decision or activity | Information or evidence | Home |
 |---|---|---|---|---|
 
-The **README** publishes only the rows that help the reader. A row is added when changing stage changes the question, the evidence required, or the home to turn to. **Two stages share a row only when the reader seeks the same answer and can use the same pointer. A common home alone is not enough.** The programme publication, for example, is the home both of the evidence that releases an instruction and of the instruction itself, yet the two readers ask different questions (§8.4). Rows that change nothing merge with their neighbour or stay in the grid. The README describes the **need**. The programme provides the configuration, the values, the revisions and the evidence actually reached: its LC-letter deliverables, with their pinned source sets (`QPLUS-LC-SSOT-PIN-001`). No S-ATLAS README writes TRL: the programme records it for the technology it chooses (decision D5).
+The **README** publishes only the rows that help the reader. A row is added when changing stage changes the question, the evidence required, or the home to turn to. **Two stages share a row only when the reader seeks the same answer and can use the same pointer. A common home alone is not enough.** The programme publication, for example, is the home both of the evidence that releases an instruction and of the instruction itself, yet the two readers ask different questions (§8.4). Rows that change nothing merge with their neighbour or stay in the grid. The README describes the **need**. The programme provides the configuration, the values, the revisions and the evidence actually reached: its LC-letter deliverables, with their pinned source sets (`QPLUS-LC-SSOT-PIN-001`). No S-ATLAS README writes TRL: the programme records it for the technology it chooses (decision D5). The stages to examine first of §7.1 tell the author where to start; this criterion decides what is published.
 
 ### 8.2 Moments and stages
 
@@ -259,7 +276,7 @@ The brief asks for four moments: definition, verification, use and retirement. A
 | Use | `LC-L` Operations, `LC-M` MRO and Continuous Airworthiness | What must the operator know, and what does the technician need? |
 | Retirement | `LC-N` Nature Sustainment | What is needed to decide the destination of the item? |
 
-TRL never appears in an S-ATLAS README. It measures technology maturity on an axis apart (§13) and belongs to the programme.
+TRL never appears in an S-ATLAS README. It measures technology maturity on an axis apart (§13) and belongs to the programme. ISO/IEC/IEEE 24748-1:2024 is a methodological reference for life-cycle stages and their adaptation (§14); S-ATLAS does not map `LC-A`–`LC-N` one to one onto its six stages.
 
 **Publications.** The information needs that a README states feed the programme's publication architecture, class `P0` (DMRL, business rules, codes), which may exist from `LC-A`. Experimental instructions (`P1`, for `LC-F`–`LC-G` articles) and released content (`P2`, for `LC-L`–`LC-M`) never live in S-ATLAS. The `P2` gate of maintenance content falls within `LC-J`–`LC-K` (§2.4).
 
@@ -492,7 +509,7 @@ Today's stubs fail both instances, because they carry no boundary table. Passing
 
 ## 12. Decisions for the authority
 
-| Id | Decision | Position of the audit, 2026-12-08 | Ratified by the authority, 2026-12-09 |
+| Id | Decision | Position of the audit, 2026-12-08 | Position of the authority: D1–D7 ratified on 2026-12-09 |
 |---|---|---|---|
 | D1 | Adopt the eight profiles and the five roles; a mixed node is a composition (§9.1) | Adopt them in the pilot | Eight profiles for content: system, structure, function, interface, activity, information, governance, architecture class. Five roles for what the README offers the reader: index, home, template, pointer, closure. For example, `000-090` has the role pointer: it helps the reader choose the right template |
 | D2 | Add to the front matter `role` (always) and `profile` (only where the role is home or template: a list, the primary first). `level` covers band and master range too. Both fields are new, and the authority asked for essentials only: each serves a check (§6, §6.2) | Correct before adopting; done in 0.2.0 | One role per README. For a home or a template, `profile` is a list with the primary profile first; a second profile is added only when it brings a question that the first does not answer. The other three roles may stay short |
@@ -500,9 +517,12 @@ Today's stubs fail both instances, because they carry no boundary table. Passing
 | D4 | Keep `realizes` for functional allocation, and give its own name to the link from a PBS item to an S-ATLAS address. Candidates: "instance of", which follows the doctrine "classes scale with the grid, instances with the programme"; "classified under", the wording of the audit. The name and the migration belong to the vocabulary of Q+ATLANTIDE, later | Accept the distinction; decide the name in the Q+ATLANTIDE vocabulary | `classified under` (`classified_under` in data) answers where a PBS item is classified. `realizes` keeps the answer to which function it realizes. One item can carry both relations. The name enters the vocabulary of Q+ATLANTIDE |
 | D5 | Use the LC-letter stages of the lifecycle README v0.7.1 §3, the complete grid in the audit, and in the README only the rows that pass §8.1. No TRL in S-ATLAS READMEs | Adopt, with the rule on shared rows (§8.1) | Only `LC-A` to `LC-N`. A README carries a row when the question, the evidence or the useful pointer changes, so a servicing node can serve both the designer who prepares the interface and the operator who uses it. TRL is recorded in the programme, for the technology it chooses |
 | D6 | Status values: `stub`, `draft`, `reviewed`; acceptance per role (§6.2) | Adopt `reviewed` with acceptance per role | `stub` is a placeholder, `draft` is written content, `reviewed` is a review documented as the role requires: for an index the reader finds the right child; for a home, the technical answer. A green lint alone does not assign `reviewed` |
+| D8 | Add the stages to examine first to the profile matrix (§7.1) | Not in the audit: proposed on 2026-12-10 on the count of the band register, which a second model reproduced on `main` at `f4ed5f0` | Decided on 2026-12-10: the name *stages to examine first*. The profile orients the author; the type of object and its decisions decide which stages are published; one node can have several key stages, each with a decision, an owner and an expected evidence, as STOST-SPEC-001 §2 provides. `function`, `activity` and `architecture class` rest for now on the editorial examples, `interface` on one registered node. ISO/IEC/IEEE 24748-1 stays a methodological reference, with no column that would suggest a one-to-one correspondence with `LC-A`–`LC-N` |
 | D7 | Add lint checks T9–T13 after the trial of §13 | After the trial on a small sample | The rules are approved now; the new editorial checks become binding after the trial on the four READMEs. In the series of pull requests, T9 already checks the SToST projection and T10 the structure of READMEs. PRP-002 records these assignments before further checks are introduced |
 
 ## 13. What changed and what stays open
+
+**Changed in 0.4.0.** D8 (§12): the stages to examine first of each profile, with their basis (§7.1); the criterion of §8.1 beside them; ISO/IEC/IEEE 24748-1 as a methodological reference (§8.2, §14). DEFINITIONS.md section 6 shows the matrix as a generated view.
 
 **Changed in 0.3.0.** The authority ratified D1–D7 on 2026-12-09 (§12), and the text applies them: one role per README and the rule for a second profile (§6); the meaning of the statuses, and no `reviewed` from a green lint alone (§6.2); TRL left to the programme (§8.1); `classified_under` and the homes of terms (§9.3); the lint assignments (§11.1).
 
@@ -533,6 +553,7 @@ The result to report is the choice the reader actually made, the sentence that g
   - the home of the propulsive storage module.
 - The class of installation records pointed to by `028-110` (`059-310`, to confirm).
 - The source README of range `000–009` in Q-plus-A cites LC01–LC14. Debt in the source; not carried here.
+- The basis of §7.1 grows with each registered chapter: `function`, `activity` and `architecture class` have no registered decision yet, and `interface` has one node.
 
 ## 14. Sources
 
@@ -545,6 +566,8 @@ The result to report is the choice the reader actually made, the sentence that g
 | S1000D: data module, information set, DMRL, BREX, applicability | 1, concepts only | Granularity and information needs; the issue is declared by the programme |
 | ARP4754B, ARP4761A (both December 2023) | 1, concepts only | Failure conditions of a function are assessed downstream |
 | ATA iSpec 2200 | 1, form only | The numbering form of the grammar |
+| ISO/IEC/IEEE 24748-1:2024 | 1, concepts only; table of contents read | Methodological reference for life-cycle stages and their adaptation (§8.2); `LC-A`–`LC-N` are not mapped one to one onto its six stages |
+| STOST-SPEC-001 §2; the band register at binding 0.8.0 | 2 | Profiles suggest stages to examine; the count behind §7.1 |
 
 ## 15. Revisions
 
@@ -553,3 +576,4 @@ The result to report is the choice the reader actually made, the sentence that g
 | 0.1.0 | 2026-12-08 | First issue, on the audit brief and its lifecycle addendum |
 | 0.2.0 | 2026-12-08 | Audit of 0.1.0 applied: shared rows, `012-110` and `028-110`, digital twin, front matter and levels, acceptance per role, positions on D1–D7, the trial |
 | 0.3.0 | 2026-12-09 | D1–D7 ratified by the authority, with its positions (§12), and applied in §6, §6.2, §8.1, §9.3, §11.1 and §13 |
+| 0.4.0 | 2026-12-10 | D8 decided by the authority: the stages to examine first of each profile (§7.1), the criterion of §8.1 beside them, ISO/IEC/IEEE 24748-1 as a methodological reference (§8.2, §14) |

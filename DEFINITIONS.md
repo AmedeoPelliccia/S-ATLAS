@@ -1,7 +1,7 @@
 ---
 document_id: SATLAS-DEF-001
 title: "S-ATLAS — Breakdown and Definitions"
-version: "0.7.0"
+version: "0.8.0"
 date: "2026-12-09"
 status: proposed
 agnostic: true
@@ -2844,7 +2844,7 @@ Decisions that no SToST reference answers, one row each, written by hand. The ro
 
 ## 6. Lifecycle stages
 
-The stages that the column **Key stages and decisions** and section 5 name. They are the LC-letter stages of the [lifecycle model of Q-plus-A](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/README.md#3-controlled-lc-letter-stages) at `4da4efd`, section 3, with the names of [AGENTS.md](AGENTS.md#3-closed-vocabularies), section 3. The moments group them as the README model does, [PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md#82-moments-and-stages) section 8.2. The deliverable scope condenses the column of the same name in the lifecycle model. Each stage is a deliverable layer of the programme: its revisions keep its letter, and its own gate releases it. A node names only the stages in which its question, its evidence or its home changes (PRP-002 section 8.1). There is one LC-letter axis: S-ATLAS writes no numbered stage and no technology readiness level. The tool writes this table from its constant `LIFECYCLE`.
+The stages that the column **Key stages and decisions** and section 5 name. They are the LC-letter stages of the [lifecycle model of Q-plus-A](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/README.md#3-controlled-lc-letter-stages) at `4da4efd`, section 3, with the names of [AGENTS.md](AGENTS.md#3-closed-vocabularies), section 3. The moments group them as the README model does, [PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.4.0_2026-12-10.md#82-moments-and-stages) section 8.2. The deliverable scope condenses the column of the same name in the lifecycle model. Each stage is a deliverable layer of the programme: its revisions keep its letter, and its own gate releases it. A node names only the stages in which its question, its evidence or its home changes (PRP-002 section 8.1). There is one LC-letter axis: S-ATLAS writes no numbered stage and no technology readiness level. The tool writes this table from its constant `LIFECYCLE`.
 
 | Stage | Name | Moment | Deliverable scope |
 |---|---|---|---|
@@ -2863,6 +2863,21 @@ The stages that the column **Key stages and decisions** and section 5 name. They
 | `LC-M` | MRO and Continuous Airworthiness | Use | Maintenance, repair and overhaul documentation, service bulletins and continued-airworthiness records. |
 | `LC-N` | Nature Sustainment | Retirement | Circular economy, retirement, reuse, disposal, recycling and environmental sustainment. |
 
+### 6.1 Stages to examine first
+
+The profile of a node orients the author of its README toward the stages to examine first; the type of object and the decisions that belong to it decide which stages the README publishes, and one node can have several key stages. The authoritative matrix, with its guidance for the author, is [PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.4.0_2026-12-10.md#71-stages-to-examine-first) section 7.1, decision D8; this view repeats its stages and its basis. The basis is the count of the band register at binding 0.8.0, or the editorial examples of PRP-002, cited by its sections, where no decision of the profile is registered. The tool writes this table from its constant `PROFILE_STAGES`.
+
+| Profile | Stages to examine first | Basis |
+|---|---|---|
+| `system` | `LC-B`, `LC-C`, `LC-D`, `LC-G`, `LC-I`, `LC-M` | Register: 24 nodes, 50 decisions, chapter 032; `LC-I` 17, as many as `LC-B` and `LC-C` together |
+| `structure` | Load-bearing parts: `LC-D`, `LC-G`, then `LC-C`, `LC-M` · doors and closures: `LC-C`, `LC-I` | Register: 5 nodes, 10 decisions, chapter 032 |
+| `function` | `LC-A`, `LC-B`, `LC-D`, `LC-J` | Editorial examples only: `077-720` (PRP-002 §4.2) |
+| `interface` | `LC-B`, `LC-C`, `LC-I` | Register: one node, `032-950` (`LC-I`); editorial example `042-660` (PRP-002 §4.2) |
+| `activity` | `LC-B`–`LC-C`; `LC-D`, `LC-G` where feasibility must be shown; `LC-J`–`LC-K`; `LC-L`–`LC-M` | Editorial examples only: `012-110` (PRP-002 §8.4), `008-200` (PRP-002 §10.1) |
+| `information` | The stage where the information originates or is approved, then the stages that use or update it | Register: 12 nodes, 28 decisions, chapters 000 and 001; `LC-A` at 7 of the 12 nodes |
+| `governance` | The stages in which the rule changes a decision or requires evidence | Register: 8 nodes, 16 decisions over nine stages, chapter 000; editorial examples `000-050` and `059-200`, without rows (PRP-002 §4.2) |
+| `architecture class` | `LC-A`, `LC-B`, `LC-J` | Editorial examples only: `091` (PRP-002 §4.2) |
+
 ## Change log
 
 | Version | Date | Change |
@@ -2874,3 +2889,4 @@ The stages that the column **Key stages and decisions** and section 5 name. They
 | 0.5.0 | 2026-12-09 | Section 6, Lifecycle stages, at the request of the authority: the code, name, moment and deliverable scope of each LC-letter stage, generated by the tool from the lifecycle model of Q-plus-A at `4da4efd` and PRP-002 §8.2 |
 | 0.6.0 | 2026-12-09 | Chapter 001: its references from the band register (SATLAS-RES-001-001 v0.3.0, binding 0.7.0) and its 8 routes |
 | 0.7.0 | 2026-12-09 | Chapter 032: its references from the band register (SATLAS-RES-032-001 v0.3.0, binding 0.8.0), 3 band references confirmed at its nodes and its 23 routes. The title of `032-530`, *Electric Nose-Wheel Steering Control*, by decision of the authority, and its definition |
+| 0.8.0 | 2026-12-10 | Section 6.1, Stages to examine first: the view of the matrix of PRP-002 v0.4.0 section 7.1, decision D8 of the authority, generated by the tool |

@@ -103,6 +103,31 @@ class Definitions(unittest.TestCase):
         self.apply()
         self.assertEqual(bd.problems(self.root), [])
 
+    def test_the_stages_to_examine_first_repeat_prp_002(self):
+        prp = sorted((ROOT / "studies").glob("SATLAS-RVW-PRP-002_*.md"))[-1]
+        text = prp.read_text(encoding="utf-8").split("### 7.1 Stages to examine first", 1)[1].split("\n## ", 1)[0]
+        rows = [bd.cells(line) for line in text.split("\n")]
+        rows = [c for c in rows if c and c[0] != "Profile" and not set(c[0]) <= set("-:")]
+        self.assertEqual([(c[0], c[1], c[3]) for c in rows], list(bd.PROFILE_STAGES))
+
+    def test_the_stages_to_examine_first_cover_the_profiles(self):
+        register = ROOT / "studies" / "research" / "band" / "stost_band.yaml"
+        profiles = yaml.safe_load(register.read_text(encoding="utf-8"))["binding"]["profiles"]
+        self.assertEqual([p.strip("`") for p, _, _ in bd.PROFILE_STAGES],
+                         [p for p in profiles if p != "navigation"])
+
+    def test_the_view_of_the_stages_to_examine_first_is_generated(self):
+        self.define()
+        text = self.file.read_text(encoding="utf-8")
+        self.assertLess(text.index("## " + bd.SECTION_STAGES), text.index("### 6.1 Stages to examine first"))
+        self.assertLess(text.index("### 6.1 Stages to examine first"), text.index("## " + bd.SECTION_LOG))
+        for p, s, b in bd.PROFILE_STAGES:
+            self.assertIn(f"| {p} | {s} | {b.replace('(§', '(PRP-002 §')} |", text)
+        self.edit("| `governance` |", "| `rules` |")
+        self.assertIn("differs", " ".join(bd.problems(self.root)))
+        self.apply()
+        self.assertEqual(bd.problems(self.root), [])
+
     def test_a_definition_without_its_folder_stops_the_run(self):
         self.define()
         self.root.joinpath(*PARTS).rmdir()

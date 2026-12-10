@@ -3,6 +3,7 @@
 # Revised 2026-12-09 - Claude Opus 5.5 - two columns generated from the SToST registers, at the request of the authority
 # Revised 2026-12-09 - Claude Opus 5.5 - section 5, Routes, approved by the authority with the kind rule (SATLAS-RES-000-001)
 # Revised 2026-12-09 - Claude Opus 5.5 - section 6, Lifecycle stages, at the request of the authority
+# Revised 2026-12-10 - Claude Opus 5.5 - section 6.1, the stages to examine first of PRP-002 v0.4.0 (decision D8)
 """Writes DEFINITIONS.md, the breakdown of S-ATLAS with one short definition for each chapter, group and subdivision,
 laid out like the tables of S1000D Issue 7, Chap 8.2.5, with two more columns from the SToST registers. It writes
 only with --apply.
@@ -87,6 +88,35 @@ LIFECYCLE = (
      "Circular economy, retirement, reuse, disposal, recycling and environmental sustainment."),
 )
 STAGES = tuple(code for code, *_ in LIFECYCLE)
+# The stages to examine first of each profile (decision D8): profile, stages, basis. The authoritative matrix, with its
+# guidance for the author, is PRP-002 v0.4.0 section 7.1; a test checks that these rows repeat it.
+HEAD_PROFILE_STAGES = "| Profile | Stages to examine first | Basis |"
+PROFILE_STAGES = (
+    ('`system`',
+     '`LC-B`, `LC-C`, `LC-D`, `LC-G`, `LC-I`, `LC-M`',
+     'Register: 24 nodes, 50 decisions, chapter 032; `LC-I` 17, as many as `LC-B` and `LC-C` together'),
+    ('`structure`',
+     'Load-bearing parts: `LC-D`, `LC-G`, then `LC-C`, `LC-M` · doors and closures: `LC-C`, `LC-I`',
+     'Register: 5 nodes, 10 decisions, chapter 032'),
+    ('`function`',
+     '`LC-A`, `LC-B`, `LC-D`, `LC-J`',
+     'Editorial examples only: `077-720` (§4.2)'),
+    ('`interface`',
+     '`LC-B`, `LC-C`, `LC-I`',
+     'Register: one node, `032-950` (`LC-I`); editorial example `042-660` (§4.2)'),
+    ('`activity`',
+     '`LC-B`–`LC-C`; `LC-D`, `LC-G` where feasibility must be shown; `LC-J`–`LC-K`; `LC-L`–`LC-M`',
+     'Editorial examples only: `012-110` (§8.4), `008-200` (§10.1)'),
+    ('`information`',
+     'The stage where the information originates or is approved, then the stages that use or update it',
+     'Register: 12 nodes, 28 decisions, chapters 000 and 001; `LC-A` at 7 of the 12 nodes'),
+    ('`governance`',
+     'The stages in which the rule changes a decision or requires evidence',
+     'Register: 8 nodes, 16 decisions over nine stages, chapter 000; editorial examples `000-050` and `059-200`, without rows (§4.2)'),
+    ('`architecture class`',
+     '`LC-A`, `LC-B`, `LC-J`',
+     'Editorial examples only: `091` (§4.2)'),
+)
 CODE_LINK = re.compile(r"\[`(\d{3}(?:-\d{3})?)`\]\(([^)\s]+)\)")
 HEAD_LOG = "| Version | Date | Change |"
 FORBIDDEN = re.compile(r"\bTRL\b|\bLC-?0?\d{1,2}\b|\bG-ATLAS\b|\bCODE\b|YYYY-MM-DD|\|")
@@ -151,11 +181,20 @@ The stages that the column **Key stages and decisions** and section 5 name. They
 [lifecycle model of Q-plus-A](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/\
 README.md#3-controlled-lc-letter-stages) at `4da4efd`, section 3, with the names of [AGENTS.md](AGENTS.md#3-closed-\
 vocabularies), section 3. The moments group them as the README model does, \
-[PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md#82-moments-and-stages) section 8.2. \
+[PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.4.0_2026-12-10.md#82-moments-and-stages) section 8.2. \
 The deliverable scope condenses the column of the same name in the lifecycle model. Each stage is a deliverable layer \
 of the programme: its revisions keep its letter, and its own gate releases it. A node names only the stages in which \
 its question, its evidence or its home changes (PRP-002 section 8.1). There is one LC-letter axis: S-ATLAS writes no \
 numbered stage and no technology readiness level. The tool writes this table from its constant `LIFECYCLE`."""
+
+PROFILE_STAGES_INTRO = """\
+The profile of a node orients the author of its README toward the stages to examine first; the type of object and \
+the decisions that belong to it decide which stages the README publishes, and one node can have several key stages. \
+The authoritative matrix, with its guidance for the author, is \
+[PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.4.0_2026-12-10.md#71-stages-to-examine-first) section 7.1, decision D8; this \
+view repeats its stages and its basis. The basis is the count of the band register at binding 0.8.0, or the \
+editorial examples of PRP-002, cited by its sections, where no decision of the profile is registered. The tool writes this table from its \
+constant `PROFILE_STAGES`."""
 
 
 def nodes(root):
@@ -378,6 +417,8 @@ def render(root, kept, defs, sources, routes, log, day, columns=None):
     out += [row(r) for r in routes]
     out += ["", "## " + SECTION_STAGES, "", STAGES_INTRO, "", HEAD_STAGES, "|---|---|---|---|"]
     out += [row([f"`{code}`", name, moment, scope]) for code, name, moment, scope in LIFECYCLE]
+    out += ["", "### 6.1 Stages to examine first", "", PROFILE_STAGES_INTRO, "", HEAD_PROFILE_STAGES, "|---|---|---|"]
+    out += [row([p, s, b.replace("(§", "(PRP-002 §")]) for p, s, b in PROFILE_STAGES]
     out += ["", "## " + SECTION_LOG, "", HEAD_LOG, "|---|---|---|"] + [row(r) for r in log]
     return "\n".join(out) + "\n"
 
