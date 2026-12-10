@@ -80,6 +80,24 @@ class Projection(unittest.TestCase):
         for key in direct:
             self.assertIn(f"#{key.lower()})", text)
 
+    def test_without_stage_names_the_block_keeps_five_columns(self):
+        self.apply()
+        text = self.readme.read_text(encoding="utf-8")
+        self.assertIn("| Stage | Reader | Decision | Evidence needed | Home and reference |", text)
+        self.assertNotIn(st.STAGE_COLUMN, text)
+
+    def test_stage_names_fill_the_second_column(self):
+        d = copy.deepcopy(self.d)
+        d["binding"]["stage_names"] = {s: f"Stage {s[-1]} name" for s in d["binding"]["stages"]}
+        self.regenerate(d)
+        self.apply()
+        text = self.readme.read_text(encoding="utf-8")
+        self.assertIn(f"| Stage | {st.STAGE_COLUMN} | Reader | Decision | Evidence needed | Home and reference |\n"
+                      "|---|---|---|---|---|---|", text)
+        stages = {l["stage"] for l in self.d["links"].values() if l["node"] == NODE}
+        for stage in stages:
+            self.assertIn(f"| {stage} | Stage {stage[-1]} name | ", text)
+
     def test_apply_is_idempotent(self):
         self.apply()
         self.assertEqual(st.project(self.register, self.tmp), ([], []))

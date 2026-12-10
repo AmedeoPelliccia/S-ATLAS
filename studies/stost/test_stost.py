@@ -38,6 +38,20 @@ class RegisterTests(unittest.TestCase):
         self.assertEqual({src for stage, q, src in resolved["028-110"] if q == "carrier-quality"},
                          {"hydrogen25", "fuel26"})
 
+    def test_stage_names(self):
+        names = {s: f"Name of {s}" for s in self.data["binding"]["stages"]}
+        for value, ok in ((names, True), (dict(list(names.items())[1:]), False),
+                          ({**names, "LC-Z": "Extra"}, False), (dict(reversed(list(names.items()))), False),
+                          ({**names, "LC-A": " "}, False)):
+            data = copy.deepcopy(self.data)
+            data["binding"]["stage_names"] = value
+            with self.subTest(value=list(value)[:2]):
+                if ok:
+                    st.validate(data)
+                else:
+                    with self.assertRaises(st.RegisterError):
+                        st.validate(data)
+
     def test_duplicate_keys(self):
         with self.assertRaisesRegex(st.RegisterError, "duplicate key"):
             yaml.load("sources:\n  edition: a\n  edition: b\n", Loader=st.StrictLoader)

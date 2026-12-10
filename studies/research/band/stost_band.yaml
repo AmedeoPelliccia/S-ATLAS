@@ -6,7 +6,7 @@ snapshot: '2026-12-09'
 reviewer: W1 band research, SATLAS-RES-BAND-001 v0.5.0, 2026-12-09; chapter 000 research, SATLAS-RES-000-001 v0.2.0, 2026-12-09; chapter 001 research, SATLAS-RES-001-001 v0.3.0, 2026-12-09; chapter 032 research, SATLAS-RES-032-001 v0.3.0, 2026-12-09
 binding:
   document_id: SATLAS-STOST-BND-001
-  version: 0.8.0
+  version: 0.9.0
   taxonomy: S-ATLAS
   revision: ec49915f2e759d96e6d54544da5e4e5b2069899e
   index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/ec49915f2e759d96e6d54544da5e4e5b2069899e/INDEX.md
@@ -15,6 +15,21 @@ binding:
   lifecycle_source: https://github.com/AmedeoPelliccia/Q-plus-A/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/README.md
   root: S-ATLAS
   stages: [LC-A, LC-B, LC-C, LC-D, LC-E, LC-F, LC-G, LC-H, LC-I, LC-J, LC-K, LC-L, LC-M, LC-N]
+  stage_names:
+    LC-A: Conceptual Design
+    LC-B: Preliminary Design
+    LC-C: Detailed Design
+    LC-D: Analysis / Verification Design
+    LC-E: Release Candidate
+    LC-F: PMA and Wind Tunnel
+    LC-G: Qualification
+    LC-H: Hardware and Software Embodiment
+    LC-I: Installation and Interface
+    LC-J: Certification
+    LC-K: First Flight and Industrialization
+    LC-L: Operations
+    LC-M: MRO and Continuous Airworthiness
+    LC-N: Nature Sustainment
   profiles: [system, structure, function, interface, activity, information, governance, architecture class, navigation]
   trial: [S-ATLAS, '000', '000-000', '000-010', '000-020', '000-030', '000-040', '000-050', '000-060', '000-070', '000-080', '000-090', '000-100', '000-200', '000-300', '000-400', '000-410', '000-420', '000-430', '000-440', '000-450', '000-460', '000-470', '000-480', '000-490', '000-900', '000-980', '001', '001-000', '001-100', '001-200', '001-300', '001-900', '001-980', '028-110', '032', '032-000', '032-100', '032-110', '032-120', '032-200', '032-210', '032-220', '032-300', '032-310', '032-320', '032-330', '032-340', '032-350', '032-400', '032-410', '032-440', '032-470', '032-490', '032-500', '032-520', '032-530', '032-600', '032-610', '032-620', '032-630', '032-700', '032-900', '032-910', '032-920', '032-930', '032-950', '032-970', '032-980', '032-990']
   readme_blocks: [S-ATLAS, '000-060']
