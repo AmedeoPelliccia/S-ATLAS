@@ -1,7 +1,7 @@
 ---
 document_id: SATLAS-DEF-001
 title: "S-ATLAS — Breakdown and Definitions"
-version: "0.4.0"
+version: "0.5.0"
 date: "2026-12-09"
 status: proposed
 agnostic: true
@@ -11,9 +11,9 @@ agnostic: true
 
 Every chapter, group and subdivision of S-ATLAS, with a short definition of what it covers. The layout follows the tables of definitions of a maintained SNS in S1000D Issue 7, Chap 8.2.5 (DMC-S1000D-A-50-50-0000-00A-017A-D, 2026-07-16), from its Table 3: one table per chapter, the chapter first, then its groups and subdivisions. Only the layout is taken; no text of S1000D is reproduced. [INDEX.md](INDEX.md) gives the same tree with a link to every README.
 
-[`tools/build_definitions.py`](tools/build_definitions.py) writes the codes, titles and order from the folders and the last two columns from the SToST registers and the routes of section 5, and lint T11 checks them. The definitions are written by hand in this file, their only home. Every definition is plane 2, doctrine of the authority, and stays proposed until it is ratified at merge. A blank definition is not yet written.
+[`tools/build_definitions.py`](tools/build_definitions.py) writes the codes, titles and order from the folders, the last two columns from the SToST registers and the routes of section 5, and the table of lifecycle stages of section 6; lint T11 checks them. The definitions are written by hand in this file, their only home. Every definition is plane 2, doctrine of the authority, and stays proposed until it is ratified at merge. A blank definition is not yet written.
 
-The last two columns say when a node is needed, to decide what, and which document to open. **Key stages and decisions** gives each decision recorded at the node: its lifecycle stage and the question it answers, with the IDs of its references. **Reference sources · SToST** gives each reference: the type of document, the body that publishes it and its identifier. Its ID opens the reference card in the views of its register, with the edition, the scope, the official source, the limit and the evidence still needed. A finding on a reference follows it, such as the recognition of an edition by an authority, which is not the body that publishes it. The common sources of the band reach every node as candidates: they are listed once, in the [root README](README.md#common-sources-by-stage), and appear here only where a node keeps or narrows them. A decision that no reference answers may carry a route of section 5, marked *route*: the page that answers it, or the evidence of the programme. "To be examined" marks a node with neither a reference nor a route, whose own decisions are not yet researched: the place to contribute. A reference names a plane-1 document; that it bears on the decision is plane 2, and applicability belongs to the programme.
+The last two columns say when a node is needed, to decide what, and which document to open. **Key stages and decisions** gives each decision recorded at the node: its lifecycle stage, which section 6 explains, and the question it answers, with the IDs of its references. **Reference sources · SToST** gives each reference: the type of document, the body that publishes it and its identifier. Its ID opens the reference card in the views of its register, with the edition, the scope, the official source, the limit and the evidence still needed. A finding on a reference follows it, such as the recognition of an edition by an authority, which is not the body that publishes it. The common sources of the band reach every node as candidates: they are listed once, in the [root README](README.md#common-sources-by-stage), and appear here only where a node keeps or narrows them. A decision that no reference answers may carry a route of section 5, marked *route*: the page that answers it, or the evidence of the programme. "To be examined" marks a node with neither a reference nor a route, whose own decisions are not yet researched: the place to contribute. A reference names a plane-1 document; that it bears on the decision is plane 2, and applicability belongs to the programme.
 
 ## 1. Writing a definition
 
@@ -2811,6 +2811,27 @@ Decisions that no SToST reference answers, one row each, written by hand. The ro
 | 000-900 | closure | LC-E | Before the chapter is released, do its evidence index, glossary and register agree with the coded tree? | the structure rule is at [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md), the evidence links at [`000-080`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-080_Traceability-and-Evidence-Index/README.md) and the band terms at [`000-010`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-010_Scope-and-Definitions/README.md) |
 | 000-980 | rule | LC-A | Which topic needs a Delta entry, and which node owns its detailed treatment? | the Delta is governed by [`000-050`](000-009_General-Information-and-Service/000_General/000-000_General-Introduction/000-050_Numbering-and-Structure-Orientation/README.md) |
 
+## 6. Lifecycle stages
+
+The stages that the column **Key stages and decisions** and section 5 name. They are the LC-letter stages of the [lifecycle model of Q-plus-A](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/README.md#3-controlled-lc-letter-stages) at `4da4efd`, section 3, with the names of [AGENTS.md](AGENTS.md#3-closed-vocabularies), section 3. The moments group them as the README model does, [PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md#82-moments-and-stages) section 8.2. The deliverable scope condenses the column of the same name in the lifecycle model. Each stage is a deliverable layer of the programme: its revisions keep its letter, and its own gate releases it. A node names only the stages in which its question, its evidence or its home changes (PRP-002 section 8.1). There is one LC-letter axis: S-ATLAS writes no numbered stage and no technology readiness level. The tool writes this table from its constant `LIFECYCLE`.
+
+| Stage | Name | Moment | Deliverable scope |
+|---|---|---|---|
+| `LC-A` | Conceptual Design | Definition | First concept and first geometry, early proportions and feasibility, the initial requirements baseline and the initial watch list of upgrades. |
+| `LC-B` | Preliminary Design | Definition | Main geometry, sizing of the architecture, preliminary interfaces, the major configuration decisions, and the first logic of upgrade compatibility across controlled interfaces. |
+| `LC-C` | Detailed Design | Definition | Detailed product definition in CAD, material stack, consistency of the bill of materials with CAD, drawing preparation, and the detailed alignment of the breakdown structures. |
+| `LC-D` | Analysis / Verification Design | Verification | Analysis-ready geometry, verification set-up, simulation models, test logic and the planning of requirements verification. |
+| `LC-E` | Release Candidate | Definition | The engineering release candidate, before programme-level physical mock-up, qualification or certification use. The development articles of a scoped maturation cycle do not wait for it. |
+| `LC-F` | PMA and Wind Tunnel | Verification | Physical mock-up article: physical, installation and aerodynamic mock-ups, wind-tunnel preparation, and the development test articles of a scoped maturation cycle, from breadboard to test rig. |
+| `LC-G` | Qualification | Verification | Qualification test articles, qualification evidence, test reports and the records relevant to compliance. |
+| `LC-H` | Hardware and Software Embodiment | Realization | Hardware embodiment, digital configuration, software and data integration, and the binding of product data. |
+| `LC-I` | Installation and Interface | Realization | Installation closure, interface maturity, and readiness for integration in the aircraft or the system. |
+| `LC-J` | Certification | Verification | Certification configuration, compliance evidence and the artefacts that face the authority. |
+| `LC-K` | First Flight and Industrialization | Realization | First-flight configuration, manufacturing readiness and the transition to industrialization. |
+| `LC-L` | Operations | Use | In-service operational configuration, operations documentation, operator feedback and operational evidence. |
+| `LC-M` | MRO and Continuous Airworthiness | Use | Maintenance, repair and overhaul documentation, service bulletins and continued-airworthiness records. |
+| `LC-N` | Nature Sustainment | Retirement | Circular economy, retirement, reuse, disposal, recycling and environmental sustainment. |
+
 ## Change log
 
 | Version | Date | Change |
@@ -2819,3 +2840,4 @@ Decisions that no SToST reference answers, one row each, written by hand. The ro
 | 0.2.0 | 2026-12-09 | Definitions drafted for 95 of 95 chapters from the doctrine; section 4 gives the basis of each chapter and the definitions drawn from the title alone |
 | 0.3.0 | 2026-12-09 | Two columns generated from the SToST registers, at the request of the authority: key stages and decisions, and reference sources with a link to their card; "To be examined" where no decision is recorded. Rule 8 records decision D3, rule 9 the generated columns |
 | 0.4.0 | 2026-12-09 | Section 5, Routes, approved by the authority: decisions that no SToST reference answers, written by hand and shown in the last two columns after the references, in five kinds, of which `programme` is proposed for ratification. Chapter 000: its references from the band register (SATLAS-RES-000-001 v0.2.0) and its 17 routes |
+| 0.5.0 | 2026-12-09 | Section 6, Lifecycle stages, at the request of the authority: the code, name, moment and deliverable scope of each LC-letter stage, generated by the tool from the lifecycle model of Q-plus-A at `4da4efd` and PRP-002 §8.2 |
