@@ -151,7 +151,7 @@ The stages that the column **Key stages and decisions** and section 5 name. They
 [lifecycle model of Q-plus-A](https://github.com/AmedeoPelliccia/q-plus-a/blob/4da4efdd4c93ce17c1077e63b512dda141aa0e87/02_LIFECYCLE_MODEL/\
 README.md#3-controlled-lc-letter-stages) at `4da4efd`, section 3, with the names of [AGENTS.md](AGENTS.md#3-closed-\
 vocabularies), section 3. The moments group them as the README model does, \
-[PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.3.0_2026-12-09.md#82-moments-and-stages) section 8.2. \
+[PRP-002](studies/SATLAS-RVW-PRP-002_readme-editorial-model_v0.4.0_2026-12-10.md#82-moments-and-stages) section 8.2. \
 The deliverable scope condenses the column of the same name in the lifecycle model. Each stage is a deliverable layer \
 of the programme: its revisions keep its letter, and its own gate releases it. A node names only the stages in which \
 its question, its evidence or its home changes (PRP-002 section 8.1). There is one LC-letter axis: S-ATLAS writes no \
