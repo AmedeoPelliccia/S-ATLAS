@@ -12,6 +12,8 @@ import sys
 import tempfile
 import unittest
 
+import yaml
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_definitions as bd  # noqa: E402
 
@@ -68,6 +70,11 @@ class Definitions(unittest.TestCase):
                    if line.startswith("| Stage |"))
         named = [(code, name.strip()) for code, name in re.findall(r"`(LC-[A-N])` ([^·|]+)", row)]
         self.assertEqual(named, [(code, name) for code, name, _, _ in bd.LIFECYCLE])
+
+    def test_the_band_register_names_the_stages_as_the_glossary(self):
+        register = ROOT / "studies" / "research" / "band" / "stost_band.yaml"
+        names = yaml.safe_load(register.read_text(encoding="utf-8"))["binding"]["stage_names"]
+        self.assertEqual(list(names.items()), [(code, name) for code, name, _, _ in bd.LIFECYCLE])
 
     def test_the_moments_are_those_of_the_readme_model(self):
         prp = sorted((ROOT / "studies").glob("SATLAS-RVW-PRP-002_*.md"))

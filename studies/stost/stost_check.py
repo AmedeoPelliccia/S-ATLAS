@@ -125,7 +125,7 @@ def validate(d):
     b = d["binding"]
     fields(b, "document_id version taxonomy revision index lifecycle lifecycle_revision lifecycle_source "
               "root stages profiles trial nodes roles node_pattern",
-           "readme_blocks", where="binding")
+           "readme_blocks stage_names", where="binding")
     texts(b, "document_id version taxonomy revision lifecycle lifecycle_revision root node_pattern", "binding")
     require(d["method"]["id"] != b["document_id"], "method and binding need distinct document IDs")
     for metadata, identity_key in ((d["method"], "id"), (b, "document_id")):
@@ -138,6 +138,11 @@ def validate(d):
     url(b["index"], "index")
     url(b["lifecycle_source"], "lifecycle_source")
     stages = items(b["stages"], "stages")
+    if "stage_names" in b:  # optional: one name per stage, in the order of the stages; README blocks show it
+        names = mapping(b["stage_names"], "stage_names")
+        require(list(names) == b["stages"], "stage_names: one name per stage, in the order of the stages")
+        for stage, name in names.items():
+            words(name, f"stage_names.{stage}")
     profiles = items(b["profiles"], "profiles")
     roles = mapping(b["roles"], "roles")
     for role, title in roles.items():
@@ -462,6 +467,9 @@ def find_blocks(repo):
     return blocks
 
 
+STAGE_COLUMN = "Life Cycle Stage definition"
+
+
 def readme_block(d, projected, node, readme, register, views, repo):
     b = d["binding"]
     roles = b["roles"]
@@ -473,15 +481,19 @@ def readme_block(d, projected, node, readme, register, views, repo):
     rows = sorted(projected[node].items(), key=lambda row: (b["stages"].index(row[0][0]), row[0][1:]))
     direct = [row for row in rows if row[1][2] == "direct"]
     lines = [README_NOTE, ""]
+    names = b.get("stage_names")  # when the binding names the stages, the second column gives the name
     if direct:
-        lines += ["| Stage | Reader | Decision | Evidence needed | Home and reference |", "|---|---|---|---|---|"]
+        head = ["Stage"] + ([STAGE_COLUMN] if names else []) + ["Reader", "Decision", "Evidence needed",
+                                                               "Home and reference"]
+        lines += ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
         for (stage, decision, source), (key, _, _) in direct:
             link = d["links"][key]
             q = d["questions"][decision]
             label = " / ".join(d["sources"][source]["identifiers"])
             pointer = f"{link['home']} · [{key} · {label}]({rel(views)}#{key.lower()})"
-            lines.append("| " + " | ".join(cell(v) for v in (stage, roles[q["reader"]], q["text"],
-                                                                 link["evidence"], pointer)) + " |")
+            values = (stage,) + ((names[stage],) if names else ()) + (roles[q["reader"]], q["text"],
+                                                                     link["evidence"], pointer)
+            lines.append("| " + " | ".join(cell(v) for v in values) + " |")
         lines.append("")
     anchors = defaultdict(list)
     for _, (key, _, origin) in rows:
