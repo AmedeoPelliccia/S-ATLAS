@@ -544,7 +544,7 @@ Up: [S-ATLAS](README.md)
     - [`032-490`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-400_Wheels-and-Brakes/032-490_Wheels-Brakes-and-Tyres/README.md) Wheels Brakes and Tyres
   - [`032-500`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-500_Steering/README.md) Steering
     - [`032-520`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-500_Steering/032-520_Steering-Hydraulic-System-Electric/README.md) Steering Hydraulic System Electric
-    - [`032-530`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-500_Steering/032-530_Steering-Electric-Electronic-Green-Native-Primary/README.md) Steering Electric Electronic Green Native Primary
+    - [`032-530`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-500_Steering/032-530_Electric-Nose-Wheel-Steering-Control/README.md) Electric Nose Wheel Steering Control
   - [`032-600`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-600_Position-and-Warning/README.md) Position and Warning
     - [`032-610`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-600_Position-and-Warning/032-610_Landing-Gear-Indicating/README.md) Landing Gear Indicating
     - [`032-620`](030-039_Protection-and-Mechanical-Systems/032_Landing-Gear/032-600_Position-and-Warning/032-620_Air-Ground-Weight-on-Wheels/README.md) Air Ground Weight on Wheels

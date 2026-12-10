@@ -19,6 +19,6 @@ version: "0.0.0"
 | Subdivision | Title |
 |---|---|
 | [`032-520`](032-520_Steering-Hydraulic-System-Electric/README.md) | Steering Hydraulic System Electric |
-| [`032-530`](032-530_Steering-Electric-Electronic-Green-Native-Primary/README.md) | Steering Electric Electronic Green Native Primary |
+| [`032-530`](032-530_Electric-Nose-Wheel-Steering-Control/README.md) | Electric Nose Wheel Steering Control |
 
 Up: [`032`](../README.md) · [S-ATLAS](../../../README.md)
