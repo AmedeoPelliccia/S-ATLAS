@@ -3,10 +3,10 @@ method:
   id: STOST-SPEC-001
   version: 0.2.1
 snapshot: '2026-12-09'
-reviewer: W1 band research, SATLAS-RES-BAND-001 v0.5.0, 2026-12-09; chapter 000 research, SATLAS-RES-000-001 v0.2.0, 2026-12-09
+reviewer: W1 band research, SATLAS-RES-BAND-001 v0.5.0, 2026-12-09; chapter 000 research, SATLAS-RES-000-001 v0.2.0, 2026-12-09; chapter 001 research, SATLAS-RES-001-001 v0.3.0, 2026-12-09
 binding:
   document_id: SATLAS-STOST-BND-001
-  version: 0.6.0
+  version: 0.7.0
   taxonomy: S-ATLAS
   revision: ed436a3c7f2880196cef98847cb026a21fc3f81a
   index: https://github.com/AmedeoPelliccia/S-ATLAS/blob/ed436a3c7f2880196cef98847cb026a21fc3f81a/INDEX.md
@@ -16,7 +16,7 @@ binding:
   root: S-ATLAS
   stages: [LC-A, LC-B, LC-C, LC-D, LC-E, LC-F, LC-G, LC-H, LC-I, LC-J, LC-K, LC-L, LC-M, LC-N]
   profiles: [system, structure, function, interface, activity, information, governance, architecture class, navigation]
-  trial: [S-ATLAS, '000', '000-000', '000-010', '000-020', '000-030', '000-040', '000-050', '000-060', '000-070', '000-080', '000-090', '000-100', '000-200', '000-300', '000-400', '000-410', '000-420', '000-430', '000-440', '000-450', '000-460', '000-470', '000-480', '000-490', '000-900', '000-980', '028-110', '032-110', '032-310']
+  trial: [S-ATLAS, '000', '000-000', '000-010', '000-020', '000-030', '000-040', '000-050', '000-060', '000-070', '000-080', '000-090', '000-100', '000-200', '000-300', '000-400', '000-410', '000-420', '000-430', '000-440', '000-450', '000-460', '000-470', '000-480', '000-490', '000-900', '000-980', '001', '001-000', '001-100', '001-200', '001-300', '001-900', '001-980', '028-110', '032-110', '032-310']
   readme_blocks: [S-ATLAS, '000-060']
   nodes:
     S-ATLAS:
@@ -159,6 +159,41 @@ binding:
       title: Delta
       path: 000-009_General-Information-and-Service/000_General/000-900_Chapter-Closure-Evidence-Glossary-and-Register/000-980_Delta/README.md
       profiles: [governance]
+    '001':
+      parent: '000-009'
+      title: Maintenance Policy
+      path: 000-009_General-Information-and-Service/001_Maintenance-Policy/README.md
+      profiles: [navigation]
+    '001-000':
+      parent: '001'
+      title: Maintenance Policy General
+      path: 000-009_General-Information-and-Service/001_Maintenance-Policy/001-000_Maintenance-Policy-General/README.md
+      profiles: [governance]
+    '001-100':
+      parent: '001'
+      title: Maintenance Concept and Philosophy
+      path: 000-009_General-Information-and-Service/001_Maintenance-Policy/001-100_Maintenance-Concept-and-Philosophy/README.md
+      profiles: [information]
+    '001-200':
+      parent: '001'
+      title: Maintenance Programme Structure MSG 3
+      path: 000-009_General-Information-and-Service/001_Maintenance-Policy/001-200_Maintenance-Programme-Structure-MSG-3/README.md
+      profiles: [information]
+    '001-300':
+      parent: '001'
+      title: Reliability and Condition Monitoring Policy
+      path: 000-009_General-Information-and-Service/001_Maintenance-Policy/001-300_Reliability-and-Condition-Monitoring-Policy/README.md
+      profiles: [information]
+    '001-900':
+      parent: '001'
+      title: Chapter Closure Evidence Glossary and Register
+      path: 000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/README.md
+      profiles: [navigation]
+    '001-980':
+      parent: '001-900'
+      title: Delta
+      path: 000-009_General-Information-and-Service/001_Maintenance-Policy/001-900_Chapter-Closure-Evidence-Glossary-and-Register/001-980_Delta/README.md
+      profiles: [information]
     '020-029':
       parent: S-ATLAS
       title: Core Aircraft Systems
@@ -257,6 +292,8 @@ binding:
     aircraft-performance-lead: Aircraft performance lead
     cabin-design-lead: Cabin design lead
     economics-analyst: Economics analyst
+    support-engineering-lead: Support engineering lead
+    reliability-programme-lead: Reliability programme lead
   node_pattern: S-ATLAS|0[0-9]{2}(?:-0[0-9]9|-[0-9]{2}0)?
 sources:
   iso15288:
@@ -455,8 +492,8 @@ sources:
     edition: Revision 2022.1 of Volumes 1 and 2, as cited by an EASA IMRBPB issue paper of March 2024
     access: public_excerpt
     url: https://easa.europa.eu/en/document-library/imrbpb-issue-papers
-    locator: Revision read from IMRBPB issue paper CIP CASA 2024-01. Minutes on the EASA site state that an MSG-3 revision 2025 was expected; its publication and the A4A catalogue were not checked. Volume 1 covers fixed-wing aircraft, Volume 2 rotorcraft.
-    checked_on: '2026-12-08'
+    locator: 'Revision read from IMRBPB issue paper CIP CASA 2024-01. Minutes on the EASA site state that an MSG-3 revision 2025 was expected; its publication and the A4A catalogue were not checked. Volume 1 covers fixed-wing aircraft, Volume 2 rotorcraft. Chapter 001: the A4A catalogue lists Revision 2022.1 for both volumes, with a revision history that ends at 2022.1 (stored copy, 2026-12-09).'
+    checked_on: '2026-12-09'
     scopes:
       scheduled-maintenance: Decision logic for initial scheduled maintenance tasks and intervals
     excerpt: https://www.easa.europa.eu/et/downloads/139644/en
@@ -619,10 +656,12 @@ sources:
     edition: As amended; EASA Easy Access Rules published on 2025-09-10
     access: publisher_scope
     url: https://easa.europa.eu/en/regulations/continuing-airworthiness
-    locator: EASA regulations page. EASA states that Regulation (EU) 2025/111 is not incorporated in the September 2025 revision and will be in the next. Annexes Part-M, Part-145, Part-66, Part-147 and Part-T.
-    checked_on: '2026-12-08'
+    locator: 'EASA regulations page. EASA states that Regulation (EU) 2025/111 is not incorporated in the September 2025 revision and will be in the next. Annexes Part-M, Part-145, Part-66, Part-147 and Part-T. Chapter 001: M.A.302 (h) read on the EASA FAQ 47406, (g) in the UK CAA''s reproduction of the regulation, which may differ from the EU text; M.A.504 is titled Segregation of components on EASA pages, read through excerpts.'
+    checked_on: '2026-12-09'
     scopes:
       continuing-airworthiness: Continuing airworthiness, maintenance organisations and certifying staff
+      maintenance-programme: Aircraft maintenance programme (M.A.302)
+      component-segregation: Segregation of unserviceable components (M.A.504)
   airops:
     identifiers: [Regulation (EU) No 965/2012]
     title: Technical requirements and administrative procedures related to air operations
@@ -828,6 +867,123 @@ sources:
     checked_on: '2026-12-09'
     scopes:
       operating-costs: Aircraft operating costs and their denominators, section 12
+  iec60300-3-14:
+    identifiers: [IEC 60300-3-14:2024]
+    title: 'Dependability management — Part 3-14: Application guide — Supportability and support'
+    publisher: IEC
+    jurisdiction: International
+    type: Application guide
+    edition: Edition 2.0, 2024-08-09, stability date 2029; replaces the edition of 2004
+    access: publisher_scope
+    url: https://webstore.iec.ch/en/publication/68532
+    locator: 'IEC webstore page of the publication: its scope, edition and stability date.'
+    checked_on: '2026-12-09'
+    scopes:
+      supportability: Supportability and support planning over the life cycle
+  s3000l:
+    identifiers: [ASD S3000L]
+    title: International procedure specification for Logistic Support Analysis (LSA)
+    publisher: ASD and AIA
+    jurisdiction: International (industry)
+    type: Process specification
+    edition: Issue 2.0, as the S-Series page announces it; its date was not read
+    access: publisher_scope
+    url: https://s-series.org/s3000l/about-s3000l
+    locator: 'S-Series page of S3000L (stored copy): the issue it announces and the scope of the specification, maintenance task analysis included. The date of the issue was not read.'
+    checked_on: '2026-12-09'
+    scopes:
+      task-analysis: Logistic support analysis, maintenance task analysis included
+  imps:
+    identifiers: [IMPS]
+    title: International MRB/MTB Process Standard
+    publisher: International MRB Policy Board (IMRBPB)
+    jurisdiction: International (the IMRBPB authorities, EASA and the FAA among them)
+    type: Process standard
+    edition: Issue 02, 2022-10-01, the latest found. The minutes of the IMRBPB annual meeting of May 2025 announced Issue 03 for 2025; its publication was not found
+    access: official_text
+    url: https://www.easa.europa.eu/en/downloads/20998/en
+    locator: 'EASA download of Issue 02: the MRB and MTB process up to the report. The minutes of the IMRBPB annual meeting of May 2025 announced Issue 03; its publication was not found.'
+    checked_on: '2026-12-09'
+    scopes:
+      review-board: Harmonised MRB and MTB process, up to the report
+  ac121-22d:
+    identifiers: [FAA AC 121-22D]
+    title: Maintenance Review Boards, Maintenance Type Boards, and OEM/TCH Recommended Maintenance Procedures
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Advisory circular
+    edition: 2024-05-31; cancels AC 121-22C of 2012
+    access: official_text
+    url: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_121-22D.pdf
+    locator: 'FAA PDF: paragraph 1.1 and the process of maintenance review boards and maintenance type boards.'
+    checked_on: '2026-12-09'
+    scopes:
+      review-board: MRB and MTB process in the US system, and the report as basis of the operator programme
+  cm-mrb-001:
+    identifiers: [EASA CM-MRB-001]
+    title: Maintenance Review Board Report / Maintenance Type Board Report development process
+    publisher: European Union Aviation Safety Agency
+    jurisdiction: European Union
+    type: Certification memorandum
+    edition: Issue 03, 2024-09-09, not superseded; its log of issues records the implementation of IMPS Issue 02 of 2022-10-01
+    access: official_text
+    url: https://www.easa.europa.eu/en/downloads/140360/en
+    locator: 'EASA PDF of Issue 03 and the EASA page of the memorandum: sections 1.4, 6.1 and 7, and the log of issues.'
+    checked_on: '2026-12-09'
+    scopes:
+      review-board: Development of MRB and MTB reports with EASA
+  amc-partm:
+    identifiers: [AMC and GM to Part-M]
+    title: 'AMC and GM to Annex I (Part-M) to Regulation (EU) No 1321/2014: Appendix I to AMC M.A.302 and AMC M.B.301(b), Content of the maintenance programme'
+    publisher: European Union Aviation Safety Agency
+    jurisdiction: European Union
+    type: Acceptable means of compliance
+    edition: 'Issue 2, Amendment 10 (ED Decision 2026/005/R of 2026-07-03; file replaced on 2026-09-22), the latest found. The amending annexes of Amendments 9 and 10 leave Appendix I unchanged: Amendment 9 amends AMC1 to Appendix VIII, Amendment 10 the AMC and GM of M.A.202 to M.A.907 and of Section B. Section 6.5 was read through excerpts of earlier consolidations'
+    access: public_excerpt
+    url: https://www.easa.europa.eu/en/document-library/agency-decisions/ed-decision-2026005r
+    locator: Appendix I to AMC M.A.302 and AMC M.B.301(b), section 6.5, through excerpts of the Easy Access Rules and of the UK CAA regulatory library; the EASA pages of ED Decisions 2026/002/R and 2026/005/R and their amending annexes for Part-M (stored copies), which leave Appendix I unchanged.
+    checked_on: '2026-12-09'
+    scopes:
+      reliability-programme: Reliability programmes of an aircraft maintenance programme
+  ac120-17b:
+    identifiers: [FAA AC 120-17B]
+    title: Reliability Program Methods — Standards for Determining Time Limitations
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Advisory circular
+    edition: 2018-12-19, active; an editorially updated PDF is dated 2026-07-09
+    access: official_text
+    url: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/1035253
+    locator: FAA page and PDF of the circular.
+    checked_on: '2026-12-09'
+    scopes:
+      reliability-programme: Reliability program methods for time limitations
+  cfr43:
+    identifiers: [14 CFR Part 43]
+    title: Maintenance, Preventive Maintenance, Rebuilding, and Alteration
+    publisher: Federal Aviation Administration
+    jurisdiction: United States
+    type: Regulation
+    edition: Current text in the eCFR, up to date as of 2026-07-16
+    access: official_text
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-43/section-43.10
+    locator: Section 43.10 in the eCFR.
+    checked_on: '2026-12-09'
+    scopes:
+      llp-disposition: Section 43.10, disposition of life-limited aircraft parts
+  battery-reg:
+    identifiers: [Regulation (EU) 2023/1542]
+    title: Batteries and waste batteries
+    publisher: European Parliament and Council
+    jurisdiction: European Union
+    type: Regulation
+    edition: As amended, last by Regulation (EU) 2026/1738; consolidated text of 2026-08-13
+    access: public_excerpt
+    url: https://eur-lex.europa.eu/eli/reg/2023/1542
+    locator: EUR-Lex consolidated text of 2026-08-13 and amending acts, through search excerpts; recital 15 on the text of the Official Journal (stored copy).
+    checked_on: '2026-12-09'
+    scopes:
+      batteries: Sustainability, repurposing, remanufacturing and end of life of batteries
 events:
   air4757:
     source: arp4754b
@@ -1004,6 +1160,42 @@ questions:
     reader: environmental-analysis-lead
   end-of-life-records:
     text: Which end-of-life records must remain retrievable?
+    reader: end-of-life-practitioner
+  support-assumptions:
+    text: Which availability and support assumptions drive the maintenance concept?
+    reader: support-engineering-lead
+  maintenance-levels:
+    text: Which work is feasible on the line, and which needs a base or a shop?
+    reader: support-engineering-lead
+  allocation-evidence:
+    text: Which access, tooling, skills and task-time evidence validates that allocation?
+    reader: support-engineering-lead
+  task-analysis-scope:
+    text: Which failures, structural concerns or zonal concerns warrant scheduled-task analysis?
+    reader: maintenance-programme-lead
+  review-substantiation:
+    text: Which initial tasks and intervals can be substantiated through the review-board process, and which authority approves the report?
+    reader: maintenance-programme-lead
+  operator-programme:
+    text: How does the operator bring the approved baseline and the mandatory instructions into its controlled maintenance programme?
+    reader: continuing-airworthiness-lead
+  reliability-indicator:
+    text: Which failure mode or degradation trend needs observation, by which indicator and against which exposure denominator?
+    reader: reliability-programme-lead
+  fleet-comparability:
+    text: Are removals, defects, hours or cycles and configuration comparable across the fleet sample?
+    reader: reliability-programme-lead
+  programme-change:
+    text: Does the trend justify an investigation or a controlled change of the maintenance programme, and how is its effectiveness checked?
+    reader: continuing-airworthiness-lead
+  recovery-by-design:
+    text: Which storage or conversion components need a repair, reuse or recovery route designed in?
+    reader: storage-designer
+  removed-unit-disposition:
+    text: Which condition, configuration and approved maintenance data govern the disposition of a removed unit?
+    reader: component-disposition-lead
+  recovery-transfer:
+    text: Which identity, status, destination and custody evidence goes with a unit transferred to recovery or recycling?
     reader: end-of-life-practitioner
 links:
   B01:
@@ -2239,6 +2431,346 @@ links:
     seen: []
     gaps: [G13]
     reviewer: Chapter 000 research, SATLAS-RES-000-001 v0.2.0
+  B72:
+    node: '001-100'
+    stage: LC-A
+    decision: support-assumptions
+    source: iec60300-3-14
+    kind: process
+    scope: [supportability]
+    owner: [support-engineering-lead]
+    covers: Supportability and support planning across the life cycle, as the IEC catalogue states the scope.
+    stops_at: 'A general dependability guide that sets no aircraft value: availability, utilisation and the support scenario are the programme''s.'
+    evidence: Support scenario with its availability and utilisation assumptions.
+    home: Programme support analysis
+    check: Read the IEC webstore page. Confirm the edition in force and its stability date.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B73:
+    node: '001-100'
+    stage: LC-B
+    decision: maintenance-levels
+    source: iec60300-3-14
+    kind: process
+    scope: [supportability]
+    owner: [support-engineering-lead]
+    covers: Support planning, the frame in which work is allocated between line, base and shop.
+    stops_at: 'Gives no allocation: the capabilities, facilities and access are the programme''s.'
+    evidence: Allocation of work to maintenance levels, with its rationale.
+    home: Programme support analysis
+    check: Read the IEC webstore page. Confirm the edition in force and its stability date.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B74:
+    node: '001-100'
+    stage: LC-D
+    decision: allocation-evidence
+    source: s3000l
+    kind: process
+    scope: [task-analysis]
+    owner: [support-engineering-lead]
+    covers: 'Issue 2.0, maintenance task analysis: logistic support analysis, whose maintenance task analysis records access, tooling, skills and task times.'
+    stops_at: A process and data specification; the values are the programme's. The date of the issue was not read.
+    evidence: Task analysis records that validate the allocation.
+    home: Programme support analysis
+    check: Read the S-Series page of S3000L. Confirm the issue in force and its date.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B75:
+    node: '001-200'
+    stage: LC-B
+    decision: task-analysis-scope
+    source: msg3
+    kind: process
+    scope: [scheduled-maintenance]
+    owner: [maintenance-programme-lead]
+    covers: 'Revision 2022.1, Volume 1 or 2: decision logic that selects systems, structures and zones for analysis and derives initial scheduled tasks.'
+    stops_at: Industry logic, used through the review-board process (LC-J); a later revision may exist.
+    evidence: 'MSG-3 analysis: the items selected and the analysis of each.'
+    home: Programme maintenance review board report
+    check: Read the IMRBPB issue papers page and check the A4A catalogue for the current revision.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B76:
+    node: '001-200'
+    stage: LC-J
+    decision: review-substantiation
+    source: imps
+    kind: process
+    scope: [review-board]
+    owner: [maintenance-programme-lead]
+    covers: 'Issue 02: the MRB and MTB process harmonised by the IMRBPB authorities, up to the report.'
+    stops_at: Guidance that each authority adopts or references; Issue 03 announced, not found.
+    evidence: MRB or MTB report, with the records of its working groups.
+    home: Programme maintenance review board report
+    check: Read the EASA page of the IMPS. Check whether Issue 03, announced by the IMRBPB, is published.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B77:
+    node: '001-200'
+    stage: LC-J
+    decision: review-substantiation
+    source: ac121-22d
+    kind: process
+    scope: [review-board]
+    owner: [maintenance-programme-lead]
+    covers: The MRB and MTB process in the US system.
+    stops_at: US system; an advisory circular.
+    evidence: MRB or MTB report accepted in the US system.
+    home: Programme maintenance review board report
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B78:
+    node: '001-200'
+    stage: LC-J
+    decision: review-substantiation
+    source: cm-mrb-001
+    kind: process
+    scope: [review-board]
+    owner: [maintenance-programme-lead]
+    covers: 'Issue 03, sections 1.4, 6.1 and 7: EASA''s process for MRB and MTB reports, which implements IMPS Issue 02.'
+    stops_at: 'EU. The outcome follows EASA''s role: it approves where it is the certifying authority, and validates where another authority certifies.'
+    evidence: EASA approval letter where EASA is the certifying authority (section 7.1); where EASA validates, approval or recognition as the technical implementation procedures between the authorities set (sections 1.4 and 6.1.2).
+    home: Programme maintenance review board report
+    check: Read the EASA page of the certification memorandum. Confirm the issue in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B79:
+    node: '001-200'
+    stage: LC-M
+    decision: operator-programme
+    source: caw
+    kind: frame
+    scope: [maintenance-programme]
+    owner: [continuing-airworthiness-lead]
+    covers: 'Annex I (Part-M), point M.A.302: the aircraft maintenance programme: its approval and the instructions it must take in.'
+    stops_at: EU scope; Part-ML for the aircraft it covers. Read through excerpts.
+    evidence: Approved aircraft maintenance programme, with its sources.
+    home: Operator maintenance programme
+    check: Read the EASA regulations page and the EUR-Lex consolidated text.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B80:
+    node: '001-200'
+    stage: LC-M
+    decision: operator-programme
+    source: ac121-22d
+    kind: process
+    scope: [review-board]
+    owner: [continuing-airworthiness-lead]
+    covers: 'Paragraph 1.1: the report as basis of the operator''s programme.'
+    stops_at: US system; an advisory circular.
+    evidence: Operator programme that references the report.
+    home: Operator maintenance programme
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B81:
+    node: '001-300'
+    stage: LC-B
+    decision: reliability-indicator
+    source: amc-partm
+    kind: process
+    scope: [reliability-programme]
+    owner: [reliability-programme-lead]
+    covers: 'Appendix I to AMC M.A.302 and AMC M.B.301(b), section 6.5: reliability programmes: the items monitored, their terms, information sources and display.'
+    stops_at: EU acceptable means; read through excerpts. Alert levels are the operator's.
+    evidence: 'Reliability programme: indicators, exposure denominators and alert levels.'
+    home: Operator reliability programme
+    check: Read the EASA page of the AMC and GM to Part-M and the latest amending ED Decision. Confirm Appendix I to AMC M.A.302.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B82:
+    node: '001-300'
+    stage: LC-B
+    decision: reliability-indicator
+    source: ac120-17b
+    kind: process
+    scope: [reliability-programme]
+    owner: [reliability-programme-lead]
+    covers: 'Reliability program methods: data collection and performance standards.'
+    stops_at: US system; an advisory circular.
+    evidence: 'Reliability programme: indicators, exposure denominators and alert levels.'
+    home: Operator reliability programme
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B83:
+    node: '001-300'
+    stage: LC-L
+    decision: fleet-comparability
+    source: amc-partm
+    kind: process
+    scope: [reliability-programme]
+    owner: [reliability-programme-lead]
+    covers: 'Appendix I, section 6.5, information sources and their collection: the sources of reliability data and how they are collected.'
+    stops_at: EU acceptable means; read through excerpts.
+    evidence: Fleet data set and the rules that make it comparable.
+    home: Operator reliability programme
+    check: Read the EASA page of the AMC and GM to Part-M and the latest amending ED Decision. Confirm Appendix I to AMC M.A.302.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B84:
+    node: '001-300'
+    stage: LC-L
+    decision: fleet-comparability
+    source: ac120-17b
+    kind: process
+    scope: [reliability-programme]
+    owner: [reliability-programme-lead]
+    covers: Collection and analysis of operational data.
+    stops_at: US system; an advisory circular.
+    evidence: Fleet data set and the rules that make it comparable.
+    home: Operator reliability programme
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B85:
+    node: '001-300'
+    stage: LC-M
+    decision: programme-change
+    source: caw
+    kind: frame
+    scope: [maintenance-programme]
+    owner: [continuing-airworthiness-lead]
+    covers: 'Point M.A.302 (g) and (h). (g): for complex motor-powered aircraft whose maintenance programme is based on maintenance steering group logic or on condition monitoring, the programme includes a reliability programme. (h): the whole aircraft maintenance programme is reviewed periodically and amended when necessary.'
+    stops_at: EU. (g) applies only to complex motor-powered aircraft with such a programme; (h) concerns the whole programme, not the reliability programme alone. (g) read in the UK CAA reproduction, (h) on the EASA FAQ 47406. One card holds both points, because the checker refuses two references with one source for one decision; the approval of the change is in B79.
+    evidence: Investigation record and the controlled change of the programme.
+    home: Operator maintenance programme
+    check: Read the EASA regulations page and the EUR-Lex consolidated text.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B86:
+    node: '001-300'
+    stage: LC-M
+    decision: programme-change
+    source: amc-partm
+    kind: process
+    scope: [reliability-programme]
+    owner: [continuing-airworthiness-lead]
+    covers: 'Appendix I, sections 6.5.6 and 6.5.7: examination, analysis and interpretation of the data, and corrective actions.'
+    stops_at: EU acceptable means; read through excerpts.
+    evidence: Analysis, corrective action and the check of its effectiveness.
+    home: Operator maintenance programme
+    check: Read the EASA page of the AMC and GM to Part-M and the latest amending ED Decision. Confirm Appendix I to AMC M.A.302.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B87:
+    node: '001-300'
+    stage: LC-M
+    decision: programme-change
+    source: ac120-17b
+    kind: process
+    scope: [reliability-programme]
+    owner: [continuing-airworthiness-lead]
+    covers: Adjustment of tasks and intervals from reliability data.
+    stops_at: US system; an advisory circular.
+    evidence: Analysis, corrective action and the check of its effectiveness.
+    home: Operator maintenance programme
+    check: Read the FAA page of the circular. Confirm that it is active and not superseded.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B88:
+    node: '001-980'
+    stage: LC-B
+    decision: recovery-by-design
+    source: battery-reg
+    kind: frame
+    scope: [batteries]
+    owner: [storage-designer]
+    covers: 'Consolidated text of 2026-08-13; recital 15: batteries placed on the EU market: sustainability, repurposing, remanufacturing and end-of-life obligations. Recital 15 keeps batteries for traction in rail, waterborne and aviation transport in the category of industrial batteries.'
+    stops_at: Batteries only; other storage and conversion technologies not screened. A traction battery of an aircraft is an industrial battery; for a starting battery, another on-board function or a module considered on its own, the function and the product decide the category.
+    evidence: Repair, reuse and recovery routes designed in, per technology.
+    home: Programme design definition
+    check: Read the EUR-Lex consolidated text and its amending acts. Check the delegated and implementing acts.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B89:
+    node: '001-980'
+    stage: LC-M
+    decision: removed-unit-disposition
+    source: caw
+    kind: frame
+    scope: [component-segregation]
+    owner: [component-disposition-lead]
+    covers: 'Annex I (Part-M), point M.A.504: segregation of unserviceable and unsalvageable components from serviceable ones.'
+    stops_at: EU scope; ML.A.504 under Part-ML. Read through excerpts.
+    evidence: Disposition record of the removed unit.
+    home: Continuing airworthiness records
+    check: Read the EASA regulations page and the EUR-Lex consolidated text.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B90:
+    node: '001-980'
+    stage: LC-M
+    decision: removed-unit-disposition
+    source: cfr43
+    kind: frame
+    scope: [llp-disposition]
+    owner: [component-disposition-lead]
+    covers: 'Section 43.10: disposition of life-limited parts removed from a type-certificated product.'
+    stops_at: US; life-limited parts only.
+    evidence: Status and disposition records of removed life-limited parts.
+    home: Continuing airworthiness records
+    check: Read Part 43 in the eCFR. Check the Federal Register for amendments to section 43.10.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: []
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
+  B91:
+    node: '001-980'
+    stage: LC-N
+    decision: recovery-transfer
+    source: afra
+    kind: process
+    scope: [disassembly, recycling]
+    owner: [end-of-life-practitioner]
+    covers: 'Revision 5.2: disassembly and recycling practice, management of the removed parts included.'
+    stops_at: Industry practice, not a regulation (G13).
+    evidence: 'Transfer record: identity, status, destination and custody.'
+    home: Programme end-of-life plan
+    check: Read the AFRA page. Confirm the revision in force.
+    checked_on: '2026-12-09'
+    seen: []
+    gaps: [G13]
+    reviewer: Chapter 001 research, SATLAS-RES-001-001 v0.3.0
 overrides:
   - node: '000-400'
     link: B01
