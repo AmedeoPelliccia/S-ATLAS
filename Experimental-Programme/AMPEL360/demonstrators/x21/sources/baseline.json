@@ -1,0 +1,23 @@
+{
+  "distribution": {
+    "dependencies": [
+      "duct_routing",
+      "outlet_geometry"
+    ],
+    "revision": "00",
+    "topic": "21-20"
+  },
+  "id": "PACK-REF-00",
+  "model": "AMPEL360",
+  "predecessor": {
+    "bracket": "SIM-2150-BASE",
+    "support": "SUP-BASE"
+  },
+  "revision": "00",
+  "scope": [
+    "21-50",
+    "21-90"
+  ],
+  "simulation": true,
+  "system": "21-50"
+}

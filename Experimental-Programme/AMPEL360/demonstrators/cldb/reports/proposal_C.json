@@ -1,0 +1,977 @@
+{
+  "payload": {
+    "scope_id": "21-50/G1",
+    "scenario": "C",
+    "proposal_id": "2aa518fa9aa7931b9ba44fe73416a34cfef4cb6d688bba67849a61b6037caecb",
+    "reviewer_role": "ECS_REVIEW",
+    "state": "PROPOSED",
+    "write_back": 0,
+    "parent": "A",
+    "delta": {
+      "load_factor": [
+        1.0,
+        1.15
+      ]
+    },
+    "event_key": "411e7b6777d5e8640453e33f96d54305655d2b3a5cb7a51aba191bd9f267ac9e",
+    "new_revision": "G1-C",
+    "old_revision": "G1-A",
+    "rationale": "Front gained 5, lost 19. Review required.",
+    "sources": {
+      "evaluator": "f52eb0dcb6ea72b96339c5c50037bb6363fdc010d615ebb4b55030c8c24d7606",
+      "model": "0305cb28b8680f0c47dad3cbe4aa70015cb943a3365ddeb7e1868a838016f042",
+      "plan": "635f3e58d91b98f1c17c3d578ab81d09404f7540c5d6310415eee9818bd5a39b",
+      "policy": "a8bdb5c4d9cb3d835c4158db9fc0d8e463a5adeccfa1d87a0b250751241f6b99",
+      "schema": "bcf508f4ebc9260b74194f4985f624952f6679ff29c83335755541d654c69610",
+      "solver": "e584f8f4128656b92f1aa9a31c066dee21056d7da171f926af63cf5bc4aa3df0"
+    },
+    "subjects": [
+      {
+        "candidate_id": 342,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 185.88605155524954,
+            "mass": 156.1738068019211,
+            "stress": 103.11900624957043,
+            "tip": 0.5406643887358679
+          },
+          "digest": "8e925466222657bcbae2c57423188980162c3e2e672034fb9f120c51ad37496f",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 185.88605155524954,
+            "mass": 156.1738068019211,
+            "stress": 118.58685718700602,
+            "tip": 0.621764047046248
+          },
+          "digest": "a0dd9f182e39feade3c161065525e198e1bb640bb807e56cae7720fff467d364",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 345,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 190.35891243992603,
+            "mass": 156.13205431680802,
+            "stress": 102.79283393210838,
+            "tip": 0.5264308365886152
+          },
+          "digest": "2d2303404da429ff77d8eb71f9399ffdff971a3c68e26239bade82e374a27a37",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 190.35891243992603,
+            "mass": 156.13205431680802,
+            "stress": 118.21175902192465,
+            "tip": 0.6053954620769074
+          },
+          "digest": "cce3e35f373863c4a16bca88e237baf5d3e265d0664b53a6b015e9bdec042b8d",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 346,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 172.0852707738756,
+            "mass": 158.01875944596122,
+            "stress": 102.88333835860603,
+            "tip": 0.5326909765550659
+          },
+          "digest": "7b070eb92a210ab6d402b968a55fbbfa85383875b9293c555d84bff674650450",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 172.0852707738756,
+            "mass": 158.01875944596122,
+            "stress": 118.31583911239689,
+            "tip": 0.6125946230383258
+          },
+          "digest": "f7535177447f927da461a19a0bd2599bf155fda5a303710b1dd6034ef8433ad1",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 357,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 192.26422740917673,
+            "mass": 155.98638503873218,
+            "stress": 104.0220499942731,
+            "tip": 0.5204785126917942
+          },
+          "digest": "f7cc8edc802c30cb3207506b29e53d2a0d03df41571e8981e3cfef93518101a8",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 192.26422740917673,
+            "mass": 155.98638503873218,
+            "stress": 119.62535749341419,
+            "tip": 0.5985502895955633
+          },
+          "digest": "72d46dbbaf46e9a3d91a340afa48fc76cf9cadb067260a01b937c46526a636b1",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 361,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 178.4634466278028,
+            "mass": 157.8313376827723,
+            "stress": 103.53456933885134,
+            "tip": 0.5168438398137569
+          },
+          "digest": "37fb6e688947d161c24807e997653115eec2d122ab9743b3da61f199b36914c4",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 178.4634466278028,
+            "mass": 157.8313376827723,
+            "stress": 119.06475473967917,
+            "tip": 0.5943704157858205
+          },
+          "digest": "425eab8d0d022282f3aa721408cc73615e70a70d6666193ad5a1e46f3c4dfb02",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 362,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 160.1898049617524,
+            "mass": 159.7180428119255,
+            "stress": 103.6125170800863,
+            "tip": 0.5233652999717175
+          },
+          "digest": "573f7ad4aa5f28a9c6ede21be81a08d38cac64946d16190dd1fd2aeefdb4fc64",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 160.1898049617524,
+            "mass": 159.7180428119255,
+            "stress": 119.15439464209935,
+            "tip": 0.6018700949674751
+          },
+          "digest": "bc6e143a3e994890f500a05482e44a1ba29052e0841292dbce428a4cafb61bbd",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 421,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 182.2464684612591,
+            "mass": 157.4975251188589,
+            "stress": 99.1567019118295,
+            "tip": 0.5085784819005342
+          },
+          "digest": "2045508d4a239f219e3431737f78f2e3336bb5ab53fa6f3c4df4784b97c1dfa0",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 182.2464684612591,
+            "mass": 157.4975251188589,
+            "stress": 114.03020719860392,
+            "tip": 0.5848652541856143
+          },
+          "digest": "bf2e359c3ba7fd3c26b1793fac0b17e10b4d43ab1754b59e60b9606adc180c71",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 425,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 168.44568767988517,
+            "mass": 159.34247776289902,
+            "stress": 98.70454372573514,
+            "tip": 0.504932595334546
+          },
+          "digest": "87ef2e30e3eb9d8f6867c4ef7c43d278d2c2b9be5cdb249818fc0ab9d358b152",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 168.44568767988517,
+            "mass": 159.34247776289902,
+            "stress": 113.5102252845953,
+            "tip": 0.5806724846347279
+          },
+          "digest": "45aaa2ad9fbdbe99f91a0540cde11fd9593f2ff098590d3b26a0dd37a9b122ef",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 426,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 150.17204601383477,
+            "mass": 161.22918289205225,
+            "stress": 98.76190322582008,
+            "tip": 0.5114060731207619
+          },
+          "digest": "b9ec0898ca7823d1a1a303b5f6b9f9ae85ffeed6e949bd0e1f6150b567c588a5",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 150.17204601383477,
+            "mass": 161.22918289205225,
+            "stress": 113.57618870969318,
+            "tip": 0.5881169840888761
+          },
+          "digest": "518513697a35a317bc9ff4b86358ed7434d343eac5a33eeeeb7945426396afd1",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 597,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 193.57092042849493,
+            "mass": 155.68898968383712,
+            "stress": 95.40346575575687,
+            "tip": 0.5487423596267672
+          },
+          "digest": "45359da55a03c28422b8b9685fe5eefafeae3e6d8834525ddf3009c50d8030bf",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 193.57092042849493,
+            "mass": 155.68898968383712,
+            "stress": 109.71398561912042,
+            "tip": 0.6310537135707822
+          },
+          "digest": "0b2a8302f4b452f3a40f0288f2af76beddf200951dd4567de3af7944ff5adb53",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 598,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 180.29727876244453,
+            "mass": 157.57569481299032,
+            "stress": 92.41975216020025,
+            "tip": 0.5336609298774595
+          },
+          "digest": "634bc94478eaed8289e1373b6a33b20b28f62c801be0fa1906811cf80aafd076",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 180.29727876244453,
+            "mass": 157.57569481299032,
+            "stress": 106.28271498423044,
+            "tip": 0.6137100693590786
+          },
+          "digest": "5ea7635824588ed1bb452f773d2c2b71bfd53e1fea3c712d298368d88475064a",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 602,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 166.4964979810706,
+            "mass": 159.42064745703044,
+            "stress": 92.80373603044006,
+            "tip": 0.5255882562559997
+          },
+          "digest": "a18b03f9b69212c2ebcc54ae3c35ba798bb6bfd4f1eaaa8ac571f6ba998f8567",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 166.4964979810706,
+            "mass": 159.42064745703044,
+            "stress": 106.72429643500593,
+            "tip": 0.6044264946943996
+          },
+          "digest": "1c3184a9901675a28f19ea2ccc10f672c55f80104c8965e2aea6e945fad33bdc",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 618,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 154.60103216894737,
+            "mass": 161.11993082299472,
+            "stress": 90.25514153103737,
+            "tip": 0.5168261840821865
+          },
+          "digest": "fd643e5cbc3a6a1d4c7b8406f361f84e6a958a13879dc47128484d74cd3cd421",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 154.60103216894737,
+            "mass": 161.11993082299472,
+            "stress": 103.79341276069297,
+            "tip": 0.5943501116945146
+          },
+          "digest": "33d91bafabb4fd6d3ef82fac00296520ee7c1a516486fec3caca8ececdbccfe6",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 661,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 183.55316148057733,
+            "mass": 157.20012976396384,
+            "stress": 95.03736745400852,
+            "tip": 0.537050588851487
+          },
+          "digest": "88dee3801e0e813deaa6c4b6ccd8df75a31c888ef428fa63682852a03a9cc390",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 183.55316148057733,
+            "mass": 157.20012976396384,
+            "stress": 109.29297257210972,
+            "tip": 0.6176081771792101
+          },
+          "digest": "30142359cedd1212516dc83c10a067a1a6aff0f1eb3744264e95cbad5b91743b",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 662,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 170.2795198145269,
+            "mass": 159.08683489311704,
+            "stress": 85.13940590028494,
+            "tip": 0.5218194946341252
+          },
+          "digest": "eed17ea3d5fa7de0b455bb4815e5a8e2b1192ba38e6ac5c28a73b5fbc44fc17a",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 170.2795198145269,
+            "mass": 159.08683489311704,
+            "stress": 97.9103167853277,
+            "tip": 0.6000924188292439
+          },
+          "digest": "954d894dde003b466978822fa1aa93da4f030c592d2b9613f6252fc4b73a457e",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 666,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 156.47873903315298,
+            "mass": 160.93178753715716,
+            "stress": 92.51277919339311,
+            "tip": 0.5142968373208535
+          },
+          "digest": "cacb39ca37ad82bd014da9906b2df9d65fdcc139c90b4050159b7c0ecc035c61",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 156.47873903315298,
+            "mass": 160.93178753715716,
+            "stress": 106.38969607240205,
+            "tip": 0.5914413629189815
+          },
+          "digest": "bd8bccc33a28d72a1fb90407ed52113069d3c46d8051e62f363d57617ba73a5f",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 677,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 171.6576956684541,
+            "mass": 158.89941312992812,
+            "stress": 97.01115457174468,
+            "tip": 0.5303043897804941
+          },
+          "digest": "33c40ff28e8192af60302602a3fef0af2f91011eab3f305605141ed8fb51a33b",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 171.6576956684541,
+            "mass": 158.89941312992812,
+            "stress": 111.56282775750628,
+            "tip": 0.6098500482475682
+          },
+          "digest": "3c277720b3e5b48bab5cc5a2e0ea03fac513f74b70e2420b972de141a4ae7eaf",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 681,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 157.85691488708017,
+            "mass": 160.74436577396824,
+            "stress": 88.46503029412226,
+            "tip": 0.5266591304965887
+          },
+          "digest": "83ac2f9414a9111f30db873b2658f9e2887c864101d18f4ef88316f8114c1860",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 157.85691488708017,
+            "mass": 160.74436577396824,
+            "stress": 101.73478483824059,
+            "tip": 0.6056580000710771
+          },
+          "digest": "a7551877eb1d0a17b6c10b8396d514c2a1e08b3b6ec372cbf94cd72c6079e6fc",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 682,
+        "reason": "LOST_SUPPORT",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 139.58327322102977,
+            "mass": 162.63107090312144,
+            "stress": 90.50462411443733,
+            "tip": 0.5332191242312799
+          },
+          "digest": "f65f64d95a4614b0d41b0a7fe8b9d22ceb773f968318f8098e90c742450b991b",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 139.58327322102977,
+            "mass": 162.63107090312144,
+            "stress": 104.08031773160295,
+            "tip": 0.613201992865972
+          },
+          "digest": "217112a92e55a3cf55cfcfc60b76ab82e5eda1e6bffc1a821f13effda8e49aba",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 869,
+        "reason": "REACTIVATED",
+        "previous_front_dominators": [
+          342,
+          345,
+          346,
+          357,
+          361,
+          421,
+          597,
+          598,
+          661,
+          662,
+          677
+        ],
+        "before": {
+          "verdict": "dominated",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 203.9294877756223,
+            "mass": 159.31755483326384,
+            "stress": 97.02007227073545,
+            "tip": 0.47773877089999206
+          },
+          "digest": "3aa1cf758468220c413282825c9277ab602b13564c77bfcc5a3035545d868f3e",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 203.9294877756223,
+            "mass": 159.31755483326384,
+            "stress": 111.57308311134577,
+            "tip": 0.5493995865349909
+          },
+          "digest": "bc2367b619a5b5ea4fee9ccb4c4ce954396de556ccb6cd990d3da6a4c73a5089",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 918,
+        "reason": "REACTIVATED",
+        "previous_front_dominators": [
+          342,
+          346,
+          361,
+          362,
+          421,
+          425,
+          598,
+          602,
+          661,
+          662,
+          666,
+          677,
+          681
+        ],
+        "before": {
+          "verdict": "dominated",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 190.0335529737775,
+            "mass": 161.0161166765795,
+            "stress": 85.11229008899465,
+            "tip": 0.4719823886395994
+          },
+          "digest": "125ed8fcf13196add6707dada424f308b3dbb825d67a23c8e82420671270e7c7",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 190.0335529737775,
+            "mass": 161.0161166765795,
+            "stress": 97.87913360234387,
+            "tip": 0.5427797469355394
+          },
+          "digest": "952e476f435dae0885855de4cdf23a33c259c1adfe2126b26f4098641f3f6d87",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 921,
+        "reason": "REACTIVATED",
+        "previous_front_dominators": [
+          342,
+          345,
+          346,
+          357,
+          361,
+          362,
+          421,
+          425,
+          597,
+          598,
+          602,
+          661,
+          662,
+          666,
+          677,
+          681
+        ],
+        "before": {
+          "verdict": "dominated",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 194.50641385845398,
+            "mass": 160.9743641914664,
+            "stress": 90.52885213088886,
+            "tip": 0.4583635267727387
+          },
+          "digest": "989c1e23acbb1c56ae2369d0aacf3cd4e22a4de0663c1fb1e1272c1a5461d995",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 194.50641385845398,
+            "mass": 160.9743641914664,
+            "stress": 104.10817995052219,
+            "tip": 0.5271180557886496
+          },
+          "digest": "48a443a4f5eae53f8e25c09d955c89d9799c3ef35f8d261e8e1e2f2057cc001c",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 922,
+        "reason": "REACTIVATED",
+        "previous_front_dominators": [
+          346,
+          362,
+          425,
+          426,
+          602,
+          618,
+          662,
+          666,
+          677,
+          681,
+          682
+        ],
+        "before": {
+          "verdict": "dominated",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 176.23277219240356,
+            "mass": 162.8610693206196,
+            "stress": 92.51870111165144,
+            "tip": 0.46441897863967707
+          },
+          "digest": "5dcd9809e9ef9dfcf846ea8e4c9e1d965b9a5b37b8fa4611defd106f7f383f5d",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 176.23277219240356,
+            "mass": 162.8610693206196,
+            "stress": 106.39650627839917,
+            "tip": 0.5340818254356287
+          },
+          "digest": "a9193e5000fe776c5076bec2c23547b3305593388996959736cf850063dd7dbe",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      },
+      {
+        "candidate_id": 937,
+        "reason": "REACTIVATED",
+        "previous_front_dominators": [
+          346,
+          362,
+          425,
+          426,
+          602,
+          618,
+          662,
+          666,
+          677,
+          681,
+          682
+        ],
+        "before": {
+          "verdict": "dominated",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 177.61094804633075,
+            "mass": 162.67364755743068,
+            "stress": 88.45861503964305,
+            "tip": 0.47611416888882097
+          },
+          "digest": "fd8df0384ed8f5a617865b1dbfcac0651b58b0432e127c703bc51f7bf0137d20",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 177.61094804633075,
+            "mass": 162.67364755743068,
+            "stress": 101.72740729558949,
+            "tip": 0.5475312942221441
+          },
+          "digest": "38eb355d5f1a1390d9147ff5a8fdc4cca7d7da93a7345d88db52fc7d53e51a1e",
+          "ctx": "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      }
+    ]
+  },
+  "sha256": "fb43e4874cf3238c06274f9cff38c025dd0c3f44b5aa21020853bbb38640fb75"
+}

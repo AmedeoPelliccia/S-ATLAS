@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "21-50/G1",
+  "input_scenario": "A",
+  "db_sha256": "7e9f526dbc0866cf5f1a722b15fd9a7af23fdd9ab202ffdce91ea2da76287c0b",
+  "open_mode": "read-only",
+  "pairs": 3584,
+  "windows_tested": 107,
+  "fronts_tested": 221,
+  "differences": 0
+}

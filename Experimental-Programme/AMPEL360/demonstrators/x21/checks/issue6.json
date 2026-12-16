@@ -1,0 +1,742 @@
+{
+  "issue": "6",
+  "screen": "PASS",
+  "default_brex": "DMC-S1000D-H-04-10-0301-00A-022A-D_001-00_EN-US.XML",
+  "resource_sha256": {
+    "DMC-S1000D-H-04-10-0301-00A-022A-D_001-00_EN-US.XML": "cdb9e53225aee7291a9316710f0266e551b06126569b1dabe14b80e21a97e90b",
+    "appliccrossreftable.xsd": "9eacc5adc28e6dbe1e75e809d3e23909685b7edbe7e6ba0f84bbf1aa8c8b105f",
+    "brex.xsd": "7ef32a728f2c872f2ad599a281ec4cb039810a22d920c28c6fe1443d10afbff8",
+    "dc.xsd": "4998af190bf0186a39dabb151573861c1aff0f73572bfce8f1898ccac9a75d95",
+    "descript.xsd": "ffa2d2ff12df52f047ffd9713d3d6586bf65422a9d99abab835cce7a5562b297",
+    "prdcrossreftable.xsd": "cfd83d108d79c52c860df47d8cd176c3ece7aa98718e9eefd3920fe404dc4d84",
+    "rdf.xsd": "166bf3dc8d955ef18ce6cc987dcc42c72397bd3217407dca4aa3eea6242c83c5",
+    "xlink.xsd": "59fdd5678ed891baded02578320452216cd8d668c15d9372a559e1fe1836a693",
+    "xml.xsd": "6291f041df7f6f1a14d9b3b1e4ad0e107a50f90f2ea659c2fc82dc139fc3439d"
+  },
+  "scope": "XSD plus a subset of structural Default BREX checks. No full BREX or release approval.",
+  "rules": "XPath 1.0, flags 0/1/2, single, fixed-width ranges, Python full-match patterns. Applied counts include empty selections.",
+  "exclusions": "Advisory text, project rules, editorial meaning, downstream applicability resolution and non-structural rules require separate checks.",
+  "counts": {
+    "total": 2690,
+    "out_of_context": 280,
+    "applied": 2280,
+    "matched_paths": 30,
+    "values_checked": 53,
+    "failed": 0,
+    "skipped": 130,
+    "xml_files": 10,
+    "xsd_valid": 10
+  },
+  "documents": [
+    {
+      "file": "current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML",
+      "sha256": "666ab5f9e0cf325b8ca959c265374e5e0b01375ebfd17bead8b891a1d0451bba",
+      "xsd_valid": true,
+      "schema": "prdcrossreftable.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 5,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    },
+    {
+      "file": "current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML",
+      "sha256": "9e3c093767803ca90b1cbd69daf0afa71bd1aa8b8e133ac60007649e7ffbf90a",
+      "xsd_valid": true,
+      "schema": "appliccrossreftable.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 6,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    },
+    {
+      "file": "current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML",
+      "sha256": "ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98",
+      "xsd_valid": true,
+      "schema": "descript.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 5,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    },
+    {
+      "file": "current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+      "sha256": "b02ef85d8af31e64dd6733a1ac79f0e924c4e5035475a6b302941ab6c6167cfe",
+      "xsd_valid": true,
+      "schema": "descript.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 5,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    },
+    {
+      "file": "current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML",
+      "sha256": "e0ca0c33c89cbc7536eec36862ec22dfe67f9cf9e28bb6a7a4ad8b27740f59c5",
+      "xsd_valid": true,
+      "schema": "descript.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 6,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    },
+    {
+      "file": "current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+      "sha256": "f0254806bfda324b7f4c6e6ea4aeef026e158af068edf20984496074136f89e7",
+      "xsd_valid": true,
+      "schema": "descript.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 5,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    },
+    {
+      "file": "current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML",
+      "sha256": "bf2b6c09dd06f4f9bfca8fcf6109e935e55544a7691a8b1040a7ab4c8730d82b",
+      "xsd_valid": true,
+      "schema": "descript.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 6,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    },
+    {
+      "file": "history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML",
+      "sha256": "904934a97a820247f12da202a86b564664797fe003b20a79d1f4f62466bdac9e",
+      "xsd_valid": true,
+      "schema": "prdcrossreftable.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 5,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    },
+    {
+      "file": "history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML",
+      "sha256": "6ef5d0554767bbc54283ec9548ad3dd8dbbeb92515c6be83da0ad5d696682157",
+      "xsd_valid": true,
+      "schema": "descript.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 5,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    },
+    {
+      "file": "history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML",
+      "sha256": "42fbc2b6d0fe79b1a4e6ce6ce59506499970c9d40c6930d2adcb23f3eb5113bb",
+      "xsd_valid": true,
+      "schema": "descript.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 5,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    }
+  ]
+}

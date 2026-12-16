@@ -1,0 +1,740 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "properties": {
+        "kind": {
+          "const": "CHANGE"
+        },
+        "payload": {
+          "additionalProperties": false,
+          "properties": {
+            "baseline": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "interface": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "objective": {
+              "const": "MIN_FEASIBLE_BRACKET_MASS"
+            },
+            "request": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "request",
+            "baseline",
+            "interface",
+            "objective"
+          ],
+          "type": "object"
+        },
+        "receiver": {
+          "const": "CLDB"
+        },
+        "sender": {
+          "const": "ENG.CM"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "REACTIVATION"
+        },
+        "payload": {
+          "additionalProperties": false,
+          "properties": {
+            "action": {
+              "const": "RECOMPUTE"
+            },
+            "blocker": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "new_interface": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "old_interface": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "old_margin_m_s2": {
+              "type": "number"
+            },
+            "original": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "stack": {
+              "enum": [
+                "STACK-L",
+                "STACK-I"
+              ]
+            },
+            "stack_sha256": {
+              "pattern": "^[a-f0-9]{64}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "original",
+            "stack",
+            "stack_sha256",
+            "old_interface",
+            "new_interface",
+            "blocker",
+            "old_margin_m_s2",
+            "action"
+          ],
+          "type": "object"
+        },
+        "receiver": {
+          "const": "ENG.VV"
+        },
+        "sender": {
+          "const": "CLDB"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "ASSESSMENT"
+        },
+        "payload": {
+          "additionalProperties": false,
+          "properties": {
+            "context_sha256": {
+              "pattern": "^[a-f0-9]{64}$",
+              "type": "string"
+            },
+            "design_key": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "failed": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "frequency_hz": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "interface": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "layout": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "margin_m_s2": {
+              "type": "number"
+            },
+            "mass_g": {
+              "type": "number"
+            },
+            "peak_m_s2": {
+              "type": "number"
+            },
+            "response": {
+              "additionalProperties": false,
+              "properties": {
+                "ref": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "sha256": {
+                  "pattern": "^[a-f0-9]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "ref",
+                "sha256"
+              ],
+              "type": "object"
+            },
+            "rule_sha256": {
+              "pattern": "^[a-f0-9]{64}$",
+              "type": "string"
+            },
+            "stack": {
+              "enum": [
+                "STACK-L",
+                "STACK-I"
+              ]
+            },
+            "stack_sha256": {
+              "pattern": "^[a-f0-9]{64}$",
+              "type": "string"
+            },
+            "static_digest": {
+              "pattern": "^[a-f0-9]{64}$",
+              "type": "string"
+            },
+            "verdict": {
+              "enum": [
+                "PASS",
+                "FAIL"
+              ]
+            }
+          },
+          "required": [
+            "stack",
+            "stack_sha256",
+            "interface",
+            "layout",
+            "design_key",
+            "static_digest",
+            "context_sha256",
+            "rule_sha256",
+            "mass_g",
+            "verdict",
+            "peak_m_s2",
+            "margin_m_s2",
+            "frequency_hz",
+            "failed",
+            "response"
+          ],
+          "type": "object"
+        },
+        "receiver": {
+          "const": "CLDB"
+        },
+        "sender": {
+          "const": "ENG.VV"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "REVIEW"
+        },
+        "payload": {
+          "additionalProperties": false,
+          "properties": {
+            "feasible": {
+              "items": {
+                "enum": [
+                  "STACK-L",
+                  "STACK-I"
+                ]
+              },
+              "minItems": 1,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "objective": {
+              "const": "MIN_FEASIBLE_BRACKET_MASS"
+            },
+            "recommended": {
+              "enum": [
+                "STACK-L",
+                "STACK-I"
+              ]
+            }
+          },
+          "required": [
+            "recommended",
+            "feasible",
+            "objective"
+          ],
+          "type": "object"
+        },
+        "receiver": {
+          "const": "ENG.CM"
+        },
+        "sender": {
+          "const": "CLDB"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "DISPOSITION"
+        },
+        "payload": {
+          "additionalProperties": false,
+          "properties": {
+            "choice": {
+              "enum": [
+                "STACK-L",
+                "STACK-I"
+              ]
+            },
+            "purpose": {
+              "const": "AUTHORISE_DRAFT_ONLY"
+            },
+            "record": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "rejected": {
+              "items": {
+                "enum": [
+                  "STACK-L",
+                  "STACK-I"
+                ]
+              },
+              "minItems": 0,
+              "type": "array",
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "record",
+            "choice",
+            "rejected",
+            "purpose"
+          ],
+          "type": "object"
+        },
+        "receiver": {
+          "const": "CLDB"
+        },
+        "sender": {
+          "const": "ENG.CM"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "DRAFT_REQUEST"
+        },
+        "payload": {
+          "additionalProperties": false,
+          "properties": {
+            "assessment": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "choice": {
+              "enum": [
+                "STACK-L",
+                "STACK-I"
+              ]
+            },
+            "interface": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "load_path": {
+              "additionalProperties": false,
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "NHA",
+                    "NAMED_RECEIVER"
+                  ]
+                },
+                "nha": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                      "type": "string"
+                    },
+                    "name": {
+                      "pattern": "^[a-z][a-z -]*[a-z]$",
+                      "type": "string"
+                    },
+                    "occurrence": {
+                      "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                      "type": "string"
+                    },
+                    "revision": {
+                      "pattern": "^[0-9]{2}$",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "revision",
+                    "occurrence",
+                    "name"
+                  ],
+                  "type": "object"
+                },
+                "part_of": {
+                  "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                  "type": "string"
+                },
+                "receiver": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                      "type": "string"
+                    },
+                    "name": {
+                      "pattern": "^[a-z][a-z -]*[a-z]$",
+                      "type": "string"
+                    },
+                    "occurrence": {
+                      "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                      "type": "string"
+                    },
+                    "revision": {
+                      "pattern": "^[0-9]{2}$",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "revision",
+                    "occurrence",
+                    "name"
+                  ],
+                  "type": "object"
+                },
+                "rule": {
+                  "const": "SAT-X21-NHA-001"
+                },
+                "sentences": {
+                  "items": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "maxItems": 2,
+                  "minItems": 1,
+                  "type": "array",
+                  "uniqueItems": true
+                },
+                "subject": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                      "type": "string"
+                    },
+                    "name": {
+                      "pattern": "^[a-z][a-z -]*[a-z]$",
+                      "type": "string"
+                    },
+                    "occurrence": {
+                      "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                      "type": "string"
+                    },
+                    "revision": {
+                      "pattern": "^[0-9]{2}$",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "revision",
+                    "occurrence",
+                    "name"
+                  ],
+                  "type": "object"
+                },
+                "transfers_load_to": {
+                  "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "rule",
+                "subject",
+                "nha",
+                "receiver",
+                "mode",
+                "sentences",
+                "part_of",
+                "transfers_load_to"
+              ],
+              "type": "object"
+            },
+            "part_number": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "record": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "state": {
+              "const": "DRAFT"
+            },
+            "support": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "topics": {
+              "const": [
+                "21-50",
+                "21-90"
+              ]
+            }
+          },
+          "required": [
+            "record",
+            "choice",
+            "assessment",
+            "part_number",
+            "support",
+            "interface",
+            "topics",
+            "state",
+            "load_path"
+          ],
+          "type": "object"
+        },
+        "receiver": {
+          "const": "CSDB"
+        },
+        "sender": {
+          "const": "ENG.CM"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "RECEIPT"
+        },
+        "payload": {
+          "additionalProperties": false,
+          "properties": {
+            "archived": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "ref": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "ref",
+                  "sha256"
+                ],
+                "type": "object"
+              },
+              "minItems": 0,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "choice": {
+              "enum": [
+                "STACK-L",
+                "STACK-I"
+              ]
+            },
+            "created": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "ref": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "ref",
+                  "sha256"
+                ],
+                "type": "object"
+              },
+              "minItems": 1,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "request": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "retained": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "ref": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "ref",
+                  "sha256"
+                ],
+                "type": "object"
+              },
+              "minItems": 1,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "status": {
+              "const": "UNVERIFIED"
+            }
+          },
+          "required": [
+            "request",
+            "choice",
+            "created",
+            "retained",
+            "archived",
+            "status"
+          ],
+          "type": "object"
+        },
+        "receiver": {
+          "const": "CLDB"
+        },
+        "sender": {
+          "const": "CSDB"
+        }
+      }
+    }
+  ],
+  "properties": {
+    "contract": {
+      "const": "S-ATLAS/X21/0.2.0"
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "CHANGE",
+        "REACTIVATION",
+        "ASSESSMENT",
+        "REVIEW",
+        "DISPOSITION",
+        "DRAFT_REQUEST",
+        "RECEIPT"
+      ]
+    },
+    "msns": {
+      "items": {
+        "pattern": "^[0-9]{3}$",
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "parents": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^[a-f0-9]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "sha256"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "payload": {
+      "type": "object"
+    },
+    "publish": {
+      "const": false
+    },
+    "receiver": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "sender": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "series": {
+      "enum": [
+        "STD",
+        "CUSTOM"
+      ]
+    },
+    "sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "simulation": {
+      "const": true
+    },
+    "sources": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "ref": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "revision": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^[a-f0-9]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "ref",
+          "revision",
+          "sha256"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "write_back": {
+      "const": false
+    }
+  },
+  "required": [
+    "contract",
+    "id",
+    "kind",
+    "sender",
+    "receiver",
+    "series",
+    "msns",
+    "payload",
+    "sources",
+    "parents",
+    "simulation",
+    "publish",
+    "write_back",
+    "sha256"
+  ],
+  "title": "S-ATLAS X21 / 0.2.0 controlled draft profile",
+  "type": "object"
+}

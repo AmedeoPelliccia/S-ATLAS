@@ -1,0 +1,276 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "additionalProperties": false,
+      "properties": {
+        "direct": {
+          "const": true
+        },
+        "id": {
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "type": "string"
+        },
+        "owner": {
+          "enum": [
+            "PLM",
+            "STRESS"
+          ]
+        },
+        "purpose": {
+          "const": "COOLING_PACK_SUPPORT_LOADS"
+        },
+        "relation": {
+          "enum": [
+            "PART_OF",
+            "TRANSFERS_LOAD_TO"
+          ]
+        },
+        "revision": {
+          "pattern": "^[0-9]{2}$",
+          "type": "string"
+        },
+        "scope": {
+          "additionalProperties": false,
+          "properties": {
+            "baseline": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            },
+            "baseline_revision": {
+              "pattern": "^[0-9]{2}$",
+              "type": "string"
+            },
+            "cabin": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            },
+            "msns": {
+              "items": {
+                "pattern": "^[0-9]{3}$",
+                "type": "string"
+              },
+              "minItems": 1,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "series": {
+              "enum": [
+                "STD",
+                "CUSTOM"
+              ]
+            },
+            "stack": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            },
+            "stack_revision": {
+              "pattern": "^[0-9]{2}$",
+              "type": "string"
+            },
+            "station": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "baseline",
+            "baseline_revision",
+            "series",
+            "msns",
+            "stack",
+            "stack_revision",
+            "cabin",
+            "station"
+          ],
+          "type": "object"
+        },
+        "status": {
+          "const": "SIMULATED_ACCEPTED"
+        },
+        "subject": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            },
+            "occurrence": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            },
+            "revision": {
+              "pattern": "^[0-9]{2}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "revision",
+            "occurrence"
+          ],
+          "type": "object"
+        },
+        "targets": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                "type": "string"
+              },
+              "occurrence": {
+                "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                "type": "string"
+              },
+              "revision": {
+                "pattern": "^[0-9]{2}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "occurrence"
+            ],
+            "type": "object"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "scope",
+        "owner",
+        "relation",
+        "subject",
+        "targets",
+        "status",
+        "direct",
+        "purpose"
+      ],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "type": "string"
+        },
+        "nodes": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                "type": "string"
+              },
+              "name": {
+                "pattern": "^[a-z][a-z -]*[a-z]$",
+                "type": "string"
+              },
+              "occurrence": {
+                "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+                "type": "string"
+              },
+              "revision": {
+                "pattern": "^[0-9]{2}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "occurrence",
+              "name"
+            ],
+            "type": "object"
+          },
+          "minItems": 2,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "owner": {
+          "const": "CM"
+        },
+        "revision": {
+          "pattern": "^[0-9]{2}$",
+          "type": "string"
+        },
+        "scope": {
+          "additionalProperties": false,
+          "properties": {
+            "baseline": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            },
+            "baseline_revision": {
+              "pattern": "^[0-9]{2}$",
+              "type": "string"
+            },
+            "cabin": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            },
+            "msns": {
+              "items": {
+                "pattern": "^[0-9]{3}$",
+                "type": "string"
+              },
+              "minItems": 1,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "series": {
+              "enum": [
+                "STD",
+                "CUSTOM"
+              ]
+            },
+            "stack": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            },
+            "stack_revision": {
+              "pattern": "^[0-9]{2}$",
+              "type": "string"
+            },
+            "station": {
+              "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "baseline",
+            "baseline_revision",
+            "series",
+            "msns",
+            "stack",
+            "stack_revision",
+            "cabin",
+            "station"
+          ],
+          "type": "object"
+        },
+        "status": {
+          "const": "SIMULATED_ACCEPTED"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "scope",
+        "owner",
+        "nodes",
+        "status"
+      ],
+      "type": "object"
+    }
+  ],
+  "title": "S-ATLAS 21-50 controlled occurrence records"
+}

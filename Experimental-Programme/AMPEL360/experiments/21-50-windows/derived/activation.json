@@ -1,0 +1,716 @@
+{
+  "lossy_shortcut": {
+    "retained_hz": [
+      54,
+      45
+    ],
+    "grid_count": 881,
+    "step_Ns_m": 10,
+    "wrong_acceptances": [
+      6140,
+      6150,
+      6160,
+      6170,
+      6180,
+      6190,
+      6200,
+      6210,
+      6220,
+      6230,
+      6240,
+      6250,
+      6260,
+      6270,
+      6280,
+      6290,
+      6300,
+      6310,
+      6320,
+      6330,
+      6340,
+      6350,
+      6360,
+      6370,
+      6380,
+      6390
+    ],
+    "at_6200": {
+      "stack_id": "STACK-L",
+      "stack_revision": "01",
+      "layout_id": 597,
+      "interface_id": "LAB-FLOOR-6200",
+      "interface_revision": "01",
+      "model_id": "VIB-2DOF-21-50",
+      "model_revision": "01",
+      "sensor": "FLOOR-P01-Z",
+      "metric": "unweighted_acceleration_rms_m_s2",
+      "force_rms_N": 5.0,
+      "context_sha256": "427e17f670a504c97aaac95e87564efd1a83b370139a3d368638ad3b0ad18cf9",
+      "points": [
+        {
+          "point_id": "OP-45",
+          "frequency_hz": 45,
+          "accel_rms_m_s2": 0.21167681508695835,
+          "relative_residual": 1.7763568394002506e-16,
+          "upper_m_s2": 0.2328444965956542,
+          "margin_m_s2": 0.017155503404345795,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-46",
+          "frequency_hz": 46,
+          "accel_rms_m_s2": 0.21433905493014876,
+          "relative_residual": 8.881784197001253e-17,
+          "upper_m_s2": 0.23577296042316365,
+          "margin_m_s2": 0.014227039576836353,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-47",
+          "frequency_hz": 47,
+          "accel_rms_m_s2": 0.21759540443047012,
+          "relative_residual": 1.9860273225978186e-16,
+          "upper_m_s2": 0.23935494487351716,
+          "margin_m_s2": 0.010645055126482839,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-48",
+          "frequency_hz": 48,
+          "accel_rms_m_s2": 0.22117822399350415,
+          "relative_residual": 1.3322676295501878e-16,
+          "upper_m_s2": 0.24329604639285457,
+          "margin_m_s2": 0.00670395360714543,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-49",
+          "frequency_hz": 49,
+          "accel_rms_m_s2": 0.2247466528979034,
+          "relative_residual": 8.881784197001253e-17,
+          "upper_m_s2": 0.24722131818769377,
+          "margin_m_s2": 0.0027786818123062274,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-50",
+          "frequency_hz": 50,
+          "accel_rms_m_s2": 0.2278759700634322,
+          "relative_residual": 8.881784197001253e-17,
+          "upper_m_s2": 0.25066356706977544,
+          "margin_m_s2": -0.0006635670697754392,
+          "verdict": "FAIL"
+        },
+        {
+          "point_id": "OP-51",
+          "frequency_hz": 51,
+          "accel_rms_m_s2": 0.2300670994724014,
+          "relative_residual": 1.9860273225978186e-16,
+          "upper_m_s2": 0.2530738094196415,
+          "margin_m_s2": -0.0030738094196415267,
+          "verdict": "FAIL"
+        },
+        {
+          "point_id": "OP-52",
+          "frequency_hz": 52,
+          "accel_rms_m_s2": 0.23078835105035653,
+          "relative_residual": 1.7763568394002506e-16,
+          "upper_m_s2": 0.2538671861553922,
+          "margin_m_s2": -0.0038671861553922215,
+          "verdict": "FAIL"
+        },
+        {
+          "point_id": "OP-53",
+          "frequency_hz": 53,
+          "accel_rms_m_s2": 0.2295546451568442,
+          "relative_residual": 8.881784197001253e-17,
+          "upper_m_s2": 0.2525101096725286,
+          "margin_m_s2": -0.0025101096725286265,
+          "verdict": "FAIL"
+        },
+        {
+          "point_id": "OP-54",
+          "frequency_hz": 54,
+          "accel_rms_m_s2": 0.2260313550484597,
+          "relative_residual": 1.7763568394002506e-16,
+          "upper_m_s2": 0.2486344905533057,
+          "margin_m_s2": 0.0013655094466943074,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-55",
+          "frequency_hz": 55,
+          "accel_rms_m_s2": 0.22012714017665902,
+          "relative_residual": 2.51214793389404e-16,
+          "upper_m_s2": 0.24213985419432493,
+          "margin_m_s2": 0.007860145805675067,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-56",
+          "frequency_hz": 56,
+          "accel_rms_m_s2": 0.2120314510958121,
+          "relative_residual": 1.9860273225978186e-16,
+          "upper_m_s2": 0.23323459620539333,
+          "margin_m_s2": 0.01676540379460667,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-57",
+          "frequency_hz": 57,
+          "accel_rms_m_s2": 0.2021732520469745,
+          "relative_residual": 1.9860273225978186e-16,
+          "upper_m_s2": 0.22239057725167197,
+          "margin_m_s2": 0.027609422748328033,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-58",
+          "frequency_hz": 58,
+          "accel_rms_m_s2": 0.19111802708740377,
+          "relative_residual": 1.9860273225978186e-16,
+          "upper_m_s2": 0.21022982979614416,
+          "margin_m_s2": 0.03977017020385584,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-59",
+          "frequency_hz": 59,
+          "accel_rms_m_s2": 0.17944895163386732,
+          "relative_residual": 8.881784197001253e-17,
+          "upper_m_s2": 0.19739384679725405,
+          "margin_m_s2": 0.05260615320274595,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-60",
+          "frequency_hz": 60,
+          "accel_rms_m_s2": 0.1676751959265048,
+          "relative_residual": 2.220446049250313e-16,
+          "upper_m_s2": 0.18444271551915528,
+          "margin_m_s2": 0.06555728448084472,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-61",
+          "frequency_hz": 61,
+          "accel_rms_m_s2": 0.1561855898503717,
+          "relative_residual": 1.7763568394002506e-16,
+          "upper_m_s2": 0.1718041488354089,
+          "margin_m_s2": 0.0781958511645911,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-62",
+          "frequency_hz": 62,
+          "accel_rms_m_s2": 0.14524213105399947,
+          "relative_residual": 1.9860273225978186e-16,
+          "upper_m_s2": 0.15976634415939941,
+          "margin_m_s2": 0.09023365584060059,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-63",
+          "frequency_hz": 63,
+          "accel_rms_m_s2": 0.13499737555380764,
+          "relative_residual": 8.881784197001253e-17,
+          "upper_m_s2": 0.14849711310918842,
+          "margin_m_s2": 0.10150288689081158,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-64",
+          "frequency_hz": 64,
+          "accel_rms_m_s2": 0.12552074361745172,
+          "relative_residual": 8.881784197001253e-17,
+          "upper_m_s2": 0.1380728179791969,
+          "margin_m_s2": 0.1119271820208031,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-65",
+          "frequency_hz": 65,
+          "accel_rms_m_s2": 0.11682431664082359,
+          "relative_residual": 3.5596458096434965e-16,
+          "upper_m_s2": 0.12850674830490597,
+          "margin_m_s2": 0.12149325169509403,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-66",
+          "frequency_hz": 66,
+          "accel_rms_m_s2": 0.10888393577073537,
+          "relative_residual": 8.881784197001253e-17,
+          "upper_m_s2": 0.11977232934780892,
+          "margin_m_s2": 0.1302276706521911,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-67",
+          "frequency_hz": 67,
+          "accel_rms_m_s2": 0.10165471300723251,
+          "relative_residual": 1.9860273225978186e-16,
+          "upper_m_s2": 0.11182018430795578,
+          "margin_m_s2": 0.13817981569204424,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-68",
+          "frequency_hz": 68,
+          "accel_rms_m_s2": 0.09508161729951728,
+          "relative_residual": 9.930136612989093e-17,
+          "upper_m_s2": 0.10458977902946902,
+          "margin_m_s2": 0.14541022097053097,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-69",
+          "frequency_hz": 69,
+          "accel_rms_m_s2": 0.08910627400720537,
+          "relative_residual": 1.3322676295501878e-16,
+          "upper_m_s2": 0.09801690140792592,
+          "margin_m_s2": 0.1519830985920741,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-70",
+          "frequency_hz": 70,
+          "accel_rms_m_s2": 0.08367107824230269,
+          "relative_residual": 1.7901808365247238e-16,
+          "upper_m_s2": 0.09203818606653297,
+          "margin_m_s2": 0.15796181393346703,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-71",
+          "frequency_hz": 71,
+          "accel_rms_m_s2": 0.07872150473197795,
+          "relative_residual": 8.881784197001253e-17,
+          "upper_m_s2": 0.08659365520517576,
+          "margin_m_s2": 0.16340634479482424,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-72",
+          "frequency_hz": 72,
+          "accel_rms_m_s2": 0.07420725791242058,
+          "relative_residual": 3.5596458096434965e-16,
+          "upper_m_s2": 0.08162798370366264,
+          "margin_m_s2": 0.16837201629633736,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-73",
+          "frequency_hz": 73,
+          "accel_rms_m_s2": 0.07008270533567781,
+          "relative_residual": 0.0,
+          "upper_m_s2": 0.0770909758692456,
+          "margin_m_s2": 0.1729090241307544,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-74",
+          "frequency_hz": 74,
+          "accel_rms_m_s2": 0.06630688751429063,
+          "relative_residual": 1.7798229048217483e-16,
+          "upper_m_s2": 0.0729375762657197,
+          "margin_m_s2": 0.1770624237342803,
+          "verdict": "PASS"
+        },
+        {
+          "point_id": "OP-75",
+          "frequency_hz": 75,
+          "accel_rms_m_s2": 0.06284329226121632,
+          "relative_residual": 1.831026719408895e-16,
+          "upper_m_s2": 0.06912762148733796,
+          "margin_m_s2": 0.18087237851266202,
+          "verdict": "PASS"
+        }
+      ],
+      "requirement_id": "REQ-COMF-21-50-001",
+      "requirement_revision": "01",
+      "requirement_sha256": "2fe82c2b61480ea02fa2ac283aebf16f9790d67e5fdbcc1314eb730044a5cceb",
+      "limit_m_s2": 0.25,
+      "governing_point": "OP-52",
+      "governing_hz": 52,
+      "worst_upper_m_s2": 0.2538671861553922,
+      "margin_m_s2": -0.0038671861553922215,
+      "failed_points": 4,
+      "verdict": "FAIL"
+    },
+    "assumption": "two endpoint tones instead of the full 31"
+  },
+  "analytic_damping_check": {
+    "L": {
+      "c_threshold_Ns_m": 6399.392896422736,
+      "controlling_hz": [
+        52
+      ],
+      "evaluated_points": 27373,
+      "per_tone_thresholds": {
+        "45": 4015.3432816389527,
+        "46": 4598.275762707904,
+        "47": 5153.740252285141,
+        "48": 5628.113713735895,
+        "49": 5994.122269383786,
+        "50": 6242.985921020398,
+        "51": 6376.181113183247,
+        "52": 6399.392896422736,
+        "53": 6318.837628632828,
+        "54": 6139.21989827294,
+        "55": 5862.530156900838,
+        "56": 5487.047016805635,
+        "57": 5005.961832622011,
+        "58": 4404.784151694007,
+        "59": 3655.5953005162196,
+        "60": 2701.971369688571,
+        "61": 1405.8556234712123,
+        "62": 0,
+        "63": 0,
+        "64": 0,
+        "65": 0,
+        "66": 0,
+        "67": 0,
+        "68": 0,
+        "69": 0,
+        "70": 0,
+        "71": 0,
+        "72": 0,
+        "73": 0,
+        "74": 0,
+        "75": 0
+      }
+    },
+    "I": {
+      "c_threshold_Ns_m": 750.2837942811376,
+      "controlling_hz": [
+        45
+      ],
+      "evaluated_points": 27311,
+      "per_tone_thresholds": {
+        "45": 750.2837942811376,
+        "46": 0,
+        "47": 0,
+        "48": 0,
+        "49": 0,
+        "50": 0,
+        "51": 0,
+        "52": 0,
+        "53": 0,
+        "54": 0,
+        "55": 0,
+        "56": 0,
+        "57": 0,
+        "58": 0,
+        "59": 0,
+        "60": 0,
+        "61": 0,
+        "62": 0,
+        "63": 0,
+        "64": 0,
+        "65": 0,
+        "66": 0,
+        "67": 0,
+        "68": 0,
+        "69": 0,
+        "70": 0,
+        "71": 0,
+        "72": 0,
+        "73": 0,
+        "74": 0,
+        "75": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "status": "OBSERVED",
+      "previous_floor_c_Ns_m": 2200,
+      "scope": "G1-A / fixed objectives / uniform static scaling / X21 floor damping only",
+      "inputs": {
+        "model.json": "0305cb28b8680f0c47dad3cbe4aa70015cb943a3365ddeb7e1868a838016f042",
+        "assessments.csv": "d956915c359f29ee269ddb89dfd4d748a9ff7efb44cd7fc622e0c26834a17d1d",
+        "plan.json": "635f3e58d91b98f1c17c3d578ab81d09404f7540c5d6310415eee9818bd5a39b"
+      },
+      "vibration_model_sha256": "2bd2f1bea51607406cd0f9c3547caab1feaae7f918df6fc121434d378fc18dcc",
+      "previous_factor": 1,
+      "factor": 1,
+      "floor_c_Ns_m": 2200,
+      "static_pareto": [
+        342,
+        345,
+        346,
+        357,
+        361,
+        362,
+        421,
+        425,
+        426,
+        597,
+        598,
+        602,
+        618,
+        661,
+        662,
+        666,
+        677,
+        681,
+        682
+      ],
+      "entered": [],
+      "exited": [],
+      "independent_stack_checks": [
+        {
+          "previous_both": false,
+          "transition": "UNCHANGED",
+          "stack": "L",
+          "layout": 597,
+          "tip_mm": 0.5487423596267672,
+          "static_ok": true,
+          "comfort_ok": false,
+          "comfort_peak_m_s2": 0.38812316944739395,
+          "context_sha256": "da7f51652d8abad255cf49568fa62f18183393b9ce0f8b5aeeeeaf280da95dab",
+          "both_screens": false
+        },
+        {
+          "previous_both": true,
+          "transition": "UNCHANGED",
+          "stack": "I",
+          "layout": 682,
+          "tip_mm": 0.5332191242312799,
+          "static_ok": true,
+          "comfort_ok": true,
+          "comfort_peak_m_s2": 0.15745146470913554,
+          "context_sha256": "c23a89b8fe5b53b1da3586055e6f5083108d3db1060377dbec653dcf9848a214",
+          "both_screens": true
+        }
+      ],
+      "eligible_action": "review_only",
+      "ratification": false,
+      "write_back": false,
+      "dm_request": false
+    },
+    {
+      "status": "PROPOSED",
+      "previous_floor_c_Ns_m": 2200,
+      "scope": "G1-A / fixed objectives / uniform static scaling / X21 floor damping only",
+      "inputs": {
+        "model.json": "0305cb28b8680f0c47dad3cbe4aa70015cb943a3365ddeb7e1868a838016f042",
+        "assessments.csv": "d956915c359f29ee269ddb89dfd4d748a9ff7efb44cd7fc622e0c26834a17d1d",
+        "plan.json": "635f3e58d91b98f1c17c3d578ab81d09404f7540c5d6310415eee9818bd5a39b"
+      },
+      "vibration_model_sha256": "2bd2f1bea51607406cd0f9c3547caab1feaae7f918df6fc121434d378fc18dcc",
+      "previous_factor": 1,
+      "factor": 1,
+      "floor_c_Ns_m": 11000,
+      "static_pareto": [
+        342,
+        345,
+        346,
+        357,
+        361,
+        362,
+        421,
+        425,
+        426,
+        597,
+        598,
+        602,
+        618,
+        661,
+        662,
+        666,
+        677,
+        681,
+        682
+      ],
+      "entered": [],
+      "exited": [],
+      "independent_stack_checks": [
+        {
+          "previous_both": false,
+          "transition": "REVIEW",
+          "stack": "L",
+          "layout": 597,
+          "tip_mm": 0.5487423596267672,
+          "static_ok": true,
+          "comfort_ok": true,
+          "comfort_peak_m_s2": 0.20195117769348794,
+          "context_sha256": "b1f5a6bdc7dbb09dc288587cc13bb8d804b232d0d049887ca8f5ecd4a2ca9638",
+          "both_screens": true
+        },
+        {
+          "previous_both": true,
+          "transition": "UNCHANGED",
+          "stack": "I",
+          "layout": 682,
+          "tip_mm": 0.5332191242312799,
+          "static_ok": true,
+          "comfort_ok": true,
+          "comfort_peak_m_s2": 0.04610552278265863,
+          "context_sha256": "963d1cc86cc5c073b30982acd358804d77b09b3159dfef782e9fe95a9c490a0d",
+          "both_screens": true
+        }
+      ],
+      "eligible_action": "review_only",
+      "ratification": false,
+      "write_back": false,
+      "dm_request": false
+    },
+    {
+      "status": "PROPOSED",
+      "previous_floor_c_Ns_m": 11000,
+      "scope": "G1-A / fixed objectives / uniform static scaling / X21 floor damping only",
+      "inputs": {
+        "model.json": "0305cb28b8680f0c47dad3cbe4aa70015cb943a3365ddeb7e1868a838016f042",
+        "assessments.csv": "d956915c359f29ee269ddb89dfd4d748a9ff7efb44cd7fc622e0c26834a17d1d",
+        "plan.json": "635f3e58d91b98f1c17c3d578ab81d09404f7540c5d6310415eee9818bd5a39b"
+      },
+      "vibration_model_sha256": "2bd2f1bea51607406cd0f9c3547caab1feaae7f918df6fc121434d378fc18dcc",
+      "previous_factor": 1,
+      "factor": 1.003,
+      "floor_c_Ns_m": 11000,
+      "static_pareto": [
+        342,
+        345,
+        346,
+        357,
+        361,
+        362,
+        405,
+        421,
+        425,
+        426,
+        598,
+        602,
+        618,
+        661,
+        662,
+        666,
+        677,
+        681,
+        682
+      ],
+      "entered": [
+        {
+          "id": 405,
+          "assessment_sha256": "511d5a0c34e375c90e6ce5c238f134252084747579e502aea68072205033da71",
+          "last_dominators": [
+            597
+          ],
+          "lower_exclusive": 1.0022918594695118,
+          "feasibility_ceiling": 1.066711722452718,
+          "reason": "last dominator lost"
+        }
+      ],
+      "exited": [
+        597
+      ],
+      "independent_stack_checks": [
+        {
+          "previous_both": true,
+          "transition": "WITHDRAW",
+          "stack": "L",
+          "layout": 597,
+          "tip_mm": 0.5503885867056475,
+          "static_ok": false,
+          "comfort_ok": true,
+          "comfort_peak_m_s2": 0.20195117769348794,
+          "context_sha256": "b1f5a6bdc7dbb09dc288587cc13bb8d804b232d0d049887ca8f5ecd4a2ca9638",
+          "both_screens": false
+        },
+        {
+          "previous_both": true,
+          "transition": "UNCHANGED",
+          "stack": "I",
+          "layout": 682,
+          "tip_mm": 0.5348187816039737,
+          "static_ok": true,
+          "comfort_ok": true,
+          "comfort_peak_m_s2": 0.04610552278265863,
+          "context_sha256": "963d1cc86cc5c073b30982acd358804d77b09b3159dfef782e9fe95a9c490a0d",
+          "both_screens": true
+        }
+      ],
+      "eligible_action": "review_only",
+      "ratification": false,
+      "write_back": false,
+      "dm_request": false
+    },
+    {
+      "status": "PROPOSED",
+      "previous_floor_c_Ns_m": 11000,
+      "scope": "G1-A / fixed objectives / uniform static scaling / X21 floor damping only",
+      "inputs": {
+        "model.json": "0305cb28b8680f0c47dad3cbe4aa70015cb943a3365ddeb7e1868a838016f042",
+        "assessments.csv": "d956915c359f29ee269ddb89dfd4d748a9ff7efb44cd7fc622e0c26834a17d1d",
+        "plan.json": "635f3e58d91b98f1c17c3d578ab81d09404f7540c5d6310415eee9818bd5a39b"
+      },
+      "vibration_model_sha256": "2bd2f1bea51607406cd0f9c3547caab1feaae7f918df6fc121434d378fc18dcc",
+      "previous_factor": 1.146,
+      "factor": 1.147,
+      "floor_c_Ns_m": 11000,
+      "static_pareto": [
+        869,
+        918,
+        921,
+        922,
+        937
+      ],
+      "entered": [
+        {
+          "id": 921,
+          "assessment_sha256": "989c1e23acbb1c56ae2369d0aacf3cd4e22a4de0663c1fb1e1272c1a5461d995",
+          "last_dominators": [
+            933
+          ],
+          "lower_exclusive": 1.1464004915395756,
+          "feasibility_ceiling": 1.1999209532932484,
+          "reason": "last dominator lost"
+        }
+      ],
+      "exited": [
+        933
+      ],
+      "independent_stack_checks": [
+        {
+          "previous_both": false,
+          "transition": "UNCHANGED",
+          "stack": "L",
+          "layout": 597,
+          "tip_mm": 0.629407486491902,
+          "static_ok": false,
+          "comfort_ok": true,
+          "comfort_peak_m_s2": 0.20195117769348794,
+          "context_sha256": "b1f5a6bdc7dbb09dc288587cc13bb8d804b232d0d049887ca8f5ecd4a2ca9638",
+          "both_screens": false
+        },
+        {
+          "previous_both": false,
+          "transition": "UNCHANGED",
+          "stack": "I",
+          "layout": 682,
+          "tip_mm": 0.6116023354932781,
+          "static_ok": false,
+          "comfort_ok": true,
+          "comfort_peak_m_s2": 0.04610552278265863,
+          "context_sha256": "963d1cc86cc5c073b30982acd358804d77b09b3159dfef782e9fe95a9c490a0d",
+          "both_screens": false
+        }
+      ],
+      "eligible_action": "review_only",
+      "ratification": false,
+      "write_back": false,
+      "dm_request": false
+    }
+  ],
+  "negative_controls": [
+    "HOLD: outside domain",
+    "HOLD: outside domain",
+    "HOLD: context changed",
+    "HOLD: invalid number",
+    "HOLD: near a static boundary",
+    "HOLD: near vibration boundary"
+  ],
+  "reverse_ok": true
+}

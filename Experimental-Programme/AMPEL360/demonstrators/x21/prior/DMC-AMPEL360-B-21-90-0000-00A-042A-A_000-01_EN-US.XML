@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd">
+  <identAndStatusSection>
+    <dmAddress>
+      <dmIdent>
+        <dmCode modelIdentCode="AMPEL360" systemDiffCode="B" systemCode="21" subSystemCode="9" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="042" infoCodeVariant="A" itemLocationCode="A" />
+        <language languageIsoCode="en" countryIsoCode="US" />
+        <issueInfo issueNumber="000" inWork="01" />
+      </dmIdent>
+      <dmAddressItems>
+        <issueDate year="2026" month="12" day="16" />
+        <dmTitle>
+          <techName>Integrated environmental control system</techName>
+          <infoName>Description of function</infoName>
+        </dmTitle>
+      </dmAddressItems>
+    </dmAddress>
+    <dmStatus issueType="new">
+      <security securityClassification="01" />
+      <responsiblePartnerCompany enterpriseCode="ZZZZZ">
+        <enterpriseName>S-ATLAS simulation</enterpriseName>
+      </responsiblePartnerCompany>
+      <originator enterpriseCode="ZZZZZ">
+        <enterpriseName>S-ATLAS simulation</enterpriseName>
+      </originator>
+      <applicCrossRefTableRef>
+        <dmRef>
+          <dmRefIdent>
+            <dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" />
+          </dmRefIdent>
+        </dmRef>
+      </applicCrossRefTableRef>
+      <applic>
+        <displayText>
+          <simplePara>CUSTOM / SUP-L / CAB-ISO</simplePara>
+        </displayText>
+        <evaluate andOr="and">
+          <assert applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValues="CUSTOM" />
+          <assert applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValues="SUP-L" />
+          <assert applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValues="CAB-ISO" />
+        </evaluate>
+      </applic>
+      <brexDmRef>
+        <dmRef>
+          <dmRefIdent>
+            <dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" />
+          </dmRefIdent>
+        </dmRef>
+      </brexDmRef>
+      <qualityAssurance>
+        <unverified />
+      </qualityAssurance>
+    </dmStatus>
+  </identAndStatusSection>
+  <content>
+    <refs>
+      <dmRef>
+        <dmRefIdent>
+          <dmCode modelIdentCode="AMPEL360" systemDiffCode="B" systemCode="21" subSystemCode="5" subSubSystemCode="0" assyCode="0100" disassyCode="00" disassyCodeVariant="A" infoCode="040" infoCodeVariant="A" itemLocationCode="A" />
+        </dmRefIdent>
+      </dmRef>
+    </refs>
+    <description>
+      <levelledPara>
+        <title>Vibration transmission path</title>
+        <para>The pack transmits vibration through support SUP-L to the cabin structure.</para>
+        <para>The cabin interface CAB-ISO dissipates vibration energy.</para>
+      </levelledPara>
+      <levelledPara>
+        <title>Cabin interface</title>
+        <para>An additional damping treatment in the cabin structure limits the floor response to vibration from the pack.</para>
+      </levelledPara>
+    </description>
+  </content>
+</dmodule>

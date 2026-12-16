@@ -1,0 +1,101 @@
+{
+  "issue": "6",
+  "screen": "PASS",
+  "default_brex": "DMC-S1000D-H-04-10-0301-00A-022A-D_001-00_EN-US.XML",
+  "resource_sha256": {
+    "DMC-S1000D-H-04-10-0301-00A-022A-D_001-00_EN-US.XML": "cdb9e53225aee7291a9316710f0266e551b06126569b1dabe14b80e21a97e90b",
+    "brex.xsd": "7ef32a728f2c872f2ad599a281ec4cb039810a22d920c28c6fe1443d10afbff8",
+    "dc.xsd": "4998af190bf0186a39dabb151573861c1aff0f73572bfce8f1898ccac9a75d95",
+    "descript.xsd": "ffa2d2ff12df52f047ffd9713d3d6586bf65422a9d99abab835cce7a5562b297",
+    "rdf.xsd": "166bf3dc8d955ef18ce6cc987dcc42c72397bd3217407dca4aa3eea6242c83c5",
+    "xlink.xsd": "59fdd5678ed891baded02578320452216cd8d668c15d9372a559e1fe1836a693",
+    "xml.xsd": "6291f041df7f6f1a14d9b3b1e4ad0e107a50f90f2ea659c2fc82dc139fc3439d"
+  },
+  "scope": "XSD plus a subset of structural Default BREX checks. No full BREX or release approval.",
+  "rules": "XPath 1.0, flags 0/1/2, single, fixed-width ranges, Python full-match patterns. Applied counts include empty selections.",
+  "exclusions": "Advisory text, project rules, editorial meaning, downstream applicability resolution and non-structural rules require separate checks.",
+  "counts": {
+    "total": 269,
+    "out_of_context": 28,
+    "applied": 228,
+    "matched_paths": 3,
+    "values_checked": 5,
+    "failed": 0,
+    "skipped": 13,
+    "xml_files": 1,
+    "xsd_valid": 1
+  },
+  "documents": [
+    {
+      "file": "DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+      "sha256": "e382b3955ef0d46d050fb80b940b560e9a45611391264cdfa4a91b67ac9e07d1",
+      "xsd_valid": true,
+      "schema": "descript.xsd",
+      "xsd_errors": [],
+      "brex": {
+        "total": 269,
+        "out_of_context": 28,
+        "applied": 228,
+        "matched_paths": 3,
+        "values_checked": 5,
+        "failed": 0,
+        "skipped": 13,
+        "failures": [],
+        "skipped_rules": [
+          {
+            "rule": "BREX-S1-00029",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00031",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00039",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00040",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00041",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00042",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00044",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00065",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00066",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00068",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00077",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00079",
+            "reason": "advisory_text"
+          },
+          {
+            "rule": "BREX-S1-00244",
+            "reason": "advisory_text"
+          }
+        ]
+      }
+    }
+  ]
+}

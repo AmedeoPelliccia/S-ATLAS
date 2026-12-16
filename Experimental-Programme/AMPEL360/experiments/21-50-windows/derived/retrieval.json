@@ -1,0 +1,484 @@
+{
+  "source_sha256": "d956915c359f29ee269ddb89dfd4d748a9ff7efb44cd7fc622e0c26834a17d1d",
+  "method": "Drop A-front incumbents from retrieval, sort other IDs by minimum Hamming distance to A front then numeric ID, re-evaluate shortlist plus incumbents.",
+  "denominator": "Pareto entrants relative to scenario A. A new Pareto entrant can already have been feasible.",
+  "populations": {
+    "A": {
+      "feasible": 107,
+      "pareto": [
+        342,
+        345,
+        346,
+        357,
+        361,
+        362,
+        421,
+        425,
+        426,
+        597,
+        598,
+        602,
+        618,
+        661,
+        662,
+        666,
+        677,
+        681,
+        682
+      ]
+    },
+    "B": {
+      "feasible": 108,
+      "pareto": [
+        341,
+        342,
+        345,
+        346,
+        357,
+        361,
+        362,
+        421,
+        425,
+        426,
+        597,
+        598,
+        602,
+        618,
+        661,
+        662,
+        666,
+        677,
+        681,
+        682
+      ]
+    },
+    "C": {
+      "feasible": 38,
+      "pareto": [
+        869,
+        918,
+        921,
+        922,
+        937
+      ]
+    }
+  },
+  "hamming_shell_sizes": {
+    "1": 130,
+    "2": 325,
+    "3": 350,
+    "4": 168,
+    "5": 32
+  },
+  "comparisons": {
+    "B": {
+      "added_to_feasible": [
+        341
+      ],
+      "entries": {
+        "341": {
+          "prior_verdict": "reject",
+          "distance": 2,
+          "nearest": [
+            342,
+            345,
+            357,
+            597
+          ],
+          "id_tie_rank": 227,
+          "rank_interval": [
+            131,
+            455
+          ]
+        }
+      },
+      "retrieval": [
+        {
+          "k_latent": 64,
+          "candidates_including_incumbents": 83,
+          "retrieved_entrants": [],
+          "entrant_recall": 0.0,
+          "subset_pareto": [
+            342,
+            345,
+            346,
+            357,
+            361,
+            362,
+            421,
+            425,
+            426,
+            597,
+            598,
+            602,
+            618,
+            661,
+            662,
+            666,
+            677,
+            681,
+            682
+          ],
+          "missed_pareto": [
+            341
+          ],
+          "spurious_pareto": []
+        },
+        {
+          "k_latent": 130,
+          "candidates_including_incumbents": 149,
+          "retrieved_entrants": [],
+          "entrant_recall": 0.0,
+          "subset_pareto": [
+            342,
+            345,
+            346,
+            357,
+            361,
+            362,
+            421,
+            425,
+            426,
+            597,
+            598,
+            602,
+            618,
+            661,
+            662,
+            666,
+            677,
+            681,
+            682
+          ],
+          "missed_pareto": [
+            341
+          ],
+          "spurious_pareto": []
+        },
+        {
+          "k_latent": 455,
+          "candidates_including_incumbents": 474,
+          "retrieved_entrants": [
+            341
+          ],
+          "entrant_recall": 1.0,
+          "subset_pareto": [
+            341,
+            342,
+            345,
+            346,
+            357,
+            361,
+            362,
+            421,
+            425,
+            426,
+            597,
+            598,
+            602,
+            618,
+            661,
+            662,
+            666,
+            677,
+            681,
+            682
+          ],
+          "missed_pareto": [],
+          "spurious_pareto": []
+        },
+        {
+          "k_latent": 805,
+          "candidates_including_incumbents": 824,
+          "retrieved_entrants": [
+            341
+          ],
+          "entrant_recall": 1.0,
+          "subset_pareto": [
+            341,
+            342,
+            345,
+            346,
+            357,
+            361,
+            362,
+            421,
+            425,
+            426,
+            597,
+            598,
+            602,
+            618,
+            661,
+            662,
+            666,
+            677,
+            681,
+            682
+          ],
+          "missed_pareto": [],
+          "spurious_pareto": []
+        },
+        {
+          "k_latent": 1005,
+          "candidates_including_incumbents": 1024,
+          "retrieved_entrants": [
+            341
+          ],
+          "entrant_recall": 1.0,
+          "subset_pareto": [
+            341,
+            342,
+            345,
+            346,
+            357,
+            361,
+            362,
+            421,
+            425,
+            426,
+            597,
+            598,
+            602,
+            618,
+            661,
+            662,
+            666,
+            677,
+            681,
+            682
+          ],
+          "missed_pareto": [],
+          "spurious_pareto": []
+        }
+      ]
+    },
+    "C": {
+      "added_to_feasible": [],
+      "entries": {
+        "869": {
+          "prior_verdict": "dominated",
+          "distance": 1,
+          "nearest": [
+            357
+          ],
+          "id_tie_rank": 122,
+          "rank_interval": [
+            1,
+            130
+          ]
+        },
+        "918": {
+          "prior_verdict": "dominated",
+          "distance": 1,
+          "nearest": [
+            662
+          ],
+          "id_tie_rank": 126,
+          "rank_interval": [
+            1,
+            130
+          ]
+        },
+        "921": {
+          "prior_verdict": "dominated",
+          "distance": 3,
+          "nearest": [
+            345,
+            425,
+            661,
+            666,
+            681
+          ],
+          "id_tie_rank": 766,
+          "rank_interval": [
+            456,
+            805
+          ]
+        },
+        "922": {
+          "prior_verdict": "dominated",
+          "distance": 1,
+          "nearest": [
+            666
+          ],
+          "id_tie_rank": 127,
+          "rank_interval": [
+            1,
+            130
+          ]
+        },
+        "937": {
+          "prior_verdict": "dominated",
+          "distance": 1,
+          "nearest": [
+            425,
+            681
+          ],
+          "id_tie_rank": 129,
+          "rank_interval": [
+            1,
+            130
+          ]
+        }
+      },
+      "retrieval": [
+        {
+          "k_latent": 64,
+          "candidates_including_incumbents": 83,
+          "retrieved_entrants": [],
+          "entrant_recall": 0.0,
+          "subset_pareto": [
+            441,
+            442
+          ],
+          "missed_pareto": [
+            869,
+            918,
+            921,
+            922,
+            937
+          ],
+          "spurious_pareto": [
+            441,
+            442
+          ]
+        },
+        {
+          "k_latent": 130,
+          "candidates_including_incumbents": 149,
+          "retrieved_entrants": [
+            869,
+            918,
+            922,
+            937
+          ],
+          "entrant_recall": 0.8,
+          "subset_pareto": [
+            869,
+            918,
+            922,
+            937
+          ],
+          "missed_pareto": [
+            921
+          ],
+          "spurious_pareto": []
+        },
+        {
+          "k_latent": 455,
+          "candidates_including_incumbents": 474,
+          "retrieved_entrants": [
+            869,
+            918,
+            922,
+            937
+          ],
+          "entrant_recall": 0.8,
+          "subset_pareto": [
+            869,
+            918,
+            922,
+            937
+          ],
+          "missed_pareto": [
+            921
+          ],
+          "spurious_pareto": []
+        },
+        {
+          "k_latent": 805,
+          "candidates_including_incumbents": 824,
+          "retrieved_entrants": [
+            869,
+            918,
+            921,
+            922,
+            937
+          ],
+          "entrant_recall": 1.0,
+          "subset_pareto": [
+            869,
+            918,
+            921,
+            922,
+            937
+          ],
+          "missed_pareto": [],
+          "spurious_pareto": []
+        },
+        {
+          "k_latent": 1005,
+          "candidates_including_incumbents": 1024,
+          "retrieved_entrants": [
+            869,
+            918,
+            921,
+            922,
+            937
+          ],
+          "entrant_recall": 1.0,
+          "subset_pareto": [
+            869,
+            918,
+            921,
+            922,
+            937
+          ],
+          "missed_pareto": [],
+          "spurious_pareto": []
+        }
+      ]
+    }
+  },
+  "threshold_B": {
+    "newly_feasible": [
+      341
+    ],
+    "exact_front": [
+      341,
+      342,
+      345,
+      346,
+      357,
+      361,
+      362,
+      421,
+      425,
+      426,
+      597,
+      598,
+      602,
+      618,
+      661,
+      662,
+      666,
+      677,
+      681,
+      682
+    ]
+  },
+  "dominance_C": {
+    "old_pairs": 3584,
+    "old_front_only_count": 38,
+    "old_front_only_false_positives": 33,
+    "full_relation_winners": [
+      869,
+      918,
+      921,
+      922,
+      937
+    ],
+    "lost_dominance_witnesses_at_64": {
+      "441": [
+        918,
+        921
+      ],
+      "442": [
+        922,
+        937
+      ]
+    }
+  },
+  "scope": "Synthetic study only. No timing claim, hardware test or solver reduction. The score order is unchanged in B and C."
+}

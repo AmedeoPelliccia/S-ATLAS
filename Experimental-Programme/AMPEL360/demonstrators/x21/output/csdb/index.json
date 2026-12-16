@@ -1,0 +1,229 @@
+{
+  "applicable_descriptive_dms": {
+    "001": [
+      "DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML",
+      "DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+      "DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML"
+    ],
+    "002": [
+      "DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML",
+      "DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+      "DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML"
+    ],
+    "003": [
+      "DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML",
+      "DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+      "DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML"
+    ],
+    "004": [
+      "DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML",
+      "DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+      "DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML"
+    ],
+    "005": [
+      "DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML",
+      "DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+      "DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML"
+    ]
+  },
+  "external_brex": "S1000D-H-04-10-0301-00A-022A-D",
+  "historical_locations": {
+    "csdb/current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML": "csdb/history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML",
+    "prior/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML": "csdb/history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML",
+    "prior/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML": "csdb/history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML"
+  },
+  "issues": {
+    "current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML": "666ab5f9e0cf325b8ca959c265374e5e0b01375ebfd17bead8b891a1d0451bba",
+    "current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML": "9e3c093767803ca90b1cbd69daf0afa71bd1aa8b8e133ac60007649e7ffbf90a",
+    "current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML": "ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98",
+    "current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML": "b02ef85d8af31e64dd6733a1ac79f0e924c4e5035475a6b302941ab6c6167cfe",
+    "current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML": "e0ca0c33c89cbc7536eec36862ec22dfe67f9cf9e28bb6a7a4ad8b27740f59c5",
+    "current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML": "f0254806bfda324b7f4c6e6ea4aeef026e158af068edf20984496074136f89e7",
+    "current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML": "bf2b6c09dd06f4f9bfca8fcf6109e935e55544a7691a8b1040a7ab4c8730d82b",
+    "history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML": "904934a97a820247f12da202a86b564664797fe003b20a79d1f4f62466bdac9e",
+    "history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML": "6ef5d0554767bbc54283ec9548ad3dd8dbbeb92515c6be83da0ad5d696682157",
+    "history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML": "42fbc2b6d0fe79b1a4e6ce6ce59506499970c9d40c6930d2adcb23f3eb5113bb"
+  },
+  "release": false,
+  "series": [
+    {
+      "SerialNo": "001",
+      "cabinConfig": "CAB-STD",
+      "load_path": {
+        "mode": "NHA",
+        "nha": {
+          "id": "FRM-2150-01",
+          "name": "cooling pack mounting frame",
+          "occurrence": "PACK-01-FRAME-A",
+          "revision": "01"
+        },
+        "part_of": "SIM-PLM-2150-A",
+        "receiver": {
+          "id": "FRM-2150-01",
+          "name": "cooling pack mounting frame",
+          "occurrence": "PACK-01-FRAME-A",
+          "revision": "01"
+        },
+        "rule": "SAT-X21-NHA-001",
+        "sentences": [
+          "The cooling pack mounting frame is the next higher assembly (NHA) of the support.",
+          "The support transfers the cooling pack loads to the NHA."
+        ],
+        "subject": {
+          "id": "SUP-I",
+          "name": "cooling pack support",
+          "occurrence": "PACK-01-SUPPORT-A",
+          "revision": "01"
+        },
+        "transfers_load_to": "SIM-STRESS-2150-A"
+      },
+      "mountCode": "SUP-I",
+      "part_number": "SIM-2150-682",
+      "rib_count": 5,
+      "series": "STD"
+    },
+    {
+      "SerialNo": "002",
+      "cabinConfig": "CAB-STD",
+      "load_path": {
+        "mode": "NHA",
+        "nha": {
+          "id": "FRM-2150-01",
+          "name": "cooling pack mounting frame",
+          "occurrence": "PACK-01-FRAME-A",
+          "revision": "01"
+        },
+        "part_of": "SIM-PLM-2150-A",
+        "receiver": {
+          "id": "FRM-2150-01",
+          "name": "cooling pack mounting frame",
+          "occurrence": "PACK-01-FRAME-A",
+          "revision": "01"
+        },
+        "rule": "SAT-X21-NHA-001",
+        "sentences": [
+          "The cooling pack mounting frame is the next higher assembly (NHA) of the support.",
+          "The support transfers the cooling pack loads to the NHA."
+        ],
+        "subject": {
+          "id": "SUP-I",
+          "name": "cooling pack support",
+          "occurrence": "PACK-01-SUPPORT-A",
+          "revision": "01"
+        },
+        "transfers_load_to": "SIM-STRESS-2150-A"
+      },
+      "mountCode": "SUP-I",
+      "part_number": "SIM-2150-682",
+      "rib_count": 5,
+      "series": "STD"
+    },
+    {
+      "SerialNo": "003",
+      "cabinConfig": "CAB-STD",
+      "load_path": {
+        "mode": "NHA",
+        "nha": {
+          "id": "FRM-2150-01",
+          "name": "cooling pack mounting frame",
+          "occurrence": "PACK-01-FRAME-A",
+          "revision": "01"
+        },
+        "part_of": "SIM-PLM-2150-A",
+        "receiver": {
+          "id": "FRM-2150-01",
+          "name": "cooling pack mounting frame",
+          "occurrence": "PACK-01-FRAME-A",
+          "revision": "01"
+        },
+        "rule": "SAT-X21-NHA-001",
+        "sentences": [
+          "The cooling pack mounting frame is the next higher assembly (NHA) of the support.",
+          "The support transfers the cooling pack loads to the NHA."
+        ],
+        "subject": {
+          "id": "SUP-I",
+          "name": "cooling pack support",
+          "occurrence": "PACK-01-SUPPORT-A",
+          "revision": "01"
+        },
+        "transfers_load_to": "SIM-STRESS-2150-A"
+      },
+      "mountCode": "SUP-I",
+      "part_number": "SIM-2150-682",
+      "rib_count": 5,
+      "series": "STD"
+    },
+    {
+      "SerialNo": "004",
+      "cabinConfig": "CAB-ISO",
+      "load_path": {
+        "mode": "NAMED_RECEIVER",
+        "nha": {
+          "id": "ASSY-2150-02",
+          "name": "cooling pack installation assembly",
+          "occurrence": "PACK-01-INSTALL-B",
+          "revision": "01"
+        },
+        "part_of": "SIM-PLM-2150-B",
+        "receiver": {
+          "id": "XBM-5300-02",
+          "name": "cabin floor crossbeam",
+          "occurrence": "FLOOR-01-XBEAM-B",
+          "revision": "01"
+        },
+        "rule": "SAT-X21-NHA-001",
+        "sentences": [
+          "The support transfers the cooling pack loads to the cabin floor crossbeam."
+        ],
+        "subject": {
+          "id": "SUP-L",
+          "name": "cooling pack support",
+          "occurrence": "PACK-01-SUPPORT-B",
+          "revision": "01"
+        },
+        "transfers_load_to": "SIM-STRESS-2150-B"
+      },
+      "mountCode": "SUP-L",
+      "part_number": "SIM-2150-597",
+      "rib_count": 5,
+      "series": "CUSTOM"
+    },
+    {
+      "SerialNo": "005",
+      "cabinConfig": "CAB-ISO",
+      "load_path": {
+        "mode": "NAMED_RECEIVER",
+        "nha": {
+          "id": "ASSY-2150-02",
+          "name": "cooling pack installation assembly",
+          "occurrence": "PACK-01-INSTALL-B",
+          "revision": "01"
+        },
+        "part_of": "SIM-PLM-2150-B",
+        "receiver": {
+          "id": "XBM-5300-02",
+          "name": "cabin floor crossbeam",
+          "occurrence": "FLOOR-01-XBEAM-B",
+          "revision": "01"
+        },
+        "rule": "SAT-X21-NHA-001",
+        "sentences": [
+          "The support transfers the cooling pack loads to the cabin floor crossbeam."
+        ],
+        "subject": {
+          "id": "SUP-L",
+          "name": "cooling pack support",
+          "occurrence": "PACK-01-SUPPORT-B",
+          "revision": "01"
+        },
+        "transfers_load_to": "SIM-STRESS-2150-B"
+      },
+      "mountCode": "SUP-L",
+      "part_number": "SIM-2150-597",
+      "rib_count": 5,
+      "series": "CUSTOM"
+    }
+  ],
+  "unchanged_21_20": "ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98"
+}

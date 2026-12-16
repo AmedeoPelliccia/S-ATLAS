@@ -1,0 +1,98 @@
+{
+  "records": {
+    "21-00": {
+      "sns": "21-00",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-00",
+      "design_rev": "R2"
+    },
+    "21-10": {
+      "sns": "21-10",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-10",
+      "flow_basis": "corrected"
+    },
+    "21-20": {
+      "sns": "21-20",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-20",
+      "outlet_id": "ZONE-L"
+    },
+    "21-30": {
+      "sns": "21-30",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-30",
+      "pressure_kind": "differential"
+    },
+    "21-40": {
+      "sns": "21-40",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-40",
+      "power_role": "heat_to_air"
+    },
+    "21-50": {
+      "sns": "21-50",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-50",
+      "condition_id": "CP-A"
+    },
+    "21-60": {
+      "sns": "21-60",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-60",
+      "channel_id": "TEMP-Z1"
+    },
+    "21-70": {
+      "sns": "21-70",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-70",
+      "interval_basis": "approved_maintenance"
+    },
+    "21-80": {
+      "sns": "21-80",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-80",
+      "circuit_id": "EQ-A"
+    },
+    "21-90": {
+      "sns": "21-90",
+      "baseline": "DEMO-21",
+      "subject": "OBJ-90",
+      "software_image": "BUILD-2"
+    }
+  },
+  "impact": {
+    "dependencies": {
+      "CP-A": [],
+      "RUN-50": [
+        "CP-A"
+      ],
+      "EV-50": [
+        "RUN-50"
+      ],
+      "INT-90": [
+        "EV-50"
+      ],
+      "P0-50": [
+        "EV-50"
+      ],
+      "P0-90": [
+        "INT-90"
+      ],
+      "P0-20": []
+    },
+    "changed": [
+      "CP-A"
+    ],
+    "expected_review": [
+      "RUN-50",
+      "EV-50",
+      "INT-90",
+      "P0-50",
+      "P0-90"
+    ],
+    "independent": [
+      "P0-20"
+    ]
+  }
+}

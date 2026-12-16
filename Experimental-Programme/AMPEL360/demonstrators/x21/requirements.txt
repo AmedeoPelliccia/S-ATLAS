@@ -1,0 +1,3 @@
+jsonschema==4.25.1
+# Only needed to rerun the offline S1000D screen
+lxml==6.1.1

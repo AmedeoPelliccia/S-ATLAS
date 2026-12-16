@@ -1,0 +1,2503 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>S-ATLAS X21 · Dal supporto del pack al Data Module 21-50</title>
+<style>
+:root{--ink:#172e3e;--secondary:#425b67;--teal:#08675f;--wash:#e0f1ee;--blue:#255882;--mist:#eaf1f8;--amber:#9a461c;--line:#cbd9dc;--paper:#fbfcfc;--soft:#f0f5f6;--code:#112d3b;--sand:#f9eee2;--gutter:clamp(16px,4vw,48px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+nav,.page{width:100%;max-width:1180px;margin:0 auto;padding-inline:var(--gutter)}
+nav{display:flex;flex-wrap:wrap;gap:7px 21px;align-items:center;font-size:.86rem;padding-block:12px}
+nav strong{margin-right:auto;letter-spacing:.085em}
+nav a{text-decoration:none;font-weight:600;display:inline-block;padding-block:3px}
+nav a:hover{text-decoration:underline}
+.masthead{position:sticky;inset-block-start:0;background:#fff;border-bottom:1px solid var(--line);z-index:2}
+@media screen{
+ html,body{height:100%;min-height:0}
+ body{display:grid;grid-template-rows:auto minmax(0,1fr);height:100vh;height:100dvh;overflow:hidden}
+ main{min-width:0;min-height:0;overflow-y:scroll;overflow-x:hidden;scrollbar-gutter:stable;scrollbar-width:auto;scrollbar-color:#586f79 #e1eaec;overscroll-behavior-y:contain;scroll-padding-top:12px}
+ main::-webkit-scrollbar{width:16px}
+ main::-webkit-scrollbar-track{background:#e1eaec}
+ main::-webkit-scrollbar-thumb{background:#586f79;border:3px solid #e1eaec;border-radius:12px}
+ main:focus-visible{outline:2px solid #47847e;outline-offset:-2px}
+ .inset{scroll-margin-top:68px}
+}
+a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible,summary:focus-visible{outline:3px solid #227480;outline-offset:3px}
+header{padding:27px 0 25px}h1,h2,h3,p,blockquote,dl,dd{margin:0}h1,h2,h3{line-height:1.16;letter-spacing:-.03em}
+h1{font-size:clamp(1.9rem,4.2vw,3.35rem);margin:.23em 0 .3em;font-weight:680;max-width:26em}
+h2{font-size:clamp(1.32rem,3vw,1.8rem);margin:.24em 0 .45em}
+h3{font-size:1.14rem;margin:18px 0 8px;letter-spacing:-.018em}
+p{max-width:82ch}.lead{font-size:clamp(1rem,1.95vw,1.13rem);max-width:89ch;color:var(--secondary)}
+.tag{font-size:.72rem;letter-spacing:.11em;font-weight:750;color:var(--teal);text-transform:uppercase}
+.muted,small{color:var(--secondary);font-size:.86rem}
+.disclaimer{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap;margin-top:12px;background:var(--sand);padding:11px 15px;border-left:3px solid var(--amber);font-size:.88rem;color:#663112}
+section{margin-bottom:32px}
+.double{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:17px 0 12px}
+.case{border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:5px;background:white;padding:16px 18px;min-width:0}
+.case.new{border-top-color:var(--teal)}
+.case h3{display:flex;justify-content:space-between;align-items:baseline;gap:5px 15px;flex-wrap:wrap;margin:0 0 4px;font-size:1.15rem;letter-spacing:0}
+.case h3 span{font-size:.86rem;font-weight:500;letter-spacing:.035em}
+.case p{font-size:.9rem}
+.candidate{padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.candidate:first-of-type{margin-top:12px;border-top:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:5px 9px}
+.row + .row{margin-top:6px}
+.value{font-size:1.28rem;font-weight:680;letter-spacing:-.02em}
+.chip{display:inline-block;font-size:.73rem;font-weight:700;border-radius:4px;padding:3px 7px;background:var(--soft);color:var(--secondary)}
+.good{background:var(--wash);color:var(--teal)}.bad{background:var(--sand);color:var(--amber)}
+.negative{color:var(--amber)}.positive{color:var(--teal)}
+.choice{padding:14px 0 6px}
+.choice b{display:block;color:var(--teal)}
+.ref,code,.filename,.hash{font-family:ui-monospace,Consolas,monospace;font-size:.81rem;overflow-wrap:anywhere}
+summary{cursor:pointer;list-style-position:outside;margin-left:19px;padding:12px 14px 12px 2px}
+summary::marker{color:var(--teal)}
+details{min-width:0;max-width:100%;border-bottom:1px solid var(--line)}
+details[open]>summary{color:var(--teal)}
+summary:hover,details:has(.inset:target)>summary{background:var(--wash)}
+details:has(.inset:target){outline:2px solid #81b9b1;outline-offset:2px}
+.fold{border-top:1px solid var(--line);margin-top:13px}
+.inset{margin-left:20px;padding:0 0 14px}
+.steps{padding-left:0;list-style:none;border-top:1px solid var(--line);margin:14px 0}
+.steps li{display:grid;grid-template-columns:105px 164px minmax(0,1fr);padding:12px 0;gap:2px 16px;border-bottom:1px solid var(--line);font-size:.94rem}
+.steps li b{font-weight:650}
+.note{background:var(--wash);padding:13px 15px;font-size:.92rem;margin:10px 0 15px;max-width:none}
+.fileTitle{font-weight:660;margin-right:11px;overflow-wrap:anywhere}
+.filename,.hash{display:block;color:var(--secondary);margin-bottom:8px;font-size:.78rem}
+pre{margin:10px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;background:var(--code);color:#e6f4f4;border-radius:4px;padding:14px 15px;font:13px/1.52 ui-monospace,Consolas,monospace;tab-size:2}
+.txt{font-size:.92rem;margin:9px 0}
+.shortcut{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:11px;font-size:.87rem}
+.dm h4{margin:10px 0 3px}
+.dm p{font-size:.9rem}.dm .inset{padding-right:10px}
+footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px 18px;flex-wrap:wrap;justify-content:space-between;color:var(--secondary);font-size:.83rem}
+.path{display:flex;flex-direction:column;border-top-color:var(--accent);--accent:var(--teal);--tint:var(--wash)}
+.path.different{--accent:var(--blue);--tint:var(--mist)}
+.path h3{font-size:1.22rem}
+.path .tag{color:var(--accent)}
+.path .context{color:var(--secondary);padding-block:3px 10px}
+.provenance{font-size:.75rem!important}.negative-test{margin-top:7px}.negative-test .inset{font-size:.93rem}
+.relation{border-block-start:1px solid var(--line);padding-block:12px;display:grid;grid-template-columns: minmax(0, .9fr) minmax(0,1fr);gap:7px;align-items:baseline}
+.relation dt,.relation dd{min-width:0}
+.relation code{font-size:.79rem;letter-spacing:-.025em;font-weight:bold;color:var(--accent)}
+.relation small,.relation b{display:block}
+.relation small{font-size:.81rem;margin-top:3px}
+.relation dd{font-size:.91rem;line-height:1.35}
+.quote{padding:13px 15px;background:var(--tint);border-inline-start:3px solid var(--accent);flex-grow:1;display:flex;flex-direction:column;gap:5px}
+.quote blockquote{font-size:1rem;line-height:1.46}
+.quote .tag{font-size:.66rem}
+.path .shortcut a{font-weight:600;color:var(--accent);font-size:.84rem;padding:5px 0}
+.path .shortcut a.first{background:var(--accent);color:white;border-radius:4px;padding-inline:11px;text-decoration:none}
+.path .shortcut a.first:hover{text-decoration:underline}
+@media(max-width:820px){
+ .double{grid-template-columns:1fr}
+ .steps li{grid-template-columns:85px 1fr}.steps li span{grid-column:1/-1}
+ .case{padding:14px}nav{gap:4px 14px;font-size:.79rem;padding-block:7px}
+ nav strong{flex-basis:100%}.inset{margin-left:7px}.filename{font-size:.74rem}
+ .row{align-items:center}header{padding-top:22px}
+}
+@media(max-width:450px){
+ .relation{grid-template-columns:1fr;gap:1px}
+ .relation dt small{display:none}.relation dt .provenance{display:block}
+ .relation dd small{display:block}
+ .path .shortcut{gap:6px 10px}
+ nav strong{display:none}
+}
+@media(max-height:350px){nav strong{display:none}nav{padding-block:2px}}
+@media print{
+ body{font-size:10pt;background:white}main{padding:0}.masthead,.shortcut,footer a{display:none}
+ header{padding-top:0}h1{font-size:25pt}.double{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .case,.steps li,.quote{break-inside:avoid}
+ .page{padding-inline:0}.relation{grid-template-columns:1fr}
+ pre{background:white;color:var(--ink);max-height:none;overflow:visible;font-size:7.5pt}
+ a{color:inherit;text-decoration:none}.tag{color:var(--ink)}
+}
+</style></head>
+<body><div class="masthead"><nav aria-label="Sezioni">
+<strong>S-ATLAS &nbsp; / &nbsp; X21</strong>
+<a href="#inizio">Inizio</a><a href="#nha">NHA</a><a href="#serie">Comfort</a><a href="#cldb">CLDB</a><a href="#csdb">XML S1000D</a><a href="#eventi">Eventi</a>
+</nav></div>
+<main tabindex="0" aria-label="Dossier scorrevole"><div class="page">
+<header id="inizio"><div class="tag">AMPEL360 &nbsp; / &nbsp; SNS 21-50 &nbsp; · &nbsp; Studio sintetico &nbsp; · &nbsp; Bozze senza rilascio</div>
+<h1>Chi riceve i carichi del pack?</h1>
+<p class="lead">Per scrivere il Data Module (DM) della staffa, S-ATLAS confronta l’assieme immediatamente superiore del supporto, o <b>Next Higher Assembly (NHA)</b>, con l’elemento che riceve i carichi. Il termine NHA è ammesso solo quando le due fonti identificano lo stesso elemento installato.</p>
+</header>
+<section id="nha"><div class="tag">01 &nbsp; / &nbsp; Regola S-ATLAS &nbsp; · &nbsp; SAT-X21-NHA-001</div>
+<h2>Due relazioni per lo stesso supporto</h2>
+<p>La distinta PLM identifica l’assieme superiore. L’analisi dei carichi identifica il ricevente diretto. Per ciascuna serie la regola confronta identificatore, revisione e posizione nella stessa configurazione. Le frasi in inglese sono estratte dai moduli XML.</p>
+<div class="double"><article class="case path">
+    <div class="tag">Caso A &nbsp; / &nbsp; STD &nbsp; · &nbsp; MSN 001 · 002 · 003</div>
+    <h3>La NHA riceve i carichi</h3>
+    <p class="context">Supporto <b>SUP-I</b> · rev. 01 · posizione PACK-01-SUPPORT-A</p>
+    <dl><div class="relation"><dt><code>PART_OF</code><small>Qual è l’assieme superiore?</small><small class="provenance">SIM-PLM-2150-A</small></dt>
+        <dd><b lang="en">cooling pack mounting frame</b>
+        <small>FRM-2150-01 · rev. 01<br>Posizione PACK-01-FRAME-A</small></dd></div>
+    <div class="relation"><dt><code>TRANSFERS_LOAD_TO</code><small>Chi riceve i carichi?</small><small class="provenance">SIM-STRESS-2150-A</small></dt>
+        <dd><b lang="en">cooling pack mounting frame</b>
+        <small>FRM-2150-01 · rev. 01<br>Posizione PACK-01-FRAME-A</small></dd></div></dl>
+    <div class="quote"><div class="tag">DM 21-50 &nbsp; / &nbsp; NHA ammessa</div>
+    <blockquote lang="en">The cooling pack mounting frame is the next higher assembly (NHA) of the support. The support transfers the cooling pack loads to the NHA.</blockquote></div>
+    <div class="shortcut">
+    <a class="first" href="#dm-A">Apri XML A</a>
+    <a href="#X21-006">Richiesta X21-006</a>
+    <a href="#X21-007">Ricevuta X21-007</a></div>
+    </article><article class="case path different">
+    <div class="tag">Caso B &nbsp; / &nbsp; CUSTOM &nbsp; · &nbsp; MSN 004 · 005</div>
+    <h3>I carichi passano alla traversa</h3>
+    <p class="context">Supporto <b>SUP-L</b> · rev. 01 · posizione PACK-01-SUPPORT-B</p>
+    <dl><div class="relation"><dt><code>PART_OF</code><small>Qual è l’assieme superiore?</small><small class="provenance">SIM-PLM-2150-B</small></dt>
+        <dd><b lang="en">cooling pack installation assembly</b>
+        <small>ASSY-2150-02 · rev. 01<br>Posizione PACK-01-INSTALL-B</small></dd></div>
+    <div class="relation"><dt><code>TRANSFERS_LOAD_TO</code><small>Chi riceve i carichi?</small><small class="provenance">SIM-STRESS-2150-B</small></dt>
+        <dd><b lang="en">cabin floor crossbeam</b>
+        <small>XBM-5300-02 · rev. 01<br>Posizione FLOOR-01-XBEAM-B</small></dd></div></dl>
+    <div class="quote"><div class="tag">DM 21-50 &nbsp; / &nbsp; Indicare il ricevente</div>
+    <blockquote lang="en">The support transfers the cooling pack loads to the cabin floor crossbeam.</blockquote></div>
+    <div class="shortcut">
+    <a class="first" href="#dm-B">Apri XML B</a>
+    <a href="#X21-014">Richiesta X21-014</a>
+    <a href="#X21-015">Ricevuta X21-015</a></div>
+    </article></div>
+<div class="disclaimer"><strong>HOLD &nbsp;·&nbsp; Bozza sospesa</strong><span>Se un dato manca, è ambiguo o incoerente, serve un riscontro dell’ingegneria. Nessuna delle due relazioni basta per classificare un elemento come struttura primaria.</span></div>
+<details class="negative-test"><summary><b>Prova di controllo</b> · Una frase errata può superare la verifica XML?</summary>
+    <div class="inset">
+    <p>In una copia di prova del modulo CUSTOM abbiamo sostituito la traversa con l’assieme superiore.</p>
+    <p class="txt"><b class="negative">Frase respinta</b> &nbsp; <q lang="en">The support transfers the cooling pack loads to the next higher assembly (NHA).</q></p>
+    <p>La copia supera lo schema XSD e i controlli strutturali del BREX di default eseguiti. La verifica semantica di S-ATLAS la respinge perché il destinatario dei carichi è la traversa del pavimento. La copia resta fuori dalla CSDB.</p>
+    <p class="txt"><a href="#dm-B">Leggi la frase corretta nel modulo B</a></p>
+    </div></details>
+</section>
+<section id="serie"><div class="tag">02 &nbsp; / &nbsp; Ingegneria</div>
+<h2>Il comfort determina quali opzioni sono ammissibili</h2>
+<p>La staffa 597 supera il limite in 16 punti su 31 nella serie STD. Nella serie CUSTOM il maggiore smorzamento del pavimento la rende ammissibile a parità di requisito. La scelta del supporto e la redazione del DM sono decisioni distinte.</p>
+<p>Il limite sul pavimento della cabina è di <b>0,250 m/s² RMS</b>. Si confronta il massimo dell’accelerazione verticale efficace non ponderata sui 31 toni da 45 a 75 Hz. Il margine è il limite meno il valore massimo.</p>
+<div class="double"><article class="case">
+    <h3>STD <span>MSN 001 · 002 · 003</span></h3>
+    <p class="muted">CAB-STD · Smorzamento del pavimento 2.200 N·s/m</p><div class="candidate">
+        <div class="row"><strong>STACK-L · 597</strong><span class="chip bad">Esclusa</span></div>
+        <div class="row"><span><span class="value">0,3881</span> m/s² <small>a 54 Hz</small></span><strong class="negative">FAIL</strong></div>
+        <div class="row muted"><span>Margine −0,1381 m/s²</span><span>16/31 oltre soglia</span></div>
+        <div class="row muted"><span>Staffa da 155,689 g</span><a class="ref" href="#X21-002">X21-002</a></div>
+        </div><div class="candidate">
+        <div class="row"><strong>STACK-I · 682</strong><span class="chip good">In bozza</span></div>
+        <div class="row"><span><span class="value">0,1575</span> m/s² <small>a 45 Hz</small></span><strong class="positive">PASS</strong></div>
+        <div class="row muted"><span>Margine +0,0925 m/s²</span><span>0/31 oltre soglia</span></div>
+        <div class="row muted"><span>Staffa da 162,631 g</span><a class="ref" href="#X21-003">X21-003</a></div>
+        </div><p class="choice"><b>SIM-2150-682 · SUP-I</b>
+    Solo STACK-I rispetta il limite in tutti i punti valutati.</p>
+    <div class="shortcut"><a href="#xml-STD">Bozze STD</a><a href="#X21-007">Ricevuta X21-007</a></div>
+    </article><article class="case new">
+    <h3>CUSTOM <span>MSN 004 · 005</span></h3>
+    <p class="muted">CAB-ISO · Smorzamento del pavimento 11.000 N·s/m</p><div class="candidate">
+        <div class="row"><strong>STACK-L · 597</strong><span class="chip good">In bozza</span></div>
+        <div class="row"><span><span class="value">0,2020</span> m/s² <small>a 45 Hz</small></span><strong class="positive">PASS</strong></div>
+        <div class="row muted"><span>Margine +0,0480 m/s²</span><span>0/31 oltre soglia</span></div>
+        <div class="row muted"><span>Staffa da 155,689 g</span><a class="ref" href="#X21-010">X21-010</a></div>
+        </div><div class="candidate">
+        <div class="row"><strong>STACK-I · 682</strong><span class="chip ">Riserva</span></div>
+        <div class="row"><span><span class="value">0,0461</span> m/s² <small>a 45 Hz</small></span><strong class="positive">PASS</strong></div>
+        <div class="row muted"><span>Margine +0,2039 m/s²</span><span>0/31 oltre soglia</span></div>
+        <div class="row muted"><span>Staffa da 162,631 g</span><a class="ref" href="#X21-011">X21-011</a></div>
+        </div><p class="choice"><b>SIM-2150-597 · SUP-L</b>
+    Entrambe le opzioni rispettano il limite. Si sceglie la staffa più leggera.</p>
+    <div class="shortcut"><a href="#xml-CUSTOM">Bozze CUSTOM</a><a href="#X21-015">Ricevuta X21-015</a></div>
+    </article></div>
+<p class="muted">REQ-COMF-21-50-001 · rev. 01 &nbsp; / &nbsp; FLOOR-P01-Z &nbsp; / &nbsp; Forza di 5 N RMS con maggiorazione del 10%. La verifica riguarda un singolo punto di misura e una sola metrica. Il codice CAB-ISO identifica l’interfaccia simulata.</p>
+</section>
+<section id="cldb"><div class="tag">03 &nbsp; / &nbsp; AGES e Common Latent Database</div>
+<h2>Quale evidenza ha riaperto la scelta?</h2>
+<ol class="steps">
+<li><a class="ref" href="#X21-002">X21-002</a><b>Esclusione</b><span>STACK-L registra un margine di −0,1381 m/s² con CAB-STD. La disposizione <a class="ref" href="#X21-005">X21-005</a> seleziona STACK-I per la bozza STD.</span></li>
+<li><a class="ref" href="#X21-008">X21-008</a><b>Nuova interfaccia</b><span>La richiesta CR-002 riguarda le matricole 004 e 005. CAB-ISO aumenta lo smorzamento del pavimento. Le due alternative restano invariate.</span></li>
+<li><a class="ref" href="#X21-009">X21-009</a><b>Riattivazione</b><span>La CLDB recupera il motivo dell’esclusione di STACK-L e chiede un nuovo calcolo all’ingegneria. Il verdetto STD resta valido per la serie originaria.</span></li>
+<li><a class="ref" href="#X21-010">X21-010</a><b>Nuovo esito</b><span>Con CAB-ISO, il margine di STACK-L sale a +0,0480 m/s². Anche STACK-I supera la verifica in <a class="ref" href="#X21-011">X21-011</a>.</span></li>
+<li><a class="ref" href="#X21-013">X21-013</a><b>Solo redazione</b><span>La disposizione simulata autorizza la bozza CUSTOM. La richiesta <a class="ref" href="#X21-014">X21-014</a> collega il calcolo ai moduli 21-50 e 21-90.</span></li>
+</ol>
+<p class="note"><strong>Perché vince STACK-L?</strong> La regola minimizza la massa della staffa tra le opzioni ammissibili. La 597 pesa 6,942 g in meno della 682. La differenza riguarda la sola staffa. Il bilancio di massa dell’intera installazione resta da valutare.</p>
+</section>
+<section id="csdb"><div class="tag">04 &nbsp; / &nbsp; Common Source Data Base</div>
+<h2>Bozze S1000D · Issue 6</h2>
+<p>Apri un modulo per leggere il testo e l’XML integrale. Le due bozze 21-50 passano da 000-01 a 000-02. Ciascuna matricola ha una coppia di moduli 21-50 e 21-90 specifica per la sua serie e un modulo 21-20 comune.</p>
+<h3 id="xml-STD">STD · MSN 001 · 002 · 003</h3>
+    <div class="fold"><details class="dm"><summary><span class="fileTitle">21-50 · Supporto del pack</span>
+    <span class="muted">Variante A · 000-02</span></summary>
+    <div class="inset" id="dm-A"><span class="filename">current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML</span><span class="hash">SHA-256 · b02ef85d8af31e64dd6733a1ac79f0e924c4e5035475a6b302941ab6c6167cfe</span>
+    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-682 and support SUP-I.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The cooling pack mounting frame is the next higher assembly (NHA) of the support.</p><p lang="en">The support transfers the cooling pack loads to the NHA.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-STD.</p><p lang="en">This combination applies to the STD configuration.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML" aria-label="Sorgente XML 21-50 · Supporto del pack">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="21" subSystemCode="5" subSubSystemCode="0" assyCode="0100" disassyCode="00" disassyCodeVariant="A" infoCode="040" infoCodeVariant="A" itemLocationCode="A" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="02" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;Cooling pack support&lt;/techName&gt;
+          &lt;infoName&gt;Description&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applicCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/applicCrossRefTableRef&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;STD / SUP-I / CAB-STD&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+        &lt;evaluate andOr="and"&gt;
+          &lt;assert applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValues="STD" /&gt;
+          &lt;assert applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValues="SUP-I" /&gt;
+          &lt;assert applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValues="CAB-STD" /&gt;
+        &lt;/evaluate&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;description&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Support assembly&lt;/title&gt;
+        &lt;para&gt;The cooling pack has bracket SIM-2150-682 and support SUP-I.&lt;/para&gt;
+        &lt;para&gt;The bracket has 5 diagonal ribs in five bays.&lt;/para&gt;
+        &lt;para&gt;The cooling pack mounting frame is the next higher assembly (NHA) of the support.&lt;/para&gt;
+        &lt;para&gt;The support transfers the cooling pack loads to the NHA.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Applicable interface&lt;/title&gt;
+        &lt;para&gt;The support connects the pack to the structure at interface CAB-STD.&lt;/para&gt;
+        &lt;para&gt;This combination applies to the STD configuration.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+    &lt;/description&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details><details class="dm"><summary><span class="fileTitle">21-90 · Sistema integrato</span>
+    <span class="muted">Variante A · 000-01</span></summary>
+    <div class="inset"><span class="filename">current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · e0ca0c33c89cbc7536eec36862ec22dfe67f9cf9e28bb6a7a4ad8b27740f59c5</span>
+    <h4 lang="en">Vibration transmission path</h4><p lang="en">The pack transmits vibration through support SUP-I to the cabin structure.</p><p lang="en">The cabin interface CAB-STD dissipates vibration energy.</p><h4 lang="en">Pack interface</h4><p lang="en">The compliant support limits the transmission of pack vibration to the cabin structure.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-90 · Sistema integrato">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="21" subSystemCode="9" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="042" infoCodeVariant="A" itemLocationCode="A" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="01" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;Integrated environmental control system&lt;/techName&gt;
+          &lt;infoName&gt;Description of function&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applicCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/applicCrossRefTableRef&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;STD / SUP-I / CAB-STD&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+        &lt;evaluate andOr="and"&gt;
+          &lt;assert applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValues="STD" /&gt;
+          &lt;assert applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValues="SUP-I" /&gt;
+          &lt;assert applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValues="CAB-STD" /&gt;
+        &lt;/evaluate&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;refs&gt;
+      &lt;dmRef&gt;
+        &lt;dmRefIdent&gt;
+          &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="21" subSystemCode="5" subSubSystemCode="0" assyCode="0100" disassyCode="00" disassyCodeVariant="A" infoCode="040" infoCodeVariant="A" itemLocationCode="A" /&gt;
+        &lt;/dmRefIdent&gt;
+      &lt;/dmRef&gt;
+    &lt;/refs&gt;
+    &lt;description&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Vibration transmission path&lt;/title&gt;
+        &lt;para&gt;The pack transmits vibration through support SUP-I to the cabin structure.&lt;/para&gt;
+        &lt;para&gt;The cabin interface CAB-STD dissipates vibration energy.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Pack interface&lt;/title&gt;
+        &lt;para&gt;The compliant support limits the transmission of pack vibration to the cabin structure.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+    &lt;/description&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details></div><h3 id="xml-CUSTOM">CUSTOM · MSN 004 · 005</h3>
+    <div class="fold"><details class="dm"><summary><span class="fileTitle">21-50 · Supporto del pack</span>
+    <span class="muted">Variante B · 000-02</span></summary>
+    <div class="inset" id="dm-B"><span class="filename">current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML</span><span class="hash">SHA-256 · f0254806bfda324b7f4c6e6ea4aeef026e158af068edf20984496074136f89e7</span>
+    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-597 and support SUP-L.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The support transfers the cooling pack loads to the cabin floor crossbeam.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-ISO.</p><p lang="en">This combination applies to the CUSTOM configuration.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML" aria-label="Sorgente XML 21-50 · Supporto del pack">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="B" systemCode="21" subSystemCode="5" subSubSystemCode="0" assyCode="0100" disassyCode="00" disassyCodeVariant="A" infoCode="040" infoCodeVariant="A" itemLocationCode="A" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="02" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;Cooling pack support&lt;/techName&gt;
+          &lt;infoName&gt;Description&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applicCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/applicCrossRefTableRef&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;CUSTOM / SUP-L / CAB-ISO&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+        &lt;evaluate andOr="and"&gt;
+          &lt;assert applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValues="CUSTOM" /&gt;
+          &lt;assert applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValues="SUP-L" /&gt;
+          &lt;assert applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValues="CAB-ISO" /&gt;
+        &lt;/evaluate&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;description&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Support assembly&lt;/title&gt;
+        &lt;para&gt;The cooling pack has bracket SIM-2150-597 and support SUP-L.&lt;/para&gt;
+        &lt;para&gt;The bracket has 5 diagonal ribs in five bays.&lt;/para&gt;
+        &lt;para&gt;The support transfers the cooling pack loads to the cabin floor crossbeam.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Applicable interface&lt;/title&gt;
+        &lt;para&gt;The support connects the pack to the structure at interface CAB-ISO.&lt;/para&gt;
+        &lt;para&gt;This combination applies to the CUSTOM configuration.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+    &lt;/description&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details><details class="dm"><summary><span class="fileTitle">21-90 · Sistema integrato</span>
+    <span class="muted">Variante B · 000-01</span></summary>
+    <div class="inset"><span class="filename">current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · bf2b6c09dd06f4f9bfca8fcf6109e935e55544a7691a8b1040a7ab4c8730d82b</span>
+    <h4 lang="en">Vibration transmission path</h4><p lang="en">The pack transmits vibration through support SUP-L to the cabin structure.</p><p lang="en">The cabin interface CAB-ISO dissipates vibration energy.</p><h4 lang="en">Cabin interface</h4><p lang="en">An additional damping treatment in the cabin structure limits the floor response to vibration from the pack.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-90 · Sistema integrato">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="B" systemCode="21" subSystemCode="9" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="042" infoCodeVariant="A" itemLocationCode="A" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="01" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;Integrated environmental control system&lt;/techName&gt;
+          &lt;infoName&gt;Description of function&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applicCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/applicCrossRefTableRef&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;CUSTOM / SUP-L / CAB-ISO&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+        &lt;evaluate andOr="and"&gt;
+          &lt;assert applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValues="CUSTOM" /&gt;
+          &lt;assert applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValues="SUP-L" /&gt;
+          &lt;assert applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValues="CAB-ISO" /&gt;
+        &lt;/evaluate&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;refs&gt;
+      &lt;dmRef&gt;
+        &lt;dmRefIdent&gt;
+          &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="B" systemCode="21" subSystemCode="5" subSubSystemCode="0" assyCode="0100" disassyCode="00" disassyCodeVariant="A" infoCode="040" infoCodeVariant="A" itemLocationCode="A" /&gt;
+        &lt;/dmRefIdent&gt;
+      &lt;/dmRef&gt;
+    &lt;/refs&gt;
+    &lt;description&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Vibration transmission path&lt;/title&gt;
+        &lt;para&gt;The pack transmits vibration through support SUP-L to the cabin structure.&lt;/para&gt;
+        &lt;para&gt;The cabin interface CAB-ISO dissipates vibration energy.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Cabin interface&lt;/title&gt;
+        &lt;para&gt;An additional damping treatment in the cabin structure limits the floor response to vibration from the pack.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+    &lt;/description&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details></div><h3>Moduli comuni e storico</h3><div class="fold"><details class="dm"><summary><span class="fileTitle">21-20 · Distribuzione</span>
+    <span class="muted">Comune alle due serie · 000-01</span></summary>
+    <div class="inset"><span class="filename">current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98</span>
+    <h4 lang="en">Distribution path</h4><p lang="en">The distribution ducts carry conditioned air from the cooling pack to the cabin outlets.</p><p lang="en">The support assembly is outside the air flow path.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-20 · Distribuzione">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="21" subSystemCode="2" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="042" infoCodeVariant="A" itemLocationCode="A" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="01" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;Air distribution&lt;/techName&gt;
+          &lt;infoName&gt;Description of function&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applicCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/applicCrossRefTableRef&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;All&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;description&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Distribution path&lt;/title&gt;
+        &lt;para&gt;The distribution ducts carry conditioned air from the cooling pack to the cabin outlets.&lt;/para&gt;
+        &lt;para&gt;The support assembly is outside the air flow path.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+    &lt;/description&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details><details class="dm"><summary><span class="fileTitle">ACT · Attributi di applicabilità</span>
+    <span class="muted">Tabella comune · 000-01</span></summary>
+    <div class="inset"><span class="filename">current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML</span><span class="hash">SHA-256 · 9e3c093767803ca90b1cbd69daf0afa71bd1aa8b8e133ac60007649e7ffbf90a</span>
+    <pre tabindex="0" data-xml="current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML" aria-label="Sorgente XML ACT · Attributi di applicabilità">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/appliccrossreftable.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="01" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;AMPEL360&lt;/techName&gt;
+          &lt;infoName&gt;Applicability cross-reference table&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;All&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;refs&gt;
+      &lt;dmRef&gt;
+        &lt;dmRefIdent&gt;
+          &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00P" infoCodeVariant="A" itemLocationCode="D" /&gt;
+        &lt;/dmRefIdent&gt;
+      &lt;/dmRef&gt;
+    &lt;/refs&gt;
+    &lt;applicCrossRefTable&gt;
+      &lt;productAttributeList&gt;
+        &lt;productAttribute id="SerialNo" productIdentifier="primary"&gt;
+          &lt;name&gt;Aircraft serial number&lt;/name&gt;
+          &lt;displayName&gt;Aircraft serial number&lt;/displayName&gt;
+          &lt;descr&gt;Serial number of the simulated aircraft.&lt;/descr&gt;
+        &lt;/productAttribute&gt;
+        &lt;productAttribute id="series"&gt;
+          &lt;name&gt;Series&lt;/name&gt;
+          &lt;displayName&gt;Series&lt;/displayName&gt;
+          &lt;descr&gt;Series option in the simulated configuration record.&lt;/descr&gt;
+        &lt;/productAttribute&gt;
+        &lt;productAttribute id="mountCode"&gt;
+          &lt;name&gt;Pack support&lt;/name&gt;
+          &lt;displayName&gt;Pack support&lt;/displayName&gt;
+          &lt;descr&gt;Support assembly fitted to the cooling pack.&lt;/descr&gt;
+        &lt;/productAttribute&gt;
+        &lt;productAttribute id="cabinConfig"&gt;
+          &lt;name&gt;Cabin interface&lt;/name&gt;
+          &lt;displayName&gt;Cabin interface&lt;/displayName&gt;
+          &lt;descr&gt;Cabin-side vibration interface.&lt;/descr&gt;
+        &lt;/productAttribute&gt;
+      &lt;/productAttributeList&gt;
+      &lt;productCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00P" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/productCrossRefTableRef&gt;
+    &lt;/applicCrossRefTable&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details><details class="dm"><summary><span class="fileTitle">PCT · Configurazioni di prodotto</span>
+    <span class="muted">Cinque matricole · 000-02</span></summary>
+    <div class="inset"><span class="filename">current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML</span><span class="hash">SHA-256 · 666ab5f9e0cf325b8ca959c265374e5e0b01375ebfd17bead8b891a1d0451bba</span>
+    <pre tabindex="0" data-xml="current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML" aria-label="Sorgente XML PCT · Configurazioni di prodotto">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/prdcrossreftable.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00P" infoCodeVariant="A" itemLocationCode="D" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="02" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;AMPEL360&lt;/techName&gt;
+          &lt;infoName&gt;Products cross-reference table&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applicCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/applicCrossRefTableRef&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;All&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;productCrossRefTable&gt;
+      &lt;product&gt;
+        &lt;assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="001" /&gt;
+        &lt;assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="STD" /&gt;
+        &lt;assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-I" /&gt;
+        &lt;assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-STD" /&gt;
+      &lt;/product&gt;
+      &lt;product&gt;
+        &lt;assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="002" /&gt;
+        &lt;assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="STD" /&gt;
+        &lt;assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-I" /&gt;
+        &lt;assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-STD" /&gt;
+      &lt;/product&gt;
+      &lt;product&gt;
+        &lt;assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="003" /&gt;
+        &lt;assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="STD" /&gt;
+        &lt;assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-I" /&gt;
+        &lt;assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-STD" /&gt;
+      &lt;/product&gt;
+      &lt;product&gt;
+        &lt;assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="004" /&gt;
+        &lt;assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="CUSTOM" /&gt;
+        &lt;assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-L" /&gt;
+        &lt;assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-ISO" /&gt;
+      &lt;/product&gt;
+      &lt;product&gt;
+        &lt;assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="005" /&gt;
+        &lt;assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="CUSTOM" /&gt;
+        &lt;assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-L" /&gt;
+        &lt;assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-ISO" /&gt;
+      &lt;/product&gt;
+    &lt;/productCrossRefTable&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details><details class="dm"><summary><span class="fileTitle">PCT · Configurazioni di prodotto</span>
+    <span class="muted">Storico della serie STD · 000-01</span></summary>
+    <div class="inset"><span class="filename">history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML</span><span class="hash">SHA-256 · 904934a97a820247f12da202a86b564664797fe003b20a79d1f4f62466bdac9e</span>
+    <pre tabindex="0" data-xml="history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML" aria-label="Sorgente XML PCT · Configurazioni di prodotto">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/prdcrossreftable.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00P" infoCodeVariant="A" itemLocationCode="D" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="01" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;AMPEL360&lt;/techName&gt;
+          &lt;infoName&gt;Products cross-reference table&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applicCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/applicCrossRefTableRef&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;All&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;productCrossRefTable&gt;
+      &lt;product&gt;
+        &lt;assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="001" /&gt;
+        &lt;assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="STD" /&gt;
+        &lt;assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-I" /&gt;
+        &lt;assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-STD" /&gt;
+      &lt;/product&gt;
+      &lt;product&gt;
+        &lt;assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="002" /&gt;
+        &lt;assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="STD" /&gt;
+        &lt;assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-I" /&gt;
+        &lt;assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-STD" /&gt;
+      &lt;/product&gt;
+      &lt;product&gt;
+        &lt;assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="003" /&gt;
+        &lt;assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="STD" /&gt;
+        &lt;assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-I" /&gt;
+        &lt;assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-STD" /&gt;
+      &lt;/product&gt;
+    &lt;/productCrossRefTable&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details><details class="dm"><summary><span class="fileTitle">21-50 · Supporto del pack</span>
+    <span class="muted">Bozza precedente A · STD · 000-01</span></summary>
+    <div class="inset"><span class="filename">history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · 6ef5d0554767bbc54283ec9548ad3dd8dbbeb92515c6be83da0ad5d696682157</span>
+    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-682 and support SUP-I.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The support transmits the pack loads to the supporting structure.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-STD.</p><p lang="en">This combination applies to the STD configuration.</p><pre tabindex="0" data-xml="history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-50 · Supporto del pack">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="21" subSystemCode="5" subSubSystemCode="0" assyCode="0100" disassyCode="00" disassyCodeVariant="A" infoCode="040" infoCodeVariant="A" itemLocationCode="A" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="01" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;Cooling pack support&lt;/techName&gt;
+          &lt;infoName&gt;Description&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applicCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/applicCrossRefTableRef&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;STD / SUP-I / CAB-STD&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+        &lt;evaluate andOr="and"&gt;
+          &lt;assert applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValues="STD" /&gt;
+          &lt;assert applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValues="SUP-I" /&gt;
+          &lt;assert applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValues="CAB-STD" /&gt;
+        &lt;/evaluate&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;description&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Support assembly&lt;/title&gt;
+        &lt;para&gt;The cooling pack has bracket SIM-2150-682 and support SUP-I.&lt;/para&gt;
+        &lt;para&gt;The bracket has 5 diagonal ribs in five bays.&lt;/para&gt;
+        &lt;para&gt;The support transmits the pack loads to the supporting structure.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Applicable interface&lt;/title&gt;
+        &lt;para&gt;The support connects the pack to the structure at interface CAB-STD.&lt;/para&gt;
+        &lt;para&gt;This combination applies to the STD configuration.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+    &lt;/description&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details><details class="dm"><summary><span class="fileTitle">21-50 · Supporto del pack</span>
+    <span class="muted">Bozza precedente B · CUSTOM · 000-01</span></summary>
+    <div class="inset"><span class="filename">history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · 42fbc2b6d0fe79b1a4e6ce6ce59506499970c9d40c6930d2adcb23f3eb5113bb</span>
+    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-597 and support SUP-L.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The support transmits the pack loads to the supporting structure.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-ISO.</p><p lang="en">This combination applies to the CUSTOM configuration.</p><pre tabindex="0" data-xml="history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-50 · Supporto del pack">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+&lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
+  &lt;identAndStatusSection&gt;
+    &lt;dmAddress&gt;
+      &lt;dmIdent&gt;
+        &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="B" systemCode="21" subSystemCode="5" subSubSystemCode="0" assyCode="0100" disassyCode="00" disassyCodeVariant="A" infoCode="040" infoCodeVariant="A" itemLocationCode="A" /&gt;
+        &lt;language languageIsoCode="en" countryIsoCode="US" /&gt;
+        &lt;issueInfo issueNumber="000" inWork="01" /&gt;
+      &lt;/dmIdent&gt;
+      &lt;dmAddressItems&gt;
+        &lt;issueDate year="2026" month="12" day="16" /&gt;
+        &lt;dmTitle&gt;
+          &lt;techName&gt;Cooling pack support&lt;/techName&gt;
+          &lt;infoName&gt;Description&lt;/infoName&gt;
+        &lt;/dmTitle&gt;
+      &lt;/dmAddressItems&gt;
+    &lt;/dmAddress&gt;
+    &lt;dmStatus issueType="new"&gt;
+      &lt;security securityClassification="01" /&gt;
+      &lt;responsiblePartnerCompany enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/responsiblePartnerCompany&gt;
+      &lt;originator enterpriseCode="ZZZZZ"&gt;
+        &lt;enterpriseName&gt;S-ATLAS simulation&lt;/enterpriseName&gt;
+      &lt;/originator&gt;
+      &lt;applicCrossRefTableRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/applicCrossRefTableRef&gt;
+      &lt;applic&gt;
+        &lt;displayText&gt;
+          &lt;simplePara&gt;CUSTOM / SUP-L / CAB-ISO&lt;/simplePara&gt;
+        &lt;/displayText&gt;
+        &lt;evaluate andOr="and"&gt;
+          &lt;assert applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValues="CUSTOM" /&gt;
+          &lt;assert applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValues="SUP-L" /&gt;
+          &lt;assert applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValues="CAB-ISO" /&gt;
+        &lt;/evaluate&gt;
+      &lt;/applic&gt;
+      &lt;brexDmRef&gt;
+        &lt;dmRef&gt;
+          &lt;dmRefIdent&gt;
+            &lt;dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" /&gt;
+          &lt;/dmRefIdent&gt;
+        &lt;/dmRef&gt;
+      &lt;/brexDmRef&gt;
+      &lt;qualityAssurance&gt;
+        &lt;unverified /&gt;
+      &lt;/qualityAssurance&gt;
+    &lt;/dmStatus&gt;
+  &lt;/identAndStatusSection&gt;
+  &lt;content&gt;
+    &lt;description&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Support assembly&lt;/title&gt;
+        &lt;para&gt;The cooling pack has bracket SIM-2150-597 and support SUP-L.&lt;/para&gt;
+        &lt;para&gt;The bracket has 5 diagonal ribs in five bays.&lt;/para&gt;
+        &lt;para&gt;The support transmits the pack loads to the supporting structure.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+      &lt;levelledPara&gt;
+        &lt;title&gt;Applicable interface&lt;/title&gt;
+        &lt;para&gt;The support connects the pack to the structure at interface CAB-ISO.&lt;/para&gt;
+        &lt;para&gt;This combination applies to the CUSTOM configuration.&lt;/para&gt;
+      &lt;/levelledPara&gt;
+    &lt;/description&gt;
+  &lt;/content&gt;
+&lt;/dmodule&gt;
+</pre>
+    </div></details></div>
+<p class="txt muted">7 file correnti e 3 versioni storiche. L’impronta SHA-256 identifica i byte del file XML originale. Le regole BREX esterne sono richiamate dai moduli. Le bozze richiedono la revisione tecnica prima di qualsiasi rilascio. Tutte le configurazioni e le matricole sono simulate.</p>
+</section>
+<section id="eventi"><div class="tag">05 &nbsp; / &nbsp; Tracciabilità</div>
+<h2>Registro dei 15 eventi</h2>
+<p>Apri una riga per consultare i riferimenti alle fonti, la revisione e le impronte del messaggio. ENG.CM indica la gestione della configurazione e ENG.VV la verifica ingegneristica.</p>
+<h3>STD</h3><div class="fold">
+<details><summary><span class="fileTitle">X21-001 &nbsp; Richiesta di modifica</span>
+    <span class="muted">ENG.CM → CLDB</span></summary>
+    <div class="inset" id="X21-001"><p class="txt">Eventi precedenti &nbsp; Origine della richiesta</p>
+    <pre tabindex="0" aria-label="Evento X21-001 in JSON" data-event="X21-001">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-001",
+  "kind": "CHANGE",
+  "msns": [
+    "001",
+    "002",
+    "003"
+  ],
+  "parents": [],
+  "payload": {
+    "baseline": "PACK-REF-00",
+    "interface": "CAB-STD",
+    "objective": "MIN_FEASIBLE_BRACKET_MASS",
+    "request": "CR-001"
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "ENG.CM",
+  "series": "STD",
+  "sha256": "4d455cb3a8710727acb03756f6636a2bef61d224d3ea16a32a1beb9a69f50670",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_STD.json",
+      "revision": "01",
+      "sha256": "adb0b8bd9314d33f557c8c7617b0529b2a4b94ecc4f8d7e3dbc5230d702fc6c4"
+    },
+    {
+      "ref": "sources/catalog_STD.json",
+      "revision": "01",
+      "sha256": "c527448e386ca3e4774abe8870401c5cccc6ccc505f7d81e04ffad396dc6a6ac"
+    },
+    {
+      "ref": "sources/plm_STD.json",
+      "revision": "01",
+      "sha256": "4cde5a05effa817216c6b8ee073ab6c61507a06dd00953867e4d50ae554cd0ad"
+    },
+    {
+      "ref": "sources/stress_STD.json",
+      "revision": "01",
+      "sha256": "c72ef87504da9ccfb3f2bf609b02a053b084710744987ffc0bb9f212c6a234b1"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-002 &nbsp; Valutazione STACK-L</span>
+    <span class="muted">ENG.VV → CLDB</span></summary>
+    <div class="inset" id="X21-002"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-001">X21-001</a></p>
+    <pre tabindex="0" aria-label="Evento X21-002 in JSON" data-event="X21-002">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-002",
+  "kind": "ASSESSMENT",
+  "msns": [
+    "001",
+    "002",
+    "003"
+  ],
+  "parents": [
+    {
+      "id": "X21-001",
+      "sha256": "4d455cb3a8710727acb03756f6636a2bef61d224d3ea16a32a1beb9a69f50670"
+    }
+  ],
+  "payload": {
+    "context_sha256": "d19f05df53d712140f7e98f8426eec1d16d8eceab2790ba3330a5f4322b0a55d",
+    "design_key": "G1-1010101001",
+    "failed": 16,
+    "frequency_hz": 54,
+    "interface": "CAB-STD",
+    "layout": 597,
+    "margin_m_s2": -0.13812316944739395,
+    "mass_g": 155.68898968383712,
+    "peak_m_s2": 0.38812316944739395,
+    "response": {
+      "ref": "engineering/STD_STACK-L.json",
+      "sha256": "c2464de1ae9389c58bccf131517e8a725c63c7fd352c072928fb8d48ba5e43f2"
+    },
+    "rule_sha256": "2fe82c2b61480ea02fa2ac283aebf16f9790d67e5fdbcc1314eb730044a5cceb",
+    "stack": "STACK-L",
+    "stack_sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1",
+    "static_digest": "45359da55a03c28422b8b9685fe5eefafeae3e6d8834525ddf3009c50d8030bf",
+    "verdict": "FAIL"
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "ENG.VV",
+  "series": "STD",
+  "sha256": "83a1eb241eafb97cbcaf59bd08c4340fb10a2b7449e50cfc0f7d2bdbe23e0b31",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_STD.json",
+      "revision": "01",
+      "sha256": "adb0b8bd9314d33f557c8c7617b0529b2a4b94ecc4f8d7e3dbc5230d702fc6c4"
+    },
+    {
+      "ref": "sources/catalog_STD.json",
+      "revision": "01",
+      "sha256": "c527448e386ca3e4774abe8870401c5cccc6ccc505f7d81e04ffad396dc6a6ac"
+    },
+    {
+      "ref": "sources/plm_STD.json",
+      "revision": "01",
+      "sha256": "4cde5a05effa817216c6b8ee073ab6c61507a06dd00953867e4d50ae554cd0ad"
+    },
+    {
+      "ref": "sources/stress_STD.json",
+      "revision": "01",
+      "sha256": "c72ef87504da9ccfb3f2bf609b02a053b084710744987ffc0bb9f212c6a234b1"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-003 &nbsp; Valutazione STACK-I</span>
+    <span class="muted">ENG.VV → CLDB</span></summary>
+    <div class="inset" id="X21-003"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-001">X21-001</a></p>
+    <pre tabindex="0" aria-label="Evento X21-003 in JSON" data-event="X21-003">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-003",
+  "kind": "ASSESSMENT",
+  "msns": [
+    "001",
+    "002",
+    "003"
+  ],
+  "parents": [
+    {
+      "id": "X21-001",
+      "sha256": "4d455cb3a8710727acb03756f6636a2bef61d224d3ea16a32a1beb9a69f50670"
+    }
+  ],
+  "payload": {
+    "context_sha256": "2ff1f46a72a27874607fdec4ae9cb2efb76bc3de7d4617d2a47b07462f3383f8",
+    "design_key": "G1-0101010101",
+    "failed": 0,
+    "frequency_hz": 45,
+    "interface": "CAB-STD",
+    "layout": 682,
+    "margin_m_s2": 0.09254853529086446,
+    "mass_g": 162.63107090312144,
+    "peak_m_s2": 0.15745146470913554,
+    "response": {
+      "ref": "engineering/STD_STACK-I.json",
+      "sha256": "45a94c58fad3ddb1e111a8745c4fda9fbd5e9274fe7d5f0148536f1e27234aed"
+    },
+    "rule_sha256": "2fe82c2b61480ea02fa2ac283aebf16f9790d67e5fdbcc1314eb730044a5cceb",
+    "stack": "STACK-I",
+    "stack_sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744",
+    "static_digest": "f65f64d95a4614b0d41b0a7fe8b9d22ceb773f968318f8098e90c742450b991b",
+    "verdict": "PASS"
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "ENG.VV",
+  "series": "STD",
+  "sha256": "13139da160af9142169bef0a2d4e68fa5117b9f90644415a2e17b8db101ae8b2",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_STD.json",
+      "revision": "01",
+      "sha256": "adb0b8bd9314d33f557c8c7617b0529b2a4b94ecc4f8d7e3dbc5230d702fc6c4"
+    },
+    {
+      "ref": "sources/catalog_STD.json",
+      "revision": "01",
+      "sha256": "c527448e386ca3e4774abe8870401c5cccc6ccc505f7d81e04ffad396dc6a6ac"
+    },
+    {
+      "ref": "sources/plm_STD.json",
+      "revision": "01",
+      "sha256": "4cde5a05effa817216c6b8ee073ab6c61507a06dd00953867e4d50ae554cd0ad"
+    },
+    {
+      "ref": "sources/stress_STD.json",
+      "revision": "01",
+      "sha256": "c72ef87504da9ccfb3f2bf609b02a053b084710744987ffc0bb9f212c6a234b1"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-004 &nbsp; Proposta di riesame</span>
+    <span class="muted">CLDB → ENG.CM</span></summary>
+    <div class="inset" id="X21-004"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-002">X21-002</a> · <a class="ref" href="#X21-003">X21-003</a></p>
+    <pre tabindex="0" aria-label="Evento X21-004 in JSON" data-event="X21-004">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-004",
+  "kind": "REVIEW",
+  "msns": [
+    "001",
+    "002",
+    "003"
+  ],
+  "parents": [
+    {
+      "id": "X21-002",
+      "sha256": "83a1eb241eafb97cbcaf59bd08c4340fb10a2b7449e50cfc0f7d2bdbe23e0b31"
+    },
+    {
+      "id": "X21-003",
+      "sha256": "13139da160af9142169bef0a2d4e68fa5117b9f90644415a2e17b8db101ae8b2"
+    }
+  ],
+  "payload": {
+    "feasible": [
+      "STACK-I"
+    ],
+    "objective": "MIN_FEASIBLE_BRACKET_MASS",
+    "recommended": "STACK-I"
+  },
+  "publish": false,
+  "receiver": "ENG.CM",
+  "sender": "CLDB",
+  "series": "STD",
+  "sha256": "f39a7498f1f902b33c20bf9f7e8ca9b8bf70249c216711495237dd55ba05d8d7",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_STD.json",
+      "revision": "01",
+      "sha256": "adb0b8bd9314d33f557c8c7617b0529b2a4b94ecc4f8d7e3dbc5230d702fc6c4"
+    },
+    {
+      "ref": "sources/catalog_STD.json",
+      "revision": "01",
+      "sha256": "c527448e386ca3e4774abe8870401c5cccc6ccc505f7d81e04ffad396dc6a6ac"
+    },
+    {
+      "ref": "sources/plm_STD.json",
+      "revision": "01",
+      "sha256": "4cde5a05effa817216c6b8ee073ab6c61507a06dd00953867e4d50ae554cd0ad"
+    },
+    {
+      "ref": "sources/stress_STD.json",
+      "revision": "01",
+      "sha256": "c72ef87504da9ccfb3f2bf609b02a053b084710744987ffc0bb9f212c6a234b1"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-005 &nbsp; Disposizione simulata</span>
+    <span class="muted">ENG.CM → CLDB</span></summary>
+    <div class="inset" id="X21-005"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-004">X21-004</a></p>
+    <pre tabindex="0" aria-label="Evento X21-005 in JSON" data-event="X21-005">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-005",
+  "kind": "DISPOSITION",
+  "msns": [
+    "001",
+    "002",
+    "003"
+  ],
+  "parents": [
+    {
+      "id": "X21-004",
+      "sha256": "f39a7498f1f902b33c20bf9f7e8ca9b8bf70249c216711495237dd55ba05d8d7"
+    }
+  ],
+  "payload": {
+    "choice": "STACK-I",
+    "purpose": "AUTHORISE_DRAFT_ONLY",
+    "record": "SIM-CM-STD",
+    "rejected": [
+      "STACK-L"
+    ]
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "ENG.CM",
+  "series": "STD",
+  "sha256": "07d2bde3be8d3137354544973fed111712c0170ba62e4f64c97bf41ccf1f9fa6",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_STD.json",
+      "revision": "01",
+      "sha256": "adb0b8bd9314d33f557c8c7617b0529b2a4b94ecc4f8d7e3dbc5230d702fc6c4"
+    },
+    {
+      "ref": "sources/catalog_STD.json",
+      "revision": "01",
+      "sha256": "c527448e386ca3e4774abe8870401c5cccc6ccc505f7d81e04ffad396dc6a6ac"
+    },
+    {
+      "ref": "sources/plm_STD.json",
+      "revision": "01",
+      "sha256": "4cde5a05effa817216c6b8ee073ab6c61507a06dd00953867e4d50ae554cd0ad"
+    },
+    {
+      "ref": "sources/stress_STD.json",
+      "revision": "01",
+      "sha256": "c72ef87504da9ccfb3f2bf609b02a053b084710744987ffc0bb9f212c6a234b1"
+    },
+    {
+      "ref": "sources/disposition_STD.json",
+      "revision": "02",
+      "sha256": "6f14bf02e6ce06185f2a8f1f10b697c57a8ef371666e6cd094c81f67f5592e07"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-006 &nbsp; Richiesta di bozza</span>
+    <span class="muted">ENG.CM → CSDB</span></summary>
+    <div class="inset" id="X21-006"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-005">X21-005</a> · <a class="ref" href="#X21-003">X21-003</a></p>
+    <pre tabindex="0" aria-label="Evento X21-006 in JSON" data-event="X21-006">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-006",
+  "kind": "DRAFT_REQUEST",
+  "msns": [
+    "001",
+    "002",
+    "003"
+  ],
+  "parents": [
+    {
+      "id": "X21-005",
+      "sha256": "07d2bde3be8d3137354544973fed111712c0170ba62e4f64c97bf41ccf1f9fa6"
+    },
+    {
+      "id": "X21-003",
+      "sha256": "13139da160af9142169bef0a2d4e68fa5117b9f90644415a2e17b8db101ae8b2"
+    }
+  ],
+  "payload": {
+    "assessment": "X21-003",
+    "choice": "STACK-I",
+    "interface": "CAB-STD",
+    "load_path": {
+      "mode": "NHA",
+      "nha": {
+        "id": "FRM-2150-01",
+        "name": "cooling pack mounting frame",
+        "occurrence": "PACK-01-FRAME-A",
+        "revision": "01"
+      },
+      "part_of": "SIM-PLM-2150-A",
+      "receiver": {
+        "id": "FRM-2150-01",
+        "name": "cooling pack mounting frame",
+        "occurrence": "PACK-01-FRAME-A",
+        "revision": "01"
+      },
+      "rule": "SAT-X21-NHA-001",
+      "sentences": [
+        "The cooling pack mounting frame is the next higher assembly (NHA) of the support.",
+        "The support transfers the cooling pack loads to the NHA."
+      ],
+      "subject": {
+        "id": "SUP-I",
+        "name": "cooling pack support",
+        "occurrence": "PACK-01-SUPPORT-A",
+        "revision": "01"
+      },
+      "transfers_load_to": "SIM-STRESS-2150-A"
+    },
+    "part_number": "SIM-2150-682",
+    "record": "SIM-CM-STD",
+    "state": "DRAFT",
+    "support": "SUP-I",
+    "topics": [
+      "21-50",
+      "21-90"
+    ]
+  },
+  "publish": false,
+  "receiver": "CSDB",
+  "sender": "ENG.CM",
+  "series": "STD",
+  "sha256": "de9449017c52a4859d91090fadf4a7fac963e73e4b0e9cf8ce9609f99b0b3f3e",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_STD.json",
+      "revision": "01",
+      "sha256": "adb0b8bd9314d33f557c8c7617b0529b2a4b94ecc4f8d7e3dbc5230d702fc6c4"
+    },
+    {
+      "ref": "sources/catalog_STD.json",
+      "revision": "01",
+      "sha256": "c527448e386ca3e4774abe8870401c5cccc6ccc505f7d81e04ffad396dc6a6ac"
+    },
+    {
+      "ref": "sources/plm_STD.json",
+      "revision": "01",
+      "sha256": "4cde5a05effa817216c6b8ee073ab6c61507a06dd00953867e4d50ae554cd0ad"
+    },
+    {
+      "ref": "sources/stress_STD.json",
+      "revision": "01",
+      "sha256": "c72ef87504da9ccfb3f2bf609b02a053b084710744987ffc0bb9f212c6a234b1"
+    },
+    {
+      "ref": "sources/disposition_STD.json",
+      "revision": "02",
+      "sha256": "6f14bf02e6ce06185f2a8f1f10b697c57a8ef371666e6cd094c81f67f5592e07"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-007 &nbsp; Ricevuta delle bozze</span>
+    <span class="muted">CSDB → CLDB</span></summary>
+    <div class="inset" id="X21-007"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-006">X21-006</a></p>
+    <pre tabindex="0" aria-label="Evento X21-007 in JSON" data-event="X21-007">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-007",
+  "kind": "RECEIPT",
+  "msns": [
+    "001",
+    "002",
+    "003"
+  ],
+  "parents": [
+    {
+      "id": "X21-006",
+      "sha256": "de9449017c52a4859d91090fadf4a7fac963e73e4b0e9cf8ce9609f99b0b3f3e"
+    }
+  ],
+  "payload": {
+    "archived": [
+      {
+        "ref": "csdb/history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML",
+        "sha256": "6ef5d0554767bbc54283ec9548ad3dd8dbbeb92515c6be83da0ad5d696682157"
+      }
+    ],
+    "choice": "STACK-I",
+    "created": [
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML",
+        "sha256": "904934a97a820247f12da202a86b564664797fe003b20a79d1f4f62466bdac9e"
+      },
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML",
+        "sha256": "9e3c093767803ca90b1cbd69daf0afa71bd1aa8b8e133ac60007649e7ffbf90a"
+      },
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+        "sha256": "b02ef85d8af31e64dd6733a1ac79f0e924c4e5035475a6b302941ab6c6167cfe"
+      },
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML",
+        "sha256": "e0ca0c33c89cbc7536eec36862ec22dfe67f9cf9e28bb6a7a4ad8b27740f59c5"
+      }
+    ],
+    "request": "X21-006",
+    "retained": [
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML",
+        "sha256": "ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98"
+      }
+    ],
+    "status": "UNVERIFIED"
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "CSDB",
+  "series": "STD",
+  "sha256": "4f52437215d1f95eb5c124ac3fd8b6cff644128ff03b468e01123e7180dd8e54",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_STD.json",
+      "revision": "01",
+      "sha256": "adb0b8bd9314d33f557c8c7617b0529b2a4b94ecc4f8d7e3dbc5230d702fc6c4"
+    },
+    {
+      "ref": "sources/catalog_STD.json",
+      "revision": "01",
+      "sha256": "c527448e386ca3e4774abe8870401c5cccc6ccc505f7d81e04ffad396dc6a6ac"
+    },
+    {
+      "ref": "sources/plm_STD.json",
+      "revision": "01",
+      "sha256": "4cde5a05effa817216c6b8ee073ab6c61507a06dd00953867e4d50ae554cd0ad"
+    },
+    {
+      "ref": "sources/stress_STD.json",
+      "revision": "01",
+      "sha256": "c72ef87504da9ccfb3f2bf609b02a053b084710744987ffc0bb9f212c6a234b1"
+    },
+    {
+      "ref": "sources/disposition_STD.json",
+      "revision": "02",
+      "sha256": "6f14bf02e6ce06185f2a8f1f10b697c57a8ef371666e6cd094c81f67f5592e07"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+</div>
+<h3>CUSTOM</h3><div class="fold">
+<details><summary><span class="fileTitle">X21-008 &nbsp; Richiesta di modifica</span>
+    <span class="muted">ENG.CM → CLDB</span></summary>
+    <div class="inset" id="X21-008"><p class="txt">Eventi precedenti &nbsp; Origine della richiesta</p>
+    <pre tabindex="0" aria-label="Evento X21-008 in JSON" data-event="X21-008">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-008",
+  "kind": "CHANGE",
+  "msns": [
+    "004",
+    "005"
+  ],
+  "parents": [],
+  "payload": {
+    "baseline": "PACK-REF-00",
+    "interface": "CAB-ISO",
+    "objective": "MIN_FEASIBLE_BRACKET_MASS",
+    "request": "CR-002"
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "ENG.CM",
+  "series": "CUSTOM",
+  "sha256": "ab51377272e221c0d2384bc02b4a45a7ded481cf01983435e3e22fc1213a975a",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_CUSTOM.json",
+      "revision": "01",
+      "sha256": "d6e270ce995b744d61db79e9c4c7aeca21c4dc65448625d18e761e369b409e79"
+    },
+    {
+      "ref": "sources/catalog_CUSTOM.json",
+      "revision": "01",
+      "sha256": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474"
+    },
+    {
+      "ref": "sources/plm_CUSTOM.json",
+      "revision": "01",
+      "sha256": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf"
+    },
+    {
+      "ref": "sources/stress_CUSTOM.json",
+      "revision": "01",
+      "sha256": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-009 &nbsp; Riattivazione di STACK-L</span>
+    <span class="muted">CLDB → ENG.VV</span></summary>
+    <div class="inset" id="X21-009"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-008">X21-008</a> · <a class="ref" href="#X21-002">X21-002</a> · <a class="ref" href="#X21-005">X21-005</a></p>
+    <pre tabindex="0" aria-label="Evento X21-009 in JSON" data-event="X21-009">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-009",
+  "kind": "REACTIVATION",
+  "msns": [
+    "004",
+    "005"
+  ],
+  "parents": [
+    {
+      "id": "X21-008",
+      "sha256": "ab51377272e221c0d2384bc02b4a45a7ded481cf01983435e3e22fc1213a975a"
+    },
+    {
+      "id": "X21-002",
+      "sha256": "83a1eb241eafb97cbcaf59bd08c4340fb10a2b7449e50cfc0f7d2bdbe23e0b31"
+    },
+    {
+      "id": "X21-005",
+      "sha256": "07d2bde3be8d3137354544973fed111712c0170ba62e4f64c97bf41ccf1f9fa6"
+    }
+  ],
+  "payload": {
+    "action": "RECOMPUTE",
+    "blocker": "REQ-COMF-21-50-001",
+    "new_interface": "CAB-ISO",
+    "old_interface": "CAB-STD",
+    "old_margin_m_s2": -0.13812316944739395,
+    "original": "X21-002",
+    "stack": "STACK-L",
+    "stack_sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+  },
+  "publish": false,
+  "receiver": "ENG.VV",
+  "sender": "CLDB",
+  "series": "CUSTOM",
+  "sha256": "d810b52bdbbef7641abe6c00ac2bab648c4dbdd87c349f4e926e3c0a14801499",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_CUSTOM.json",
+      "revision": "01",
+      "sha256": "d6e270ce995b744d61db79e9c4c7aeca21c4dc65448625d18e761e369b409e79"
+    },
+    {
+      "ref": "sources/catalog_CUSTOM.json",
+      "revision": "01",
+      "sha256": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474"
+    },
+    {
+      "ref": "sources/plm_CUSTOM.json",
+      "revision": "01",
+      "sha256": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf"
+    },
+    {
+      "ref": "sources/stress_CUSTOM.json",
+      "revision": "01",
+      "sha256": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-010 &nbsp; Valutazione STACK-L</span>
+    <span class="muted">ENG.VV → CLDB</span></summary>
+    <div class="inset" id="X21-010"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-009">X21-009</a></p>
+    <pre tabindex="0" aria-label="Evento X21-010 in JSON" data-event="X21-010">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-010",
+  "kind": "ASSESSMENT",
+  "msns": [
+    "004",
+    "005"
+  ],
+  "parents": [
+    {
+      "id": "X21-009",
+      "sha256": "d810b52bdbbef7641abe6c00ac2bab648c4dbdd87c349f4e926e3c0a14801499"
+    }
+  ],
+  "payload": {
+    "context_sha256": "97e31a45e8f1d749b57490f650eaf46b146d23d956b4cfaa1c7df5ff2c29d250",
+    "design_key": "G1-1010101001",
+    "failed": 0,
+    "frequency_hz": 45,
+    "interface": "CAB-ISO",
+    "layout": 597,
+    "margin_m_s2": 0.04804882230651206,
+    "mass_g": 155.68898968383712,
+    "peak_m_s2": 0.20195117769348794,
+    "response": {
+      "ref": "engineering/CUSTOM_STACK-L.json",
+      "sha256": "78640f382cfa2a16665df15519ab2338f707e5deb5807ff939f9d9b8dc3e40d6"
+    },
+    "rule_sha256": "2fe82c2b61480ea02fa2ac283aebf16f9790d67e5fdbcc1314eb730044a5cceb",
+    "stack": "STACK-L",
+    "stack_sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1",
+    "static_digest": "45359da55a03c28422b8b9685fe5eefafeae3e6d8834525ddf3009c50d8030bf",
+    "verdict": "PASS"
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "ENG.VV",
+  "series": "CUSTOM",
+  "sha256": "967959ba558eb0898976d7253c0ee595fa44212772b47871a59838c974a37b28",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_CUSTOM.json",
+      "revision": "01",
+      "sha256": "d6e270ce995b744d61db79e9c4c7aeca21c4dc65448625d18e761e369b409e79"
+    },
+    {
+      "ref": "sources/catalog_CUSTOM.json",
+      "revision": "01",
+      "sha256": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474"
+    },
+    {
+      "ref": "sources/plm_CUSTOM.json",
+      "revision": "01",
+      "sha256": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf"
+    },
+    {
+      "ref": "sources/stress_CUSTOM.json",
+      "revision": "01",
+      "sha256": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-011 &nbsp; Valutazione STACK-I</span>
+    <span class="muted">ENG.VV → CLDB</span></summary>
+    <div class="inset" id="X21-011"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-008">X21-008</a></p>
+    <pre tabindex="0" aria-label="Evento X21-011 in JSON" data-event="X21-011">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-011",
+  "kind": "ASSESSMENT",
+  "msns": [
+    "004",
+    "005"
+  ],
+  "parents": [
+    {
+      "id": "X21-008",
+      "sha256": "ab51377272e221c0d2384bc02b4a45a7ded481cf01983435e3e22fc1213a975a"
+    }
+  ],
+  "payload": {
+    "context_sha256": "f5df5cfa3a69e312fc121f3d018770a0dc51f987b69aac65283082a617d8c2f2",
+    "design_key": "G1-0101010101",
+    "failed": 0,
+    "frequency_hz": 45,
+    "interface": "CAB-ISO",
+    "layout": 682,
+    "margin_m_s2": 0.20389447721734139,
+    "mass_g": 162.63107090312144,
+    "peak_m_s2": 0.04610552278265863,
+    "response": {
+      "ref": "engineering/CUSTOM_STACK-I.json",
+      "sha256": "e105f211a3eb4c250da4c01e8d680c6ec07b2c78af1d16f57299f0e528644f7d"
+    },
+    "rule_sha256": "2fe82c2b61480ea02fa2ac283aebf16f9790d67e5fdbcc1314eb730044a5cceb",
+    "stack": "STACK-I",
+    "stack_sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744",
+    "static_digest": "f65f64d95a4614b0d41b0a7fe8b9d22ceb773f968318f8098e90c742450b991b",
+    "verdict": "PASS"
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "ENG.VV",
+  "series": "CUSTOM",
+  "sha256": "ac03ae7ad90cd19dd053edd42ba2c9a13fa852c60fbba27ed4e8af59a77ab8b0",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_CUSTOM.json",
+      "revision": "01",
+      "sha256": "d6e270ce995b744d61db79e9c4c7aeca21c4dc65448625d18e761e369b409e79"
+    },
+    {
+      "ref": "sources/catalog_CUSTOM.json",
+      "revision": "01",
+      "sha256": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474"
+    },
+    {
+      "ref": "sources/plm_CUSTOM.json",
+      "revision": "01",
+      "sha256": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf"
+    },
+    {
+      "ref": "sources/stress_CUSTOM.json",
+      "revision": "01",
+      "sha256": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-012 &nbsp; Proposta di riesame</span>
+    <span class="muted">CLDB → ENG.CM</span></summary>
+    <div class="inset" id="X21-012"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-010">X21-010</a> · <a class="ref" href="#X21-011">X21-011</a></p>
+    <pre tabindex="0" aria-label="Evento X21-012 in JSON" data-event="X21-012">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-012",
+  "kind": "REVIEW",
+  "msns": [
+    "004",
+    "005"
+  ],
+  "parents": [
+    {
+      "id": "X21-010",
+      "sha256": "967959ba558eb0898976d7253c0ee595fa44212772b47871a59838c974a37b28"
+    },
+    {
+      "id": "X21-011",
+      "sha256": "ac03ae7ad90cd19dd053edd42ba2c9a13fa852c60fbba27ed4e8af59a77ab8b0"
+    }
+  ],
+  "payload": {
+    "feasible": [
+      "STACK-L",
+      "STACK-I"
+    ],
+    "objective": "MIN_FEASIBLE_BRACKET_MASS",
+    "recommended": "STACK-L"
+  },
+  "publish": false,
+  "receiver": "ENG.CM",
+  "sender": "CLDB",
+  "series": "CUSTOM",
+  "sha256": "6900ffafbc64a99110cbe75014df7460ea8396e69e7b4837c5e130714a836266",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_CUSTOM.json",
+      "revision": "01",
+      "sha256": "d6e270ce995b744d61db79e9c4c7aeca21c4dc65448625d18e761e369b409e79"
+    },
+    {
+      "ref": "sources/catalog_CUSTOM.json",
+      "revision": "01",
+      "sha256": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474"
+    },
+    {
+      "ref": "sources/plm_CUSTOM.json",
+      "revision": "01",
+      "sha256": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf"
+    },
+    {
+      "ref": "sources/stress_CUSTOM.json",
+      "revision": "01",
+      "sha256": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-013 &nbsp; Disposizione simulata</span>
+    <span class="muted">ENG.CM → CLDB</span></summary>
+    <div class="inset" id="X21-013"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-012">X21-012</a></p>
+    <pre tabindex="0" aria-label="Evento X21-013 in JSON" data-event="X21-013">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-013",
+  "kind": "DISPOSITION",
+  "msns": [
+    "004",
+    "005"
+  ],
+  "parents": [
+    {
+      "id": "X21-012",
+      "sha256": "6900ffafbc64a99110cbe75014df7460ea8396e69e7b4837c5e130714a836266"
+    }
+  ],
+  "payload": {
+    "choice": "STACK-L",
+    "purpose": "AUTHORISE_DRAFT_ONLY",
+    "record": "SIM-CM-CUSTOM",
+    "rejected": []
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "ENG.CM",
+  "series": "CUSTOM",
+  "sha256": "b91c5137d0114ad97321987cd23e0729a30cdb7b676c5e55b5cd7e667c0b69ac",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_CUSTOM.json",
+      "revision": "01",
+      "sha256": "d6e270ce995b744d61db79e9c4c7aeca21c4dc65448625d18e761e369b409e79"
+    },
+    {
+      "ref": "sources/catalog_CUSTOM.json",
+      "revision": "01",
+      "sha256": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474"
+    },
+    {
+      "ref": "sources/plm_CUSTOM.json",
+      "revision": "01",
+      "sha256": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf"
+    },
+    {
+      "ref": "sources/stress_CUSTOM.json",
+      "revision": "01",
+      "sha256": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+    },
+    {
+      "ref": "sources/disposition_CUSTOM.json",
+      "revision": "02",
+      "sha256": "9df49d409e07e91c2b2626fe5c59cd509c1d9ae62fafa96d6b081dde504d91cf"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-014 &nbsp; Richiesta di bozza</span>
+    <span class="muted">ENG.CM → CSDB</span></summary>
+    <div class="inset" id="X21-014"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-013">X21-013</a> · <a class="ref" href="#X21-010">X21-010</a></p>
+    <pre tabindex="0" aria-label="Evento X21-014 in JSON" data-event="X21-014">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-014",
+  "kind": "DRAFT_REQUEST",
+  "msns": [
+    "004",
+    "005"
+  ],
+  "parents": [
+    {
+      "id": "X21-013",
+      "sha256": "b91c5137d0114ad97321987cd23e0729a30cdb7b676c5e55b5cd7e667c0b69ac"
+    },
+    {
+      "id": "X21-010",
+      "sha256": "967959ba558eb0898976d7253c0ee595fa44212772b47871a59838c974a37b28"
+    }
+  ],
+  "payload": {
+    "assessment": "X21-010",
+    "choice": "STACK-L",
+    "interface": "CAB-ISO",
+    "load_path": {
+      "mode": "NAMED_RECEIVER",
+      "nha": {
+        "id": "ASSY-2150-02",
+        "name": "cooling pack installation assembly",
+        "occurrence": "PACK-01-INSTALL-B",
+        "revision": "01"
+      },
+      "part_of": "SIM-PLM-2150-B",
+      "receiver": {
+        "id": "XBM-5300-02",
+        "name": "cabin floor crossbeam",
+        "occurrence": "FLOOR-01-XBEAM-B",
+        "revision": "01"
+      },
+      "rule": "SAT-X21-NHA-001",
+      "sentences": [
+        "The support transfers the cooling pack loads to the cabin floor crossbeam."
+      ],
+      "subject": {
+        "id": "SUP-L",
+        "name": "cooling pack support",
+        "occurrence": "PACK-01-SUPPORT-B",
+        "revision": "01"
+      },
+      "transfers_load_to": "SIM-STRESS-2150-B"
+    },
+    "part_number": "SIM-2150-597",
+    "record": "SIM-CM-CUSTOM",
+    "state": "DRAFT",
+    "support": "SUP-L",
+    "topics": [
+      "21-50",
+      "21-90"
+    ]
+  },
+  "publish": false,
+  "receiver": "CSDB",
+  "sender": "ENG.CM",
+  "series": "CUSTOM",
+  "sha256": "751d99f5b919f21c51eb99778a867f8709395a0f9303c6e609accfc8bd06a75e",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_CUSTOM.json",
+      "revision": "01",
+      "sha256": "d6e270ce995b744d61db79e9c4c7aeca21c4dc65448625d18e761e369b409e79"
+    },
+    {
+      "ref": "sources/catalog_CUSTOM.json",
+      "revision": "01",
+      "sha256": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474"
+    },
+    {
+      "ref": "sources/plm_CUSTOM.json",
+      "revision": "01",
+      "sha256": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf"
+    },
+    {
+      "ref": "sources/stress_CUSTOM.json",
+      "revision": "01",
+      "sha256": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+    },
+    {
+      "ref": "sources/disposition_CUSTOM.json",
+      "revision": "02",
+      "sha256": "9df49d409e07e91c2b2626fe5c59cd509c1d9ae62fafa96d6b081dde504d91cf"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+<details><summary><span class="fileTitle">X21-015 &nbsp; Ricevuta delle bozze</span>
+    <span class="muted">CSDB → CLDB</span></summary>
+    <div class="inset" id="X21-015"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-014">X21-014</a></p>
+    <pre tabindex="0" aria-label="Evento X21-015 in JSON" data-event="X21-015">{
+  "contract": "S-ATLAS/X21/0.2.0",
+  "id": "X21-015",
+  "kind": "RECEIPT",
+  "msns": [
+    "004",
+    "005"
+  ],
+  "parents": [
+    {
+      "id": "X21-014",
+      "sha256": "751d99f5b919f21c51eb99778a867f8709395a0f9303c6e609accfc8bd06a75e"
+    }
+  ],
+  "payload": {
+    "archived": [
+      {
+        "ref": "csdb/history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML",
+        "sha256": "42fbc2b6d0fe79b1a4e6ce6ce59506499970c9d40c6930d2adcb23f3eb5113bb"
+      },
+      {
+        "ref": "csdb/history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML",
+        "sha256": "904934a97a820247f12da202a86b564664797fe003b20a79d1f4f62466bdac9e"
+      }
+    ],
+    "choice": "STACK-L",
+    "created": [
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML",
+        "sha256": "666ab5f9e0cf325b8ca959c265374e5e0b01375ebfd17bead8b891a1d0451bba"
+      },
+      {
+        "ref": "csdb/current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+        "sha256": "f0254806bfda324b7f4c6e6ea4aeef026e158af068edf20984496074136f89e7"
+      },
+      {
+        "ref": "csdb/current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML",
+        "sha256": "bf2b6c09dd06f4f9bfca8fcf6109e935e55544a7691a8b1040a7ab4c8730d82b"
+      }
+    ],
+    "request": "X21-014",
+    "retained": [
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML",
+        "sha256": "9e3c093767803ca90b1cbd69daf0afa71bd1aa8b8e133ac60007649e7ffbf90a"
+      },
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML",
+        "sha256": "ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98"
+      },
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+        "sha256": "b02ef85d8af31e64dd6733a1ac79f0e924c4e5035475a6b302941ab6c6167cfe"
+      },
+      {
+        "ref": "csdb/current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML",
+        "sha256": "e0ca0c33c89cbc7536eec36862ec22dfe67f9cf9e28bb6a7a4ad8b27740f59c5"
+      }
+    ],
+    "status": "UNVERIFIED"
+  },
+  "publish": false,
+  "receiver": "CLDB",
+  "sender": "CSDB",
+  "series": "CUSTOM",
+  "sha256": "ed50b1b2d004b044d3ec072140d584b8864533383d7c658bb292db4f34cd8778",
+  "simulation": true,
+  "sources": [
+    {
+      "ref": "sources/baseline.json",
+      "revision": "00",
+      "sha256": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0"
+    },
+    {
+      "ref": "sources/comfort_requirement.json",
+      "revision": "01",
+      "sha256": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b"
+    },
+    {
+      "ref": "sources/static.json",
+      "revision": "01",
+      "sha256": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99"
+    },
+    {
+      "ref": "sources/dynamics.json",
+      "revision": "01",
+      "sha256": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce"
+    },
+    {
+      "ref": "sources/stack_L.json",
+      "revision": "01",
+      "sha256": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1"
+    },
+    {
+      "ref": "sources/stack_I.json",
+      "revision": "01",
+      "sha256": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744"
+    },
+    {
+      "ref": "sources/cabin_CUSTOM.json",
+      "revision": "01",
+      "sha256": "d6e270ce995b744d61db79e9c4c7aeca21c4dc65448625d18e761e369b409e79"
+    },
+    {
+      "ref": "sources/catalog_CUSTOM.json",
+      "revision": "01",
+      "sha256": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474"
+    },
+    {
+      "ref": "sources/plm_CUSTOM.json",
+      "revision": "01",
+      "sha256": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf"
+    },
+    {
+      "ref": "sources/stress_CUSTOM.json",
+      "revision": "01",
+      "sha256": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+    },
+    {
+      "ref": "sources/disposition_CUSTOM.json",
+      "revision": "02",
+      "sha256": "9df49d409e07e91c2b2626fe5c59cd509c1d9ae62fafa96d6b081dde504d91cf"
+    }
+  ],
+  "write_back": false
+}</pre></div></details>
+</div>
+</section><footer><span>S-ATLAS/X21/0.2.0 &nbsp; · &nbsp; 124 punti di calcolo &nbsp; · &nbsp; Uso dimostrativo</span>
+<a href="#inizio">Torna all’inizio ↑</a></footer></div></main></body></html>

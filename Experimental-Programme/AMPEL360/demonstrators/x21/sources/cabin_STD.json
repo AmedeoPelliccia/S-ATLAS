@@ -1,0 +1,21 @@
+{
+  "id": "OPT-STD",
+  "inherited_static": "STATIC-G1-A",
+  "msns": [
+    "001",
+    "002",
+    "003"
+  ],
+  "objective": "MIN_FEASIBLE_BRACKET_MASS",
+  "profile": {
+    "floor_c_Ns_m": 2200.0,
+    "floor_k_N_m": 4000000.0,
+    "floor_modal_mass_kg": 60.0,
+    "id": "CAB-STD",
+    "revision": "01"
+  },
+  "reason": "Reference cabin",
+  "request": "CR-001",
+  "revision": "01",
+  "series": "STD"
+}

@@ -1,0 +1,667 @@
+{
+  "python": "3.13.2",
+  "platform": "Windows-11-10.0.26320-SP0",
+  "numpy": "2.4.6",
+  "sklearn": "1.6.1",
+  "scipy": "1.15.2",
+  "generator_seed": 2150,
+  "profiles": 80,
+  "train_profiles": 60,
+  "steps": 24,
+  "step_h": 0.08333333333333333,
+  "fields": [
+    "dry_air_kg_s",
+    "inlet_degC",
+    "humidity_g_per_kg_dry_air",
+    "synthetic_input_kW"
+  ],
+  "data_sha256": "ffaabe5201b80445798a104416e219273a17b29cc6094c4a7f04d7dc629b0ceb",
+  "test_count": 480,
+  "cases": {
+    "missing": {
+      "mlp": {
+        "power_mae_kW": {
+          "mean": 2.0068629715766915,
+          "sd": 0.01025992872830687,
+          "minimum": 1.987097105374687,
+          "maximum": 2.0241366539593857
+        },
+        "profile_energy_mae_kWh": {
+          "mean": 3.874069259127669,
+          "sd": 0.020961239213891064,
+          "minimum": 3.8371653665780308,
+          "maximum": 3.9067358543557917
+        }
+      },
+      "test_coverage": 1.0,
+      "mean_pointwise_seed_sd_kW": 0.06502341387249204,
+      "seed_0_replay_equal": true,
+      "repeat_check": {
+        "weights": "98f4d470096f44a338583c9a16cc2b38e0b33dba4151cec2f7257c54e1253360",
+        "predictions": "25ca9d6fd5eca8fe09997998a34dd2e53985291bd82792752ab2ed1b659254e1",
+        "iterations": 26,
+        "warnings": []
+      },
+      "linear": {
+        "power_mae_kW": 2.14063847994822,
+        "profile_energy_mae_kWh": 4.196435790972227
+      },
+      "fixed_formula": {
+        "power_mae_kW": 2.1918566726338526,
+        "profile_energy_mae_kWh": 4.288821174060731
+      },
+      "seeds": [
+        {
+          "seed": 0,
+          "weights": "98f4d470096f44a338583c9a16cc2b38e0b33dba4151cec2f7257c54e1253360",
+          "predictions": "25ca9d6fd5eca8fe09997998a34dd2e53985291bd82792752ab2ed1b659254e1",
+          "iterations": 26,
+          "warnings": [],
+          "power_mae_kW": 2.0027549484820435,
+          "profile_energy_mae_kWh": 3.872727621590284
+        },
+        {
+          "seed": 1,
+          "weights": "2b9e6a3e97f6efa6467d12942c05d4ddd2d468e4197fadd62979165c0eb8b200",
+          "predictions": "0d0535884026f8c01a1b284fb7a2fe44a27d3b5e8ff9e5423f2a2a18e51ce42e",
+          "iterations": 41,
+          "warnings": [],
+          "power_mae_kW": 2.022584918541033,
+          "profile_energy_mae_kWh": 3.902766834975215
+        },
+        {
+          "seed": 2,
+          "weights": "ab38365831574b1fd092bdfafeb2efa60b5224e29e260268122a9f2b80b4c604",
+          "predictions": "fca6f8164a4cbb8244b0ddf6dcc53a0b2fe40764f1e641e5c89bcb3504895b01",
+          "iterations": 76,
+          "warnings": [],
+          "power_mae_kW": 1.9966573942330461,
+          "profile_energy_mae_kWh": 3.842587594701579
+        },
+        {
+          "seed": 3,
+          "weights": "d84259280d7bc7eb7a42b69ba449a77a0d9a8daa2b7c3f44cc15eb83b4cbb733",
+          "predictions": "d387dfe1ad3741d019565214852aa7004dbc86a7f2f61b64c90709e335a93563",
+          "iterations": 36,
+          "warnings": [],
+          "power_mae_kW": 2.0123414610261547,
+          "profile_energy_mae_kWh": 3.8827778348631576
+        },
+        {
+          "seed": 4,
+          "weights": "ec01b2b34f4cf1a63b4ee3a29b574a5dc0aa0c7f7467a2c38b28f7a8f5538a4b",
+          "predictions": "c7f576266f8c476ba32a6da4c6c35f00bd09a2033df83459f9f7537f26922caf",
+          "iterations": 19,
+          "warnings": [],
+          "power_mae_kW": 1.997835021031014,
+          "profile_energy_mae_kWh": 3.8507094082858897
+        },
+        {
+          "seed": 5,
+          "weights": "3ca92bb76196fa0d99d86f610c632a0871074cb84a6a2e63ce5d4929d8e44cab",
+          "predictions": "f08658da00957722f973e630c11202972cab3538256ed46772a1cd2af0ac5b6b",
+          "iterations": 26,
+          "warnings": [],
+          "power_mae_kW": 2.0046618378450667,
+          "profile_energy_mae_kWh": 3.8713822805073534
+        },
+        {
+          "seed": 6,
+          "weights": "6ef4b2727b235d6b38fd7764a12d0b5f9eafe43ad26da9217c23ecf3fc36272a",
+          "predictions": "1d21fc2a7e4f43d6c7a126178a20908e44ee4db829ffa9ccd3443e7c71204b44",
+          "iterations": 31,
+          "warnings": [],
+          "power_mae_kW": 1.9951344498246801,
+          "profile_energy_mae_kWh": 3.8471303971395314
+        },
+        {
+          "seed": 7,
+          "weights": "31b0476554c8b4146ebcde5ab0f605de6d1d74ceac9fbd013c2d204efb548592",
+          "predictions": "59feeb3f0efafd5be3662b0346268713eed099b8239a1ee6b7d930de080270af",
+          "iterations": 30,
+          "warnings": [],
+          "power_mae_kW": 1.9975848228009112,
+          "profile_energy_mae_kWh": 3.855809376575926
+        },
+        {
+          "seed": 8,
+          "weights": "c054674559dedfbec09ee727724dadccdb7cbddadd6eed1e00f9dd101281fcd3",
+          "predictions": "f75884405986f6f77032c8c00729700c18750345ecd123efe5d4d0f0f7b16a4c",
+          "iterations": 30,
+          "warnings": [],
+          "power_mae_kW": 2.0193053506478766,
+          "profile_energy_mae_kWh": 3.9067358543557917
+        },
+        {
+          "seed": 9,
+          "weights": "bbb139bfd54c5c495c2ba331a20163aa53ec21f85896f49ecdcd4a076e3acf27",
+          "predictions": "5a99a3805ee2a2a411f52602ced420e339805a03ec60641288a0ae4c4eeb9595",
+          "iterations": 54,
+          "warnings": [],
+          "power_mae_kW": 1.987097105374687,
+          "profile_energy_mae_kWh": 3.8371653665780308
+        },
+        {
+          "seed": 10,
+          "weights": "37ee0b9d4986e2cf6eb41b0df62f8e90e3710e002e3edad67587ccd5de78e4a0",
+          "predictions": "bd471c96005bb73feeb23c05a36b0d483e72aa3c5f9d7bf2bd99d9c0727e267b",
+          "iterations": 23,
+          "warnings": [],
+          "power_mae_kW": 2.0024070490269685,
+          "profile_energy_mae_kWh": 3.8607895997173953
+        },
+        {
+          "seed": 11,
+          "weights": "e7ca751e8c45bac291bf2aa3bf87bae44e249486096c7be0fd9892ee9f757934",
+          "predictions": "7ee4af104e16755b302fd7b5ce7f0aef99adf8e697447d342a7229d5c885f271",
+          "iterations": 35,
+          "warnings": [],
+          "power_mae_kW": 2.0128986836691114,
+          "profile_energy_mae_kWh": 3.8872407683915995
+        },
+        {
+          "seed": 12,
+          "weights": "c47bf6a38d7bb0a3de81a6bcd90ac823a0450b3cbf178fb75591e9afaf025e32",
+          "predictions": "c325194113db07b6bb4e3e7aaeebb3172ae434ff7a23fc39a19d18bd463c03ec",
+          "iterations": 39,
+          "warnings": [],
+          "power_mae_kW": 2.0241366539593857,
+          "profile_energy_mae_kWh": 3.9026778497432333
+        },
+        {
+          "seed": 13,
+          "weights": "a539eb6941a449772458a21e03450f1cd7b2cf70a4e64306a037d469c477516a",
+          "predictions": "1b8f3bdfaa7708fd459ba464a2392ef0a8d17b28396e3cb9e72e0ef8b9508607",
+          "iterations": 45,
+          "warnings": [],
+          "power_mae_kW": 2.0193539022570115,
+          "profile_energy_mae_kWh": 3.892470897734909
+        },
+        {
+          "seed": 14,
+          "weights": "ac1784edeb763a1db34d884a6cb961552ad8b5da006e851e1c8944c3e4276723",
+          "predictions": "a2464b4e3f4aa873f917a551a116f80d3e816c23868e660f0f4a67fc36f8db01",
+          "iterations": 31,
+          "warnings": [],
+          "power_mae_kW": 1.9967138003220424,
+          "profile_energy_mae_kWh": 3.8618576077612863
+        },
+        {
+          "seed": 15,
+          "weights": "35944301dbdbb569f956f005473dfa067e43ae35b515b4db14d4e214ffbf41b7",
+          "predictions": "90c07d84ac4c918e4f4f3a2598b279be9baf67148771fe5f063de7473b11bb29",
+          "iterations": 27,
+          "warnings": [],
+          "power_mae_kW": 2.0054263147580795,
+          "profile_energy_mae_kWh": 3.877152853043777
+        },
+        {
+          "seed": 16,
+          "weights": "c381f3d49fd2717ad6590bd42f48166d58caa13a4fcd186ccb359d1b02f464b7",
+          "predictions": "ae7b10579752b27e8d4d5ec81b34fa6d93fd57bc238a1d7359fcfe72354dd289",
+          "iterations": 25,
+          "warnings": [],
+          "power_mae_kW": 2.0151376069399314,
+          "profile_energy_mae_kWh": 3.8960582688987615
+        },
+        {
+          "seed": 17,
+          "weights": "7c37122f0481596f7ebc1beda91ff10f6312a3aab77755d988a9728e1add512d",
+          "predictions": "d3289727ab4c1badda7fb14e88a29bfadf3500c9f4120f90a8924af550383642",
+          "iterations": 34,
+          "warnings": [],
+          "power_mae_kW": 2.014450938957033,
+          "profile_energy_mae_kWh": 3.889507585866807
+        },
+        {
+          "seed": 18,
+          "weights": "511d11d92819841f8ae412159d76150c54c1917f2454bf4bded3a79e199e5768",
+          "predictions": "3bcfa6c03f4f66e875d8f076b26a5d8760072c6bfe7f79c3e6fc54ac5e895aba",
+          "iterations": 27,
+          "warnings": [],
+          "power_mae_kW": 2.005082455724317,
+          "profile_energy_mae_kWh": 3.874929264290972
+        },
+        {
+          "seed": 19,
+          "weights": "4fee533528b533ae9f1830d3397595cef6fdc2f9d2640cadcddcd377ee19b9c1",
+          "predictions": "64e57c35279917624d3729f87a7550e67aa16216f15efeaccd290bd93bc246a4",
+          "iterations": 34,
+          "warnings": [],
+          "power_mae_kW": 2.0056947161134304,
+          "profile_energy_mae_kWh": 3.8689079175318914
+        }
+      ]
+    },
+    "mislinked": {
+      "mlp": {
+        "power_mae_kW": {
+          "mean": 2.231428927637679,
+          "sd": 0.028410847517462347,
+          "minimum": 2.1694849198582866,
+          "maximum": 2.3025637183460543
+        },
+        "profile_energy_mae_kWh": {
+          "mean": 4.27525601851778,
+          "sd": 0.05240733133127757,
+          "minimum": 4.13812563129858,
+          "maximum": 4.3660254263090765
+        }
+      },
+      "test_coverage": 1.0,
+      "mean_pointwise_seed_sd_kW": 0.30449321924353734,
+      "seed_0_replay_equal": true,
+      "repeat_check": {
+        "weights": "276e829675d7150ae6b9628a20e0d319271892098c4869786430224d5b4fffb9",
+        "predictions": "4465ed7d3340098756cefaa1a1a3f5ffd4a5d489c3f128b2385546fb147bf38c",
+        "iterations": 323,
+        "warnings": []
+      },
+      "linear": {
+        "power_mae_kW": 2.165163254901342,
+        "profile_energy_mae_kWh": 4.254372915245559
+      },
+      "fixed_formula": {
+        "power_mae_kW": 2.227193466291358,
+        "profile_energy_mae_kWh": 4.188377281932999
+      },
+      "seeds": [
+        {
+          "seed": 0,
+          "weights": "276e829675d7150ae6b9628a20e0d319271892098c4869786430224d5b4fffb9",
+          "predictions": "4465ed7d3340098756cefaa1a1a3f5ffd4a5d489c3f128b2385546fb147bf38c",
+          "iterations": 323,
+          "warnings": [],
+          "power_mae_kW": 2.1694849198582866,
+          "profile_energy_mae_kWh": 4.13812563129858
+        },
+        {
+          "seed": 1,
+          "weights": "f910702f4b58888822581c38f154d4a29542cbce45bde38ab200fbd79d4cd1e5",
+          "predictions": "8140e9a60e189b9c24212d60f36d0986c38e589cd0e733b33e7a1437fea5c8e0",
+          "iterations": 159,
+          "warnings": [],
+          "power_mae_kW": 2.24420612808605,
+          "profile_energy_mae_kWh": 4.308277203168448
+        },
+        {
+          "seed": 2,
+          "weights": "0c0182615ccaff266f9f30616c6c85bc3aff45e83cd20275aac1a0cfb456eefb",
+          "predictions": "ae5d8e4d359001c50439e719a3bdac2b9a84fc5837882b9f9c3f3b1c1b1462bf",
+          "iterations": 328,
+          "warnings": [],
+          "power_mae_kW": 2.208445257154446,
+          "profile_energy_mae_kWh": 4.243469404509662
+        },
+        {
+          "seed": 3,
+          "weights": "5cd66de08ce8ecde71dae0c79f2007795e405383e0ef426ddacb81b1929a4bee",
+          "predictions": "5139e60a5a25618fbe72f64eb91c5a5e51ee3c391f321a3762c51062e1da3a81",
+          "iterations": 161,
+          "warnings": [],
+          "power_mae_kW": 2.2575553590857904,
+          "profile_energy_mae_kWh": 4.349930188513448
+        },
+        {
+          "seed": 4,
+          "weights": "63ad4dfd60510f7cd5d1de9b007f486d4c94f9d340247890b45320cc7b90fb9b",
+          "predictions": "9b891f42d6a3dd221adab40d105ba839677e16b3b16cda54c9bbdb9415c833ae",
+          "iterations": 97,
+          "warnings": [],
+          "power_mae_kW": 2.215629353332313,
+          "profile_energy_mae_kWh": 4.268550799724967
+        },
+        {
+          "seed": 5,
+          "weights": "164e0ce551b15fdadf6328ca96ae03d3a5fb5e634eccd4a3831effa54360f74d",
+          "predictions": "1ec9b463aa68e33b66d1de16dceb66d63b918e3add3a23c9446416a550c08962",
+          "iterations": 272,
+          "warnings": [],
+          "power_mae_kW": 2.228755431233288,
+          "profile_energy_mae_kWh": 4.261722170102785
+        },
+        {
+          "seed": 6,
+          "weights": "0bff6ef7519fd7a17cd555de21bd714d1a20b5f6ebf5fd12ad9af1fa4d62685e",
+          "predictions": "d07ac45c38f224d321aca234a13f40ebde0065e40102021bf1997a14e1cd31ad",
+          "iterations": 115,
+          "warnings": [],
+          "power_mae_kW": 2.2549531739189783,
+          "profile_energy_mae_kWh": 4.3161843032377325
+        },
+        {
+          "seed": 7,
+          "weights": "8be3e438692a3dfff5d45871f5daf09b5540a465148505226caa9b582de8086a",
+          "predictions": "add55c72080bdc7c093640a702fc1fbda4d27b3bddb4b757555f283bb806cbcd",
+          "iterations": 283,
+          "warnings": [],
+          "power_mae_kW": 2.2512517409399346,
+          "profile_energy_mae_kWh": 4.288744227768625
+        },
+        {
+          "seed": 8,
+          "weights": "238827db5f225a43f48a8d41d177531bbccff5dde166d9d8eb01c8b54359ecce",
+          "predictions": "5895e289938dd4e1342f4431349d49914909f8c3bede687a1f7119865dc2f693",
+          "iterations": 198,
+          "warnings": [],
+          "power_mae_kW": 2.266166936925259,
+          "profile_energy_mae_kWh": 4.303382237691524
+        },
+        {
+          "seed": 9,
+          "weights": "9ed3e1af73d322594a2e642eef45f60df5608180c27726acd3ed0aa57595a104",
+          "predictions": "e2a9a4a45b921e1d52545099c4326ada92bc5b0ad29276da8130d0b1e785e483",
+          "iterations": 141,
+          "warnings": [],
+          "power_mae_kW": 2.2493024077137838,
+          "profile_energy_mae_kWh": 4.317387415202392
+        },
+        {
+          "seed": 10,
+          "weights": "0460d7d925a9180fe317c073f051851ccfcdba8ac6aa9b5f7b17486ebbb49e69",
+          "predictions": "a70a213a2d3944e0330a8c966caa9f4e355a470d019ab92f4e181ba391cbd49b",
+          "iterations": 117,
+          "warnings": [],
+          "power_mae_kW": 2.212947424111829,
+          "profile_energy_mae_kWh": 4.215917605409038
+        },
+        {
+          "seed": 11,
+          "weights": "7af57f2593df04e5ca4f632f93d9f7ee4832f50361b6c07235ee35e662ff87bf",
+          "predictions": "fed23557ea33f83e91463d0af8d30ca25285d15e77b7ab862980022a24fbefa8",
+          "iterations": 284,
+          "warnings": [],
+          "power_mae_kW": 2.3025637183460543,
+          "profile_energy_mae_kWh": 4.3660254263090765
+        },
+        {
+          "seed": 12,
+          "weights": "db33ff10fad16a48fa0cd4625df89e06d2aa7d5e19b23227868a0c0b4d4402da",
+          "predictions": "a20e0655f8fdfad60ff2d5c5e0dc31fe4d9221e54c9d70dcfce9ec2c1dd9febe",
+          "iterations": 129,
+          "warnings": [],
+          "power_mae_kW": 2.2414353376227636,
+          "profile_energy_mae_kWh": 4.33689256328281
+        },
+        {
+          "seed": 13,
+          "weights": "e2e29efc46a54f5edbbbc15b75c154e38c820797e25539fbd16152a6958a433e",
+          "predictions": "06ee196431e67373d83db464a646e16fe4003ddcbe6a2075d2b64eade67ec21c",
+          "iterations": 298,
+          "warnings": [],
+          "power_mae_kW": 2.222268830171634,
+          "profile_energy_mae_kWh": 4.2866240485072105
+        },
+        {
+          "seed": 14,
+          "weights": "51c8857760d4a75a3e1cd59ddc113634afe95194fea0a641e6cb2370df85c7ae",
+          "predictions": "09d9d924cb7c7d7c6df3641a1bc45a32b2fdb692a2cd503e40305cc95a04e09f",
+          "iterations": 414,
+          "warnings": [],
+          "power_mae_kW": 2.226397905799469,
+          "profile_energy_mae_kWh": 4.261980785161685
+        },
+        {
+          "seed": 15,
+          "weights": "76612fb50ff0c69aaabd9b25fbb0dbf17a386d1cb6dd1af16ab1e99b60f98f80",
+          "predictions": "49f34b2d08b7b73000f92b6fea30a726bae59e8eecae785d61986d0ea3d0df99",
+          "iterations": 214,
+          "warnings": [],
+          "power_mae_kW": 2.222037356666172,
+          "profile_energy_mae_kWh": 4.253072941472059
+        },
+        {
+          "seed": 16,
+          "weights": "e1a8bb36b92e6f1061f194d142a60fad8768f413853aea58786055e8cb4e4635",
+          "predictions": "9b3b6cb2b20dee9a7947101575cc29e840a2ed0c1fd726cdb00eec97a867bca0",
+          "iterations": 164,
+          "warnings": [],
+          "power_mae_kW": 2.212131888624461,
+          "profile_energy_mae_kWh": 4.244915065958246
+        },
+        {
+          "seed": 17,
+          "weights": "3efd58cefd0437ad9f95105b0fbe2fc4e1345b2612e41c7a83e0b7a05098def3",
+          "predictions": "9bf45d0c49e64cf73fe72e914ee06d1f3bf1b367aa3fe0a969d35c625f85beac",
+          "iterations": 227,
+          "warnings": [],
+          "power_mae_kW": 2.208941442733847,
+          "profile_energy_mae_kWh": 4.275992408016393
+        },
+        {
+          "seed": 18,
+          "weights": "20f7b9e479ff5b1f9816c675cda7db7257b2cb68b0b727fa436845c7d2492fbb",
+          "predictions": "1e018a0aff1a7b855a6c756a0906f8fa7a5c8322cff015fb9bb5a11cd2e980f7",
+          "iterations": 240,
+          "warnings": [],
+          "power_mae_kW": 2.2028188352837494,
+          "profile_energy_mae_kWh": 4.247432581675671
+        },
+        {
+          "seed": 19,
+          "weights": "077f4a4d1cc0c4f8646a2ea8aff18942af758e4dbecf7d6c0b1c260de0c1cb78",
+          "predictions": "699a69575d90331cb09aa225ebc780451a7e5e77cf727da01d0b9b57009c5de4",
+          "iterations": 224,
+          "warnings": [],
+          "power_mae_kW": 2.231285105145475,
+          "profile_energy_mae_kWh": 4.220493363345261
+        }
+      ]
+    },
+    "aligned": {
+      "mlp": {
+        "power_mae_kW": {
+          "mean": 0.2519073949367747,
+          "sd": 0.006832795109096029,
+          "minimum": 0.2345282799106709,
+          "maximum": 0.26584978669349657
+        },
+        "profile_energy_mae_kWh": {
+          "mean": 0.379950873227504,
+          "sd": 0.013955191475903116,
+          "minimum": 0.3532704680707637,
+          "maximum": 0.4063238983454808
+        }
+      },
+      "test_coverage": 1.0,
+      "mean_pointwise_seed_sd_kW": 0.06936370008651761,
+      "seed_0_replay_equal": true,
+      "repeat_check": {
+        "weights": "b991970af8cacf34fb02bfab9545a133d2b14c9428ecb82c168621a88e51050d",
+        "predictions": "438799fbc23c733e5f82d79c51c79bd9a331240c93b29f1b7bc4eba8d7512669",
+        "iterations": 64,
+        "warnings": []
+      },
+      "linear": {
+        "power_mae_kW": 0.5032918136960405,
+        "profile_energy_mae_kWh": 0.869870617704281
+      },
+      "fixed_formula": {
+        "power_mae_kW": 0.4197811018634806,
+        "profile_energy_mae_kWh": 0.7798679291221677
+      },
+      "seeds": [
+        {
+          "seed": 0,
+          "weights": "b991970af8cacf34fb02bfab9545a133d2b14c9428ecb82c168621a88e51050d",
+          "predictions": "438799fbc23c733e5f82d79c51c79bd9a331240c93b29f1b7bc4eba8d7512669",
+          "iterations": 64,
+          "warnings": [],
+          "power_mae_kW": 0.25609390159526196,
+          "profile_energy_mae_kWh": 0.38791255772346867
+        },
+        {
+          "seed": 1,
+          "weights": "d19d249ad7495858848fe97c4f8b2c6a9e13f77f8f49fbb13b6c8897398120dc",
+          "predictions": "d1ccead4df1963aae7e9365ffb62b3ed81d086fe307a459f28e7e15581cd388d",
+          "iterations": 70,
+          "warnings": [],
+          "power_mae_kW": 0.25336081162988505,
+          "profile_energy_mae_kWh": 0.37259891276944124
+        },
+        {
+          "seed": 2,
+          "weights": "909537bb1a8444c165ea0da4c73865b81ccf20a414898e5ff7fbed5f78d031d1",
+          "predictions": "1c4ee488147d0439f6ce21a5248025692cf99061b134ff04762a676529c5aa16",
+          "iterations": 76,
+          "warnings": [],
+          "power_mae_kW": 0.24842326940463047,
+          "profile_energy_mae_kWh": 0.3764890726583047
+        },
+        {
+          "seed": 3,
+          "weights": "47caebaa92052d23f3a3d25514b994414322b5c2e1b29588487e6b890e00d0b5",
+          "predictions": "d558d076b46c1aca9801ae5ec271c6bcb4cfbe4f5693813717014738c5e4eb56",
+          "iterations": 57,
+          "warnings": [],
+          "power_mae_kW": 0.2345282799106709,
+          "profile_energy_mae_kWh": 0.35350272932394555
+        },
+        {
+          "seed": 4,
+          "weights": "1eafd5a12460b66df927ffca579909b6d50b45751a069b8187e49eaf91816d5d",
+          "predictions": "7818d13858be45c023e36e0ef4c34950a004db520866906ecf33015bf5f6f6f6",
+          "iterations": 70,
+          "warnings": [],
+          "power_mae_kW": 0.256704388062692,
+          "profile_energy_mae_kWh": 0.39383297351144025
+        },
+        {
+          "seed": 5,
+          "weights": "2ffde4d583d9a8e02e18b2af8a8f15162a925d77e602d250d4b3c87a2d64402d",
+          "predictions": "1e2b9f12b14ee1f4431a3f8f76c7c0f5b61dab3f76127853a76a732955dca82c",
+          "iterations": 57,
+          "warnings": [],
+          "power_mae_kW": 0.2519760213920074,
+          "profile_energy_mae_kWh": 0.38813530325987755
+        },
+        {
+          "seed": 6,
+          "weights": "a33e581fc5ea6b4e2e72711d2c6d93c247d03a7411e6baf5c6943ff82bb3a272",
+          "predictions": "ec37b4ec748ccac3ec04ef34a028fc9d79c4d14e30b1e0ef1b51ad267e7ebc15",
+          "iterations": 75,
+          "warnings": [],
+          "power_mae_kW": 0.24299207987276997,
+          "profile_energy_mae_kWh": 0.3629082958290647
+        },
+        {
+          "seed": 7,
+          "weights": "221b733e93d1754ff544c471f1b0695b533fb2a230c30d6db8a6a3d1bbc2eb30",
+          "predictions": "73b5cf971185e45f8f4d6e17ef43ed21a66b97c5e5ce1eabc664fbf854cc8264",
+          "iterations": 63,
+          "warnings": [],
+          "power_mae_kW": 0.24769617544844594,
+          "profile_energy_mae_kWh": 0.37478939934415234
+        },
+        {
+          "seed": 8,
+          "weights": "4d909e6f3ae202df75f3e94ae9e465bc436518e80234ec2f05964abf0042ec61",
+          "predictions": "ec8d882632a9163d4b9509253714dda401c389ebe4c4f65b4189e72ee9ef910a",
+          "iterations": 43,
+          "warnings": [],
+          "power_mae_kW": 0.24879946822610197,
+          "profile_energy_mae_kWh": 0.3532704680707637
+        },
+        {
+          "seed": 9,
+          "weights": "8e27af3c761e35cb778b38f5f0911ac6536549badfc1fdebb9cd4f8ff76db590",
+          "predictions": "6ff208e6bf25fc2503397b6756f62da53efff447a4fe6be5ead38073153a5478",
+          "iterations": 59,
+          "warnings": [],
+          "power_mae_kW": 0.25317949449345245,
+          "profile_energy_mae_kWh": 0.3830500563262353
+        },
+        {
+          "seed": 10,
+          "weights": "5b1917cc8c2e085ff5a597380daa89048b9409f1945585dfa307376b78c8bc1b",
+          "predictions": "26f4b961119e0d750dd9c69e97fa63b384e08fcdf36c09479fd65926d74642dd",
+          "iterations": 44,
+          "warnings": [],
+          "power_mae_kW": 0.2522561895946357,
+          "profile_energy_mae_kWh": 0.38479785938729216
+        },
+        {
+          "seed": 11,
+          "weights": "340835b9609eb4b7e7779a3e27fc957c0810af22a5816a83e7e771808eb78343",
+          "predictions": "b8d43d8d7f50eeb8043bc8beb500589bbebfd6e28a50641dee61ca5cac488806",
+          "iterations": 47,
+          "warnings": [],
+          "power_mae_kW": 0.2520851041322361,
+          "profile_energy_mae_kWh": 0.38239694735536384
+        },
+        {
+          "seed": 12,
+          "weights": "b7f307b652272129be476909dc7adee6bb2488638b5763e187d1761d22658ae2",
+          "predictions": "728449e790d5365f2ff75df85681a95b9c755c18b58771bd448bfeba25ddcb50",
+          "iterations": 58,
+          "warnings": [],
+          "power_mae_kW": 0.24346863978120986,
+          "profile_energy_mae_kWh": 0.37750186726890633
+        },
+        {
+          "seed": 13,
+          "weights": "55d177b7d9a30db81a28f2bb221abcb64c17620480204c9f3fddaf96cad7f0e5",
+          "predictions": "c7d1b44b2f77ab979ac03e05f1991d526bea8f466811fb71ba6976a709a5a7f3",
+          "iterations": 76,
+          "warnings": [],
+          "power_mae_kW": 0.25202199569511446,
+          "profile_energy_mae_kWh": 0.3888084795843096
+        },
+        {
+          "seed": 14,
+          "weights": "fbd8ad5a1b398352a13544f87a61ebf483d38c1324800bab49cc4b516c43d0bf",
+          "predictions": "513d0018e5d0c1eb065f0daa25e54554d2bc074195eb70032251da9fa443186e",
+          "iterations": 63,
+          "warnings": [],
+          "power_mae_kW": 0.2533632171013521,
+          "profile_energy_mae_kWh": 0.38312072004444986
+        },
+        {
+          "seed": 15,
+          "weights": "bdfc1f74afd03a333748d5feffe52516a7e95f4f799cc61d57c671f2af28a9d0",
+          "predictions": "fa309a033c9163e163e0e594007b55400f0e65445679fec2b2ec491ef3bd39a5",
+          "iterations": 65,
+          "warnings": [],
+          "power_mae_kW": 0.25287551804510555,
+          "profile_energy_mae_kWh": 0.3751954037133181
+        },
+        {
+          "seed": 16,
+          "weights": "599f0f1a72a99874f19dd58683c5ffdbf23b06eb2c7b58867aac40f1d6383ffa",
+          "predictions": "e585b05a63020c70d2ad3aecb7447cae72b7d72937118f1c55c46c076a872c50",
+          "iterations": 57,
+          "warnings": [],
+          "power_mae_kW": 0.26325643695059553,
+          "profile_energy_mae_kWh": 0.4063238983454808
+        },
+        {
+          "seed": 17,
+          "weights": "37fad59c1a2a8516f9d6d50bac229d90fb3444d8d80857638a9b8fe5d32078bc",
+          "predictions": "e68062f374ff9b453c09adc9900e7e805940829da8241710cc1e556fc6ea2885",
+          "iterations": 35,
+          "warnings": [],
+          "power_mae_kW": 0.26584978669349657,
+          "profile_energy_mae_kWh": 0.4043378133414229
+        },
+        {
+          "seed": 18,
+          "weights": "1e97eeac6a14accfdc611c75a654e2c39da4c44d3e60b589724edc8e121ecbed",
+          "predictions": "23b46bbeb7e2dc4fb2b010e2eedbc2c4f974417d5e3d337c81168c2e7b9a0582",
+          "iterations": 61,
+          "warnings": [],
+          "power_mae_kW": 0.25678948677024804,
+          "profile_energy_mae_kWh": 0.38164056173882616
+        },
+        {
+          "seed": 19,
+          "weights": "47c70401c8a8135ec6eda78c9322eb548f3de824894223b05580e6a20e060017",
+          "predictions": "c5d5e6b4d34a8cc1a467d6f9994f8d1ba15b3d42728c605da0a075bd77168402",
+          "iterations": 55,
+          "warnings": [],
+          "power_mae_kW": 0.2524276339355827,
+          "profile_energy_mae_kWh": 0.3684041449540164
+        }
+      ]
+    }
+  }
+}

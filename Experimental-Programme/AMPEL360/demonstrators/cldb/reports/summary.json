@@ -1,0 +1,67 @@
+{
+  "scenarios": [
+    {
+      "scope_id": "21-50/G1",
+      "scenario": "A",
+      "execution": "SOLVE",
+      "outcome": "REFERENCE",
+      "assessed": 1024,
+      "feasible": 107,
+      "front": 19,
+      "dominated": 88,
+      "rejected": 917
+    },
+    {
+      "scope_id": "21-50/G1",
+      "scenario": "B",
+      "execution": "REUSE",
+      "outcome": "PROPOSED",
+      "assessed": 1024,
+      "feasible": 108,
+      "front": 20,
+      "dominated": 88,
+      "rejected": 916
+    },
+    {
+      "scope_id": "21-50/G1",
+      "scenario": "C",
+      "execution": "SOLVE",
+      "outcome": "PROPOSED",
+      "assessed": 1024,
+      "feasible": 38,
+      "front": 5,
+      "dominated": 33,
+      "rejected": 986
+    }
+  ],
+  "review": [
+    {
+      "scenario": "B",
+      "reason": "REACTIVATED",
+      "n": 1
+    },
+    {
+      "scenario": "C",
+      "reason": "LOST_SUPPORT",
+      "n": 19
+    },
+    {
+      "scenario": "C",
+      "reason": "REACTIVATED",
+      "n": 5
+    }
+  ],
+  "counts": {
+    "candidate": 1024,
+    "physical_context": 2,
+    "assessment_rule": 2,
+    "population": 1,
+    "response": 2048,
+    "assessment": 3072,
+    "dominance": 7672,
+    "proposal": 2,
+    "disposition_ref": 0,
+    "transition_ref": 0,
+    "gate_log": 0
+  }
+}

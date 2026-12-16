@@ -1,0 +1,89 @@
+{
+  "study": "AGES-21-50-G1 / conditional Pareto membership",
+  "inputs": {
+    "model.json": "0305cb28b8680f0c47dad3cbe4aa70015cb943a3365ddeb7e1868a838016f042",
+    "assessments.csv": "d956915c359f29ee269ddb89dfd4d748a9ff7efb44cd7fc622e0c26834a17d1d",
+    "plan.json": "635f3e58d91b98f1c17c3d578ab81d09404f7540c5d6310415eee9818bd5a39b"
+  },
+  "write_back": false,
+  "strict_subsets_only": true,
+  "assumed_invariants": [
+    "fixed candidate set, objectives and constraints",
+    "linear static frame, all loads scaled by the same positive factor",
+    "1.000 <= factor <= 1.150"
+  ],
+  "counts": {
+    "layouts": 1024,
+    "feasible_A": 107,
+    "D_pairs": 3584,
+    "pareto_A": 19,
+    "pareto_C": 5,
+    "union": 40,
+    "interior_only": 16,
+    "no_window_feasible_A": 67
+  },
+  "interior_only": [
+    358,
+    405,
+    406,
+    409,
+    410,
+    422,
+    613,
+    614,
+    617,
+    665,
+    678,
+    857,
+    858,
+    874,
+    933,
+    938
+  ],
+  "initial": [
+    342,
+    345,
+    346,
+    357,
+    361,
+    362,
+    421,
+    425,
+    426,
+    597,
+    598,
+    602,
+    618,
+    661,
+    662,
+    666,
+    677,
+    681,
+    682
+  ],
+  "final": [
+    869,
+    918,
+    921,
+    922,
+    937
+  ],
+  "coverage": {
+    "endpoints_only": 24,
+    "step_050": 34,
+    "step_010": 40,
+    "step_001": 40
+  },
+  "verification": {
+    "boundaries_checked_on_derived_limits": 71,
+    "changes_in_feasible_set": 69,
+    "midpoints": 70,
+    "regular_grid": 151,
+    "unique_multipliers": 221,
+    "fresh_layout_responses": 226304,
+    "mismatches": 0,
+    "max_tip_delta_mm": 1.7763568394002505e-15,
+    "max_stress_delta_MPa": 2.1600499167107046e-12
+  },
+  "notes": "Prospective index derived from A. Rechecked by full solves before comparison to B/C. No product action."
+}

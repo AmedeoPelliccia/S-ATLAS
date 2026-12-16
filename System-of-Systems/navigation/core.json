@@ -1,0 +1,485 @@
+{
+  "nodes": [
+    {
+      "id": "S-ATLAS",
+      "title": "S-ATLAS",
+      "sub": "Sustainable Aviation Top-Level Architecture Schema",
+      "summary": "Un’architettura indipendente dal programma per seguire le decisioni di ingegneria dalle fonti alle pubblicazioni e risalire da ogni affermazione alle sue prove.",
+      "body": "### Un contratto e una prova per ogni passaggio\n\nUna modifica a un requisito può riaprire un calcolo, mettere in discussione una prova o richiedere la revisione di una descrizione. Il filo digitale deve spiegare quale relazione giustifica ciascun passaggio.\n\n**Per iniziare**, segui il percorso da un requisito all’evidenza. Oppure risali da un Data Module alla decisione che giustifica una frase. Le frecce indicano la direzione della relazione, ma puoi percorrerle in entrambi i sensi.\n\nIl nucleo è riutilizzabile senza scegliere un velivolo, un fornitore o una piattaforma. Ogni programma definisce il proprio profilo di scambio. La proposta è di Amedeo Pelliccia.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "THREAD",
+      "title": "Filo digitale",
+      "sub": "Tracciabilità nelle due direzioni",
+      "summary": "Una modifica si segue verso gli effetti. Un’affermazione si segue all’indietro verso la fonte.",
+      "body": "### Sei domande per ogni interfaccia\n\n- Quali funzioni e oggetti fisici sono coinvolti?\n- Quale informazione passa al destinatario?\n- Quali edizioni e regole si applicano?\n- Chi produce, custodisce e riceve il dato?\n- Quali legami e condizioni devono sopravvivere?\n- Quali verifiche sono automatiche e chi decide?",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "IDENTITY",
+      "title": "Identità e configurazione",
+      "sub": "Oggetto, revisione e applicabilità",
+      "summary": "La storia del sistema collega le configurazioni ratificate. La storia delle valutazioni conserva anche le alternative scartate.",
+      "body": "Una transizione ricostruibile identifica predecessore, successore, motivo, prove, autorità, data e perimetro di applicazione. Una nuova analisi può cambiare ciò che sappiamo senza modificare la configurazione del prodotto.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "SSOT",
+      "title": "Fonti autorevoli",
+      "sub": "Single Source of Truth",
+      "summary": "Per ogni fatto occorre poter indicare la fonte responsabile e la sua revisione.",
+      "body": "Requisiti, struttura del prodotto, calcoli e pubblicazioni possono avere proprietari diversi. Collegare l’identità dell’oggetto alla sua fonte, alla revisione e alle condizioni di validità consente di gestire le divergenze.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "REQ",
+      "title": "Requisito",
+      "sub": "Esigenza e criterio di verifica",
+      "summary": "Una soglia ha significato se sono definiti unità, condizione di misura e ambito.",
+      "body": "Registrare la funzione interessata, il valore richiesto, il criterio, il metodo di verifica, il proprietario e l’applicabilità. In caso di modifica, distinguere il requisito dalla risposta fisica raccolta in precedenza.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "DESIGN",
+      "title": "Definizione del prodotto",
+      "sub": "Geometria, funzioni e interfacce",
+      "summary": "Il modello di progetto identifica componenti, occorrenze installate e relazioni di assemblaggio.",
+      "body": "La classificazione funzionale e la distinta di prodotto possono incrociarsi in più punti. Tenere separati i riferimenti di funzione, disegno, occorrenza e revisione. Una relazione di montaggio da sola non prova un percorso di carico.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "ANALYSIS",
+      "title": "Calcolo",
+      "sub": "Modello, ipotesi e risposta fisica",
+      "summary": "La risposta dipende dalla definizione del candidato e dal contesto fisico.",
+      "body": "Conservare il modello, le ipotesi, i carichi, i dati dei materiali, la versione del solutore, i risultati e le unità. Prima del riuso occorre verificare la compatibilità con il nuovo scopo.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "PRODUCTION",
+      "title": "Produzione",
+      "sub": "Dalla definizione all’articolo",
+      "summary": "Il record di produzione identifica cosa è stato effettivamente costruito e sottoposto a prova.",
+      "body": "Collegare revisione prevista, configurazione realizzata, deviazioni, lotto, seriale, operazioni e controlli. Una differenza fra articolo di prova e installazione richiede una valutazione esplicita.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "VV",
+      "title": "Verifica e validazione",
+      "sub": "Criterio, metodo e risultato",
+      "summary": "Per ripetere una verifica occorrono il requisito, il modello o l’articolo, le condizioni, le misure e l’esito.",
+      "body": "Verificare il rispetto dei criteri e accertare con chi utilizza il sistema che il risultato sia adeguato allo scopo. Condizioni mancanti o non confrontabili lasciano aperta la conclusione.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "EVIDENCE",
+      "title": "Evidenze",
+      "sub": "Provenienza e limiti di validità",
+      "summary": "Ogni conclusione deve indicare quali prove la sostengono, per quali configurazioni e con quale incertezza.",
+      "body": "Un hash permette di rilevare cambiamenti dei byte rispetto a un riferimento. Restano da verificare la provenienza, l’autorità, la copertura e la validità tecnica della prova.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "COMPLIANCE",
+      "title": "Conformità",
+      "sub": "Evidenza e responsabilità",
+      "summary": "Il dossier di conformità collega le prescrizioni applicabili alle dimostrazioni e alle disposizioni autorizzate.",
+      "body": "Conservare base di certificazione, criterio, mezzo di rispondenza, configurazione, scostamenti, evidenze, stato e autorità. Il grafo permette il riesame senza conferire approvazioni.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "DECISION",
+      "title": "Decisione autorizzata",
+      "sub": "Disposizione e transizione",
+      "summary": "Soltanto l’autorità competente può ratificare una configurazione o autorizzare il rilascio.",
+      "body": "Una proposta può essere accolta, respinta o rinviata. La disposizione deve identificare le prove accettate, le condizioni e la responsabilità. Le autorizzazioni per il prodotto e per l’editoria sono distinte.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "PUB",
+      "title": "Pubblicazioni e formazione",
+      "sub": "Dal fatto tecnico al contenuto",
+      "summary": "Una frase tecnica deve restare riconducibile alla configurazione, all’evidenza e al destinatario per cui è valida.",
+      "body": "L’autore utilizza fonti controllate. Le regole formali verificano struttura, riferimenti e applicabilità. Il confronto tecnico valuta il significato. Un revisore competente dispone dei commenti prima del rilascio.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "CONTRACT",
+      "title": "Contratto di scambio",
+      "sub": "Dati, significato e criteri",
+      "summary": "Fonte e destinatario concordano quali identità, unità, condizioni e relazioni devono essere preservate.",
+      "body": "### Prova ripetibile\n\nUsare un riferimento valido, un errore deliberato e un controllo indipendente che deve rimanere invariato. Registrare le versioni degli strumenti, i dati ricevuti, l’esito e il motivo. Una ricezione sintatticamente corretta non basta a dimostrare la conservazione del significato.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "AGES",
+      "title": "AGES",
+      "sub": "Artificial General Evolutive System",
+      "summary": "L’esperienza ingegneristica può restare utile anche dopo che una decisione ha perso validità.",
+      "body": "### Due storie collegate\n\nLa storia della configurazione descrive ciò che era autorizzato nel tempo. La storia dell’esperienza descrive ciò che è stato valutato, scartato o superato e perché. AGES collega le due storie mediante proposte di riesame. La ratifica resta una decisione esterna.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "CLDB",
+      "title": "CLDB",
+      "sub": "Common Latent Database",
+      "summary": "Un indice ricostruibile collega alternative, risposte, criteri, confronti e motivi dello scarto.",
+      "body": "### Quattro identità distinte\n\n| Elemento | Domanda |\n| --- | --- |\n| Candidato | Quale alternativa? |\n| Contesto | In quali condizioni fisiche? |\n| Regola | Con quali vincoli e obiettivi? |\n| Popolazione | Rispetto a quali altre alternative? |\n\nLe prove complete devono restare disponibili nelle fonti. La CLDB non ha autorità di scrittura sulle configurazioni o le pubblicazioni.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "REVIEW",
+      "title": "Riattivazione",
+      "sub": "Il cambiamento che giustifica un riesame",
+      "summary": "Un’alternativa può tornare rilevante se cambia una soglia, la fisica o anche soltanto un concorrente.",
+      "body": "1. Identificare cosa cambia e in quale ambito.\n2. Verificare fonti, revisioni, unità e delega.\n3. Riutilizzare soltanto prove ancora applicabili, altrimenti ricalcolare o sospendere.\n4. Riesaminare il confronto nella popolazione ammessa.\n5. Conservare il motivo ed emettere una proposta per l’autorità competente.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "S1000D",
+      "title": "S1000D",
+      "sub": "Profilo per le pubblicazioni tecniche",
+      "summary": "La modularità permette di identificare le unità informative, riutilizzarle e controllarne l’applicabilità.",
+      "body": "Un programma può scegliere S1000D per le pubblicazioni e definire l’edizione applicabile e le regole di progetto. I collegamenti di S-ATLAS fra evidenza, decisione e contenuto appartengono alla proposta di architettura. Non sono regole normative S1000D.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "SNS",
+      "title": "SNS",
+      "sub": "Standard Numbering System",
+      "summary": "L’SNS offre una classificazione di sistemi e funzioni. L’installazione richiede un’identità separata.",
+      "body": "La stessa funzione può coinvolgere più componenti. Un componente può contribuire a più funzioni. Ogni programma dichiara lo schema di classificazione, le edizioni adottate e le sue estensioni locali.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "DMC",
+      "title": "Data Module Code",
+      "sub": "Identità del Data Module",
+      "summary": "Il DMC identifica un modulo informativo S1000D. La revisione e la lingua selezionano una sua istanza.",
+      "body": "### Leggere un indirizzo\n\nIl codice comprende l’identificazione del modello, la differenziazione, il segmento di sistema, assieme e disassemblaggio, il tipo di informazione con la sua variante e il codice di ubicazione.\n\nL’identificatore della versione conserva separatamente numero di edizione, in-work e lingua con paese. L’applicabilità si verifica sui record pertinenti. Requisiti, analisi, alternative e decisioni mantengono gli identificativi delle proprie fonti.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "CSDB",
+      "title": "CSDB",
+      "sub": "Common Source Data Base",
+      "summary": "La CSDB governa i moduli e gli altri oggetti editoriali, con versioni, riferimenti e applicabilità.",
+      "body": "Tenere separate la selezione di una versione corrente, il controllo tecnico e l’autorizzazione al rilascio. Una bozza corrente può essere ancora da verificare.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "SUSTAIN",
+      "title": "Sostenibilità",
+      "sub": "Benefici misurati sul ciclo di vita",
+      "summary": "Un’informazione recuperata può cambiare una scelta. Il beneficio va dimostrato rispetto a un riferimento comparabile.",
+      "body": "Confrontare servizio, missione, carico utile, sicurezza e perimetro di ciclo di vita equivalenti. Distinguere massa, energia, emissioni e costo. Includere il costo del calcolo, della produzione, della manutenzione e delle prove.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "PROFILE",
+      "title": "Profilo di programma",
+      "sub": "Separazione fra architettura e applicazione",
+      "summary": "Ogni implementazione porta i propri identificativi, strumenti, standard, regole, responsabilità e dati.",
+      "body": "Il nucleo resta indipendente da ciascun programma. Il profilo dichiara uno spazio dei nomi e mappa le fonti locali ai concetti condivisi. Un collegamento fra nodi documenta una relazione esplicita. Non promuove automaticamente la fonte locale a regola del nucleo.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "S-ATLAS",
+      "to": "THREAD",
+      "label": "collega"
+    },
+    {
+      "from": "S-ATLAS",
+      "to": "AGES",
+      "label": "conserva esperienza"
+    },
+    {
+      "from": "S-ATLAS",
+      "to": "CONTRACT",
+      "label": "definisce scambi"
+    },
+    {
+      "from": "PROFILE",
+      "to": "S-ATLAS",
+      "label": "applica"
+    },
+    {
+      "from": "SSOT",
+      "to": "S-ATLAS",
+      "label": "fornisce i fatti"
+    },
+    {
+      "from": "SUSTAIN",
+      "to": "S-ATLAS",
+      "label": "misura gli esiti"
+    },
+    {
+      "from": "THREAD",
+      "to": "REQ",
+      "label": "parte dal requisito"
+    },
+    {
+      "from": "THREAD",
+      "to": "PUB",
+      "label": "raggiunge"
+    },
+    {
+      "from": "THREAD",
+      "to": "IDENTITY",
+      "label": "mantiene"
+    },
+    {
+      "from": "SSOT",
+      "to": "REQ",
+      "label": "governa"
+    },
+    {
+      "from": "SSOT",
+      "to": "DESIGN",
+      "label": "identifica"
+    },
+    {
+      "from": "REQ",
+      "to": "DESIGN",
+      "label": "orienta"
+    },
+    {
+      "from": "DESIGN",
+      "to": "ANALYSIS",
+      "label": "alimenta"
+    },
+    {
+      "from": "DESIGN",
+      "to": "PRODUCTION",
+      "label": "specifica"
+    },
+    {
+      "from": "PRODUCTION",
+      "to": "VV",
+      "label": "fornisce l’articolo"
+    },
+    {
+      "from": "REQ",
+      "to": "VV",
+      "label": "definisce il criterio"
+    },
+    {
+      "from": "ANALYSIS",
+      "to": "VV",
+      "label": "fornisce risposte"
+    },
+    {
+      "from": "VV",
+      "to": "EVIDENCE",
+      "label": "documenta"
+    },
+    {
+      "from": "EVIDENCE",
+      "to": "COMPLIANCE",
+      "label": "sostiene"
+    },
+    {
+      "from": "COMPLIANCE",
+      "to": "DECISION",
+      "label": "sottopone a revisione"
+    },
+    {
+      "from": "DECISION",
+      "to": "PUB",
+      "label": "attiva il riesame"
+    },
+    {
+      "from": "DECISION",
+      "to": "IDENTITY",
+      "label": "registra la transizione"
+    },
+    {
+      "from": "IDENTITY",
+      "to": "AGES",
+      "label": "preserva la storia"
+    },
+    {
+      "from": "AGES",
+      "to": "CLDB",
+      "label": "consulta"
+    },
+    {
+      "from": "CLDB",
+      "to": "REVIEW",
+      "label": "riapre il confronto"
+    },
+    {
+      "from": "REVIEW",
+      "to": "DECISION",
+      "label": "propone"
+    },
+    {
+      "from": "EVIDENCE",
+      "to": "CLDB",
+      "label": "è indicizzata in"
+    },
+    {
+      "from": "ANALYSIS",
+      "to": "CLDB",
+      "label": "rende tracciabile"
+    },
+    {
+      "from": "CONTRACT",
+      "to": "EVIDENCE",
+      "label": "richiede"
+    },
+    {
+      "from": "CONTRACT",
+      "to": "THREAD",
+      "label": "verifica"
+    },
+    {
+      "from": "PROFILE",
+      "to": "CONTRACT",
+      "label": "specializza"
+    },
+    {
+      "from": "PUB",
+      "to": "S1000D",
+      "label": "può adottare"
+    },
+    {
+      "from": "S1000D",
+      "to": "SNS",
+      "label": "classifica"
+    },
+    {
+      "from": "S1000D",
+      "to": "DMC",
+      "label": "identifica i moduli"
+    },
+    {
+      "from": "S1000D",
+      "to": "CSDB",
+      "label": "organizza i contenuti"
+    },
+    {
+      "from": "DMC",
+      "to": "CSDB",
+      "label": "identifica nella"
+    },
+    {
+      "from": "SNS",
+      "to": "DMC",
+      "label": "contribuisce al codice"
+    },
+    {
+      "from": "DECISION",
+      "to": "SUSTAIN",
+      "label": "richiede confronto"
+    },
+    {
+      "from": "PROFILE",
+      "to": "SSOT",
+      "label": "designa le fonti"
+    }
+  ],
+  "routes": [
+    [
+      "Dal requisito alla pubblicazione",
+      "REQ",
+      "DESIGN",
+      "ANALYSIS",
+      "VV",
+      "EVIDENCE",
+      "COMPLIANCE",
+      "DECISION",
+      "PUB",
+      "S1000D",
+      "DMC"
+    ],
+    [
+      "Dall’esperienza al riesame",
+      "AGES",
+      "CLDB",
+      "REVIEW",
+      "DECISION",
+      "IDENTITY"
+    ],
+    [
+      "Dall’articolo alle evidenze",
+      "DESIGN",
+      "PRODUCTION",
+      "VV",
+      "EVIDENCE",
+      "CLDB"
+    ]
+  ]
+}
