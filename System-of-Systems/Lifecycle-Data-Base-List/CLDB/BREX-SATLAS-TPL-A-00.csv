@@ -1,4 +1,4 @@
-Local reference,Question for the programme,Minimum evidence for closure,project decisiom, project rule,
+Local reference,Question for the programme,Minimum evidence for closure,project decisiom,project rule,
 SAT-DP-001,Which source owns each required claim at each maturity level?,Authority map with one unambiguous owner for each scoped claim,open,
 SAT-DP-002,What identity and applicability must survive this handoff?,Mapping and an example that rejects the wrong occurrence,open,
 SAT-DP-003,"What may be transformed, rounded or omitted?","Source-to-target mapping, equivalence rule and boundary tests",open,
