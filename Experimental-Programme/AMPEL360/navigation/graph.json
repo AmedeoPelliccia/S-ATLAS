@@ -14158,6 +14158,111 @@
       "detailFirst": true,
       "space": "AMPEL360",
       "uri": "AMPEL360/WD05-CHECKPOINT"
+    },
+    {
+      "id": "STUDIES",
+      "type": "doc",
+      "title": "21-50 · Reproduction guide",
+      "summary": "Choose a study and its verification procedure.",
+      "source": "demonstrators/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "21-50 · Reproduce studies",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/STUDIES"
+    },
+    {
+      "id": "WD06-VISION",
+      "type": "doc",
+      "title": "WD06 · Programme vision",
+      "summary": "Historical programme proposal and terminology.",
+      "source": "AMPEL360_Squared_WD06.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD06-VISION"
+    },
+    {
+      "id": "WD06-CASE",
+      "type": "doc",
+      "title": "WD06 · Retrospective checks",
+      "summary": "Compare rule findings with the original WD05 receipts.",
+      "source": "demonstrators/wd06-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "WD06 · Historical checks",
+      "registerLabel": "Explorer",
+      "registerPath": "Experimental-Programme/AMPEL360/demonstrators/wd06-21-50/AMPEL360_21-50_PLCS2_WD06.html",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD06-CASE"
+    },
+    {
+      "id": "WD07-CASE",
+      "type": "doc",
+      "title": "WD07 · Rule and quantity checks",
+      "summary": "Compare signed receipts, rule findings and quantitative results in 70 cases.",
+      "source": "demonstrators/wd07-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "WD07 · 70 cases",
+      "registerLabel": "Explorer",
+      "registerPath": "Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/AMPEL360_21-50_LBREX_WD07.html",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD07-CASE"
+    },
+    {
+      "id": "WD07-SELECTORS",
+      "type": "doc",
+      "title": "WD07 · Evidence selectors",
+      "summary": "Trace a projected fact back to the file and field that supplied it.",
+      "source": "demonstrators/wd07-21-50/SELECTORS.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD07-SELECTORS"
+    },
+    {
+      "id": "WD07-STATIC",
+      "type": "doc",
+      "title": "WD07 · Deflection study",
+      "summary": "Check the provenance and limits of the archived static calculations.",
+      "source": "demonstrators/wd07-21-50/legacy/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD07-STATIC"
+    },
+    {
+      "id": "WD08-CASE",
+      "type": "doc",
+      "title": "WD08 · Two receiving tasks",
+      "summary": "Compare the criteria in events 004 and 009 and reproduce selective policy replay.",
+      "source": "demonstrators/wd08-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "WD08 · Receiving tasks",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD08-CASE"
+    },
+    {
+      "id": "AGES-CASE",
+      "type": "doc",
+      "title": "AGES · Reassessing the support",
+      "summary": "Follow a rejected candidate from the CLDB to a proposal for human review.",
+      "source": "demonstrators/ages-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "AGES · 21-50 ontology",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/AGES-CASE"
     }
   ],
   "edges": [
@@ -24410,6 +24515,126 @@
       "source": "AMPEL360/WD05-CHECKPOINT",
       "predicate": "ends its receipt history at",
       "target": "AMPEL360/EVT-2150-003"
+    },
+    {
+      "source": "AMPEL360/AMPEL360",
+      "predicate": "provides instructions in",
+      "target": "AMPEL360/STUDIES"
+    },
+    {
+      "source": "AMPEL360/SNS-21-50",
+      "predicate": "is explored in",
+      "target": "AMPEL360/STUDIES"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/WD05-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/WD06-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/WD07-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/WD08-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/AGES-CASE"
+    },
+    {
+      "source": "AMPEL360/WD06-CASE",
+      "predicate": "applies",
+      "target": "core/WD06"
+    },
+    {
+      "source": "AMPEL360/WD06-CASE",
+      "predicate": "replays the signed evidence from",
+      "target": "AMPEL360/WD05-CASE"
+    },
+    {
+      "source": "AMPEL360/WD06-CASE",
+      "predicate": "uses terminology from",
+      "target": "AMPEL360/WD06-VISION"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "extends the checks in",
+      "target": "AMPEL360/WD06-CASE"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "applies",
+      "target": "core/WD07"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "uses",
+      "target": "core/ENGINE07"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "derives facts through",
+      "target": "AMPEL360/WD07-SELECTORS"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "compares quantities from",
+      "target": "AMPEL360/WD07-STATIC"
+    },
+    {
+      "source": "AMPEL360/WD07-STATIC",
+      "predicate": "includes deflection predictions for",
+      "target": "AMPEL360/LAYOUT-597"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "uses the evidence from",
+      "target": "AMPEL360/WD07-CASE"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "tests a prerequisite from",
+      "target": "core/WD08-API"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "tests selective replay from",
+      "target": "core/WD08-CHECKER"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "reads the prediction criterion from",
+      "target": "AMPEL360/EVT-2150-004"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "reads the coverage criterion from",
+      "target": "AMPEL360/EVT-2150-009"
+    },
+    {
+      "source": "AMPEL360/AGES-CASE",
+      "predicate": "instantiates",
+      "target": "core/AGES-OWL"
+    },
+    {
+      "source": "AMPEL360/AGES-CASE",
+      "predicate": "uses the study described in",
+      "target": "AMPEL360/REPORT-CLDB"
+    },
+    {
+      "source": "AMPEL360/AGES-CASE",
+      "predicate": "illustrates reassessment of",
+      "target": "AMPEL360/LAYOUT-341"
     }
   ],
   "routes": [
@@ -24490,6 +24715,34 @@
         "WD05-BH0002",
         "EVT-2150-016",
         "CSDB"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · From signed records to policy replay",
+      "path": [
+        "WD05-CASE",
+        "WD06-CASE",
+        "WD07-CASE",
+        "WD08-CASE"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · Do the two criteria agree?",
+      "path": [
+        "EVT-2150-004",
+        "WD08-CASE",
+        "EVT-2150-009"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · From a candidate to a review proposal",
+      "path": [
+        "LAYOUT-341",
+        "AGES-CASE",
+        "REPORT-CLDB"
       ]
     }
   ]

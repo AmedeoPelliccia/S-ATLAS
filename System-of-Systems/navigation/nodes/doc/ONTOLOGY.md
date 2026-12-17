@@ -11,3 +11,7 @@ Reference document · English
 ## Outgoing relationships
 
 - This node → describes → [AGES](../core/AGES.md) · `AGES`
+
+## Incoming relationships
+
+- [AGES · OWL ontology](AGES-OWL.md) → expresses the concepts described in → This node · `AGES-OWL`

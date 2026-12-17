@@ -34,6 +34,18 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 [EVT-2150-011](nodes/event/EVT-2150-011.md) → [WD05-BH0002](nodes/evidence/WD05-BH0002.md) → [EVT-2150-016](nodes/event/EVT-2150-016.md) → [CSDB](../../../System-of-Systems/navigation/nodes/core/CSDB.md)
 
+**21-50 · From signed records to policy replay**
+
+[WD05-CASE](nodes/doc/WD05-CASE.md) → [WD06-CASE](nodes/doc/WD06-CASE.md) → [WD07-CASE](nodes/doc/WD07-CASE.md) → [WD08-CASE](nodes/doc/WD08-CASE.md)
+
+**21-50 · Do the two criteria agree?**
+
+[EVT-2150-004](nodes/event/EVT-2150-004.md) → [WD08-CASE](nodes/doc/WD08-CASE.md) → [EVT-2150-009](nodes/event/EVT-2150-009.md)
+
+**21-50 · From a candidate to a review proposal**
+
+[LAYOUT-341](nodes/layout/LAYOUT-341.md) → [AGES-CASE](nodes/doc/AGES-CASE.md) → [REPORT-CLDB](nodes/report/REPORT-CLDB.md)
+
 ## Node index
 
 ### Family · 1
@@ -242,7 +254,7 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 - [AMPEL360](nodes/programme/AMPEL360.md) · `AMPEL360`
 
-### Doc · 20
+### Doc · 28
 
 - [Profile and results](nodes/doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
 - [Technical reports](nodes/doc/REPORTS.md) · `REPORTS`
@@ -264,6 +276,14 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [WD05 · Cooling pack bracket](nodes/doc/WD05-CASE.md) · `WD05-CASE`
 - [WD05 · Application note](nodes/doc/WD05-NOTE.md) · `WD05-NOTE`
 - [WD05 · Payload guide](nodes/doc/WD05-PAYLOADS.md) · `WD05-PAYLOADS`
+- [21-50 · Reproduction guide](nodes/doc/STUDIES.md) · `STUDIES`
+- [WD06 · Programme vision](nodes/doc/WD06-VISION.md) · `WD06-VISION`
+- [WD06 · Retrospective checks](nodes/doc/WD06-CASE.md) · `WD06-CASE`
+- [WD07 · Rule and quantity checks](nodes/doc/WD07-CASE.md) · `WD07-CASE`
+- [WD07 · Evidence selectors](nodes/doc/WD07-SELECTORS.md) · `WD07-SELECTORS`
+- [WD07 · Deflection study](nodes/doc/WD07-STATIC.md) · `WD07-STATIC`
+- [WD08 · Two receiving tasks](nodes/doc/WD08-CASE.md) · `WD08-CASE`
+- [AGES · Reassessing the support](nodes/doc/AGES-CASE.md) · `AGES-CASE`
 
 ### System · 1
 

@@ -37,3 +37,4 @@ Scenario A already excludes this layout. Under the same constraints, increasing 
 
 - [Scenario B · Higher deflection limit](../scenario/SCENARIO-B.md) → includes on the front → This node · `SCENARIO-B`
 - [341 · Revisiting a decision when the limit changes](../review/REVIEW-341.md) → reassesses → This node · `REVIEW-341`
+- [AGES · Reassessing the support](../doc/AGES-CASE.md) → illustrates reassessment of → This node · `AGES-CASE`

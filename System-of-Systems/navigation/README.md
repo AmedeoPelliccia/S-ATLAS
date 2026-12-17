@@ -26,9 +26,17 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 [WD05](nodes/doc/WD05.md) → [KAM](nodes/core/KAM.md) → [TCI](nodes/core/TCI.md) → [CEP](nodes/core/CEP.md) → [JOURNAL](nodes/core/JOURNAL.md) → [DECISION](nodes/core/DECISION.md)
 
+**From a receiving task to an executable check**
+
+[WD08](nodes/doc/WD08.md) → [WD08-API](nodes/doc/WD08-API.md) → [WD08-CHECKER](nodes/doc/WD08-CHECKER.md) → [ENGINE07](nodes/core/ENGINE07.md) → [WD07](nodes/doc/WD07.md) → [L-BREX](nodes/doc/L-BREX.md) → [SAT-DP-07](nodes/core/SAT-DP-07.md)
+
+**From reusable evidence to proposed mappings**
+
+[CLDB](nodes/core/CLDB.md) → [AGES](nodes/core/AGES.md) → [AGES-OWL](nodes/doc/AGES-OWL.md) → [AGES-PLCS](nodes/doc/AGES-PLCS.md)
+
 ## Node index
 
-### Core · 28
+### Core · 30
 
 - [S-ATLAS](nodes/core/S-ATLAS.md) · `S-ATLAS`
 - [Digital thread](nodes/core/THREAD.md) · `THREAD`
@@ -58,8 +66,10 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Contract Exchange Package](nodes/core/CEP.md) · `CEP`
 - [Verifiable journals](nodes/core/JOURNAL.md) · `JOURNAL`
 - [Programme decision points](nodes/core/SAT-DP.md) · `SAT-DP`
+- [WD07 · Decision points](nodes/core/SAT-DP-07.md) · `SAT-DP-07`
+- [L-BREX 0.7 · Interpreter](nodes/core/ENGINE07.md) · `ENGINE07`
 
-### Doc · 8
+### Doc · 17
 
 - [System of Systems](nodes/doc/GUIDE.md) · `GUIDE`
 - [Glossary](nodes/doc/GLOSSARY.md) · `GLOSSARY`
@@ -69,3 +79,12 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Aircraft Products Lifecycle Model](nodes/doc/APLM.md) · `APLM`
 - [Lifecycle Database List](nodes/doc/LDBL.md) · `LDBL`
 - [Technical specification · WD05](nodes/doc/WD05.md) · `WD05`
+- [Technical specification · WD06](nodes/doc/WD06.md) · `WD06`
+- [Technical specification · WD07](nodes/doc/WD07.md) · `WD07`
+- [WD06 · Discipline guides](nodes/doc/L-BREX-06.md) · `L-BREX-06`
+- [WD07 · Discipline guides](nodes/doc/L-BREX.md) · `L-BREX`
+- [WD08 · Design proposals](nodes/doc/WD08.md) · `WD08`
+- [Lifecycle modules and APIs](nodes/doc/WD08-API.md) · `WD08-API`
+- [Lifecycle rules checker](nodes/doc/WD08-CHECKER.md) · `WD08-CHECKER`
+- [AGES · OWL ontology](nodes/doc/AGES-OWL.md) · `AGES-OWL`
+- [AGES · PLCS mappings](nodes/doc/AGES-PLCS.md) · `AGES-PLCS`

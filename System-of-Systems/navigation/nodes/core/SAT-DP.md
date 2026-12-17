@@ -15,3 +15,4 @@ The reference template mirrors the questions and evidence in Section 6 of WD05. 
 ## Incoming relationships
 
 - [Technical specification · WD05](../doc/WD05.md) → defines the questions in → This node · `WD05`
+- [WD07 · Decision points](SAT-DP-07.md) → extends the register in → This node · `SAT-DP-07`

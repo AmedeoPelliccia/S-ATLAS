@@ -427,6 +427,138 @@
       "article": true,
       "sns": "",
       "msns": []
+    },
+    {
+      "id": "WD06",
+      "title": "Technical specification · WD06",
+      "type": "doc",
+      "source": "Technical-Specification/S-ATLAS_Technical_Specification_WD06.md",
+      "summary": "Historical working draft · Trace the first lifecycle rules from a programme decision to a reproducible check.",
+      "space": "core",
+      "uri": "core/WD06",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "WD07",
+      "title": "Technical specification · WD07",
+      "type": "doc",
+      "source": "Technical-Specification/S-ATLAS_Technical_Specification_WD07.md",
+      "summary": "Pre-freeze review · Define the receiving task, distinguish incomplete evidence from a violation and evaluate exact quantities.",
+      "space": "core",
+      "uri": "core/WD07",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "L-BREX-06",
+      "title": "WD06 · Discipline guides",
+      "type": "doc",
+      "source": "Lifecycle-Business-Rules/Guidance_WD06.md",
+      "summary": "Historical guidance for the first L-BREX profile.",
+      "space": "core",
+      "uri": "core/L-BREX-06",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "L-BREX",
+      "title": "WD07 · Discipline guides",
+      "type": "doc",
+      "source": "Lifecycle-Business-Rules/Guidance.md",
+      "summary": "Identify the rules, responsible roles and evidence needed for a specific use.",
+      "space": "core",
+      "uri": "core/L-BREX",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "SAT-DP-07",
+      "title": "WD07 · Decision points",
+      "type": "core",
+      "source": "Lifecycle-Business-Rules/S-ATLAS_Lifecycle_Decision_Points_WD07.csv",
+      "summary": "Review the 34 open programme decisions in the WD07 template.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true,
+      "space": "core",
+      "uri": "core/SAT-DP-07"
+    },
+    {
+      "id": "ENGINE07",
+      "title": "L-BREX 0.7 · Interpreter",
+      "type": "core",
+      "source": "Lifecycle-Business-Rules/engine07.py",
+      "summary": "Inspect the reference interpreter and its tests for evidence, units and gate consistency.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true,
+      "space": "core",
+      "uri": "core/ENGINE07"
+    },
+    {
+      "id": "WD08",
+      "title": "WD08 · Design proposals",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/README.md",
+      "summary": "Review two proposals for the next working draft. Both concern the evidence a receiving team needs before it can act.",
+      "space": "core",
+      "uri": "core/WD08",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "WD08-API",
+      "title": "Lifecycle modules and APIs",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/S-ATLAS_WD08_Lifecycle_Modules_and_APIs.md",
+      "summary": "WD08 proposal · Compose reusable information modules into stage profiles and trace inputs across subcycle protocols.",
+      "space": "core",
+      "uri": "core/WD08-API",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "WD08-CHECKER",
+      "title": "Lifecycle rules checker",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/S-ATLAS_WD08_Lifecycle_Checker_Proposal.md",
+      "summary": "WD08 proposal · Decide which checks need to run again after a policy change.",
+      "space": "core",
+      "uri": "core/WD08-CHECKER",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "AGES-OWL",
+      "title": "AGES · OWL ontology",
+      "type": "doc",
+      "source": "AGES-OWL/README.md",
+      "summary": "Inspect the vocabulary and SHACL checks for reassessments, proposals and authorised transitions.",
+      "space": "core",
+      "uri": "core/AGES-OWL",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "AGES-PLCS",
+      "title": "AGES · PLCS mappings",
+      "type": "doc",
+      "source": "AGES-OWL/plcs/README.md",
+      "summary": "Inspect the candidate mappings to OASIS templates and the optional import layer.",
+      "space": "core",
+      "uri": "core/AGES-PLCS",
+      "article": true,
+      "sns": "",
+      "msns": []
     }
   ],
   "edges": [
@@ -739,6 +871,106 @@
       "source": "core/SAT-DP",
       "predicate": "sets programme controls for",
       "target": "core/JOURNAL"
+    },
+    {
+      "source": "core/WD06",
+      "predicate": "adds lifecycle rules to",
+      "target": "core/WD05"
+    },
+    {
+      "source": "core/WD07",
+      "predicate": "refines the checks in",
+      "target": "core/WD06"
+    },
+    {
+      "source": "core/WD06",
+      "predicate": "has historical guidance in",
+      "target": "core/L-BREX-06"
+    },
+    {
+      "source": "core/WD07",
+      "predicate": "has discipline guidance in",
+      "target": "core/L-BREX"
+    },
+    {
+      "source": "core/WD07",
+      "predicate": "defines the questions in",
+      "target": "core/SAT-DP-07"
+    },
+    {
+      "source": "core/L-BREX",
+      "predicate": "helps programmes answer",
+      "target": "core/SAT-DP-07"
+    },
+    {
+      "source": "core/SAT-DP-07",
+      "predicate": "extends the register in",
+      "target": "core/SAT-DP"
+    },
+    {
+      "source": "core/SAT-DP-07",
+      "predicate": "includes decisions on checks exercised by",
+      "target": "core/ENGINE07"
+    },
+    {
+      "source": "core/ENGINE07",
+      "predicate": "implements selected checks from",
+      "target": "core/WD07"
+    },
+    {
+      "source": "core/WD08",
+      "predicate": "proposes extensions to",
+      "target": "core/WD07"
+    },
+    {
+      "source": "core/WD08",
+      "predicate": "outlines interfaces in",
+      "target": "core/WD08-API"
+    },
+    {
+      "source": "core/WD08",
+      "predicate": "outlines evaluation in",
+      "target": "core/WD08-CHECKER"
+    },
+    {
+      "source": "core/WD08-API",
+      "predicate": "scopes each operation through",
+      "target": "core/CONTRACT"
+    },
+    {
+      "source": "core/WD08-API",
+      "predicate": "defines the receiving tasks examined by",
+      "target": "core/WD08-CHECKER"
+    },
+    {
+      "source": "core/WD08-CHECKER",
+      "predicate": "builds on",
+      "target": "core/ENGINE07"
+    },
+    {
+      "source": "core/WD08-CHECKER",
+      "predicate": "can consult past evidence in",
+      "target": "core/CLDB"
+    },
+    {
+      "source": "core/AGES-OWL",
+      "predicate": "formalises selected concepts of",
+      "target": "core/AGES"
+    },
+    {
+      "source": "core/AGES-OWL",
+      "predicate": "expresses the concepts described in",
+      "target": "core/ONTOLOGY"
+    },
+    {
+      "source": "core/AGES-OWL",
+      "predicate": "has an optional extension in",
+      "target": "core/AGES-PLCS"
+    },
+    {
+      "source": "core/AGES-OWL",
+      "predicate": "describes retained experience in",
+      "target": "core/CLDB"
     }
   ],
   "routes": [
@@ -800,6 +1032,29 @@
         "CEP",
         "JOURNAL",
         "DECISION"
+      ]
+    },
+    {
+      "space": "core",
+      "title": "From a receiving task to an executable check",
+      "path": [
+        "WD08",
+        "WD08-API",
+        "WD08-CHECKER",
+        "ENGINE07",
+        "WD07",
+        "L-BREX",
+        "SAT-DP-07"
+      ]
+    },
+    {
+      "space": "core",
+      "title": "From reusable evidence to proposed mappings",
+      "path": [
+        "CLDB",
+        "AGES",
+        "AGES-OWL",
+        "AGES-PLCS"
       ]
     }
   ]

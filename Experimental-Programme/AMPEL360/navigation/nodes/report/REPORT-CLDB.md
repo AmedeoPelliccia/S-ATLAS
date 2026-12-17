@@ -16,3 +16,4 @@ The schema, rules and 50 checks.
 
 - [G1 · Cooling pack bracket](../family/FAMILY-G1.md) → refers to → This node · `FAMILY-G1`
 - [Technical reports](../doc/REPORTS.md) → includes → This node · `REPORTS`
+- [AGES · Reassessing the support](../doc/AGES-CASE.md) → uses the study described in → This node · `AGES-CASE`

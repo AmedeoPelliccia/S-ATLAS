@@ -104,5 +104,62 @@ def build(root):
     routes.extend([['Bracket 597 · From rejection to draft','X21-002','X21-009','X21-010','X21-012','X21-013','X21-014','X21-015',dm],
                    ['Bracket 921 · Why it returns to the Pareto front','LAYOUT-933','REVIEW-921','LAYOUT-921','SCENARIO-C']])
     build_wd05.integrate(root,add,link,article,routes)
+    review_studies(article,link,routes)
     return ns,es,routes
+
+
+def review_studies(article, link, routes):
+    """Keep replay results distinct from the original signed delivery events."""
+    for key, title, summary, path, options in [
+        ("STUDIES", "21-50 · Reproduction guide", "Choose a study and its verification procedure.",
+         "demonstrators/README.md", {"shortcut": "21-50 · Reproduce studies"}),
+        ("WD06-VISION", "WD06 · Programme vision", "Historical programme proposal and terminology.",
+         "AMPEL360_Squared_WD06.md", {}),
+        ("WD06-CASE", "WD06 · Retrospective checks", "Compare rule findings with the original WD05 receipts.",
+         "demonstrators/wd06-21-50/README.md",
+         {"shortcut": "WD06 · Historical checks", "registerLabel": "Explorer",
+          "registerPath": "demonstrators/wd06-21-50/AMPEL360_21-50_PLCS2_WD06.html"}),
+        ("WD07-CASE", "WD07 · Rule and quantity checks", "Compare signed receipts, rule findings and quantitative results in 70 cases.",
+         "demonstrators/wd07-21-50/README.md",
+         {"shortcut": "WD07 · 70 cases", "registerLabel": "Explorer",
+          "registerPath": "demonstrators/wd07-21-50/AMPEL360_21-50_LBREX_WD07.html"}),
+        ("WD07-SELECTORS", "WD07 · Evidence selectors", "Trace a projected fact back to the file and field that supplied it.",
+         "demonstrators/wd07-21-50/SELECTORS.md", {}),
+        ("WD07-STATIC", "WD07 · Deflection study", "Check the provenance and limits of the archived static calculations.",
+         "demonstrators/wd07-21-50/legacy/README.md", {}),
+        ("WD08-CASE", "WD08 · Two receiving tasks", "Compare the criteria in events 004 and 009 and reproduce selective policy replay.",
+         "demonstrators/wd08-21-50/README.md", {"shortcut": "WD08 · Receiving tasks"}),
+        ("AGES-CASE", "AGES · Reassessing the support", "Follow a rejected candidate from the CLDB to a proposal for human review.",
+         "demonstrators/ages-21-50/README.md", {"shortcut": "AGES · 21-50 ontology"}),
+    ]:
+        article(key, title, summary, path, sns="21-50", **options)
+    link("AMPEL360", "STUDIES", "provides instructions in")
+    link("SNS-21-50", "STUDIES", "is explored in")
+    for case in ["WD05-CASE", "WD06-CASE", "WD07-CASE", "WD08-CASE", "AGES-CASE"]:
+        link("STUDIES", case, "explains how to reproduce")
+    for source, target, label in [
+        ("WD06-CASE", "WD06", "applies"),
+        ("WD06-CASE", "WD05-CASE", "replays the signed evidence from"),
+        ("WD06-CASE", "WD06-VISION", "uses terminology from"),
+        ("WD07-CASE", "WD06-CASE", "extends the checks in"),
+        ("WD07-CASE", "WD07", "applies"),
+        ("WD07-CASE", "ENGINE07", "uses"),
+        ("WD07-CASE", "WD07-SELECTORS", "derives facts through"),
+        ("WD07-CASE", "WD07-STATIC", "compares quantities from"),
+        ("WD07-STATIC", "LAYOUT-597", "includes deflection predictions for"),
+        ("WD08-CASE", "WD07-CASE", "uses the evidence from"),
+        ("WD08-CASE", "WD08-API", "tests a prerequisite from"),
+        ("WD08-CASE", "WD08-CHECKER", "tests selective replay from"),
+        ("WD08-CASE", "EVT-2150-004", "reads the prediction criterion from"),
+        ("WD08-CASE", "EVT-2150-009", "reads the coverage criterion from"),
+        ("AGES-CASE", "AGES-OWL", "instantiates"),
+        ("AGES-CASE", "REPORT-CLDB", "uses the study described in"),
+        ("AGES-CASE", "LAYOUT-341", "illustrates reassessment of"),
+    ]:
+        link(source, target, label)
+    routes.extend([
+        ["21-50 · From signed records to policy replay", "WD05-CASE", "WD06-CASE", "WD07-CASE", "WD08-CASE"],
+        ["21-50 · Do the two criteria agree?", "EVT-2150-004", "WD08-CASE", "EVT-2150-009"],
+        ["21-50 · From a candidate to a review proposal", "LAYOUT-341", "AGES-CASE", "REPORT-CLDB"],
+    ])
 

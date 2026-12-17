@@ -47,6 +47,7 @@ const data=/*__DATA__*/;
 const $=q=>document.querySelector(q),app=$('#app'),modal=$('#modal');
 const nodes=new Map(data.nodes.map(n=>[n.id,n])),profiles=data.nodes.filter(n=>n.type==='programme'),profile=profiles[0],root=nodes.get('S-ATLAS');
 const paths=new Map(data.nodes.filter(n=>n.article||n.detailFirst||n.type==='dm').map(n=>[n.path,n.id]));
+const explorers=new Map(data.nodes.filter(n=>n.registerPath&&n.registerLabel).map(n=>[n.registerPath,n]));
 const types={core:'Architecture',doc:'Document',programme:'Experimental programme',system:'System',sns:'Subsystem',event:'Event',handoff:'Handoff',reference:'Reference',test:'Test',plan:'Planning',layout:'Layout',review:'Review',scenario:'Scenario',family:'Family',dm:'Data Module',msn:'Serial number',evidence:'Evidence',report:'Report'};
 const plural={core:'Concepts',doc:'Documents',system:'Systems',sns:'SNS entries',event:'Events',handoff:'Handoffs',reference:'References',test:'Tests',plan:'Planning',layout:'Layouts',review:'Reviews',scenario:'Scenarios',family:'Families',dm:'Data Modules',msn:'Serial numbers',evidence:'Evidence',report:'Reports'};
 const index=new Map(),edges=new Map(),ic={menu:'M4 6h16M4 12h16M4 18h16',search:'M20 20l-5-5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0',back:'M19 12H5M12 5l-7 7 7 7',go:'M5 12h14M12 5l7 7-7 7',home:'M3 11l9-8 9 8v10H3z M9 21v-8h6v8',down:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',print:'M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6z',node:'M12 7v4M5 17v-6h14v6 M9 3h6v4H9z M2 17h6v4H2z M16 17h6v4h-6z',trace:'M4 4h16v5H4z M4 15h16v5H4z M12 9v6',folder:'M3 5h7l3 3h8v12H3z'};
@@ -84,8 +85,11 @@ function side(n){
  const listing=(t)=>{let arr=byType(t).filter(k=>k.space===n.space);return arr.length?'<button data-list="'+t+'">'+(plural[t]||t)+'<span class="right">'+arr.length+'</span></button>':''};
  o+=a(isCore?root:profile,icon('node',17)+(isCore?'System of Systems':esc(profile.title)))+'<button data-act="routes">'+icon('trace',17)+' Guided routes<span class="right">'+data.routes.filter(t=>t.space===n.space).length+'</span></button>';
  if(isCore){
- const lifecycle=['APLM','LDBL','WD05'];
- o+=group('Working draft 05')+['WD05','KAM','TCI','CEP','JOURNAL','SAT-DP'].map(i=>a(nodes.get(i))).join('');
+ const latest=['WD07','L-BREX','SAT-DP-07','ENGINE07','WD08','WD08-API','WD08-CHECKER','AGES-OWL','AGES-PLCS'];
+ const lifecycle=['APLM','LDBL','WD05','WD06','L-BREX-06',...latest];
+ o+=group('Current review')+latest.map(i=>a(nodes.get(i))).join('');
+ o+=group('Earlier drafts')+['WD06','L-BREX-06','WD05','SAT-DP'].map(i=>a(nodes.get(i))).join('');
+ o+=group('Transfers')+['KAM','TCI','CEP','JOURNAL'].map(i=>a(nodes.get(i))).join('');
  o+=group('Lifecycle')+['APLM','LDBL'].map(i=>a(nodes.get(i))).join('');
  o+=group('Architecture')+['THREAD','PROFILE','CONTRACT','SSOT','IDENTITY'].map(i=>a(nodes.get(i))).join('')+group('Engineering')+['REQ','DESIGN','ANALYSIS','PRODUCTION','VV','EVIDENCE','COMPLIANCE','DECISION','SUSTAIN'].map(i=>a(nodes.get(i))).join('')+group('Memory and publications')+['AGES','CLDB','REVIEW','PUB','S1000D','SNS','DMC','CSDB'].map(i=>a(nodes.get(i))).join('')+group('References')+byType('doc').filter(t=>t.space==='core'&&!lifecycle.includes(t.id)).map(x=>a(x)).join('')
  }else{
@@ -188,21 +192,27 @@ async function download(path){
 async function preview(p,token){
  try{const b=await file(p);if(token!==epoch)return;
  if(b.type.startsWith('image/')){const u=URL.createObjectURL(b);images.push(u);$('#raw').outerHTML='<img alt="Source" style="max-width:100%" src="'+u+'">';return}
- if(!/\.(xml|md|json|jsonl|csv|tsv|py|sql|txt|yaml|xsd|sch|toml)$/i.test(p)){$('#raw').textContent='Select Download to open the original file.';return}
+ if(!/\.(xml|md|json|jsonl|csv|tsv|py|sql|txt|yaml|xsd|sch|toml|owl|ttl|rq)$/i.test(p)){$('#raw').textContent='Select Download to open the original file.';return}
  const s=await b.slice(0,150000).text();
  if(token===epoch)$('#raw').textContent=s+(b.size>150000?'\n\n… Partial preview. Download the file to view the full contents.':'')
  }catch(e){if(token===epoch)$('#raw').textContent=e.message}
 }
-async function showRegister(n,token){
+async function showRegister(n,token,anchor){
  try{
    const html=await (await file(n.registerPath)).text();
    if(token!==epoch)return;
    const policy="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'";
    const frame=document.createElement('iframe');
-   frame.title=n.title+' · Offline register';
+   frame.title=n.title+' · Offline '+(n.registerLabel||'register');
    frame.className='register-view';
    frame.setAttribute('sandbox','allow-scripts');
-   frame.srcdoc=html.replace(/<head>/i,'<head><meta http-equiv="Content-Security-Policy" content="'+policy+'">');
+   const snapshot=html.replace(/<head>/i,'<head><meta http-equiv="Content-Security-Policy" content="'+policy+'">');
+   if(n.registerLabel){
+     // Give the sandboxed explorer its own URL for case links and history.
+     const url=URL.createObjectURL(new Blob([snapshot],{type:'text/html'}));
+     images.push(url);
+     frame.src=url+(anchor?'#'+encodeURIComponent(anchor):'');
+   }else frame.srcdoc=snapshot;
    $('#register-slot').replaceChildren(frame);
  }catch(e){if(token===epoch)$('#register-slot').textContent=e.message}
 }
@@ -243,7 +253,9 @@ function hydrate(n,token){
  if(/^https?:\/\//i.test(s)){a.target='_blank';a.rel='noopener noreferrer';return}
  a.removeAttribute('href');
  let v=resolve(s,n);if(!v)return;let [path,anchor]=v;
- if(n.registerPath===path){a.href=href(n,'tab=register');return}
+ const viewer=explorers.get(path)||(n.registerPath===path?n:null);
+ if(viewer){a.href=href(viewer,'tab=register'+(anchor?'&anchor='+encodeURIComponent(anchor):''));return}
+ if(path==='README.md'){a.href='#/';return}
  let key=paths.get(path)||paths.get(path.replace(/\/?$/,'/')+'README.md');
  let fromRef=path.match(/\/navigation\/nodes\/[^/]+\/([^/]+)\.md$/);
  if(fromRef&&nodes.has(fromRef[1]))key=fromRef[1];
@@ -275,7 +287,7 @@ function render(){
  document.title='S-ATLAS · '+(active?active.title:'Navigator');
  if(!active){app.innerHTML=home();if(hash)modalOpen('Node unavailable','This link does not match the current edition. Use Search to find a node.');return}
  const choices=[['map','Map'],['read','Read']];
- if(n.registerPath)choices.push(['register','Register']);
+ if(n.registerPath)choices.push(['register',n.registerLabel||'Register']);
  choices.push(['rel','Relationships · '+neighbours(n).length],['source',n.type==='dm'?'XML':'Source']);
  let v=args.get('tab');tab=choices.some(([id])=>id===v)?v:(n.article||n.detailFirst?'read':'map');
  mode=['in','out'].includes(args.get('dir'))?args.get('dir'):'both';
@@ -291,7 +303,8 @@ function render(){
  if(tab==='map')body=(isRoot?guides():'')+graph(n);
  body+=paper;
  }else if(tab==='register'){
- body='<div class="tools"><span class="hint">Saved snapshot · Run the separate verifier to check signatures.</span><button class="cmd" data-dl="'+esc(n.registerPath)+'">Download register ↓</button></div><div id="register-slot">Loading…</div>';
+ const hint=n.registerLabel?'Saved snapshot · Run the separate replay to verify the evidence.':'Saved snapshot · Run the separate verifier to check signatures.';
+ body='<div class="tools"><span class="hint">'+hint+'</span><button class="cmd" data-dl="'+esc(n.registerPath)+'">Download '+esc(n.registerLabel||'register')+' ↓</button></div><div id="register-slot">Loading…</div>';
  }else if(tab==='rel'){
  body='<article class="paper"><div class="tools"><select class="select" aria-label="Direction" id="direction"><option value="both">Both directions</option><option value="in">Incoming</option><option value="out">Outgoing</option></select><span id="relcount" class="hint"></span></div><input id="relfilter" class="filter" type="search" aria-label="Filter relationships" placeholder="Filter by node, code or relationship"><div id="relout"></div></article>'
  }else{
@@ -299,7 +312,7 @@ function render(){
  }
  app.innerHTML='<div class="frame">'+side(n)+'<main class="view">'+crumbs+itinerary()+head+tabs+body+'</main></div>';
  $('.rail').scrollTop=oldScroll;
- if(tab==='register')showRegister(n,token);else if(tab==='rel')related();else if(tab==='source')preview(n.path,token);else hydrate(n,token);
+ if(tab==='register')showRegister(n,token,args.get('anchor'));else if(tab==='rel')related();else if(tab==='source')preview(n.path,token);else hydrate(n,token);
  requestAnimationFrame(()=>{if(token!==epoch)return;if(tab==='map')wires();let a=args.get('anchor');if(a){let target=Array.from(document.querySelectorAll('.paper [id]')).find(x=>x.id===a);target?.scrollIntoView()}})
 }
 document.addEventListener('click',e=>{

@@ -358,6 +358,91 @@
       "type": "doc",
       "source": "Technical-Specification/S-ATLAS_Technical_Specification_WD05.md",
       "summary": "Working draft 05 · Trace an engineering asset through an exchange, its signed receipt and the decision that follows."
+    },
+    {
+      "id": "WD06",
+      "title": "Technical specification · WD06",
+      "type": "doc",
+      "source": "Technical-Specification/S-ATLAS_Technical_Specification_WD06.md",
+      "summary": "Historical working draft · Trace the first lifecycle rules from a programme decision to a reproducible check."
+    },
+    {
+      "id": "WD07",
+      "title": "Technical specification · WD07",
+      "type": "doc",
+      "source": "Technical-Specification/S-ATLAS_Technical_Specification_WD07.md",
+      "summary": "Pre-freeze review · Define the receiving task, distinguish incomplete evidence from a violation and evaluate exact quantities."
+    },
+    {
+      "id": "L-BREX-06",
+      "title": "WD06 · Discipline guides",
+      "type": "doc",
+      "source": "Lifecycle-Business-Rules/Guidance_WD06.md",
+      "summary": "Historical guidance for the first L-BREX profile."
+    },
+    {
+      "id": "L-BREX",
+      "title": "WD07 · Discipline guides",
+      "type": "doc",
+      "source": "Lifecycle-Business-Rules/Guidance.md",
+      "summary": "Identify the rules, responsible roles and evidence needed for a specific use."
+    },
+    {
+      "id": "SAT-DP-07",
+      "title": "WD07 · Decision points",
+      "type": "core",
+      "source": "Lifecycle-Business-Rules/S-ATLAS_Lifecycle_Decision_Points_WD07.csv",
+      "summary": "Review the 34 open programme decisions in the WD07 template.",
+      "body": "Use the **Source** tab to inspect or download the CSV. Each question defines the minimum evidence for an answer. Adopting programmes assign their own authorities and record implementation and verification separately.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true
+    },
+    {
+      "id": "ENGINE07",
+      "title": "L-BREX 0.7 · Interpreter",
+      "type": "core",
+      "source": "Lifecycle-Business-Rules/engine07.py",
+      "summary": "Inspect the reference interpreter and its tests for evidence, units and gate consistency.",
+      "body": "Use the **Source** tab to inspect or download the interpreter. Review the profile schema `lbrex-0.7.schema.json` and tests `test_engine07.py` alongside the code. The offline reader displays the source without executing it.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true
+    },
+    {
+      "id": "WD08",
+      "title": "WD08 · Design proposals",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/README.md",
+      "summary": "Review two proposals for the next working draft. Both concern the evidence a receiving team needs before it can act."
+    },
+    {
+      "id": "WD08-API",
+      "title": "Lifecycle modules and APIs",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/S-ATLAS_WD08_Lifecycle_Modules_and_APIs.md",
+      "summary": "WD08 proposal · Compose reusable information modules into stage profiles and trace inputs across subcycle protocols."
+    },
+    {
+      "id": "WD08-CHECKER",
+      "title": "Lifecycle rules checker",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/S-ATLAS_WD08_Lifecycle_Checker_Proposal.md",
+      "summary": "WD08 proposal · Decide which checks need to run again after a policy change."
+    },
+    {
+      "id": "AGES-OWL",
+      "title": "AGES · OWL ontology",
+      "type": "doc",
+      "source": "AGES-OWL/README.md",
+      "summary": "Inspect the vocabulary and SHACL checks for reassessments, proposals and authorised transitions."
+    },
+    {
+      "id": "AGES-PLCS",
+      "title": "AGES · PLCS mappings",
+      "type": "doc",
+      "source": "AGES-OWL/plcs/README.md",
+      "summary": "Inspect the candidate mappings to OASIS templates and the optional import layer."
     }
   ],
   "edges": [
@@ -670,6 +755,106 @@
       "from": "SAT-DP",
       "to": "JOURNAL",
       "label": "sets programme controls for"
+    },
+    {
+      "from": "WD06",
+      "to": "WD05",
+      "label": "adds lifecycle rules to"
+    },
+    {
+      "from": "WD07",
+      "to": "WD06",
+      "label": "refines the checks in"
+    },
+    {
+      "from": "WD06",
+      "to": "L-BREX-06",
+      "label": "has historical guidance in"
+    },
+    {
+      "from": "WD07",
+      "to": "L-BREX",
+      "label": "has discipline guidance in"
+    },
+    {
+      "from": "WD07",
+      "to": "SAT-DP-07",
+      "label": "defines the questions in"
+    },
+    {
+      "from": "L-BREX",
+      "to": "SAT-DP-07",
+      "label": "helps programmes answer"
+    },
+    {
+      "from": "SAT-DP-07",
+      "to": "SAT-DP",
+      "label": "extends the register in"
+    },
+    {
+      "from": "SAT-DP-07",
+      "to": "ENGINE07",
+      "label": "includes decisions on checks exercised by"
+    },
+    {
+      "from": "ENGINE07",
+      "to": "WD07",
+      "label": "implements selected checks from"
+    },
+    {
+      "from": "WD08",
+      "to": "WD07",
+      "label": "proposes extensions to"
+    },
+    {
+      "from": "WD08",
+      "to": "WD08-API",
+      "label": "outlines interfaces in"
+    },
+    {
+      "from": "WD08",
+      "to": "WD08-CHECKER",
+      "label": "outlines evaluation in"
+    },
+    {
+      "from": "WD08-API",
+      "to": "CONTRACT",
+      "label": "scopes each operation through"
+    },
+    {
+      "from": "WD08-API",
+      "to": "WD08-CHECKER",
+      "label": "defines the receiving tasks examined by"
+    },
+    {
+      "from": "WD08-CHECKER",
+      "to": "ENGINE07",
+      "label": "builds on"
+    },
+    {
+      "from": "WD08-CHECKER",
+      "to": "CLDB",
+      "label": "can consult past evidence in"
+    },
+    {
+      "from": "AGES-OWL",
+      "to": "AGES",
+      "label": "formalises selected concepts of"
+    },
+    {
+      "from": "AGES-OWL",
+      "to": "ONTOLOGY",
+      "label": "expresses the concepts described in"
+    },
+    {
+      "from": "AGES-OWL",
+      "to": "AGES-PLCS",
+      "label": "has an optional extension in"
+    },
+    {
+      "from": "AGES-OWL",
+      "to": "CLDB",
+      "label": "describes retained experience in"
     }
   ],
   "routes": [
@@ -717,6 +902,23 @@
       "CEP",
       "JOURNAL",
       "DECISION"
+    ],
+    [
+      "From a receiving task to an executable check",
+      "WD08",
+      "WD08-API",
+      "WD08-CHECKER",
+      "ENGINE07",
+      "WD07",
+      "L-BREX",
+      "SAT-DP-07"
+    ],
+    [
+      "From reusable evidence to proposed mappings",
+      "CLDB",
+      "AGES",
+      "AGES-OWL",
+      "AGES-PLCS"
     ]
   ]
 }
