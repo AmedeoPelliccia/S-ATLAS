@@ -29,6 +29,10 @@ The optional S1000D projection resolves links from an XML snapshot, separates hi
 
 ## Extension test
 
+Register each authored Markdown file under the reference root as a `doc` node in [core.json](core.json) with a stable local ID, title, source path and summary. Connect it with at least one typed edge. The verifier discovers the sources independently. It skips generated navigation files and checks this contract explicitly. The source path is relative to the reference root.
+
+The offline reader converts simple directed Mermaid flowcharts with quoted node labels into embedded diagrams or relationship tables. Review the rendered result in both readers after adding a diagram.
+
 1. Build the reference graph with no profile. Every reference edge must resolve in that graph.
 2. Load an implementation in its own namespace. Supply stable source identifiers, the applicable specification issue, owners, evidence, applicability and reproducible test cases.
 3. Confirm that adding the profile leaves every reference node and every reference-to-reference edge unchanged. Reject unresolved links, duplicate identifiers and missing evidence files.

@@ -252,6 +252,55 @@
       "source": "navigation/core.json",
       "sns": "",
       "msns": []
+    },
+    {
+      "id": "GUIDE",
+      "title": "System of Systems",
+      "type": "doc",
+      "source": "readme.md",
+      "summary": "Reference document · English"
+    },
+    {
+      "id": "GLOSSARY",
+      "title": "Glossary",
+      "type": "doc",
+      "source": "docs/GLOSSARY.md",
+      "summary": "Reference document · English"
+    },
+    {
+      "id": "ARCHITECTURE",
+      "title": "Reference architecture",
+      "type": "doc",
+      "source": "docs/ARCHITECTURE.md",
+      "summary": "Reference document · English"
+    },
+    {
+      "id": "ONTOLOGY",
+      "title": "Evolution ontology",
+      "type": "doc",
+      "source": "docs/AGES_Evolution_Ontology.md",
+      "summary": "Reference document · English"
+    },
+    {
+      "id": "INTERFACE",
+      "title": "Navigation contract",
+      "type": "doc",
+      "source": "navigation/CONTRACT.md",
+      "summary": "Reference document · English"
+    },
+    {
+      "id": "APLM",
+      "title": "Aircraft Products Lifecycle Model",
+      "type": "doc",
+      "source": "Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md",
+      "summary": "Trace decisions, required evidence and responsible roles from concept through retirement."
+    },
+    {
+      "id": "LDBL",
+      "title": "Lifecycle Database List",
+      "type": "doc",
+      "source": "Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md",
+      "summary": "Locate the owner of each fact and follow a transfer from final assembly to publication review."
     }
   ],
   "edges": [
@@ -449,6 +498,56 @@
       "from": "PROFILE",
       "to": "SSOT",
       "label": "designates"
+    },
+    {
+      "from": "GUIDE",
+      "to": "S-ATLAS",
+      "label": "describes"
+    },
+    {
+      "from": "GLOSSARY",
+      "to": "S-ATLAS",
+      "label": "describes"
+    },
+    {
+      "from": "ARCHITECTURE",
+      "to": "THREAD",
+      "label": "describes"
+    },
+    {
+      "from": "ONTOLOGY",
+      "to": "AGES",
+      "label": "describes"
+    },
+    {
+      "from": "INTERFACE",
+      "to": "CONTRACT",
+      "label": "describes"
+    },
+    {
+      "from": "THREAD",
+      "to": "APLM",
+      "label": "connects decisions across stages defined in"
+    },
+    {
+      "from": "APLM",
+      "to": "LDBL",
+      "label": "uses evidence from sources listed in"
+    },
+    {
+      "from": "LDBL",
+      "to": "SSOT",
+      "label": "identifies the owner of each fact in"
+    },
+    {
+      "from": "LDBL",
+      "to": "CLDB",
+      "label": "defines the records indexed by"
+    },
+    {
+      "from": "LDBL",
+      "to": "CSDB",
+      "label": "defines publication intake into"
     }
   ],
   "routes": [
@@ -480,6 +579,13 @@
       "VV",
       "EVIDENCE",
       "CLDB"
+    ],
+    [
+      "From lifecycle decisions to publication intake",
+      "THREAD",
+      "APLM",
+      "LDBL",
+      "CSDB"
     ]
   ]
 }

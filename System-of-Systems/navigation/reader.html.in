@@ -25,6 +25,13 @@
 .two .choice{margin-bottom:0}.aux .two{margin:0 3px 4px}
 @media(max-width:650px){.switches button+button{margin-left:15px}.bar .logo svg{margin-right:4px}.bar .menu{margin-right:6px}.bar .tag{margin-left:7px}.tools{row-gap:7px}.tools>*+*{margin-left:4px}.routebar>.tools>.tools{padding-top:8px;margin-left:0}.search #glass{margin-right:5px}}
 @media(max-width:360px){.switches button+button{margin-left:10px}.switches button{font-size:12px}.bar .logo{font-size:15px}.bread .cmd{padding:6px}.bread>a{margin:0 4px}}
+.paper .diagram-toggle{margin:8px 0 0;padding:6px 12px}
+.paper .diagram-scroll{display:block;overflow:auto;max-width:100%;margin:0 auto}
+@media screen{
+ .paper .diagram-scroll.expanded{max-height:70vh;border:1px solid var(--hair)}
+ .paper .diagram-scroll.expanded img{min-width:125%;max-width:none;margin:0}
+}
+@media print{.paper .diagram-toggle{display:none}.paper .diagram-scroll{overflow:visible}}
 </style></head>
 <body>
 <header class="bar"><button class="menu" id="menu" aria-label="Index"></button><a class="logo" href="#/" aria-label="S-ATLAS · Home"><svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M2 25 18 2l16 23-16-8Z" fill="#80dfc6"/><path d="m3 32 15-10 15 10-15-5Z" fill="#fff"/></svg>S-ATLAS</a><span class="tag">Navigator</span><button class="search" id="search"><span id="glass"></span><span>Search<span class="long"> nodes, documents or codes</span></span><kbd>/</kbd></button><span class="tag status">Offline</span><button class="ico print" id="print" aria-label="Print" title="Print"></button></header>
@@ -75,7 +82,9 @@ function side(n){
  const listing=(t)=>{let arr=byType(t).filter(k=>k.space===n.space);return arr.length?'<button data-list="'+t+'">'+(plural[t]||t)+'<span class="right">'+arr.length+'</span></button>':''};
  o+=a(isCore?root:profile,icon('node',17)+(isCore?'System of Systems':esc(profile.title)))+'<button data-act="routes">'+icon('trace',17)+' Guided routes<span class="right">'+data.routes.filter(t=>t.space===n.space).length+'</span></button>';
  if(isCore){
- o+=group('Architecture')+['THREAD','PROFILE','CONTRACT','SSOT','IDENTITY'].map(i=>a(nodes.get(i))).join('')+group('Engineering')+['REQ','DESIGN','ANALYSIS','PRODUCTION','VV','EVIDENCE','COMPLIANCE','DECISION','SUSTAIN'].map(i=>a(nodes.get(i))).join('')+group('Memory and publications')+['AGES','CLDB','REVIEW','PUB','S1000D','SNS','DMC','CSDB'].map(i=>a(nodes.get(i))).join('')+group('References')+byType('doc').filter(t=>t.space==='core').map(x=>a(x)).join('')
+ const lifecycle=['APLM','LDBL'];
+ o+=group('Lifecycle')+lifecycle.map(i=>a(nodes.get(i))).join('');
+ o+=group('Architecture')+['THREAD','PROFILE','CONTRACT','SSOT','IDENTITY'].map(i=>a(nodes.get(i))).join('')+group('Engineering')+['REQ','DESIGN','ANALYSIS','PRODUCTION','VV','EVIDENCE','COMPLIANCE','DECISION','SUSTAIN'].map(i=>a(nodes.get(i))).join('')+group('Memory and publications')+['AGES','CLDB','REVIEW','PUB','S1000D','SNS','DMC','CSDB'].map(i=>a(nodes.get(i))).join('')+group('References')+byType('doc').filter(t=>t.space==='core'&&!lifecycle.includes(t.id)).map(x=>a(x)).join('')
  }else{
  o+=group('Quick access')+['msn','dm','report'].map(listing).join('')+group('SNS classification')+byType('system').map(x=>a(x)).join('')+byType('sns').map(x=>a(x,'<span class="ss">'+x.sns+'</span>'+esc(x.title))).join('')+group('Traceability')+['handoff','test','plan','event','evidence','family','scenario','review','layout','reference','doc'].map(listing).join('')
  }
@@ -186,6 +195,27 @@ function resolve(ref,n){
 }
 function hydrate(n,token){
  let paper=$('.paper');
+ paper.querySelectorAll('img[src^="data:image/svg+xml;base64,"]').forEach((img,i)=>{
+   const pane=document.createElement('span'),toggle=document.createElement('button');
+   pane.id='diagram-'+i;
+   pane.className='diagram-scroll';
+   pane.tabIndex=0;
+   pane.setAttribute('role','region');
+   pane.setAttribute('aria-label','Diagram '+(i+1));
+   toggle.type='button';
+   toggle.className='cmd diagram-toggle';
+   toggle.setAttribute('aria-controls',pane.id);
+   toggle.setAttribute('aria-expanded','false');
+   toggle.textContent='Enlarge diagram';
+   toggle.onclick=()=>{
+     const expanded=pane.classList.toggle('expanded');
+     toggle.setAttribute('aria-expanded',String(expanded));
+     toggle.textContent=expanded?'Fit diagram to page':'Enlarge diagram';
+     pane.scrollTo(0,0);
+   };
+   img.before(toggle,pane);
+   pane.append(img);
+ });
  paper.querySelectorAll('table').forEach(t=>{let div=document.createElement('div');div.className='scroller';div.tabIndex=0;t.before(div);div.append(t)});
  paper.querySelectorAll('img').forEach(async img=>{
  if(!img.dataset.local)return;let p=resolve(img.dataset.local,n)?.[0];if(!data.files[p])return;

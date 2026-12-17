@@ -1,0 +1,17 @@
+[System of Systems](../../README.md) · [Source](../../../Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md)
+
+# Aircraft Products Lifecycle Model
+
+`core/APLM`
+
+Trace decisions, required evidence and responsible roles from concept through retirement.
+
+[Open the full document](../../../Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md)
+
+## Outgoing relationships
+
+- This node → uses evidence from sources listed in → [Lifecycle Database List](LDBL.md) · `LDBL`
+
+## Incoming relationships
+
+- [Digital thread](../core/THREAD.md) → connects decisions across stages defined in → This node · `THREAD`

@@ -20,6 +20,7 @@ Follow a change forwards to see its effects. Trace a statement backwards to find
 - This node → starts with → [Requirement](REQ.md) · `REQ`
 - This node → extends to → [Publications and training](PUB.md) · `PUB`
 - This node → preserves → [Identity and configuration](IDENTITY.md) · `IDENTITY`
+- This node → connects decisions across stages defined in → [Aircraft Products Lifecycle Model](../doc/APLM.md) · `APLM`
 
 ## Incoming relationships
 

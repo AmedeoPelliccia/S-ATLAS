@@ -17,3 +17,4 @@ Requirements, product structure, calculations and publications may have differen
 ## Incoming relationships
 
 - [Programme profile](PROFILE.md) → designates → This node · `PROFILE`
+- [Lifecycle Database List](../doc/LDBL.md) → identifies the owner of each fact in → This node · `LDBL`

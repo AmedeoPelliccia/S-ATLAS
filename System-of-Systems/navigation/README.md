@@ -18,6 +18,10 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 [DESIGN](nodes/core/DESIGN.md) → [PRODUCTION](nodes/core/PRODUCTION.md) → [VV](nodes/core/VV.md) → [EVIDENCE](nodes/core/EVIDENCE.md) → [CLDB](nodes/core/CLDB.md)
 
+**From lifecycle decisions to publication intake**
+
+[THREAD](nodes/core/THREAD.md) → [APLM](nodes/doc/APLM.md) → [LDBL](nodes/doc/LDBL.md) → [CSDB](nodes/core/CSDB.md)
+
 ## Node index
 
 ### Core · 23
@@ -46,10 +50,12 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Sustainability](nodes/core/SUSTAIN.md) · `SUSTAIN`
 - [Programme profile](nodes/core/PROFILE.md) · `PROFILE`
 
-### Doc · 5
+### Doc · 7
 
 - [System of Systems](nodes/doc/GUIDE.md) · `GUIDE`
 - [Glossary](nodes/doc/GLOSSARY.md) · `GLOSSARY`
 - [Reference architecture](nodes/doc/ARCHITECTURE.md) · `ARCHITECTURE`
 - [Evolution ontology](nodes/doc/ONTOLOGY.md) · `ONTOLOGY`
 - [Navigation contract](nodes/doc/INTERFACE.md) · `INTERFACE`
+- [Aircraft Products Lifecycle Model](nodes/doc/APLM.md) · `APLM`
+- [Lifecycle Database List](nodes/doc/LDBL.md) · `LDBL`
