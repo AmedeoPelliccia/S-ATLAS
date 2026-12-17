@@ -214,4 +214,3 @@ The [core glossary](../docs/GLOSSARY.md) defines the common information model. T
 | TC / STC | Type certificate / Supplemental type certificate | Identify the relevant approved design and the scope of any approved change. |
 | TLAR | Top-level aircraft requirements | Trace the mission assumptions and allocated objectives through verification. |
 | TRL | Technology readiness level | Record maturity in the stated environment. Change approval follows its own process. |
-

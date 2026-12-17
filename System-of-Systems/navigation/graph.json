@@ -282,60 +282,84 @@
       "title": "System of Systems",
       "type": "doc",
       "source": "readme.md",
-      "article": true,
       "summary": "Reference document · English",
-      "sns": "",
-      "msns": [],
       "space": "core",
-      "uri": "core/GUIDE"
+      "uri": "core/GUIDE",
+      "article": true,
+      "sns": "",
+      "msns": []
     },
     {
       "id": "GLOSSARY",
       "title": "Glossary",
       "type": "doc",
       "source": "docs/GLOSSARY.md",
-      "article": true,
       "summary": "Reference document · English",
-      "sns": "",
-      "msns": [],
       "space": "core",
-      "uri": "core/GLOSSARY"
+      "uri": "core/GLOSSARY",
+      "article": true,
+      "sns": "",
+      "msns": []
     },
     {
       "id": "ARCHITECTURE",
       "title": "Reference architecture",
       "type": "doc",
       "source": "docs/ARCHITECTURE.md",
-      "article": true,
       "summary": "Reference document · English",
-      "sns": "",
-      "msns": [],
       "space": "core",
-      "uri": "core/ARCHITECTURE"
+      "uri": "core/ARCHITECTURE",
+      "article": true,
+      "sns": "",
+      "msns": []
     },
     {
       "id": "ONTOLOGY",
       "title": "Evolution ontology",
       "type": "doc",
       "source": "docs/AGES_Evolution_Ontology.md",
-      "article": true,
       "summary": "Reference document · English",
-      "sns": "",
-      "msns": [],
       "space": "core",
-      "uri": "core/ONTOLOGY"
+      "uri": "core/ONTOLOGY",
+      "article": true,
+      "sns": "",
+      "msns": []
     },
     {
       "id": "INTERFACE",
       "title": "Navigation contract",
       "type": "doc",
       "source": "navigation/CONTRACT.md",
-      "article": true,
       "summary": "Reference document · English",
-      "sns": "",
-      "msns": [],
       "space": "core",
-      "uri": "core/INTERFACE"
+      "uri": "core/INTERFACE",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "APLM",
+      "title": "Aircraft Products Lifecycle Model",
+      "type": "doc",
+      "source": "Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md",
+      "summary": "Trace decisions, required evidence and responsible roles from concept through retirement.",
+      "space": "core",
+      "uri": "core/APLM",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "LDBL",
+      "title": "Lifecycle Database List",
+      "type": "doc",
+      "source": "Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md",
+      "summary": "Locate the owner of each fact and follow a transfer from final assembly to publication review.",
+      "space": "core",
+      "uri": "core/LDBL",
+      "article": true,
+      "sns": "",
+      "msns": []
     }
   ],
   "edges": [
@@ -558,6 +582,31 @@
       "source": "core/INTERFACE",
       "predicate": "describes",
       "target": "core/CONTRACT"
+    },
+    {
+      "source": "core/THREAD",
+      "predicate": "connects decisions across stages defined in",
+      "target": "core/APLM"
+    },
+    {
+      "source": "core/APLM",
+      "predicate": "uses evidence from sources listed in",
+      "target": "core/LDBL"
+    },
+    {
+      "source": "core/LDBL",
+      "predicate": "identifies the owner of each fact in",
+      "target": "core/SSOT"
+    },
+    {
+      "source": "core/LDBL",
+      "predicate": "defines the records indexed by",
+      "target": "core/CLDB"
+    },
+    {
+      "source": "core/LDBL",
+      "predicate": "defines publication intake into",
+      "target": "core/CSDB"
     }
   ],
   "routes": [
@@ -597,6 +646,16 @@
         "VV",
         "EVIDENCE",
         "CLDB"
+      ]
+    },
+    {
+      "space": "core",
+      "title": "From lifecycle decisions to publication intake",
+      "path": [
+        "THREAD",
+        "APLM",
+        "LDBL",
+        "CSDB"
       ]
     }
   ]

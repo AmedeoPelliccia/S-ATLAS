@@ -12,3 +12,4 @@ Keep selection of the current version, technical review and release authorisatio
 
 - [S1000D](S1000D.md) → organises content in → This node · `S1000D`
 - [Data Module Code](DMC.md) → identifies a module in → This node · `DMC`
+- [Lifecycle Database List](../doc/LDBL.md) → defines publication intake into → This node · `LDBL`

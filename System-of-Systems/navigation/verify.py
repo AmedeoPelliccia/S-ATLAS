@@ -10,8 +10,23 @@ sys.dont_write_bytecode=True
 from build import BASE, ROOT, build, check, nodepath
 
 
+def check_article_coverage(base, core):
+    """Discover authored sources independently of the graph and its output files."""
+    expected = {'navigation/CONTRACT.md'}
+    for path in base.rglob('*.md'):
+        relative = path.relative_to(base)
+        if relative.parts[0] != 'navigation':
+            expected.add(relative.as_posix())
+    counts = collections.Counter(n['source'] for n in core.values() if n['type'] == 'doc')
+    missing = expected.difference(counts)
+    duplicates = sorted(path for path, count in counts.items() if count > 1)
+    check(not missing, 'unregistered core articles: ' + ', '.join(sorted(missing)))
+    check(not duplicates, 'duplicate core articles: ' + ', '.join(duplicates))
+
+
 def verify(profile, viewer):
     _, core, internal, tours = build()
+    check_article_coverage(BASE, core)
     roots, nodes, edges, routes = build(profile)
     check(all(nodes.get(i) == n for i, n in core.items()), 'profile changed a core node')
     inside = [e for e in edges if e['from'] in core and e['to'] in core]
@@ -39,6 +54,9 @@ def verify(profile, viewer):
         check([{k:v for k,v in n.items() if k!='html'} for n in data['nodes']]==
               [{k:v for k,v in n.items() if k!='body'} for n in nodes.values()], 'HTML metadata mismatch')
         check(all(n['path'] in data['files'] and n['html'] for n in data['nodes']), 'missing node content')
+        for n in data['nodes']:
+            if n['space']=='core' and n.get('article'):
+                check('class="mermaid"' not in n['html'], 'unrendered diagram in '+n['path'])
         for path, compressed in data['files'].items():
             f=(ROOT/path).resolve()
             check(any(f.is_relative_to(b) for b in roots.values()),'file outside selected namespaces')

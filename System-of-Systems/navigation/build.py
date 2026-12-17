@@ -39,11 +39,13 @@ def build(profile=None):
             for a,b in zip(t[1:],t[2:]):
                 check(any({e['from'],e['to']}=={a,b} for e in edges),'unconnected route '+a+' '+b)
             routes.append({'space':key,'title':t[0],'path':t[1:]})
-    articles=[('GUIDE','System of Systems','readme.md'),('GLOSSARY','Glossary','docs/GLOSSARY.md'),('ARCHITECTURE','Reference architecture','docs/ARCHITECTURE.md'),('ONTOLOGY','Evolution ontology','docs/AGES_Evolution_Ontology.md'),('INTERFACE','Navigation contract','navigation/CONTRACT.md')]
-    for (i,t,s),dest in zip(articles,['S-ATLAS','S-ATLAS','THREAD','AGES','CONTRACT']):
-        raw['nodes'].append(dict(id=i,title=t,type='doc',source=s,body=(BASE/s).read_text('utf-8-sig'),article=True,summary='Reference document · English',sns='',msns=[]))
-        raw['edges'].append({'from':i,'to':dest,'label':'describes'})
+    # Articles share the same graph as concepts. Load their text only after
+    # register() has checked source containment and graph references.
     register('core',raw['nodes'],raw['edges'],raw['routes'])
+    for node in nodes.values():
+        if node['type']=='doc':
+            node.update(body=(BASE/node['source']).read_text('utf-8-sig'),
+                        article=True,sns='',msns=[])
     if profile:
         path=profile.resolve()
         check(path.is_relative_to(ROOT) and not path.is_relative_to(BASE),'profile must be outside the core and inside the distribution')
