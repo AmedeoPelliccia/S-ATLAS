@@ -4,7 +4,7 @@
 
 S-ATLAS is a proposed, programme-agnostic reference architecture for the aircraft lifecycle. Its goal is to preserve engineering meaning as information moves between teams and tools. An engineer should be able to trace a design change forward to every affected deliverable. A technical author should be able to trace a published claim back to the configuration, decision and evidence that support it.
 
-[Technical specification · WD05](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md) · [Browse the technical graph](navigation/README.md) · [Interface contract](navigation/CONTRACT.md) · [Reference architecture](docs/ARCHITECTURE.md) · [Full glossary](docs/GLOSSARY.md)
+[Technical specification · WD07](Technical-Specification/S-ATLAS_Technical_Specification_WD07.md) · [WD08 proposals](Lifecycle-Architecture/README.md) · [Browse the technical graph](navigation/README.md) · [Navigation contract](navigation/CONTRACT.md) · [Reference architecture](docs/ARCHITECTURE.md) · [Full glossary](docs/GLOSSARY.md)
 
 ## Glossary
 
@@ -19,7 +19,25 @@ S-ATLAS is a proposed, programme-agnostic reference architecture for the aircraf
 | **CLDB** | Common Latent Database. A rebuildable index of alternatives, prior assessments and supporting evidence. |
 | **CSDB** | Common Source Data Base. The controlled repository for S1000D publication objects, revisions and applicability. |
 
-## Working draft 05
+## Working draft 07 · Under review
+
+Start with [the recipient's task](Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#53-what-the-recipient-does-next). For each handoff, specify the data an engineer, technician or delegated authority needs, the transformation they may perform and the evidence they must return. Use [the acceptance test](Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#81-demonstrate-the-next-use) to show that the next task can proceed within its scope.
+
+| Programme task | Reference material |
+| --- | --- |
+| Assign owners and decide the rules | [34 open decisions](Lifecycle-Business-Rules/S-ATLAS_Lifecycle_Decision_Points_WD07.csv) and [19 discipline guides](Lifecycle-Business-Rules/Guidance.md) |
+| Define evidence and actions | [Missing and invalid inputs](Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#661-evidence-status-and-action-are-independent), [exact quantities](Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#6102-exact-quantity-representation) and [source selectors](Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#6103-controlled-extraction-under-sat-dp-024) |
+| Test an exchange rule | [L-BREX 0.7 schema](Lifecycle-Business-Rules/lbrex-0.7.schema.json), [interpreter](Lifecycle-Business-Rules/engine07.py) and [tests](Lifecycle-Business-Rules/test_engine07.py). Run `python -B -m unittest -q` in `Lifecycle-Business-Rules` with Python 3.11 or later. |
+
+### WD08 proposals
+
+The [architecture notes](Lifecycle-Architecture/README.md) describe how a stage profile selects reusable information modules, how subcycles organise the work and how a Lifecycle API could expose the permitted operations. The checker proposal separates deterministic rule evaluation from specialist assistance and offline learning. Both notes are open for review. WD07 remains the reference for the executable profile.
+
+### Earlier drafts
+
+[WD06](Technical-Specification/S-ATLAS_Technical_Specification_WD06.md) introduced [discipline guides](Lifecycle-Business-Rules/Guidance_WD06.md), [34 decisions](Lifecycle-Business-Rules/S-ATLAS_Lifecycle_Decision_Points_WD06.csv) and the [L-BREX 0.6 schema](Lifecycle-Business-Rules/lbrex-0.6.schema.json) and [interpreter](Lifecycle-Business-Rules/plcs2.py). The name PLCS² belongs to that draft. WD07 calls this function the lifecycle governance engine.
+
+#### Working draft 05
 
 Start with the [repository roles](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#21-common-databases-and-authority) and the [code structure](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#46-code-structure). Follow the [journals](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#71-verifiable-journals-and-payloads) to check which bytes were delivered. The [signature rules](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#72-signed-receipts-and-dispositions) explain how to distinguish the receiving role from the person authorised to change a configuration.
 
@@ -52,6 +70,8 @@ For instance, a test result can retain its value and unit while losing the opera
 > AGES preserves engineering experience beyond the validity of individual decisions. Every rejected alternative remains a potentially valuable knowledge asset, available for contextual re-evaluation whenever requirements, resources, technologies or operating conditions evolve.
 
 The [AGES evolution ontology](docs/AGES_Evolution_Ontology.md) separates **engineering experience** from **configuration history**. An updated analysis can reopen a decision. A ratified transition records the authorised change, its rationale, the evidence and the products to which it applies.
+
+Explore [AGES 0.1.0](AGES-OWL/README.md) in [OWL](AGES-OWL/ages.owl) or [Turtle](AGES-OWL/ages.ttl). The [SHACL shapes](AGES-OWL/ages.shacl.ttl) check submitted records. The [PLCS mapping register](AGES-OWL/plcs/README.md) identifies candidate correspondences for review. No PLCS exchange conformance is claimed.
 
 Engineering teams own requirements, models and verification evidence. Configuration authorities govern approved changes. Publication teams control technical content and release. A CLDB can help reviewers find earlier alternatives. Automated checks and AI-assisted tools can flag conflicts or propose a review. Acceptance and release remain with the designated authorities.
 

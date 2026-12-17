@@ -15,13 +15,27 @@ S-ATLAS is a programme-agnostic proposal for connecting engineering decisions to
 
 The reference architecture stands on its own. Each [programme profile](Experimental-Programme/README.md) owns its configurations, software choices, assumptions, tests and results. Any programme can adopt the reference model without adopting this example.
 
-## Working draft 05
+## Start with the receiving task
 
-The [technical specification](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD05.md) follows an engineering asset through an exchange, a signed receipt and an authorised decision. The [19 decision points](System-of-Systems/Lifecycle-Data-Base-List/CLDB/BREX-SATLAS-TPL-A-00.csv) identify the choices each programme must resolve.
+Can a verification engineer accept a simulation report that shows a limit was exceeded? In the [21-50 example](Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/README.md), the engineer accepts the report for review and keeps the failed criterion open. S-ATLAS records the receipt, the engineering assessment and the authority's disposition separately.
+
+| What to read | What to try |
+| --- | --- |
+| **[WD07 · Technical specification](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD07.md)** · Current working draft under review. Follow the [receiver tasks](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#53-what-the-recipient-does-next) and [34 open decisions](System-of-Systems/Lifecycle-Business-Rules/S-ATLAS_Lifecycle_Decision_Points_WD07.csv). | Compare a signed receipt with a [rule result](Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/case_index.csv). Inspect the [source selectors](Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/SELECTORS.md) behind the result. |
+| **[WD08 · Design proposals](System-of-Systems/Lifecycle-Architecture/README.md)** · Reusable information modules, stage profiles, subcycles, Lifecycle APIs and a checker that can repeat selected checks. | [Reconcile two inputs at verification](Experimental-Programme/AMPEL360/demonstrators/wd08-21-50/README.md) and compare selective rule evaluation with a full replay. The API is a proposed interface. |
+| **[AGES · Ontology 0.1.0](System-of-Systems/AGES-OWL/README.md)** · Trace engineering experience independently of ratified configurations. | [Revisit a rejected design](Experimental-Programme/AMPEL360/demonstrators/ages-21-50/README.md) and check the evidence supporting a review proposal. |
+
+[Reproduce the 21-50 checks](Experimental-Programme/AMPEL360/demonstrators/README.md) · [Discipline guides](System-of-Systems/Lifecycle-Business-Rules/Guidance.md) · [L-BREX 0.7 interpreter](System-of-Systems/Lifecycle-Business-Rules/engine07.py)
+
+## Earlier drafts and evidence
+
+[WD06](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD06.md) introduced lifecycle business rules. Its [retrospective trial](Experimental-Programme/AMPEL360/demonstrators/wd06-21-50/README.md) remains available for comparison with WD07.
+
+[WD05](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD05.md) follows an engineering asset through an exchange, a signed receipt and an authorised decision. The [original 19 decision points](System-of-Systems/Lifecycle-Data-Base-List/CLDB/BREX-SATLAS-TPL-A-00.csv) identify the choices in that edition.
 
 In the [AMPEL360 21-50 experiment](Experimental-Programme/AMPEL360/demonstrators/wd05-21-50/README.md), a receiver holds a delivery because the parts list selects the wrong support. Follow the [signed hold](Experimental-Programme/AMPEL360/navigation/nodes/event/EVT-2150-001.md), the [correction](Experimental-Programme/AMPEL360/navigation/nodes/event/EVT-2150-002.md) and the [retry](Experimental-Programme/AMPEL360/navigation/nodes/event/EVT-2150-003.md). The configuration authority's [disposition](Experimental-Programme/AMPEL360/navigation/nodes/evidence/WD05-BH0002.md) allows simulation only.
 
-In either offline reader, choose **System of Systems → Technical specification · WD05**. The combined reader also offers **AMPEL360 → WD05 · Bracket experiment → Register**. The [application note](Experimental-Programme/AMPEL360/demonstrators/wd05-21-50/AMPEL360_21-50_Application_Note_WD05.md) explains how to verify the evidence independently.
+In either offline reader, search for `WD07`, `WD08-API` or `AGES-OWL`. In the combined reader, open `WD05-CASE` and select **Register** for the signed history. Open `WD07-CASE` and select **Explorer** to compare rule results. The [WD05 application note](Experimental-Programme/AMPEL360/demonstrators/wd05-21-50/AMPEL360_21-50_Application_Note_WD05.md) explains how to verify the evidence independently.
 
 ## Try a round trip
 
@@ -51,14 +65,13 @@ python -B System-of-Systems/navigation/build.py --html System-of-Systems.html
 python -B System-of-Systems/navigation/build.py --profile Experimental-Programme/AMPEL360 --html S-ATLAS_Navigator.html
 python -B System-of-Systems/navigation/verify.py --html System-of-Systems.html
 python -B System-of-Systems/navigation/verify.py --profile Experimental-Programme/AMPEL360 --html S-ATLAS_Navigator.html
-python -B System-of-Systems/navigation/test_lifecycle.py
-python -B System-of-Systems/navigation/test_wd05.py
+python -B -m unittest discover -s System-of-Systems/navigation -q
 ```
 
 The first command works with only the System-of-Systems directory present. The second includes the experimental profile. The builder checks source paths, node identities, reachability and consecutive steps in each route. Each build regenerates the Markdown index, node cards and graph in each selected namespace.
 
 The two verification commands check article coverage, the graph, routes, cards, embedded source bytes and invariance of the reference graph. The lifecycle tests compare the diagrams with the stage register, decision matrix and data catalogue. They also check that the verifier rejects an unregistered article. See the [reproduction notes](Experimental-Programme/README.md#reproduction-notes) for the separate engineering checks.
 
-The WD05 navigation tests check the common draft and the decision template, then exercise the signed case when the profile is present. The [evidence verifier](Experimental-Programme/AMPEL360/demonstrators/wd05-21-50/README.md#check-the-supplied-snapshot) is a separate step that requires Python 3.11 or later and the cryptography package.
+The navigation tests check the WD05 and WD07 decision catalogues, WD08 routes and AGES links. With the profile present they also check the signed case and explorer links. The [21-50 verification guide](Experimental-Programme/AMPEL360/demonstrators/README.md) lists the separate evidence checks and Python dependencies.
 
 **Research status** · S-ATLAS is a proposal by Amedeo Pelliccia. The experimental outputs are synthetic. All XML examples are unverified drafts. Nothing here authorises maintenance, publication release or an airworthiness decision.

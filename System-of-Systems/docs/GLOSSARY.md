@@ -18,6 +18,19 @@
 | **Autonomous reactivation** | The process by which AGES detects a relevant change, checks the evidence and brings an earlier alternative back for review within delegated limits. |
 | **Ratified transition** | An authorised change between configurations, with a recorded rationale, supporting evidence, approving authority, effective date and applicability. |
 
+## Lifecycle exchanges
+
+| Term | Meaning in S-ATLAS |
+| --- | --- |
+| **KAM / KAMC** | Knowledge Asset Module and its code. An accountable source manages the asset and its revisions. |
+| **CEP / CEPC** | Contract Exchange Package and its code. A frozen delivery for a stated use. A retry of that delivery has a new event identifier. |
+| **TCI / TCN** | Transference Configuration Item and its Transference Configuration Number. A TCI binds one KAMC and one CEPC with the selected revision and scope. |
+| **L-BREX** | Lifecycle Business Rules Exchange. The [WD07 profile](../Lifecycle-Business-Rules/Guidance.md) specifies how a programme can check lifecycle exchanges. S1000D BREX governs a separate publication concern. |
+| **AM / AP** | Application Module and Application Protocol in STEP. The [WD08 proposal](../Lifecycle-Architecture/README.md) borrows the composition model. Its local subcycle identifiers have no ISO standing. |
+| **Stage profile** | Proposed selection of reusable information modules, roles, tools and checks for a defined activity. |
+| **Lifecycle API** | Proposed application programming interface defining the permitted operations, preconditions and evidence returned at a handoff. |
+| **OWL / SHACL** | Web Ontology Language and Shapes Constraint Language. [AGES](../AGES-OWL/README.md) uses them to express relationships and check the records supplied for review. |
+
 ## Engineering terms and decision records
 
 | Term | Meaning in S-ATLAS |

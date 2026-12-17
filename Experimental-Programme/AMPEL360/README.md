@@ -33,6 +33,7 @@ Drawing on the neutrality and modularity of [S1000D](https://s1000d.org/), S-ATL
 | **NHA** | Next Higher Assembly. The immediate parent of an installed item in a specified product structure. |
 | **DM** | Data Module. A unit of technical information identified by a Data Module Code (DMC). |
 | **WD05** | S-ATLAS working draft 05. The [signed 21-50 case](demonstrators/wd05-21-50/README.md) tests delivery integrity and the authority behind a decision. |
+| **L-BREX** | Lifecycle Business Rules Exchange. The [WD07 study](demonstrators/wd07-21-50/README.md) checks data and intended use against the selected rules. |
 
 <details>
 <summary><strong>Full glossary of engineering, publication and research terms</strong></summary>
@@ -58,6 +59,8 @@ Drawing on the neutrality and modularity of [S1000D](https://s1000d.org/), S-ATL
 | [Which structure receives the load?](#42-when-the-installation-changes) | X21 0.2.0 passed **102 of 102** checks. An independent comparison with structural evidence detected a false statement in schema-valid XML. | Project business rules, live CSDB exchange and release |
 | [What must the index remember?](#43-what-the-two-endpoints-miss) | A read-only query matched the Pareto front at **221 load factors**. Comparing only the two endpoint loads would miss **16** layouts. | Validation on different model families and changing objectives |
 | [Can a supplier handoff preserve operating conditions?](specs/X21_COOLING_HANDOFF.md) | The System 21 study maps **70 candidate handoffs across ten SNS entries**. Synthetic checks cover metadata and impact propagation. | Real export and reimport between two tools |
+| [Can we accept an adverse result?](demonstrators/wd07-21-50/README.md) | **70 cases and 335 checks** distinguish the signed receipt, rule outcome and numerical assessment. | Six of fourteen contracts have common checks only. Physical verification stays open. |
+| [Which findings need to be reconsidered?](demonstrators/wd08-21-50/README.md) | In the LB-006 study, repeating **27 of 62** historical checks reproduces the full findings after a proposed rule change. | Different dependency structures and changes to gate membership |
 
 **Authority boundary.** Engineers and configuration managers retain control of the product definition. Publication teams control the CSDB. AGES can propose a review. Only the designated programme authorities can ratify a configuration change or release a publication.
 
@@ -160,7 +163,17 @@ The [WD05 bracket experiment](demonstrators/wd05-21-50/README.md) replays 15 del
 2. Read [BH0002](navigation/nodes/evidence/WD05-BH0002.md) for the scope of the simulation decision on MSN 004. [FAL receipt 016](navigation/nodes/event/EVT-2150-016.md) admits evidence for editorial review only.
 3. Use the **Register** tab of the combined Navigator or download the [standalone register](demonstrators/wd05-21-50/AMPEL360_21-50_Register_WD05.html). Both display a saved snapshot. Follow the [verification instructions](demonstrators/wd05-21-50/README.md#check-the-supplied-snapshot) to check the signed bytes.
 
+### 4.5 From a signed receipt to a verification task
+
+The [historical WD06 trial](demonstrators/wd06-21-50/README.md) applies rules to a copy of the signed evidence. Its [programme vision](AMPEL360_Squared_WD06.md) preserves the terminology of that draft.
+
+1. In [WD07](demonstrators/wd07-21-50/README.md), follow event 004. The receiver accepts the prediction. Layout 597 exceeds the simulated limit in the standard cabin case and meets it in the isolated case.
+2. In [WD08](demonstrators/wd08-21-50/README.md), compare event 004 with event 009. Both refer to the same criterion. Change one revision in memory and the combined task goes on hold. The two receipts stay intact.
+3. Use the [AGES graph](demonstrators/ages-21-50/README.md) to trace an earlier rejection to a new review proposal. Six reactivations lead to two proposals in this fixture. No aircraft configuration is ratified.
+
 ## 5. Local reproduction
+
+The [21-50 verification guide](demonstrators/README.md) provides one command for the signed WD05 snapshot, WD06 and WD07 replays, WD08 experiments and AGES checks.
 
 The [WD05 verification suite](demonstrators/wd05-21-50/README.md#reproduce-the-checks) runs separately from X21. Use a virtual environment outside the repository so the offline build includes only study material. The [application note](demonstrators/wd05-21-50/AMPEL360_21-50_Application_Note_WD05.md) documents the synthetic identities, evidence and limits.
 
