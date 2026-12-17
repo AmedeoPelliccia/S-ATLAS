@@ -65,6 +65,11 @@
 | **CAD** | Computer-aided design. |
 | **ALM** | Additive Layer Manufacturing. |
 | **AI** | Artificial intelligence. |
+| **Executable skill** | A [versioned operation](../Lifecycle-Architecture/S-ATLAS_WD08_Part_6_Engineering_Intelligence.md) with a defined task, permitted inputs, observable effect, tests and stop conditions. |
+| **SFT** | Supervised fine-tuning. A model learns from selected examples and target responses. |
+| **LoRA** | Low-rank adaptation. Training updates small adapter matrices while keeping the base weights fixed. |
+| **QLoRA** | Quantised low-rank adaptation. A LoRA adapter is trained over a frozen quantised base model. |
+| **Tool adapter** | Software that translates an authorised operation into calls to a working environment and returns observations for validation. |
 | **MPC** | Model predictive control. |
 | **QAOA** | Quantum Approximate Optimization Algorithm. A hybrid method for exploring discrete optimisation problems. |
 | **QUBO** | Quadratic unconstrained binary optimisation. Represents an objective as a quadratic function of binary variables. |

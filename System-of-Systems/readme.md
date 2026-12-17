@@ -31,7 +31,7 @@ Start with [the recipient's task](Technical-Specification/S-ATLAS_Technical_Spec
 
 ### WD08 proposals
 
-The [architecture notes](Lifecycle-Architecture/README.md) describe how a stage profile selects reusable information modules, how subcycles organise the work and how a Lifecycle API could expose the permitted operations. The checker proposal separates deterministic rule evaluation from specialist assistance and offline learning. Both notes are open for review. WD07 remains the reference for the executable profile.
+The [architecture notes](Lifecycle-Architecture/README.md) describe how a stage profile selects reusable information modules, how subcycles organise the work and how a Lifecycle API could expose the permitted operations. The checker proposal separates deterministic rule evaluation from specialist assistance and offline learning. [Part 6 · Engineering Intelligence and Executable Skills](Lifecycle-Architecture/S-ATLAS_WD08_Part_6_Engineering_Intelligence.md) specifies how a specialist may propose a bounded change while the host preserves the intended target and checks the actual result. The [preview profile](Lifecycle-Architecture/preview-skill-0.1.schema.json) records the source, skill, tool and tests. All three proposals are open for review. WD07 remains the reference for the L-BREX profile.
 
 ### Earlier drafts
 

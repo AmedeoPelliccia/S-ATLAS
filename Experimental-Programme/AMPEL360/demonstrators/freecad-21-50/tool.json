@@ -1,0 +1,44 @@
+{
+  "type": "function",
+  "function": {
+    "name": "preview_rib",
+    "description": "Preview exactly one selected rib on the isolated demonstration support. Ask which rib when ambiguous. Never infer a selection or issue a release.",
+    "parameters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "rib",
+        "from_mm",
+        "to_mm"
+      ],
+      "properties": {
+        "revision": {
+          "type": "string",
+          "enum": [
+            "DEMO-2150-CAD-01@01"
+          ]
+        },
+        "rib": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B"
+          ]
+        },
+        "from_mm": {
+          "type": "string",
+          "enum": [
+            "3.00"
+          ]
+        },
+        "to_mm": {
+          "type": "string",
+          "enum": [
+            "2.70"
+          ]
+        }
+      }
+    }
+  }
+}

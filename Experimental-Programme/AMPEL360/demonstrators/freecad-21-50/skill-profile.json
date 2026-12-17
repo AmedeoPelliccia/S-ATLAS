@@ -1,0 +1,28 @@
+{
+  "format": "S-ATLAS/preview-skill/0.1",
+  "id": "DES-SUPPORT-RIB",
+  "revision": "01",
+  "activity": "DES",
+  "role": "DESIGN_ENGINEER",
+  "operation": "preview_rib",
+  "environment": {
+    "tool": "FreeCAD",
+    "version": "1.0.0"
+  },
+  "targets": [
+    "A",
+    "B"
+  ],
+  "selection": "HOST_REQUIRED",
+  "effect": "PREVIEW_ONLY",
+  "training": "NO_GRANT",
+  "proposal": {
+    "mode": "SCRIPTED"
+  },
+  "source_revision": "DEMO-2150-CAD-01@01",
+  "source_sha256": "7562654708daa2a9f52cbe15ab5aab0aafd1c5148a3f0582797ae63e6f85c389",
+  "tool_sha256": "8b4a9d711e3fd15e48e1523b98808bd39610a81b676f0abb3321171262c6ba5d",
+  "adapter_sha256": "5bf4f04a30babfc1f889fb492305b3ef5e307c51dbbf928e969a49f9ee8edcee",
+  "validator_sha256": "67505ba2da14836f2dd287efc9755adda3daf54973ccff338daaddb281db7346",
+  "tests_sha256": "96a06663d6f8e2bce7472288a694c6f93c8557fa51d625febd82609515d75943"
+}

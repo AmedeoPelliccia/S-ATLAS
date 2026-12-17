@@ -2,7 +2,7 @@
 
 **Design proposal for WD08 · 17 December 2026 · Open for review**
 
-[Lifecycle architecture](README.md) · [WD07 technical specification](../Technical-Specification/S-ATLAS_Technical_Specification_WD07.md)
+[Lifecycle architecture](README.md) · [Part 6 · Executable skills](S-ATLAS_WD08_Part_6_Engineering_Intelligence.md) · [WD07 technical specification](../Technical-Specification/S-ATLAS_Technical_Specification_WD07.md)
 
 A receiver needs to know which work can proceed, which evidence is missing and which decision belongs to another role. A checker should answer all three questions for the exact configuration in hand.
 

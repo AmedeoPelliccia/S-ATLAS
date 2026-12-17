@@ -6,3 +6,6 @@ Experimental-Programme/AMPEL360/studies/system-21/** -text
 *.zip binary
 *.pdf binary
 *.sqlite binary
+*.FCStd binary
+# Preserve the exporter's trailing spaces in the hashed demonstration payloads.
+Experimental-Programme/AMPEL360/demonstrators/freecad-21-50/*.step whitespace=-blank-at-eol

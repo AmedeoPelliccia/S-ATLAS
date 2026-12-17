@@ -2,7 +2,7 @@
 
 **WD08 design proposal · 17 December 2026 · Open for review**
 
-[Lifecycle architecture](README.md) · [WD07 technical specification](../Technical-Specification/S-ATLAS_Technical_Specification_WD07.md)
+[Lifecycle architecture](README.md) · [Part 6 · Executable skills](S-ATLAS_WD08_Part_6_Engineering_Intelligence.md) · [WD07 technical specification](../Technical-Specification/S-ATLAS_Technical_Specification_WD07.md)
 
 **Proposed requirement.** Each lifecycle stage shall declare a versioned profile of the reusable information modules it produces and consumes. Each subcycle shall specify the activities, allowed exchanges, prerequisites, completion criteria, return paths and delegated decisions that connect its stages. Each receiving task shall have a versioned exchange contract and a repeatable test. The Lifecycle API shall expose the permitted operations and their evidence without granting authority beyond the applicable delegation.
 

@@ -10,9 +10,12 @@ Start with the bracket on the cooling pack. The receiving engineer wants to know
 | [WD06 · Earlier rule set](wd06-21-50/README.md) | [Offline explorer](wd06-21-50/AMPEL360_21-50_PLCS2_WD06.html) | The first retrospective screen reproduces the signed receipt classes and exercises 22 hypothetical variations. |
 | [WD07 · Receiver tasks](wd07-21-50/README.md) | [Offline explorer](wd07-21-50/AMPEL360_21-50_LBREX_WD07.html), [cases](wd07-21-50/case_index.csv) and [coverage](wd07-21-50/rule_coverage.csv) | 16 attempts, 38 hypothetical variations and 16 engineering assessments exercise 25 rules in 335 checks. Six contracts still use only the common checks. |
 | [WD08 · Two experiments](wd08-21-50/README.md) | [Pilots](wd08-21-50/pilots08.py) and [controls](wd08-21-50/test_pilots08.py) | Events 004 and 009 share a criterion. For the proposed LB-006 change, 27 repeated checks reproduce all 62 historical check results under the new rule. |
+| [WD08 Part 6 · FreeCAD](freecad-21-50/README.md) | [3D viewer](freecad-21-50/S-ATLAS_FreeCAD_21-50.html), [skill profile](freecad-21-50/skill-profile.json) and [tool](freecad-21-50/tool.json) | A change on the wrong rib passes the volume check and fails the location check. The dialogue is scripted. |
 | [AGES · Knowledge graph](ages-21-50/README.md) | [Example ontology](ages-21-50/ages-21-50.owl) | Six alternatives return for review. The example records two proposals and no ratified aircraft transition. |
 
 Open the explorers locally with JavaScript enabled. They display stored results. Only the WD05 test signatures cover their original scope. The later analyses cannot authorise a physical installation or a publication.
+
+Run the [FreeCAD pilot](freecad-21-50/README.md#reproduce-the-cad-actions) separately. It uses a native CAD runtime. Its [profile checks](freecad-21-50/README.md#check-the-skill-profile) run without CAD. The lifecycle runner below retains its original dependencies and scope.
 
 ## Verify the repository edition
 

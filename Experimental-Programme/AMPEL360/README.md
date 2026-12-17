@@ -171,6 +171,12 @@ The [historical WD06 trial](demonstrators/wd06-21-50/README.md) applies rules to
 2. In [WD08](demonstrators/wd08-21-50/README.md), compare event 004 with event 009. Both refer to the same criterion. Change one revision in memory and the combined task goes on hold. The two receipts stay intact.
 3. Use the [AGES graph](demonstrators/ages-21-50/README.md) to trace an earlier rejection to a new review proposal. Six reactivations lead to two proposals in this fixture. No aircraft configuration is ratified.
 
+### 4.6 A design assistant in FreeCAD
+
+Ask to reduce a rib by 0.30 mm. There are two candidates. In the [FreeCAD study](demonstrators/freecad-21-50/README.md) the host captures the engineer’s selection independently. Changing either rib removes 262.50 mm³, so the validator checks the location and geometry of both ribs. It also checks the four bores and the mounting plates after STEP export and reimport.
+
+Open the [offline 3D viewer](demonstrators/freecad-21-50/S-ATLAS_FreeCAD_21-50.html) to compare both outcomes. This new synthetic example has no mapping to layout 597. The CAD runs are real, the dialogue is scripted and structural assessment remains open.
+
 ## 5. Local reproduction
 
 The [21-50 verification guide](demonstrators/README.md) provides one command for the signed WD05 snapshot, WD06 and WD07 replays, WD08 experiments and AGES checks.
