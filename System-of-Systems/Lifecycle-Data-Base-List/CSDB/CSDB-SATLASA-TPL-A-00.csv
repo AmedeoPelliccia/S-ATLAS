@@ -1,5 +1,5 @@
 code,title,problem,Project decision, project rule
-BRDP-S1-00001,"Use of ""I"" and ""O""","Decide whether and when to use the alpha characters ""I"" and ""O"".",closed,"""I"" and ""O"" not to be taken in alphanumeric codes"
+BRDP-S1-00001,"Use of ""I"" and ""O""","Decide whether and when to use the alpha characters ""I"" and ""O"".",open,
 BRDP-S1-00002,List of permitted CAGE codes and/or names to be used for the technical publication project,Create a list of permitted CAGE codes and/or names of the enterprises.,open,
 BRDP-S1-00003,Issue of S1000D to be used,Decide which issue or issues of S1000D to be used.,open,
 BRDP-S1-00004,Information sets to be used,"Decide which information sets, given in S1000D and/or project specific, to be used.",open,
