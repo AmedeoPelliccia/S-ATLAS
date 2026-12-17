@@ -1,0 +1,117 @@
+@prefix ages: <https://s-atlas.example/ages#> .
+@prefix ex: <https://s-atlas.example/21-50/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+# Closed checks on the supplied data. These are preconditions for review, never a signature.
+ages:IdentityShape a sh:NodeShape ; sh:targetClass ages:Configuration ;
+    sh:property [ sh:path ages:configurationOf ; sh:class ages:EngineeredSystem ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:identifier ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+ages:TransitionShape a sh:NodeShape ;
+    sh:targetClass ages:AuthorisedTransition ; sh:targetSubjectsOf ages:authorisedBy, ages:predecessor, ages:successor ;
+    sh:property [ sh:path ages:predecessor ; sh:class ages:RatifiedConfiguration ; sh:minCount 1 ; sh:maxCount 1 ; sh:disjoint ages:successor ] ;
+    sh:property [ sh:path ages:successor ; sh:class ages:RatifiedConfiguration ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:authorisedBy ; sh:class ages:Ratification ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:effectiveFrom ; sh:datatype xsd:dateTime ; sh:pattern "(Z|[+]00:00)$" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:applicability ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:reliesOn ; sh:class ages:EvidenceRecord ; sh:minCount 1 ] ;
+    sh:sparql [ sh:message "The endpoints, decision and proposal must concern the same system and use the exact authorised scope. A decision must precede or coincide with effectivity." ;
+      sh:select """PREFIX ages: <https://s-atlas.example/ages#>
+      SELECT $this WHERE {
+        $this ages:authorisedBy ?d ; ages:applicability ?scope ; ages:effectiveFrom ?start .
+        FILTER NOT EXISTS {
+          $this ages:predecessor/ages:configurationOf ?s ; ages:successor/ages:configurationOf ?s .
+          ?d ages:concernsSystem ?s ; ages:addressesProposal/ages:concernsSystem ?s ;
+             ages:applicability ?scope ; ages:decidedAt ?when .
+          FILTER (?when <= ?start)
+        }
+      }""" ] ;
+    sh:sparql [ sh:message "A configuration revision cannot be its own ancestor." ;
+      sh:select """PREFIX ages: <https://s-atlas.example/ages#>
+      SELECT $this WHERE { $this ages:successor ?s ; ages:predecessor ?p .
+          ?s (^ages:predecessor/ages:successor)+ ?p . }""" ] .
+
+ages:DecisionShape a sh:NodeShape ; sh:targetClass ages:Disposition ;
+    sh:not [ sh:class ages:Receipt ] ; sh:not [ sh:class ages:ReviewProposal ] ;
+    sh:property [ sh:path ages:concernsSystem ; sh:class ages:EngineeredSystem ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:decidedBy ; sh:class ages:Authority ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:decidedAt ; sh:datatype xsd:dateTime ; sh:pattern "(Z|[+]00:00)$" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:applicability ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:rationale ; sh:minCount 1 ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:reliesOn ; sh:class ages:EvidenceRecord ; sh:minCount 1 ] .
+
+ages:RatificationShape a sh:NodeShape ; sh:targetClass ages:Ratification ;
+    sh:not [ sh:class ages:SimulationDisposition ] ;
+    sh:property [ sh:path ages:addressesProposal ; sh:class ages:ReviewProposal ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path (ages:decidedBy ages:mandate) ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ] ;
+    sh:property [ sh:path ages:recordedInRevision ; sh:class ages:AssetRevision ; sh:minCount 1 ] .
+
+ages:SimulationShape a sh:NodeShape ; sh:targetClass ages:SimulationDisposition ;
+    sh:not [ sh:class ages:Ratification ] ;
+    sh:property [ sh:path ages:manufacturingRelease ; sh:hasValue false ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:publicationRelease ; sh:hasValue false ; sh:maxCount 1 ] ;
+    sh:property [ sh:path [ sh:inversePath ages:authorisedBy ] ; sh:maxCount 0 ] .
+
+ages:ReviewShape a sh:NodeShape ; sh:targetClass ages:ReviewProposal ;
+    sh:property [ sh:path ages:concernsSystem ; sh:class ages:EngineeredSystem ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:requestsReviewOf ; sh:class ages:Reassessment ; sh:minCount 1 ] ;
+    sh:property [ sh:path ages:reviewRequired ; sh:hasValue true ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:writeBack ; sh:hasValue false ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:reviewRole ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ] ;
+    sh:sparql [ sh:message "A proposal may only include alternatives for its system." ;
+      sh:select """PREFIX ages: <https://s-atlas.example/ages#>
+      SELECT $this WHERE { $this ages:concernsSystem ?s ; ages:requestsReviewOf ?r .
+      FILTER NOT EXISTS { ?r ages:assesses/ages:candidateFor ?s } }""" ] .
+
+ages:CandidateShape a sh:NodeShape ; sh:targetClass ages:Candidate ;
+    sh:property [ sh:path ages:candidateFor ; sh:class ages:EngineeredSystem ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:outcome ; sh:maxCount 0 ] ;
+    sh:property [ sh:path ages:ranking ; sh:maxCount 0 ] ;
+    sh:not [ sh:class ages:Configuration ] .
+
+ages:AssessmentShape a sh:NodeShape ; sh:targetClass ages:Assessment ;
+    sh:property [ sh:path ages:assesses ; sh:class ages:Candidate ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:inContext ; sh:class ages:AssessmentContext ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:reliesOn ; sh:class ages:EvidenceRecord ; sh:minCount 1 ] ;
+    sh:property [ sh:path ages:outcome ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:method ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+ages:ReassessmentShape a sh:NodeShape ; sh:targetClass ages:Reassessment ;
+    sh:property [ sh:path ages:revisits ; sh:class ages:Assessment ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:triggeredBy ; sh:class ages:ChangeEvent ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:sparql [ sh:message "A reassessment needs the same candidate and a change linking the old and new contexts." ;
+      sh:select """PREFIX ages: <https://s-atlas.example/ages#>
+        SELECT $this WHERE { $this ages:revisits ?earlier ; ages:assesses ?candidate ;
+                       ages:triggeredBy ?event ; ages:inContext ?after .
+        FILTER NOT EXISTS { ?earlier ages:assesses ?candidate ; ages:inContext ?before .
+             ?event ages:fromContext ?before ; ages:toContext ?after .
+             FILTER (?before != ?after && ?earlier != $this) } }""" ] ;
+    sh:sparql [ sh:message "REUSE requires matching physical context and a common response record." ;
+      sh:select """PREFIX ages: <https://s-atlas.example/ages#>
+        SELECT $this WHERE { $this ages:method "REUSE" ; ages:revisits ?old .
+        FILTER NOT EXISTS { $this ages:inContext/ages:usesPhysics ?physics ; ages:reliesOn ?e .
+             ?old ages:inContext/ages:usesPhysics ?physics ; ages:reliesOn ?e . ?e a ages:Prediction } }""" ] .
+
+ages:ContextShape a sh:NodeShape ; sh:targetClass ages:AssessmentContext ;
+    sh:not [ sh:class ages:Configuration ] ;
+    sh:property [ sh:path ages:appliesCriterion ; sh:class ages:CriterionRevision ; sh:minCount 1 ] ;
+    sh:property [ sh:path ages:usesPhysics ; sh:class ages:PhysicalContext ; sh:maxCount 1 ] .
+
+ages:EvidenceShape a sh:NodeShape ; sh:targetClass ages:Prediction ;
+    sh:not [ sh:class ages:Measurement ] ;
+    sh:property [ sh:path ages:value ; sh:datatype xsd:decimal ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:unit ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:metric ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+ages:SourceShape a sh:NodeShape ; sh:targetClass ages:AssetRevision ;
+    sh:property [ sh:path ages:revisionOf ; sh:class ages:KnowledgeAsset ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:heldBy ; sh:class ages:DomainSSOT ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:revision ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+ages:LatentShape a sh:NodeShape ; sh:targetClass ages:CLDB ;
+    sh:not [ sh:class ages:DomainSSOT ] ; sh:not [ sh:class ages:Authority ] ;
+    sh:property [ sh:path [ sh:inversePath ages:heldBy ] ; sh:maxCount 0 ] .

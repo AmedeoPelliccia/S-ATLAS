@@ -1,0 +1,131 @@
+@prefix ages: <https://s-atlas.example/ages#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Scope: a partial projection of completed handoffs with one revision per binding.
+# These checks cannot establish manifest completeness, signature validity or release.
+
+ages:ProjectionTCIShape a sh:NodeShape ;
+    sh:targetClass ages:TCI ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path ages:tcn ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:inPackage ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:nodeKind sh:IRI ; sh:class ages:CEP ] ;
+    sh:property [ sh:path ages:bindsAsset ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:nodeKind sh:IRI ; sh:class ages:KnowledgeAsset ] ;
+    sh:property [ sh:path ages:bindsRevision ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:nodeKind sh:IRI ; sh:class ages:AssetRevision ] ;
+    sh:property [
+        sh:path ( ages:bindsRevision ages:revisionOf ) ;
+        sh:equals ages:bindsAsset ;
+        sh:message "The revision must belong to the KAM bound by this TCI."@en
+    ] ;
+    sh:sparql [
+        sh:message "The same CEPC and KAMC pair has more than one TCI."@en ;
+        sh:select """
+            PREFIX ages: <https://s-atlas.example/ages#>
+            SELECT DISTINCT $this WHERE {
+                $this ages:inPackage/ages:cepc ?packageCode ;
+                      ages:bindsAsset/ages:kamc ?assetCode .
+                ?other a ages:TCI ; ages:inPackage/ages:cepc ?packageCode ;
+                       ages:bindsAsset/ages:kamc ?assetCode .
+                FILTER (?other != $this)
+            }
+        """
+    ] ;
+    sh:sparql [
+        sh:message "A tcn value must identify a single TCI in the projection."@en ;
+        sh:select """
+            PREFIX ages: <https://s-atlas.example/ages#>
+            SELECT DISTINCT $this WHERE {
+                $this ages:tcn ?identifier .
+                ?other ages:tcn ?identifier .
+                FILTER (?other != $this)
+            }
+        """
+    ] .
+
+ages:ProjectionCEPShape a sh:NodeShape ;
+    sh:targetClass ages:CEP ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path ages:cepc ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:usesContract ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:nodeKind sh:IRI ; sh:class ages:ExchangeContractVersion ] ;
+    sh:property [ sh:path ages:intendedUse ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:transferScope ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path [ sh:inversePath ages:inPackage ] ; sh:minCount 1 ;
+                  sh:class ages:TCI ] ;
+    sh:sparql [
+        sh:message "A cepc value must identify a single CEP in the projection."@en ;
+        sh:select """
+            PREFIX ages: <https://s-atlas.example/ages#>
+            SELECT DISTINCT $this WHERE {
+                $this ages:cepc ?identifier .
+                ?other ages:cepc ?identifier .
+                FILTER (?other != $this)
+            }
+        """
+    ] .
+
+ages:ProjectionExchangeContractVersionShape a sh:NodeShape ;
+    sh:targetClass ages:ExchangeContractVersion ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path ages:contractID ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:contractRevision ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] .
+
+ages:ProjectionHandoffEventShape a sh:NodeShape ;
+    sh:targetClass ages:HandoffEvent ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path ages:eventID ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:transfers ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:nodeKind sh:IRI ; sh:class ages:CEP ] ;
+    sh:property [ sh:path ages:hasReceipt ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:nodeKind sh:IRI ; sh:class ages:Receipt ] ;
+    sh:sparql [
+        sh:message "A eventID value must identify a single HandoffEvent in the projection."@en ;
+        sh:select """
+            PREFIX ages: <https://s-atlas.example/ages#>
+            SELECT DISTINCT $this WHERE {
+                $this ages:eventID ?identifier .
+                ?other ages:eventID ?identifier .
+                FILTER (?other != $this)
+            }
+        """
+    ] .
+
+ages:ProjectionReceiptShape a sh:NodeShape ;
+    sh:targetClass ages:Receipt ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path ages:receiptID ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:receiptVerdict ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:permittedUse ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:receiptSignerID ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:receivingLocation ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:property [ sh:path ages:receiptTimestamp ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:datatype xsd:dateTime ] ;
+    sh:not [ sh:class ages:Disposition ] ;
+    sh:property [ sh:path [ sh:inversePath ages:hasReceipt ] ; sh:minCount 1 ;
+                  sh:maxCount 1 ; sh:class ages:HandoffEvent ] ;
+    sh:sparql [
+        sh:message "A receiptID value must identify a single Receipt in the projection."@en ;
+        sh:select """
+            PREFIX ages: <https://s-atlas.example/ages#>
+            SELECT DISTINCT $this WHERE {
+                $this ages:receiptID ?identifier .
+                ?other ages:receiptID ?identifier .
+                FILTER (?other != $this)
+            }
+        """
+    ] .

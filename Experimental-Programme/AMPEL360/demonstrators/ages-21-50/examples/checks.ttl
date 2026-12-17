@@ -1,0 +1,36 @@
+@prefix ages: <https://s-atlas.example/ages#> .
+@prefix ex: <https://s-atlas.example/21-50/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Synthetic WD07 report07.json and impact07.json. The WD08 replay of LB-006
+# supplies the second set of diagnostics. Both evaluations use the original
+# event evidence digest. Neither changes the WD05 signed receipt (HELD).
+
+ex:LB006-r02 a ages:RuleRevision ;
+    ages:ruleCode "LB-006" ; ages:ruleIssue "02" ;
+    ages:policyDigest "92ffd788e66165b8b93c6c22ad43a734cc04cd3b40339d59e1fc37ef8ab9a943" .
+
+ex:LB006-proposed a ages:RuleRevision ;
+    ages:ruleCode "LB-006" ; ages:ruleIssue "04-PROPOSED" ;
+    ages:policyDigest "5e0ddde37e856afbf0890a43618262f144f482409b64532b485a29a0e4c1f368" .
+
+ex:check001-prior a ages:CheckRun ;
+    rdfs:label "Original screen of the parts list"@en ;
+    ages:checkedEventID "EVT-2150-001" ; ages:evaluatedRule ex:LB006-r02 ;
+    ages:sourceEvidenceDigest "b98076ea4f86e9578097ee70209537c7ea8a34bd9460a0d8d15133a54919fb10" ;
+    ages:checkOutcome "HOLD" ; ages:hasFinding ex:prior-interface .
+
+ex:check001-proposed a ages:CheckRun ;
+    rdfs:label "Replay under the proposed second review requirement"@en ;
+    ages:checkedEventID "EVT-2150-001" ; ages:evaluatedRule ex:LB006-proposed ;
+    ages:sourceEvidenceDigest "b98076ea4f86e9578097ee70209537c7ea8a34bd9460a0d8d15133a54919fb10" ;
+    ages:checkOutcome "HOLD" ; ages:hasFinding ex:replay-interface, ex:missing-review .
+
+ex:prior-interface a ages:Finding ; ages:findingKind "FAILED" ;
+    ages:findingDetail "BOM rows CAB-STD, expected CAB-ISO" .
+
+ex:replay-interface a ages:Finding ; ages:findingKind "FAILED" ;
+    ages:findingDetail "BOM rows CAB-STD, expected CAB-ISO" .
+
+ex:missing-review a ages:Finding ; ages:findingKind "MISSING" ;
+    ages:findingDetail "bom_review_ref" .

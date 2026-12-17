@@ -1,0 +1,856 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Reassessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Reassessment</rdfs:label>
+    <rdfs:comment xml:lang="en">A new evaluation linked to an earlier one on the same candidate and to the relevant change.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Assessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#requestsReviewOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <rdfs:label xml:lang="en">requests review of</rdfs:label>
+    <rdfs:comment xml:lang="en">Reassessment submitted for review.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#effectiveFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="en">effective from</rdfs:label>
+    <rdfs:comment xml:lang="en">Effective start of the recorded change.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#revisionOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+    <rdfs:label xml:lang="en">revision of</rdfs:label>
+    <rdfs:comment xml:lang="en">Stable asset to which the revision belongs.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c6afeeba2154df79f40ef947d8ddca6">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdf:rest rdf:nodeID="Nd020b67748ff4211a8840db75ecc07cf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#cepc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Contract Exchange Package Code</rdfs:label>
+    <rdfs:comment xml:lang="en">The namespace-qualified identifier of an issued package.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#inPackage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdfs:label xml:lang="en">in package</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifies the delivery in which the binding applies.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receiptTimestamp">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="en">Receipt timestamp</rdfs:label>
+    <rdfs:comment xml:lang="en">The time recorded in the source receipt, with its stated time basis.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#SimulationDisposition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Simulation Disposition</rdfs:label>
+    <rdfs:comment xml:lang="en">An authority decision permitting only a specified simulation.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Ratification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#outcome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">outcome</rdfs:label>
+    <rdfs:comment xml:lang="en">Verdict in the recorded context. A Pareto rank does not confer approval.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#reliesOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <rdfs:label xml:lang="en">relies on</rdfs:label>
+    <rdfs:comment xml:lang="en">Evidence directly cited in support of this record.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#EngineeredSystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Engineered System</rdfs:label>
+    <rdfs:comment xml:lang="en">The continuing subject whose identity can span several authorised configurations.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#value">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="en">value</rdfs:label>
+    <rdfs:comment xml:lang="en">Recorded magnitude of a reported response or observation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#populationKey">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">population key</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifier for the population against which alternatives were ranked.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#checkedEventID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">checked event identifier</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifies the original attempt in its issuing namespace.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N96f09eff08c84fd6afdd11d1d36bfb39">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#CSDB"/>
+    <rdf:rest rdf:nodeID="N0491c0498121495c94e9d413dfc1a804"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naffda6a5360443cfae8bd82cce1bdee7">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#requestsReviewOf"/>
+    <rdf:rest rdf:nodeID="N8c5c349cbfbb40f198e0d3c80b60a2a6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#transferScope">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Transfer scope</rdfs:label>
+    <rdfs:comment xml:lang="en">The applicability of the exchange. A broader study population cannot expand a disposition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#revision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">revision</rdfs:label>
+    <rdfs:comment xml:lang="en">Exact source revision. Leading zeros are significant.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#assesses">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdfs:label xml:lang="en">assesses</rdfs:label>
+    <rdfs:comment xml:lang="en">Alternative evaluated by this assessment.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://s-atlas.example/ages#hasAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:label xml:lang="en">has assessment</rdfs:label>
+    <rdfs:comment xml:lang="en">An assessment carried out for the alternative.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receiptVerdict">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Receipt verdict</rdfs:label>
+    <rdfs:comment xml:lang="en">The recorded outcome of the receiver’s checks, independent of the technical result.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CheckRun">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:label xml:lang="en">Rule evaluation</rdfs:label>
+    <rdfs:comment xml:lang="en">One recorded evaluation of a rule for a delivery attempt. Replaying a saved claim and generating a new claim are different operations.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#identifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">identifier</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifier in the declared source namespace.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#intendedUse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Intended use</rdfs:label>
+    <rdfs:comment xml:lang="en">The task for which the issuer prepared the package.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#TCI">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Transference Configuration Item</rdfs:label>
+    <rdfs:comment xml:lang="en">A registered binding of one knowledge asset to one package, with the exact source revision for the declared use.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receiptSignerID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Receipt signer ID</rdfs:label>
+    <rdfs:comment xml:lang="en">The signer identifier in the source receipt. An identifier alone cannot authenticate a signature.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#evaluatedRule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+    <rdfs:label xml:lang="en">evaluated rule</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifies the rule revision that produced the findings.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#checkOutcome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">screening outcome</rdfs:label>
+    <rdfs:comment xml:lang="en">The action returned by this rule for the declared inputs.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#unit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">unit</rdfs:label>
+    <rdfs:comment xml:lang="en">Unit token as defined by the project.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#tcn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Transference Configuration Number</rdfs:label>
+    <rdfs:comment xml:lang="en">The issuing register’s stable identifier for a single binding.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#HandoffEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Handoff event</rdfs:label>
+    <rdfs:comment xml:lang="en">One attempt to deliver a package. A retry of the identical package keeps its bindings and has a new event identity.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#transfers">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdfs:label xml:lang="en">transfers</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifies the unchanged delivery used in this attempt.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CSDB">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">CSDB</rdfs:label>
+    <rdfs:comment xml:lang="en">Common Source Data Base. Controls publication objects and their editorial workflow.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Repository"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#evaluatedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdfs:label xml:lang="en">evaluated in</rdfs:label>
+    <rdfs:comment xml:lang="en">Derived link from an alternative to each context in which it was assessed.</rdfs:comment>
+    <owl:propertyChainAxiom rdf:nodeID="Nea8d37cf40e34d2e9d492c3d88f9af24"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#findingDetail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Finding"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">diagnostic detail</rdfs:label>
+    <rdfs:comment xml:lang="en">The fact, condition or missing input that explains the finding.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#bindsAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+    <rdfs:label xml:lang="en">binds asset</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifies the stable KAM for the registered pair.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#triggeredBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+    <rdfs:label xml:lang="en">triggered by</rdfs:label>
+    <rdfs:comment xml:lang="en">Change that prompted a new evaluation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#publicationRelease">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label xml:lang="en">publication release</rdfs:label>
+    <rdfs:comment xml:lang="en">Recorded permission for publication where the source explicitly states it.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#rationale">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">rationale</rdfs:label>
+    <rdfs:comment xml:lang="en">Recorded justification or open limitation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receiptID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Receipt ID</rdfs:label>
+    <rdfs:comment xml:lang="en">The identifier assigned to the receipt by its issuer.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#metric">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">metric</rdfs:label>
+    <rdfs:comment xml:lang="en">The quantity, statistic and measurement basis.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#PhysicalContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Physical Context</rdfs:label>
+    <rdfs:comment xml:lang="en">A model and its physical assumptions, input conditions and solver identity. One physical context can support several criteria.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#indexes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CLDB"/>
+    <rdfs:label xml:lang="en">indexes</rdfs:label>
+    <rdfs:comment xml:lang="en">A reference held for discovery and replay without transfer of authority.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CriterionRevision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Criterion Revision</rdfs:label>
+    <rdfs:comment xml:lang="en">A fixed set of constraints or objectives used for a particular judgement.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#configurationOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#EngineeredSystem"/>
+    <rdfs:label xml:lang="en">configuration of</rdfs:label>
+    <rdfs:comment xml:lang="en">System to which this configuration belongs.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#successor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:label xml:lang="en">successor</rdfs:label>
+    <rdfs:comment xml:lang="en">Later configuration in the same system history.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://s-atlas.example/ages#hasIncomingTransition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#inContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdfs:label xml:lang="en">in context</rdfs:label>
+    <rdfs:comment xml:lang="en">Operating and decision context for a specific judgement.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#method">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">method</rdfs:label>
+    <rdfs:comment xml:lang="en">Evaluation method, including verified reuse or recomputation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CEP">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Contract Exchange Package</rdfs:label>
+    <rdfs:comment xml:lang="en">An immutable issue of a delivery for one receiving task under a specific contract revision.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#decidedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="en">decided at</rdfs:label>
+    <rdfs:comment xml:lang="en">Time recorded by the decision source.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#kamc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">kamc</rdfs:label>
+    <rdfs:comment xml:lang="en">Stable Knowledge Asset Module Code, including its namespace.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#policyDigest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">policy digest</rdfs:label>
+    <rdfs:comment xml:lang="en">SHA-256 of the policy bytes supplied to the evaluator.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#usesContract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <rdfs:label xml:lang="en">uses contract revision</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifies the frozen contract revision for the delivery.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#contractID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Contract ID</rdfs:label>
+    <rdfs:comment xml:lang="en">The identity shared by successive issues of the same exchange contract.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#toContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdfs:label xml:lang="en">to context</rdfs:label>
+    <rdfs:comment xml:lang="en">New context under consideration.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ruleCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">rule code</rdfs:label>
+    <rdfs:comment xml:lang="en">Local identifier assigned within a profile.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#reviewRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">review role</rdfs:label>
+    <rdfs:comment xml:lang="en">Role to which the proposed review is routed.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#upperLimit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CriterionRevision"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="en">upper limit</rdfs:label>
+    <rdfs:comment xml:lang="en">Inclusive upper limit under the declared metric and unit.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#decidedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Authority"/>
+    <rdfs:label xml:lang="en">decided by</rdfs:label>
+    <rdfs:comment xml:lang="en">Accountable decision maker.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#mandate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Authority"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">mandate</rdfs:label>
+    <rdfs:comment xml:lang="en">Controlled reference to a role or delegation for review.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N50a5e6e753e744079fdb9f77599a233a">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#hasIncomingTransition"/>
+    <rdf:rest rdf:nodeID="Nb72836b71a3640b79240701b7b779062"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Prediction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Prediction</rdfs:label>
+    <rdfs:comment xml:lang="en">A calculated response, kept distinct from a physical measurement.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Measurement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#digest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">digest</rdfs:label>
+    <rdfs:comment xml:lang="en">SHA-256 hexadecimal digest in the representation or record convention declared by its source.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#AssessmentContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Assessment Context</rdfs:label>
+    <rdfs:comment xml:lang="en">The circumstances, governing criteria and relevant population for a comparison.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Receipt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:label xml:lang="en">Handoff receipt</rdfs:label>
+    <rdfs:comment xml:lang="en">The receiver’s judgement of a delivery for a stated use. A receipt grants no engineering or publication release.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Authority">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Authority</rdfs:label>
+    <rdfs:comment xml:lang="en">A named responsible person or delegated authority acting under a recorded mandate.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6e719294168a4795a7e97dd381791074">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#inContext"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receivingLocation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Receiving location</rdfs:label>
+    <rdfs:comment xml:lang="en">The destination stated by the receiver. Source authority stays with the designated owner.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasReceipt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:label xml:lang="en">has receipt</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a recorded delivery attempt to the receiving decision.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3ada6b5630fa4acfa99e4942d2c584f9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Na5fd355a6b0c4276b0f9e1759edd73bc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ChangeEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Change Event</rdfs:label>
+    <rdfs:comment xml:lang="en">An identified change between contexts that can justify reopening earlier work.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#KnowledgeAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Knowledge Asset</rdfs:label>
+    <rdfs:comment xml:lang="en">A Knowledge Asset Module with a stable KAMC and one or more independently identifiable revisions.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#predecessor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:label xml:lang="en">predecessor</rdfs:label>
+    <rdfs:comment xml:lang="en">Earlier configuration, identified in the effective branch.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://s-atlas.example/ages#hasOutgoingTransition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Configuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Configuration</rdfs:label>
+    <rdfs:comment xml:lang="en">A specific definition of a system in a branch and scope. No globally unique current definition is assumed.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#writeBack">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label xml:lang="en">write back</rdfs:label>
+    <rdfs:comment xml:lang="en">Always false for a review proposal under the AGES draft profile.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasPriorConfiguration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:label xml:lang="en">has prior configuration</rdfs:label>
+    <rdfs:comment xml:lang="en">Derived link to a preceding configuration in a recorded transition.</rdfs:comment>
+    <owl:propertyChainAxiom rdf:nodeID="N50a5e6e753e744079fdb9f77599a233a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ExchangeContractVersion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Exchange contract revision</rdfs:label>
+    <rdfs:comment xml:lang="en">A particular issue of the agreement that defines a receiving task and the applicable checks.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CLDB">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">CLDB</rdfs:label>
+    <rdfs:comment xml:lang="en">Common Latent Database. A rebuildable index of evidence and alternatives with no authority to alter controlled facts.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Repository"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea8d37cf40e34d2e9d492c3d88f9af24">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#hasAssessment"/>
+    <rdf:rest rdf:nodeID="N6e719294168a4795a7e97dd381791074"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#candidateFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#EngineeredSystem"/>
+    <rdfs:label xml:lang="en">candidate for</rdfs:label>
+    <rdfs:comment xml:lang="en">Continuing engineering subject of this design option.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#scopeOfDecision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdfs:label xml:lang="en">scope of decision</rdfs:label>
+    <rdfs:comment xml:lang="en">Engineering context to which the decision is limited.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#sourceEvidenceDigest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">source evidence digest</rdfs:label>
+    <rdfs:comment xml:lang="en">SHA-256 lookup for the original evidence record used in the comparison.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#applicability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">applicability</rdfs:label>
+    <rdfs:comment xml:lang="en">Scope expression for the applicable installation, variant or branch.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#manufacturingRelease">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label xml:lang="en">manufacturing release</rdfs:label>
+    <rdfs:comment xml:lang="en">Recorded permission for manufacture where the source explicitly states it.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#concernsCandidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdfs:label xml:lang="en">concerns candidate</rdfs:label>
+    <rdfs:comment xml:lang="en">Alternative connected to a proposal through a reassessment.</rdfs:comment>
+    <owl:propertyChainAxiom rdf:nodeID="Naffda6a5360443cfae8bd82cce1bdee7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ranking">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">ranking</rdfs:label>
+    <rdfs:comment xml:lang="en">Choice or rank recorded by the comparison in this specific context.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ReconsideredCandidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Reconsidered Candidate</rdfs:label>
+    <rdfs:comment xml:lang="en">An alternative with an actual reassessment. This derived classification has no release effect.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <owl:equivalentClass rdf:nodeID="Nee0de737c7cb4c3faceacc653e5f50d3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#contractRevision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Contract revision</rdfs:label>
+    <rdfs:comment xml:lang="en">The issue string that resolves a contract under its ID.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#usesPhysics">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#PhysicalContext"/>
+    <rdfs:label xml:lang="en">uses physics</rdfs:label>
+    <rdfs:comment xml:lang="en">Physical model and input context used for prediction.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#EvidenceRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Evidence Record</rdfs:label>
+    <rdfs:comment xml:lang="en">Evidence identified by its source and scope. Its presence does not establish applicability or independence.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#DomainSSOT">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Domain SSOT</rdfs:label>
+    <rdfs:comment xml:lang="en">The accountable source for a particular domain fact or decision.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Repository"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasFinding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Finding"/>
+    <rdfs:label xml:lang="en">has finding</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an evaluation to a particular diagnostic.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#RuleRevision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Rule revision</rdfs:label>
+    <rdfs:comment xml:lang="en">An identified version of a rule in a frozen policy profile.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#authorisedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:label xml:lang="en">authorised by</rdfs:label>
+    <rdfs:comment xml:lang="en">Decision cited as authorisation. Validation must check its mandate, class and scope.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasOutgoingTransition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:label xml:lang="en">has outgoing transition</rdfs:label>
+    <rdfs:comment xml:lang="en">Transition that leaves the configuration.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#reviewRequired">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label xml:lang="en">review required</rdfs:label>
+    <rdfs:comment xml:lang="en">A human review is requested before a disposition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ruleIssue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">rule issue</rdfs:label>
+    <rdfs:comment xml:lang="en">Revision label of the individual rule within its profile.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Ratification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Ratification</rdfs:label>
+    <rdfs:comment xml:lang="en">An explicitly recorded authorisation for a particular configuration change.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Disposition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c5c349cbfbb40f198e0d3c80b60a2a6">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#assesses"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#frequencyHz">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="en">frequency hz</rdfs:label>
+    <rdfs:comment xml:lang="en">Evaluation tone in hertz.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#recordedInRevision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:label xml:lang="en">recorded in revision</rdfs:label>
+    <rdfs:comment xml:lang="en">Controlled revision that records the assertion.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#loadFactor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#PhysicalContext"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="en">load factor</rdfs:label>
+    <rdfs:comment xml:lang="en">Dimensionless applied load multiplier.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#addressesProposal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdfs:label xml:lang="en">addresses proposal</rdfs:label>
+    <rdfs:comment xml:lang="en">Proposal addressed by the recorded decision.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#bindsRevision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:label xml:lang="en">binds revision</rdfs:label>
+    <rdfs:comment xml:lang="en">Selects the exact revision of the bound asset. A comparison of revisions needs an explicit role for each revision outside this example.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Disposition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Disposition</rdfs:label>
+    <rdfs:comment xml:lang="en">A decision recorded by a competent role for a defined use and applicability.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#concernsSystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#EngineeredSystem"/>
+    <rdfs:label xml:lang="en">concerns system</rdfs:label>
+    <rdfs:comment xml:lang="en">System within the scope of a decision or proposal.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#permittedUse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Permitted use</rdfs:label>
+    <rdfs:comment xml:lang="en">The use recorded by the receiver, subject to all applicable restrictions.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasIncomingTransition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:label xml:lang="en">has incoming transition</rdfs:label>
+    <rdfs:comment xml:lang="en">Transition that reaches the configuration.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd020b67748ff4211a8840db75ecc07cf">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdf:rest rdf:nodeID="N361653765e1f41c1ac1b68faeb14b882"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5ddb36867e7348d0bc7c2fbb2943a7d3">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdf:rest rdf:nodeID="Naeb43529f8674e4f99ee032831906627"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#findingKind">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Finding"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">diagnostic category</rdfs:label>
+    <rdfs:comment xml:lang="en">Distinguishes a failed predicate from missing or invalid evidence.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#fromContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdfs:label xml:lang="en">from context</rdfs:label>
+    <rdfs:comment xml:lang="en">Earlier assessment context.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N39c5480845c94f759ae199f35e18f404">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#EngineeredSystem"/>
+    <rdf:rest rdf:nodeID="Nd2570fc5d0b94d65837c780f070119df"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Measurement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Measurement</rdfs:label>
+    <rdfs:comment xml:lang="en">An observation made on an identified article under recorded conditions.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3caed33cf97944d88254825b29903f16">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N39c5480845c94f759ae199f35e18f404"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://s-atlas.example/ages/0.1.0"/>
+    <owl:versionInfo>0.1.0 · working proposal · 2026-12-17</owl:versionInfo>
+    <rdfs:label xml:lang="en">AGES — Artificial General Evolutive System</rdfs:label>
+    <rdfs:comment xml:lang="en">A programme-independent S-ATLAS ontology of engineering experience and authorised configuration history. A candidate can be assessed repeatedly. Decisions have scope. The presence of evidence, a proposal or a passed check never grants authority. General refers to use across lifecycle activities. This offline draft uses a reserved example namespace.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#RatifiedConfiguration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Ratified Configuration</rdfs:label>
+    <rdfs:comment xml:lang="en">A configuration explicitly recorded as ratified by its competent source. A study scenario is a different object.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Configuration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ReviewProposal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Review Proposal</rdfs:label>
+    <rdfs:comment xml:lang="en">A request to examine one or more reassessments. It has no write permission or approval authority.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd2570fc5d0b94d65837c780f070119df">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdf:rest rdf:nodeID="N5c6afeeba2154df79f40ef947d8ddca6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Finding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Check finding</rdfs:label>
+    <rdfs:comment xml:lang="en">One diagnostic of an evaluation. Several independent causes can lead to the same action.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#AuthorisedTransition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Authorised Transition</rdfs:label>
+    <rdfs:comment xml:lang="en">A historical record connecting two distinct ratified configurations under a scoped authorisation. It cannot itself execute a change.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0491c0498121495c94e9d413dfc1a804">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#DomainSSOT"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#revisits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:label xml:lang="en">revisits</rdfs:label>
+    <rdfs:comment xml:lang="en">Previous assessment retained with its original verdict.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#eventID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Handoff event ID</rdfs:label>
+    <rdfs:comment xml:lang="en">The recorded identifier of an individual transfer attempt.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#heldBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Repository"/>
+    <rdfs:label xml:lang="en">held by</rdfs:label>
+    <rdfs:comment xml:lang="en">The designated source responsible for a revision.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naeb43529f8674e4f99ee032831906627">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#appliesCriterion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#CriterionRevision"/>
+    <rdfs:label xml:lang="en">applies criterion</rdfs:label>
+    <rdfs:comment xml:lang="en">Criterion revision applicable in this context.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb72836b71a3640b79240701b7b779062">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#predecessor"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Repository">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Repository</rdfs:label>
+    <rdfs:comment xml:lang="en">A location with a governed role for a specified class of records.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N361653765e1f41c1ac1b68faeb14b882">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdf:rest rdf:nodeID="Nfdd1aa1cf2854fa68390f5a7d6a2fc1a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Assessment</rdfs:label>
+    <rdfs:comment xml:lang="en">An evaluation of one candidate in one context. A rejection or ranking is local to this record.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfdd1aa1cf2854fa68390f5a7d6a2fc1a">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdf:rest rdf:nodeID="N4cca091ce0954038bfd84364abb9aaf8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4cca091ce0954038bfd84364abb9aaf8">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdf:rest rdf:nodeID="N5ddb36867e7348d0bc7c2fbb2943a7d3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na5fd355a6b0c4276b0f9e1759edd73bc">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#CLDB"/>
+    <rdf:rest rdf:nodeID="N96f09eff08c84fd6afdd11d1d36bfb39"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Candidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Candidate</rdfs:label>
+    <rdfs:comment xml:lang="en">An alternative whose identity is stable across assessment contexts. Its verdict belongs to the assessment.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nee0de737c7cb4c3faceacc653e5f50d3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://s-atlas.example/ages#hasAssessment"/>
+    <owl:someValuesFrom rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#AssetRevision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Asset Revision</rdfs:label>
+    <rdfs:comment xml:lang="en">A controlled issue of one KAM in the responsible source.</rdfs:comment>
+  </rdf:Description>
+</rdf:RDF>

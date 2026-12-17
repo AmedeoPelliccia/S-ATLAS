@@ -1,0 +1,1723 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ages="https://s-atlas.example/ages#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CLDB">
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-A-937"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/review-B"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-A-869"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-C-937"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-013"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/study-597-CAB-STD"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-A-918"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/BH0002"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-016"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-B-341"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-A-341"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-C-922"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/EVT-2150-012"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/EVT-2150-004"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/EVT-2150-013"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-C-869"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-004"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/study-597-CAB-ISO"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-C-918"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-C-921"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/EVT-2150-016"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/EVT-2150-014"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-A-921"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-012"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/assessment-A-922"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/review-C"/>
+    <ages:indexes rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-014"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CLDB"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:comment xml:lang="en">This example indexes five delivery attempts. The analysis package shows its four bindings. Only the disposition binding is shown in each later package. Use the original manifests for completeness checks.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#recordedInRevision">
+    <rdfs:label xml:lang="en">recorded in revision</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:comment xml:lang="en">Controlled revision that records the assertion.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/missing-review">
+    <ages:findingDetail>bom_review_ref</ages:findingDetail>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Finding"/>
+    <ages:findingKind>MISSING</ages:findingKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-fd8df0384ed8">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.47611416888882097</ages:value>
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <ages:digest>fd8df0384ed8f5a617865b1dbfcac0651b58b0432e127c703bc51f7bf0137d20</ages:digest>
+    <ages:unit>mm</ages:unit>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasAssessment">
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:comment xml:lang="en">An assessment carried out for the alternative.</rdfs:comment>
+    <rdfs:label xml:lang="en">has assessment</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ExchangeContractVersion">
+    <rdfs:comment xml:lang="en">A particular issue of the agreement that defines a receiving task and the applicable checks.</rdfs:comment>
+    <rdfs:label xml:lang="en">Exchange contract revision</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-48a443a4f5ea">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:digest>48a443a4f5eae53f8e25c09d955c89d9799c3ef35f8d261e8e1e2f2057cc001c</ages:digest>
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <ages:unit>mm</ages:unit>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.5271180557886496</ages:value>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#heldBy">
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Repository"/>
+    <rdfs:comment xml:lang="en">The designated source responsible for a revision.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">held by</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#identifier">
+    <rdfs:label xml:lang="en">identifier</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Identifier in the declared source namespace.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#upperLimit">
+    <rdfs:label xml:lang="en">upper limit</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CriterionRevision"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:comment xml:lang="en">Inclusive upper limit under the declared metric and unit.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ruleCode">
+    <rdfs:comment xml:lang="en">Local identifier assigned within a profile.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">rule code</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#loadFactor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">load factor</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#PhysicalContext"/>
+    <rdfs:comment xml:lang="en">Dimensionless applied load multiplier.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-989c1e23acbb">
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.4583635267727387</ages:value>
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <ages:unit>mm</ages:unit>
+    <ages:digest>989c1e23acbb1c56ae2369d0aacf3cd4e22a4de0663c1fb1e1272c1a5461d995</ages:digest>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7851213c480245fa9ade55c9c6f00ef8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://s-atlas.example/ages#predecessor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/EVT-2150-013">
+    <ages:transfers rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012"/>
+    <ages:hasReceipt rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-013"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:eventID>EVT-2150-013</ages:eventID>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Prediction">
+    <rdfs:label xml:lang="en">Prediction</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A calculated response, kept distinct from a physical measurement.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Measurement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#mandate">
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Authority"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">mandate</rdfs:label>
+    <rdfs:comment xml:lang="en">Controlled reference to a role or delegation for review.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-bc2367b619a5">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.5493995865349909</ages:value>
+    <ages:unit>mm</ages:unit>
+    <ages:digest>bc2367b619a5b5ea4fee9ccb4c4ce954396de556ccb6cd990d3da6a4c73a5089</ages:digest>
+    <ages:metric>Predicted tip displacement</ages:metric>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#reviewRole">
+    <rdfs:label xml:lang="en">review role</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Role to which the proposed review is routed.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#toContext">
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+    <rdfs:label xml:lang="en">to context</rdfs:label>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdfs:comment xml:lang="en">New context under consideration.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-38eb355d5f1a">
+    <ages:digest>38eb355d5f1a1390d9147ff5a8fdc4cca7d7da93a7345d88db52fc7d53e51a1e</ages:digest>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.5475312942221441</ages:value>
+    <ages:unit>mm</ages:unit>
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CTR-ANA-VER-01-r01">
+    <ages:contractID>CTR-ANA-VER-01</ages:contractID>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <ages:contractRevision>01</ages:contractRevision>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-A-918">
+    <ages:method>SOLVE</ages:method>
+    <ages:outcome>dominated</ages:outcome>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-918"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-125ed8fcf131"/>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-A"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/TCN-AMPEL360-0000000015">
+    <ages:inPackage rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003"/>
+    <ages:bindsRevision rdf:resource="https://s-atlas.example/21-50/DB0001-r01"/>
+    <ages:tcn>TCN-AMPEL360-0000000015</ages:tcn>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <ages:bindsAsset rdf:resource="https://s-atlas.example/21-50/KAM-DB0001"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#decidedBy">
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Authority"/>
+    <rdfs:comment xml:lang="en">Accountable decision maker.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:label xml:lang="en">decided by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-A-869">
+    <ages:method>SOLVE</ages:method>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-A"/>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-869"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-3aa1cf758468"/>
+    <ages:outcome>dominated</ages:outcome>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N11ad1cf249dc49b4b8d9b121a8b54161">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-A-921">
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-989c1e23acbb"/>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-921"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <ages:method>SOLVE</ages:method>
+    <ages:outcome>dominated</ages:outcome>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-A"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-125ed8fcf131">
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.4719823886395994</ages:value>
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <ages:unit>mm</ages:unit>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <ages:digest>125ed8fcf13196add6707dada424f308b3dbb825d67a23c8e82420671270e7c7</ages:digest>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/criterion-69f949fee5cf">
+    <ages:unit>mm</ages:unit>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CriterionRevision"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:upperLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.55</ages:upperLimit>
+    <ages:identifier>69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b</ages:identifier>
+    <ages:metric>Predicted tip displacement</ages:metric>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#writeBack">
+    <rdfs:label xml:lang="en">write back</rdfs:label>
+    <rdfs:comment xml:lang="en">Always false for a review proposal under the AGES draft profile.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/RCPT-EVT-2150-004">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <ages:receiptVerdict>ACCEPTED</ages:receiptVerdict>
+    <ages:receiptTimestamp rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-17T12:07:15+00:00</ages:receiptTimestamp>
+    <ages:receiptID>RCPT-EVT-2150-004</ages:receiptID>
+    <ages:digest>c8895b6b3861768efc6928d7e38312052959750d1ca16b48ca69b972befc34f0</ages:digest>
+    <ages:receivingLocation>SSOT / Verification repository</ages:receivingLocation>
+    <ages:permittedUse>Review predictions</ages:permittedUse>
+    <ages:receiptSignerID>R-VER</ages:receiptSignerID>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-C-918">
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-918"/>
+    <ages:outcome>pareto</ages:outcome>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-952e476f435d"/>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-C"/>
+    <ages:revisits rdf:resource="https://s-atlas.example/21-50/assessment-A-918"/>
+    <ages:triggeredBy rdf:resource="https://s-atlas.example/21-50/change-C"/>
+    <ages:method>SOLVE</ages:method>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#EvidenceRecord">
+    <rdfs:label xml:lang="en">Evidence Record</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Evidence identified by its source and scope. Its presence does not establish applicability or independence.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#evaluatedRule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+    <rdfs:label xml:lang="en">evaluated rule</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifies the rule revision that produced the findings.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Measurement">
+    <rdfs:label xml:lang="en">Measurement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">An observation made on an identified article under recorded conditions.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#digest">
+    <rdfs:label xml:lang="en">digest</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">SHA-256 hexadecimal digest in the representation or record convention declared by its source.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#successor">
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:label xml:lang="en">successor</rdfs:label>
+    <rdfs:comment xml:lang="en">Later configuration in the same system history.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://s-atlas.example/ages#hasIncomingTransition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/review-C">
+    <ages:requestsReviewOf rdf:resource="https://s-atlas.example/21-50/assessment-C-922"/>
+    <ages:requestsReviewOf rdf:resource="https://s-atlas.example/21-50/assessment-C-869"/>
+    <ages:requestsReviewOf rdf:resource="https://s-atlas.example/21-50/assessment-C-937"/>
+    <ages:requestsReviewOf rdf:resource="https://s-atlas.example/21-50/assessment-C-918"/>
+    <ages:requestsReviewOf rdf:resource="https://s-atlas.example/21-50/assessment-C-921"/>
+    <ages:concernsSystem rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+    <ages:writeBack rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ages:writeBack>
+    <ages:reviewRole>ECS_REVIEW</ages:reviewRole>
+    <ages:identifier>2aa518fa9aa7931b9ba44fe73416a34cfef4cb6d688bba67849a61b6037caecb</ages:identifier>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <ages:reviewRequired rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ages:reviewRequired>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#transfers">
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">transfers</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <rdfs:comment xml:lang="en">Identifies the unchanged delivery used in this attempt.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#policyDigest">
+    <rdfs:comment xml:lang="en">SHA-256 of the policy bytes supplied to the evaluator.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+    <rdfs:label xml:lang="en">policy digest</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/BH0002">
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/basis-BH0001-02"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/basis-QC0002-01"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/basis-MB0001-02"/>
+    <ages:decidedAt rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-17T12:10:30+00:00</ages:decidedAt>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#SimulationDisposition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:scopeOfDecision rdf:resource="https://s-atlas.example/21-50/CAB-ISO"/>
+    <ages:applicability>CUSTOM/MSN004/BRK-004/PACK-01/SUP-L/CAB-ISO/597/CR-002</ages:applicability>
+    <ages:rationale>One synthetic installation · Physical verification open</ages:rationale>
+    <ages:identifier>BH0002@01</ages:identifier>
+    <ages:publicationRelease rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ages:publicationRelease>
+    <ages:recordedInRevision rdf:resource="https://s-atlas.example/21-50/BH0002-r01"/>
+    <ages:decidedBy rdf:resource="https://s-atlas.example/21-50/AUTH-01"/>
+    <ages:manufacturingRelease rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ages:manufacturingRelease>
+    <ages:concernsSystem rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/KAM-DD0002">
+    <ages:kamc>KAM-AMPEL360-00-21-50-0100-DD0002</ages:kamc>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Alternative comparison</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/rmsLimit">
+    <ages:recordedInRevision rdf:resource="https://s-atlas.example/21-50/DB0001-r01"/>
+    <ages:metric>Unweighted vertical acceleration RMS at each tone</ages:metric>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CriterionRevision"/>
+    <ages:upperLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.250</ages:upperLimit>
+    <ages:identifier>REQ-COMF-21-50-001</ages:identifier>
+    <ages:unit>m/s2</ages:unit>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receiptTimestamp">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">The time recorded in the source receipt, with its stated time basis.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="en">Receipt timestamp</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/DD0002-r01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <ages:revision>01</ages:revision>
+    <ages:digest>2570a7bff2dd7772d2ae7be65ac39e96d1af07f1c3e04575f84d1697718f6d1d</ages:digest>
+    <ages:heldBy rdf:resource="https://s-atlas.example/21-50/engineeringSSOT"/>
+    <ages:revisionOf rdf:resource="https://s-atlas.example/21-50/KAM-DD0002"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#inContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:comment xml:lang="en">Operating and decision context for a specific judgement.</rdfs:comment>
+    <rdfs:label xml:lang="en">in context</rdfs:label>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#findingKind">
+    <rdfs:comment xml:lang="en">Distinguishes a failed predicate from missing or invalid evidence.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Finding"/>
+    <rdfs:label xml:lang="en">diagnostic category</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/G1-A">
+    <ages:identifier>G1-A</ages:identifier>
+    <ages:populationKey>fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362</ages:populationKey>
+    <ages:usesPhysics rdf:resource="https://s-atlas.example/21-50/physics-ff8a5f11eece"/>
+    <ages:appliesCriterion rdf:resource="https://s-atlas.example/21-50/criterion-69f949fee5cf"/>
+    <ages:applicability>G1-family-only</ages:applicability>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/physics-526b416b3d5b">
+    <ages:loadFactor rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.15</ages:loadFactor>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#PhysicalContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:identifier>526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/TCN-AMPEL360-0000000041">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <ages:bindsRevision rdf:resource="https://s-atlas.example/21-50/BH0002-r01"/>
+    <ages:tcn>TCN-AMPEL360-0000000041</ages:tcn>
+    <ages:inPackage rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011"/>
+    <ages:bindsAsset rdf:resource="https://s-atlas.example/21-50/KAM-BH0002"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/LB006-r02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+    <ages:policyDigest>92ffd788e66165b8b93c6c22ad43a734cc04cd3b40339d59e1fc37ef8ab9a943</ages:policyDigest>
+    <ages:ruleIssue>02</ages:ruleIssue>
+    <ages:ruleCode>LB-006</ages:ruleCode>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#AssetRevision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A controlled issue of one KAM in the responsible source.</rdfs:comment>
+    <rdfs:label xml:lang="en">Asset Revision</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-A-341">
+    <ages:outcome>reject</ages:outcome>
+    <ages:rationale>displacement</ages:rationale>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-341"/>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-A"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-119a7a88c7a6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <ages:method>SOLVE</ages:method>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-C-922">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <ages:triggeredBy rdf:resource="https://s-atlas.example/21-50/change-C"/>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-C"/>
+    <ages:method>SOLVE</ages:method>
+    <ages:revisits rdf:resource="https://s-atlas.example/21-50/assessment-A-922"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-a9193e5000fe"/>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-922"/>
+    <ages:outcome>pareto</ages:outcome>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#method">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Evaluation method, including verified reuse or recomputation.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">method</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#scopeOfDecision">
+    <rdfs:comment xml:lang="en">Engineering context to which the decision is limited.</rdfs:comment>
+    <rdfs:label xml:lang="en">scope of decision</rdfs:label>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-A-922">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <ages:method>SOLVE</ages:method>
+    <ages:outcome>dominated</ages:outcome>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-922"/>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-A"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-5dcd9809e9ef"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#AuthorisedTransition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A historical record connecting two distinct ratified configurations under a scoped authorisation. It cannot itself execute a change.</rdfs:comment>
+    <rdfs:label xml:lang="en">Authorised Transition</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/TCN-AMPEL360-0000000013">
+    <ages:inPackage rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003"/>
+    <ages:tcn>TCN-AMPEL360-0000000013</ages:tcn>
+    <ages:bindsRevision rdf:resource="https://s-atlas.example/21-50/DB0003-r01"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <ages:bindsAsset rdf:resource="https://s-atlas.example/21-50/KAM-DB0003"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CLDB">
+    <rdfs:comment xml:lang="en">Common Latent Database. A rebuildable index of evidence and alternatives with no authority to alter controlled facts.</rdfs:comment>
+    <rdfs:label xml:lang="en">CLDB</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Repository"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/AUTH-01">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Authority"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:identifier>AUTH-01</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-119a7a88c7a6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <ages:digest>119a7a88c7a68b0159952445bea21fe1bb11ec0a55f53ce37d73331afa6f04da</ages:digest>
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.5557893940883639</ages:value>
+    <ages:unit>mm</ages:unit>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbbf18b99f1d144408f61ad2323682e4b">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdf:rest rdf:nodeID="N96a56bbc46b644f9913d73281fee6b6d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/G1-B">
+    <ages:appliesCriterion rdf:resource="https://s-atlas.example/21-50/criterion-99abb8ddd118"/>
+    <ages:identifier>G1-B</ages:identifier>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <ages:applicability>G1-family-only</ages:applicability>
+    <ages:usesPhysics rdf:resource="https://s-atlas.example/21-50/physics-ff8a5f11eece"/>
+    <ages:populationKey>fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362</ages:populationKey>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/TCN-AMPEL360-0000000016">
+    <ages:bindsAsset rdf:resource="https://s-atlas.example/21-50/KAM-DD0002"/>
+    <ages:bindsRevision rdf:resource="https://s-atlas.example/21-50/DD0002-r01"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:tcn>TCN-AMPEL360-0000000016</ages:tcn>
+    <ages:inPackage rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/RCPT-EVT-2150-012">
+    <ages:receiptVerdict>ACCEPTED</ages:receiptVerdict>
+    <ages:receiptID>RCPT-EVT-2150-012</ages:receiptID>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:receivingLocation>SSOT / Manufacturing planning repository</ages:receivingLocation>
+    <ages:receiptTimestamp rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-17T12:11:15+00:00</ages:receiptTimestamp>
+    <ages:receiptSignerID>R-MFG</ages:receiptSignerID>
+    <ages:digest>3846d1eb0f805ba1f3cdac07f5fb49691e4ce135421e3b591d06d9e285cd32dd</ages:digest>
+    <ages:permittedUse>Prepare the industrial plan</ages:permittedUse>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#permittedUse">
+    <rdfs:comment xml:lang="en">The use recorded by the receiver, subject to all applicable restrictions.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Permitted use</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/EVT-2150-012">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:eventID>EVT-2150-012</ages:eventID>
+    <ages:transfers rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011"/>
+    <ages:hasReceipt rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-012"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-C-921">
+    <ages:method>SOLVE</ages:method>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:triggeredBy rdf:resource="https://s-atlas.example/21-50/change-C"/>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-C"/>
+    <ages:outcome>pareto</ages:outcome>
+    <ages:revisits rdf:resource="https://s-atlas.example/21-50/assessment-A-921"/>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-921"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-48a443a4f5ea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#revisionOf">
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:comment xml:lang="en">Stable asset to which the revision belongs.</rdfs:comment>
+    <rdfs:label xml:lang="en">revision of</rdfs:label>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Reassessment">
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:comment xml:lang="en">A new evaluation linked to an earlier one on the same candidate and to the relevant change.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Reassessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/TCN-AMPEL360-0000000014">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <ages:tcn>TCN-AMPEL360-0000000014</ages:tcn>
+    <ages:bindsRevision rdf:resource="https://s-atlas.example/21-50/DD0001-r01"/>
+    <ages:bindsAsset rdf:resource="https://s-atlas.example/21-50/KAM-DD0001"/>
+    <ages:inPackage rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/option-922">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <ages:identifier>G1-0101100111</ages:identifier>
+    <ages:candidateFor rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#revision">
+    <rdfs:comment xml:lang="en">Exact source revision. Leading zeros are significant.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:label xml:lang="en">revision</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/EVT-2150-004">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:hasReceipt rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-004"/>
+    <ages:transfers rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003"/>
+    <ages:eventID>EVT-2150-004</ages:eventID>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/criterion-99abb8ddd118">
+    <ages:upperLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.65</ages:upperLimit>
+    <ages:identifier>99abb8ddd118d251b040ca79f92863ef891e85a08377de3c75599e0d6f77bfdd</ages:identifier>
+    <ages:unit>mm</ages:unit>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CriterionRevision"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:metric>Predicted tip displacement</ages:metric>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/TCN-AMPEL360-0000000051">
+    <ages:bindsAsset rdf:resource="https://s-atlas.example/21-50/KAM-BH0002"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <ages:inPackage rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012"/>
+    <ages:bindsRevision rdf:resource="https://s-atlas.example/21-50/BH0002-r01"/>
+    <ages:tcn>TCN-AMPEL360-0000000051</ages:tcn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3c53d0ef52c04ebc9e0a82749665dd05">
+    <rdf:rest rdf:nodeID="N7792eefda174452cb1cef4b87a36b8d8"/>
+    <rdf:first rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-C-937">
+    <ages:method>SOLVE</ages:method>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-38eb355d5f1a"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:outcome>pareto</ages:outcome>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-937"/>
+    <ages:triggeredBy rdf:resource="https://s-atlas.example/21-50/change-C"/>
+    <ages:revisits rdf:resource="https://s-atlas.example/21-50/assessment-A-937"/>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-C"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/check001-proposed">
+    <ages:hasFinding rdf:resource="https://s-atlas.example/21-50/missing-review"/>
+    <ages:hasFinding rdf:resource="https://s-atlas.example/21-50/replay-interface"/>
+    <ages:checkedEventID>EVT-2150-001</ages:checkedEventID>
+    <ages:evaluatedRule rdf:resource="https://s-atlas.example/21-50/LB006-proposed"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdfs:label xml:lang="en">Replay under the proposed second review requirement</rdfs:label>
+    <ages:checkOutcome>HOLD</ages:checkOutcome>
+    <ages:sourceEvidenceDigest>b98076ea4f86e9578097ee70209537c7ea8a34bd9460a0d8d15133a54919fb10</ages:sourceEvidenceDigest>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-C-869">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <ages:revisits rdf:resource="https://s-atlas.example/21-50/assessment-A-869"/>
+    <ages:method>SOLVE</ages:method>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-bc2367b619a5"/>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-869"/>
+    <ages:outcome>pareto</ages:outcome>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-C"/>
+    <ages:triggeredBy rdf:resource="https://s-atlas.example/21-50/change-C"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#contractID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <rdfs:comment xml:lang="en">The identity shared by successive issues of the same exchange contract.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Contract ID</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/replay-interface">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Finding"/>
+    <ages:findingDetail>BOM rows CAB-STD, expected CAB-ISO</ages:findingDetail>
+    <ages:findingKind>FAILED</ages:findingKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/LB006-proposed">
+    <ages:ruleIssue>04-PROPOSED</ages:ruleIssue>
+    <ages:ruleCode>LB-006</ages:ruleCode>
+    <ages:policyDigest>5e0ddde37e856afbf0890a43618262f144f482409b64532b485a29a0e4c1f368</ages:policyDigest>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#revisits">
+    <rdfs:label xml:lang="en">revisits</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:comment xml:lang="en">Previous assessment retained with its original verdict.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#manufacturingRelease">
+    <rdfs:comment xml:lang="en">Recorded permission for manufacture where the source explicitly states it.</rdfs:comment>
+    <rdfs:label xml:lang="en">manufacturing release</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#checkOutcome">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">screening outcome</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdfs:comment xml:lang="en">The action returned by this rule for the declared inputs.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#publicationRelease">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:comment xml:lang="en">Recorded permission for publication where the source explicitly states it.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:label xml:lang="en">publication release</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Disposition">
+    <rdfs:comment xml:lang="en">A decision recorded by a competent role for a defined use and applicability.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Disposition</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/KAM-DD0001">
+    <ages:kamc>KAM-AMPEL360-00-21-50-0100-DD0001</ages:kamc>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Predicted response study</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#value">
+    <rdfs:label xml:lang="en">value</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Recorded magnitude of a reported response or observation.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ruleIssue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">rule issue</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#RuleRevision"/>
+    <rdfs:comment xml:lang="en">Revision label of the individual rule within its profile.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#effectiveFrom">
+    <rdfs:comment xml:lang="en">Effective start of the recorded change.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:label xml:lang="en">effective from</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfdd90f5591a247dda0e53453b6dbd7ba">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdf:rest rdf:nodeID="N3c53d0ef52c04ebc9e0a82749665dd05"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#TCI">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A registered binding of one knowledge asset to one package, with the exact source revision for the declared use.</rdfs:comment>
+    <rdfs:label xml:lang="en">Transference Configuration Item</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#triggeredBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Change that prompted a new evaluation.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+    <rdfs:label xml:lang="en">triggered by</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receiptSignerID">
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">The signer identifier in the source receipt. An identifier alone cannot authenticate a signature.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">Receipt signer ID</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CTR-FAL-PUB-01-r01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <ages:contractID>CTR-FAL-PUB-01</ages:contractID>
+    <ages:contractRevision>01</ages:contractRevision>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#findingDetail">
+    <rdfs:comment xml:lang="en">The fact, condition or missing input that explains the finding.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">diagnostic detail</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Finding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-a9193e5000fe">
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.5340818254356287</ages:value>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <ages:digest>a9193e5000fe776c5076bec2c23547b3305593388996959736cf850063dd7dbe</ages:digest>
+    <ages:unit>mm</ages:unit>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#reliesOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <rdfs:label xml:lang="en">relies on</rdfs:label>
+    <rdfs:comment xml:lang="en">Evidence directly cited in support of this record.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receiptVerdict">
+    <rdfs:label xml:lang="en">Receipt verdict</rdfs:label>
+    <rdfs:comment xml:lang="en">The recorded outcome of the receiver’s checks, independent of the technical result.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#SimulationDisposition">
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:comment xml:lang="en">An authority decision permitting only a specified simulation.</rdfs:comment>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Ratification"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Simulation Disposition</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasPriorConfiguration">
+    <rdfs:comment xml:lang="en">Derived link to a preceding configuration in a recorded transition.</rdfs:comment>
+    <rdfs:label xml:lang="en">has prior configuration</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <owl:propertyChainAxiom rdf:nodeID="N55fea11b664244aabc3154fbe3a6c1aa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/rms-CAB-STD">
+    <ages:recordedInRevision rdf:resource="https://s-atlas.example/21-50/DD0001-r01"/>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.388123</ages:value>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <ages:frequencyHz rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">54.0</ages:frequencyHz>
+    <ages:identifier>FLOOR-P01-Z</ages:identifier>
+    <ages:metric>Unweighted vertical acceleration RMS at each tone</ages:metric>
+    <ages:unit>m/s2</ages:unit>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#outcome">
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">outcome</rdfs:label>
+    <rdfs:comment xml:lang="en">Verdict in the recorded context. A Pareto rank does not confer approval.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/KAM-DB0001">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">Comfort requirement specification</rdfs:label>
+    <ages:kamc>KAM-AMPEL360-00-21-50-0100-DB0001</ages:kamc>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/physics-ff8a5f11eece">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#PhysicalContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:identifier>ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef</ages:identifier>
+    <ages:loadFactor rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</ages:loadFactor>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#unit">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Unit token as defined by the project.</rdfs:comment>
+    <rdfs:label xml:lang="en">unit</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#decidedAt">
+    <rdfs:label xml:lang="en">decided at</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:comment xml:lang="en">Time recorded by the decision source.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#concernsCandidate">
+    <rdfs:label xml:lang="en">concerns candidate</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Alternative connected to a proposal through a reassessment.</rdfs:comment>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <owl:propertyChainAxiom rdf:nodeID="Nfcad084c0429456e97afc467854521b9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/engineeringSSOT">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#DomainSSOT"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/DB0001-r01">
+    <ages:revision>01</ages:revision>
+    <ages:digest>23473f11a3e34edb2db11b287f2a1c77314b384384bf9a6f7a61cb4838edccee</ages:digest>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:revisionOf rdf:resource="https://s-atlas.example/21-50/KAM-DB0001"/>
+    <ages:heldBy rdf:resource="https://s-atlas.example/21-50/engineeringSSOT"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#applicability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">applicability</rdfs:label>
+    <rdfs:comment xml:lang="en">Scope expression for the applicable installation, variant or branch.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/RCPT-EVT-2150-013">
+    <ages:receivingLocation>SSOT / Manufacturing execution system</ages:receivingLocation>
+    <ages:receiptTimestamp rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-17T12:12:15+00:00</ages:receiptTimestamp>
+    <ages:digest>d3ac97c00bbb8d4a38ff93d78d6584acc533254aac0bcbf5aa190dcfe8127a78</ages:digest>
+    <ages:receiptSignerID>R-PRD</ages:receiptSignerID>
+    <ages:receiptID>RCPT-EVT-2150-013</ages:receiptID>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:permittedUse>Plan part manufacture</ages:permittedUse>
+    <ages:receiptVerdict>ACCEPTED</ages:receiptVerdict>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#kamc">
+    <rdfs:comment xml:lang="en">Stable Knowledge Asset Module Code, including its namespace.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">kamc</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Configuration">
+    <rdfs:label xml:lang="en">Configuration</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A specific definition of a system in a branch and scope. No globally unique current definition is assumed.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012">
+    <ages:usesContract rdf:resource="https://s-atlas.example/21-50/CTR-MFG-PRD-01-r01"/>
+    <ages:intendedUse>Plan part manufacture</ages:intendedUse>
+    <ages:transferScope>CUSTOM · MSNs 004–005 · study only</ages:transferScope>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:cepc>CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012</ages:cepc>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#inPackage">
+    <rdfs:comment xml:lang="en">Identifies the delivery in which the binding applies.</rdfs:comment>
+    <rdfs:label xml:lang="en">in package</rdfs:label>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#TCI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#DomainSSOT">
+    <rdfs:label xml:lang="en">Domain SSOT</rdfs:label>
+    <rdfs:comment xml:lang="en">The accountable source for a particular domain fact or decision.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Repository"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/option-918">
+    <ages:candidateFor rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+    <ages:identifier>G1-0110100111</ages:identifier>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Candidate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/PackSupport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#EngineeredSystem"/>
+    <ages:identifier>21-50/G1</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013">
+    <ages:cepc>CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013</ages:cepc>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:transferScope>CUSTOM · MSNs 004–005 · study only</ages:transferScope>
+    <ages:usesContract rdf:resource="https://s-atlas.example/21-50/CTR-MFG-FAL-01-r01"/>
+    <ages:intendedUse>Plan station installation</ages:intendedUse>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/rms-CAB-ISO">
+    <ages:frequencyHz rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">45.0</ages:frequencyHz>
+    <ages:recordedInRevision rdf:resource="https://s-atlas.example/21-50/DD0001-r01"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.201951</ages:value>
+    <ages:identifier>FLOOR-P01-Z</ages:identifier>
+    <ages:unit>m/s2</ages:unit>
+    <ages:metric>Unweighted vertical acceleration RMS at each tone</ages:metric>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/option-937">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:candidateFor rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+    <ages:identifier>G1-1001010111</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Repository">
+    <rdfs:comment xml:lang="en">A location with a governed role for a specified class of records.</rdfs:comment>
+    <rdfs:label xml:lang="en">Repository</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-5dcd9809e9ef">
+    <ages:unit>mm</ages:unit>
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <ages:digest>5dcd9809e9ef9dfcf846ea8e4c9e1d965b9a5b37b8fa4611defd106f7f383f5d</ages:digest>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.46441897863967707</ages:value>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Ratification">
+    <rdfs:comment xml:lang="en">An explicitly recorded authorisation for a particular configuration change.</rdfs:comment>
+    <rdfs:label xml:lang="en">Ratification</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Disposition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/EVT-2150-014">
+    <ages:eventID>EVT-2150-014</ages:eventID>
+    <ages:transfers rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:hasReceipt rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-014"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CheckRun">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">One recorded evaluation of a rule for a delivery attempt. Replaying a saved claim and generating a new claim are different operations.</rdfs:comment>
+    <rdfs:label xml:lang="en">Rule evaluation</rdfs:label>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Disposition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-B-341">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-119a7a88c7a6"/>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-B"/>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-341"/>
+    <ages:method>REUSE</ages:method>
+    <ages:outcome>pareto</ages:outcome>
+    <ages:triggeredBy rdf:resource="https://s-atlas.example/21-50/change-B"/>
+    <ages:revisits rdf:resource="https://s-atlas.example/21-50/assessment-A-341"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#KnowledgeAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Knowledge Asset</rdfs:label>
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:comment xml:lang="en">A Knowledge Asset Module with a stable KAMC and one or more independently identifiable revisions.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#bindsRevision">
+    <rdfs:label xml:lang="en">binds revision</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <rdfs:comment xml:lang="en">Selects the exact revision of the bound asset. A comparison of revisions needs an explicit role for each revision outside this example.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#assesses">
+    <owl:inverseOf rdf:resource="https://s-atlas.example/ages#hasAssessment"/>
+    <rdfs:label xml:lang="en">assesses</rdfs:label>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Alternative evaluated by this assessment.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#authorisedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">authorised by</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:comment xml:lang="en">Decision cited as authorisation. Validation must check its mandate, class and scope.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#populationKey">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier for the population against which alternatives were ranked.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">population key</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ReviewProposal">
+    <rdfs:label xml:lang="en">Review Proposal</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A request to examine one or more reassessments. It has no write permission or approval authority.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:transferScope>CUSTOM · MSNs 004–005 · study only</ages:transferScope>
+    <ages:usesContract rdf:resource="https://s-atlas.example/21-50/CTR-ANA-VER-01-r01"/>
+    <ages:intendedUse>Review predictions</ages:intendedUse>
+    <ages:cepc>CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003</ages:cepc>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ChangeEvent">
+    <rdfs:comment xml:lang="en">An identified change between contexts that can justify reopening earlier work.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Change Event</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CTR-MFG-FAL-01-r01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <ages:contractID>CTR-MFG-FAL-01</ages:contractID>
+    <ages:contractRevision>01</ages:contractRevision>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-3aa1cf758468">
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.47773877089999206</ages:value>
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <ages:digest>3aa1cf758468220c413282825c9277ab602b13564c77bfcc5a3035545d868f3e</ages:digest>
+    <ages:unit>mm</ages:unit>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#reviewRequired">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">A human review is requested before a disposition.</rdfs:comment>
+    <rdfs:label xml:lang="en">review required</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#concernsSystem">
+    <rdfs:label xml:lang="en">concerns system</rdfs:label>
+    <rdfs:comment xml:lang="en">System within the scope of a decision or proposal.</rdfs:comment>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#EngineeredSystem"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/KAM-DB0003">
+    <ages:kamc>KAM-AMPEL360-00-21-50-0100-DB0003</ages:kamc>
+    <rdfs:label xml:lang="en">Structural model definition</rdfs:label>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasFinding">
+    <rdfs:comment xml:lang="en">Links an evaluation to a particular diagnostic.</rdfs:comment>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Finding"/>
+    <rdfs:label xml:lang="en">has finding</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#configurationOf">
+    <rdfs:label xml:lang="en">configuration of</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#EngineeredSystem"/>
+    <rdfs:comment xml:lang="en">System to which this configuration belongs.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Configuration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CAB-STD">
+    <ages:identifier>CAB-STD</ages:identifier>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <ages:appliesCriterion rdf:resource="https://s-atlas.example/21-50/rmsLimit"/>
+    <ages:usesPhysics rdf:resource="https://s-atlas.example/21-50/vib-CAB-STD"/>
+    <ages:applicability>Study only, CAB-STD</ages:applicability>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/BH0002-r01">
+    <ages:revisionOf rdf:resource="https://s-atlas.example/21-50/KAM-BH0002"/>
+    <ages:heldBy rdf:resource="https://s-atlas.example/21-50/configurationSSOT"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:digest>7bca5b567f539bed5ba37cf5962d2911e9b48e93b51c185888f8b9861136f169</ages:digest>
+    <ages:revision>01</ages:revision>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/check001-prior">
+    <ages:hasFinding rdf:resource="https://s-atlas.example/21-50/prior-interface"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <ages:evaluatedRule rdf:resource="https://s-atlas.example/21-50/LB006-r02"/>
+    <rdfs:label xml:lang="en">Original screen of the parts list</rdfs:label>
+    <ages:sourceEvidenceDigest>b98076ea4f86e9578097ee70209537c7ea8a34bd9460a0d8d15133a54919fb10</ages:sourceEvidenceDigest>
+    <ages:checkOutcome>HOLD</ages:checkOutcome>
+    <ages:checkedEventID>EVT-2150-001</ages:checkedEventID>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/review-B">
+    <ages:requestsReviewOf rdf:resource="https://s-atlas.example/21-50/assessment-B-341"/>
+    <ages:concernsSystem rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+    <ages:reviewRole>ECS_REVIEW</ages:reviewRole>
+    <ages:writeBack rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</ages:writeBack>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <ages:reviewRequired rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</ages:reviewRequired>
+    <ages:identifier>0f6fdada1cdf7a5cdb1c32a376fb9d6a5c92ce1a4a200f2852275fd57c61f96b</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#transferScope">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Transfer scope</rdfs:label>
+    <rdfs:comment xml:lang="en">The applicability of the exchange. A broader study population cannot expand a disposition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receivingLocation">
+    <rdfs:comment xml:lang="en">The destination stated by the receiver. Source authority stays with the designated owner.</rdfs:comment>
+    <rdfs:label xml:lang="en">Receiving location</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N23b890b11ccc4fd4b6413f55afe0f29d">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#EngineeredSystem"/>
+    <rdf:rest rdf:nodeID="Nbbf18b99f1d144408f61ad2323682e4b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/vib-CAB-ISO">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#PhysicalContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:identifier>VIB-2DOF-21-50@01/CAB-ISO</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#bindsAsset">
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <rdfs:label xml:lang="en">binds asset</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifies the stable KAM for the registered pair.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfcad084c0429456e97afc467854521b9">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#requestsReviewOf"/>
+    <rdf:rest rdf:nodeID="Ne0d692d888ba4c498ad34640779acd6b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/demo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://s-atlas.example/21-50/demo/0.1.0"/>
+    <owl:versionInfo>0.1.0 · Synthetic projection · No release</owl:versionInfo>
+    <rdfs:label xml:lang="en">AGES · 21-50 pack support · Standalone demonstration</rdfs:label>
+    <rdfs:comment xml:lang="en">Includes the AGES schema, a partial engineering history and two review proposals. Contains no test-bench approvals. No network imports.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#sourceEvidenceDigest">
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">SHA-256 lookup for the original evidence record used in the comparison.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">source evidence digest</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011">
+    <ages:intendedUse>Prepare the industrial plan</ages:intendedUse>
+    <ages:transferScope>CUSTOM · MSNs 004–005 · study only</ages:transferScope>
+    <ages:cepc>CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011</ages:cepc>
+    <ages:usesContract rdf:resource="https://s-atlas.example/21-50/CTR-REL-MFG-01-r01"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/change-C">
+    <ages:toContext rdf:resource="https://s-atlas.example/21-50/G1-C"/>
+    <ages:identifier>411e7b6777d5e8640453e33f96d54305655d2b3a5cb7a51aba191bd9f267ac9e</ages:identifier>
+    <ages:fromContext rdf:resource="https://s-atlas.example/21-50/G1-A"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#EngineeredSystem">
+    <rdfs:comment xml:lang="en">The continuing subject whose identity can span several authorised configurations.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Engineered System</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasIncomingTransition">
+    <rdfs:label xml:lang="en">has incoming transition</rdfs:label>
+    <rdfs:comment xml:lang="en">Transition that reaches the configuration.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Configuration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#checkedEventID">
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CheckRun"/>
+    <rdfs:comment xml:lang="en">Identifies the original attempt in its issuing namespace.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">checked event identifier</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CTR-MFG-PRD-01-r01">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:contractRevision>01</ages:contractRevision>
+    <ages:contractID>CTR-MFG-PRD-01</ages:contractID>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#evaluatedIn">
+    <rdfs:label xml:lang="en">evaluated in</rdfs:label>
+    <rdfs:comment xml:lang="en">Derived link from an alternative to each context in which it was assessed.</rdfs:comment>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:propertyChainAxiom rdf:nodeID="N8491615778054c44b58a06b76f117449"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Candidate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#appliesCriterion">
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#CriterionRevision"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">applies criterion</rdfs:label>
+    <rdfs:comment xml:lang="en">Criterion revision applicable in this context.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CAB-ISO">
+    <ages:usesPhysics rdf:resource="https://s-atlas.example/21-50/vib-CAB-ISO"/>
+    <ages:applicability>Study only, CAB-ISO</ages:applicability>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <ages:appliesCriterion rdf:resource="https://s-atlas.example/21-50/rmsLimit"/>
+    <ages:identifier>CAB-ISO</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#frequencyHz">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Evaluation tone in hertz.</rdfs:comment>
+    <rdfs:label xml:lang="en">frequency hz</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/option-869">
+    <ages:candidateFor rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+    <ages:identifier>G1-1010011011</ages:identifier>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Candidate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/layout-597">
+    <ages:candidateFor rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <ages:identifier>Layout 597</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N53ae9f0f25dd41419b4ded614e85ed40">
+    <rdf:rest rdf:nodeID="N1e0fd3a0cb8142a98c3652945a33dd3c"/>
+    <rdf:first rdf:resource="https://s-atlas.example/ages#CLDB"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#predecessor">
+    <owl:inverseOf rdf:resource="https://s-atlas.example/ages#hasOutgoingTransition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Earlier configuration, identified in the effective branch.</rdfs:comment>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:label xml:lang="en">predecessor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/configurationSSOT">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#DomainSSOT"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/TCN-AMPEL360-0000000056">
+    <ages:tcn>TCN-AMPEL360-0000000056</ages:tcn>
+    <ages:inPackage rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:bindsAsset rdf:resource="https://s-atlas.example/21-50/KAM-BH0002"/>
+    <ages:bindsRevision rdf:resource="https://s-atlas.example/21-50/BH0002-r01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/study-597-CAB-ISO">
+    <ages:ranking>SELECTED</ages:ranking>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/layout-597"/>
+    <ages:recordedInRevision rdf:resource="https://s-atlas.example/21-50/DD0002-r01"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/CAB-ISO"/>
+    <ages:method>PREDICTION_SCREEN</ages:method>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/rms-CAB-ISO"/>
+    <ages:outcome>PASS</ages:outcome>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/RCPT-EVT-2150-016">
+    <ages:receiptID>RCPT-EVT-2150-016</ages:receiptID>
+    <ages:receivingLocation>CSDB / publication intake</ages:receivingLocation>
+    <ages:receiptSignerID>R-PUB</ages:receiptSignerID>
+    <ages:receiptTimestamp rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-17T12:15:15+00:00</ages:receiptTimestamp>
+    <ages:permittedUse>Assess publication impact</ages:permittedUse>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:receiptVerdict>ACCEPTED</ages:receiptVerdict>
+    <ages:digest>1ba19ac1c837bccf83a986263cf5d865398a392f0be35a98ce901b02d04ac573</ages:digest>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015">
+    <ages:usesContract rdf:resource="https://s-atlas.example/21-50/CTR-FAL-PUB-01-r01"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:transferScope>CUSTOM · MSN 004 · synthetic</ages:transferScope>
+    <ages:intendedUse>Assess publication impact</ages:intendedUse>
+    <ages:cepc>CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015</ages:cepc>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Assessment</rdfs:label>
+    <rdfs:comment xml:lang="en">An evaluation of one candidate in one context. A rejection or ranking is local to this record.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#eventID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Handoff event ID</rdfs:label>
+    <rdfs:comment xml:lang="en">The recorded identifier of an individual transfer attempt.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#indexes">
+    <rdfs:label xml:lang="en">indexes</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CLDB"/>
+    <rdfs:comment xml:lang="en">A reference held for discovery and replay without transfer of authority.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#tcn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">The issuing register’s stable identifier for a single binding.</rdfs:comment>
+    <rdfs:label xml:lang="en">Transference Configuration Number</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#TCI"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb069032f82540a8a80acfd5223b5aef">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#inContext"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ranking">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Choice or rank recorded by the comparison in this specific context.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">ranking</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/study-597-CAB-STD">
+    <ages:method>PREDICTION_SCREEN</ages:method>
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/CAB-STD"/>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/layout-597"/>
+    <ages:recordedInRevision rdf:resource="https://s-atlas.example/21-50/DD0002-r01"/>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/rms-CAB-STD"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <ages:outcome>FAIL</ages:outcome>
+    <ages:ranking>REJECTED</ages:ranking>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/G1-C">
+    <ages:appliesCriterion rdf:resource="https://s-atlas.example/21-50/criterion-69f949fee5cf"/>
+    <ages:applicability>G1-family-only</ages:applicability>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <ages:usesPhysics rdf:resource="https://s-atlas.example/21-50/physics-526b416b3d5b"/>
+    <ages:populationKey>fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362</ages:populationKey>
+    <ages:identifier>G1-C</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/option-341">
+    <ages:candidateFor rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+    <ages:identifier>G1-1010101010</ages:identifier>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Candidate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#intendedUse">
+    <rdfs:label xml:lang="en">Intended use</rdfs:label>
+    <rdfs:comment xml:lang="en">The task for which the issuer prepared the package.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CEP"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf7a25aa7c3ea449a985592a57012cb47">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdf:rest rdf:nodeID="Nfdd90f5591a247dda0e53453b6dbd7ba"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/response-952e476f435d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <ages:metric>Predicted tip displacement</ages:metric>
+    <ages:unit>mm</ages:unit>
+    <ages:digest>952e476f435dae0885855de4cdf23a33c259c1adfe2126b26f4098641f3f6d87</ages:digest>
+    <ages:value rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.5427797469355394</ages:value>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#metric">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">The quantity, statistic and measurement basis.</rdfs:comment>
+    <rdfs:label xml:lang="en">metric</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#PhysicalContext">
+    <rdfs:comment xml:lang="en">A model and its physical assumptions, input conditions and solver identity. One physical context can support several criteria.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Physical Context</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#AssessmentContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">The circumstances, governing criteria and relevant population for a comparison.</rdfs:comment>
+    <rdfs:label xml:lang="en">Assessment Context</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Authority">
+    <rdfs:label xml:lang="en">Authority</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A named responsible person or delegated authority acting under a recorded mandate.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CriterionRevision">
+    <rdfs:label xml:lang="en">Criterion Revision</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A fixed set of constraints or objectives used for a particular judgement.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#candidateFor">
+    <rdfs:label xml:lang="en">candidate for</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#EngineeredSystem"/>
+    <rdfs:comment xml:lang="en">Continuing engineering subject of this design option.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Candidate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#receiptID">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">The identifier assigned to the receipt by its issuer.</rdfs:comment>
+    <rdfs:label xml:lang="en">Receipt ID</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#requestsReviewOf">
+    <rdfs:comment xml:lang="en">Reassessment submitted for review.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">requests review of</rdfs:label>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#contractRevision">
+    <rdfs:label xml:lang="en">Contract revision</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">The issue string that resolves a contract under its ID.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/vib-CAB-STD">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#PhysicalContext"/>
+    <ages:identifier>VIB-2DOF-21-50@01/CAB-STD</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#addressesProposal">
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdfs:label xml:lang="en">addresses proposal</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#ReviewProposal"/>
+    <rdfs:comment xml:lang="en">Proposal addressed by the recorded decision.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/assessment-A-937">
+    <ages:inContext rdf:resource="https://s-atlas.example/21-50/G1-A"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Assessment"/>
+    <ages:assesses rdf:resource="https://s-atlas.example/21-50/option-937"/>
+    <ages:method>SOLVE</ages:method>
+    <ages:reliesOn rdf:resource="https://s-atlas.example/21-50/response-fd8df0384ed8"/>
+    <ages:outcome>dominated</ages:outcome>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CEP">
+    <rdfs:label xml:lang="en">Contract Exchange Package</rdfs:label>
+    <rdfs:comment xml:lang="en">An immutable issue of a delivery for one receiving task under a specific contract revision.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/DD0001-r01">
+    <ages:revisionOf rdf:resource="https://s-atlas.example/21-50/KAM-DD0001"/>
+    <ages:revision>01</ages:revision>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <ages:heldBy rdf:resource="https://s-atlas.example/21-50/engineeringSSOT"/>
+    <ages:digest>c14211c710aaa8cbd075980574328b5dedd14a961c0c48c59f637dc23c93d901</ages:digest>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#ReconsideredCandidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">An alternative with an actual reassessment. This derived classification has no release effect.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N19f00032b702485caa6de77e1373e54a"/>
+    <rdfs:label xml:lang="en">Reconsidered Candidate</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Candidate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/EVT-2150-016">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <ages:eventID>EVT-2150-016</ages:eventID>
+    <ages:transfers rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015"/>
+    <ages:hasReceipt rdf:resource="https://s-atlas.example/21-50/RCPT-EVT-2150-016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/TCN-AMPEL360-0000000067">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#TCI"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:tcn>TCN-AMPEL360-0000000067</ages:tcn>
+    <ages:bindsRevision rdf:resource="https://s-atlas.example/21-50/BH0002-r01"/>
+    <ages:bindsAsset rdf:resource="https://s-atlas.example/21-50/KAM-BH0002"/>
+    <ages:inPackage rdf:resource="https://s-atlas.example/21-50/CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#usesContract">
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">uses contract revision</rdfs:label>
+    <rdfs:comment xml:lang="en">Identifies the frozen contract revision for the delivery.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#rationale">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">rationale</rdfs:label>
+    <rdfs:comment xml:lang="en">Recorded justification or open limitation.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1e0fd3a0cb8142a98c3652945a33dd3c">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#CSDB"/>
+    <rdf:rest rdf:nodeID="N8bc94732d6554930a27b543c7ec3c4c1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/DB0003-r01">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#AssetRevision"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:revision>01</ages:revision>
+    <ages:revisionOf rdf:resource="https://s-atlas.example/21-50/KAM-DB0003"/>
+    <ages:digest>7e77aaaa033c304a979ff4b62702b6ffb78bbb5beab2f6f813889e6b6440b400</ages:digest>
+    <ages:heldBy rdf:resource="https://s-atlas.example/21-50/engineeringSSOT"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasOutgoingTransition">
+    <rdfs:comment xml:lang="en">Transition that leaves the configuration.</rdfs:comment>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdfs:label xml:lang="en">has outgoing transition</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#Configuration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CTR-REL-MFG-01-r01">
+    <ages:contractID>CTR-REL-MFG-01</ages:contractID>
+    <ages:contractRevision>01</ages:contractRevision>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#ExchangeContractVersion"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09601cf891004bda8f62e9f0955f8ba1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N23b890b11ccc4fd4b6413f55afe0f29d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf9c4ede74d564adea8ca6db66ca01a16">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#AuthorisedTransition"/>
+    <rdf:rest rdf:nodeID="N11ad1cf249dc49b4b8d9b121a8b54161"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/basis-QC0002-01">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:identifier>QC0002@01</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#RuleRevision">
+    <rdfs:label xml:lang="en">Rule revision</rdfs:label>
+    <rdfs:comment xml:lang="en">An identified version of a rule in a frozen policy profile.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N19f00032b702485caa6de77e1373e54a">
+    <owl:someValuesFrom rdf:resource="https://s-atlas.example/ages#Reassessment"/>
+    <owl:onProperty rdf:resource="https://s-atlas.example/ages#hasAssessment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/KAM-BH0002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#KnowledgeAsset"/>
+    <rdfs:label xml:lang="en">Configuration disposition</rdfs:label>
+    <ages:kamc>KAM-AMPEL360-00-21-50-0100-BH0002</ages:kamc>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8bc94732d6554930a27b543c7ec3c4c1">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#DomainSSOT"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#HandoffEvent">
+    <rdfs:comment xml:lang="en">One attempt to deliver a package. A retry of the identical package keeps its bindings and has a new event identity.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Handoff event</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#RatifiedConfiguration">
+    <rdfs:label xml:lang="en">Ratified Configuration</rdfs:label>
+    <rdfs:comment xml:lang="en">A configuration explicitly recorded as ratified by its competent source. A study scenario is a different object.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Configuration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#usesPhysics">
+    <rdfs:comment xml:lang="en">Physical model and input context used for prediction.</rdfs:comment>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#PhysicalContext"/>
+    <rdfs:label xml:lang="en">uses physics</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/basis-MB0001-02">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:identifier>MB0001@02</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#cepc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#CEP"/>
+    <rdfs:label xml:lang="en">Contract Exchange Package Code</rdfs:label>
+    <rdfs:comment xml:lang="en">The namespace-qualified identifier of an issued package.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8491615778054c44b58a06b76f117449">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#hasAssessment"/>
+    <rdf:rest rdf:nodeID="Nfb069032f82540a8a80acfd5223b5aef"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/RCPT-EVT-2150-014">
+    <ages:digest>d57cfed2c2c12f688899715609283f83e8bd4adc39d8926158a9d3bb87d58214</ages:digest>
+    <ages:receivingLocation>SSOT / FAL station records</ages:receivingLocation>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:receiptVerdict>ACCEPTED</ages:receiptVerdict>
+    <ages:receiptSignerID>R-FAL</ages:receiptSignerID>
+    <ages:receiptTimestamp rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-17T12:13:15+00:00</ages:receiptTimestamp>
+    <ages:permittedUse>Plan station installation</ages:permittedUse>
+    <ages:receiptID>RCPT-EVT-2150-014</ages:receiptID>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/CSDB">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#CSDB"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/option-921">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Candidate"/>
+    <ages:candidateFor rdf:resource="https://s-atlas.example/21-50/PackSupport"/>
+    <ages:identifier>G1-1001100111</ages:identifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Receipt">
+    <owl:disjointWith rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">The receiver’s judgement of a delivery for a stated use. A receipt grants no engineering or publication release.</rdfs:comment>
+    <rdfs:label xml:lang="en">Handoff receipt</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0d692d888ba4c498ad34640779acd6b">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#assesses"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#hasReceipt">
+    <rdfs:label xml:lang="en">has receipt</rdfs:label>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#HandoffEvent"/>
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#Receipt"/>
+    <rdfs:comment xml:lang="en">Links a recorded delivery attempt to the receiving decision.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#fromContext">
+    <rdfs:range rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+    <rdfs:label xml:lang="en">from context</rdfs:label>
+    <rdfs:comment xml:lang="en">Earlier assessment context.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#CSDB">
+    <rdfs:subClassOf rdf:resource="https://s-atlas.example/ages#Repository"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">CSDB</rdfs:label>
+    <rdfs:comment xml:lang="en">Common Source Data Base. Controls publication objects and their editorial workflow.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/prior-interface">
+    <rdf:type rdf:resource="https://s-atlas.example/ages#Finding"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <ages:findingDetail>BOM rows CAB-STD, expected CAB-ISO</ages:findingDetail>
+    <ages:findingKind>FAILED</ages:findingKind>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf56f22adec924870a80f2b9fc1d17040">
+    <owl:members rdf:nodeID="N53ae9f0f25dd41419b4ded614e85ed40"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N55fea11b664244aabc3154fbe3a6c1aa">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#hasIncomingTransition"/>
+    <rdf:rest rdf:nodeID="N7851213c480245fa9ade55c9c6f00ef8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Finding">
+    <rdfs:label xml:lang="en">Check finding</rdfs:label>
+    <rdfs:comment xml:lang="en">One diagnostic of an evaluation. Several independent causes can lead to the same action.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages#Candidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Candidate</rdfs:label>
+    <rdfs:comment xml:lang="en">An alternative whose identity is stable across assessment contexts. Its verdict belongs to the assessment.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/basis-BH0001-02">
+    <ages:identifier>BH0001@02</ages:identifier>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/21-50/change-B">
+    <ages:identifier>9d7af3c408582f0e5748f4842cd42bb97dc15f2eb9069122d068675e1a253638</ages:identifier>
+    <ages:toContext rdf:resource="https://s-atlas.example/21-50/G1-B"/>
+    <ages:fromContext rdf:resource="https://s-atlas.example/21-50/G1-A"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages#ChangeEvent"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7792eefda174452cb1cef4b87a36b8d8">
+    <rdf:first rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <rdf:rest rdf:nodeID="Nf9c4ede74d564adea8ca6db66ca01a16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N96a56bbc46b644f9913d73281fee6b6d">
+    <rdf:rest rdf:nodeID="Nf7a25aa7c3ea449a985592a57012cb47"/>
+    <rdf:first rdf:resource="https://s-atlas.example/ages#Candidate"/>
+  </rdf:Description>
+</rdf:RDF>

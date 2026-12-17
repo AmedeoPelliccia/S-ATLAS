@@ -1,0 +1,223 @@
+@prefix ages: <https://s-atlas.example/ages#> .
+@prefix ex: <https://s-atlas.example/21-50/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# WD05 synthetic fixtures and their WD07 projection. This is a partial view.
+# TCI data are drawn from the SSOT register and the retained one-file payloads.
+# Each receipt digest is over the unmodified signed envelope, including its signature.
+# A digest here is a lookup value. Trust verification remains a separate operation.
+
+ex:CLDB rdfs:comment "This example indexes five delivery attempts. The analysis package shows its four bindings. Only the disposition binding is shown in each later package. Use the original manifests for completeness checks."@en .
+
+ex:BH0002 ages:recordedInRevision ex:BH0002-r01 .
+
+ex:KAM-DB0003 a ages:KnowledgeAsset ;
+    rdfs:label "Structural model definition"@en ;
+    ages:kamc "KAM-AMPEL360-00-21-50-0100-DB0003" .
+
+ex:DB0003-r01 a ages:AssetRevision ;
+    ages:revisionOf ex:KAM-DB0003 ; ages:revision "01" ;
+    ages:heldBy ex:engineeringSSOT ; ages:digest "7e77aaaa033c304a979ff4b62702b6ffb78bbb5beab2f6f813889e6b6440b400" .
+
+ex:KAM-DD0001 a ages:KnowledgeAsset ;
+    rdfs:label "Predicted response study"@en ;
+    ages:kamc "KAM-AMPEL360-00-21-50-0100-DD0001" .
+
+ex:DD0001-r01 a ages:AssetRevision ;
+    ages:revisionOf ex:KAM-DD0001 ; ages:revision "01" ;
+    ages:heldBy ex:engineeringSSOT ; ages:digest "c14211c710aaa8cbd075980574328b5dedd14a961c0c48c59f637dc23c93d901" .
+
+ex:KAM-DB0001 a ages:KnowledgeAsset ;
+    rdfs:label "Comfort requirement specification"@en ;
+    ages:kamc "KAM-AMPEL360-00-21-50-0100-DB0001" .
+
+ex:DB0001-r01 a ages:AssetRevision ;
+    ages:revisionOf ex:KAM-DB0001 ; ages:revision "01" ;
+    ages:heldBy ex:engineeringSSOT ; ages:digest "23473f11a3e34edb2db11b287f2a1c77314b384384bf9a6f7a61cb4838edccee" .
+
+ex:KAM-DD0002 a ages:KnowledgeAsset ;
+    rdfs:label "Alternative comparison"@en ;
+    ages:kamc "KAM-AMPEL360-00-21-50-0100-DD0002" .
+
+ex:DD0002-r01 a ages:AssetRevision ;
+    ages:revisionOf ex:KAM-DD0002 ; ages:revision "01" ;
+    ages:heldBy ex:engineeringSSOT ; ages:digest "2570a7bff2dd7772d2ae7be65ac39e96d1af07f1c3e04575f84d1697718f6d1d" .
+
+ex:KAM-BH0002 a ages:KnowledgeAsset ;
+    rdfs:label "Configuration disposition"@en ;
+    ages:kamc "KAM-AMPEL360-00-21-50-0100-BH0002" .
+
+ex:BH0002-r01 a ages:AssetRevision ;
+    ages:revisionOf ex:KAM-BH0002 ; ages:revision "01" ;
+    ages:heldBy ex:configurationSSOT ; ages:digest "7bca5b567f539bed5ba37cf5962d2911e9b48e93b51c185888f8b9861136f169" .
+
+# EVT-2150-004 · Review predictions
+
+ex:CTR-ANA-VER-01-r01 a ages:ExchangeContractVersion ;
+    ages:contractID "CTR-ANA-VER-01" ; ages:contractRevision "01" .
+
+ex:CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003 a ages:CEP ;
+    ages:cepc "CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003" ;
+    ages:usesContract ex:CTR-ANA-VER-01-r01 ;
+    ages:intendedUse "Review predictions" ;
+    ages:transferScope "CUSTOM · MSNs 004–005 · study only" .
+
+ex:TCN-AMPEL360-0000000013 a ages:TCI ;
+    ages:tcn "TCN-AMPEL360-0000000013" ;
+    ages:inPackage ex:CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003 ;
+    ages:bindsAsset ex:KAM-DB0003 ; ages:bindsRevision ex:DB0003-r01 .
+
+ex:TCN-AMPEL360-0000000014 a ages:TCI ;
+    ages:tcn "TCN-AMPEL360-0000000014" ;
+    ages:inPackage ex:CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003 ;
+    ages:bindsAsset ex:KAM-DD0001 ; ages:bindsRevision ex:DD0001-r01 .
+
+ex:TCN-AMPEL360-0000000015 a ages:TCI ;
+    ages:tcn "TCN-AMPEL360-0000000015" ;
+    ages:inPackage ex:CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003 ;
+    ages:bindsAsset ex:KAM-DB0001 ; ages:bindsRevision ex:DB0001-r01 .
+
+ex:TCN-AMPEL360-0000000016 a ages:TCI ;
+    ages:tcn "TCN-AMPEL360-0000000016" ;
+    ages:inPackage ex:CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003 ;
+    ages:bindsAsset ex:KAM-DD0002 ; ages:bindsRevision ex:DD0002-r01 .
+
+ex:EVT-2150-004 a ages:HandoffEvent ;
+    ages:eventID "EVT-2150-004" ;
+    ages:transfers ex:CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003 ;
+    ages:hasReceipt ex:RCPT-EVT-2150-004 .
+
+ex:RCPT-EVT-2150-004 a ages:Receipt ;
+    ages:receiptID "RCPT-EVT-2150-004" ;
+    ages:receiptVerdict "ACCEPTED" ; ages:permittedUse "Review predictions" ;
+    ages:receivingLocation "SSOT / Verification repository" ;
+    ages:receiptSignerID "R-VER" ;
+    ages:receiptTimestamp "2026-12-17T12:07:15Z"^^xsd:dateTime ;
+    ages:digest "c8895b6b3861768efc6928d7e38312052959750d1ca16b48ca69b972befc34f0" .
+
+ex:CLDB ages:indexes ex:CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003, ex:EVT-2150-004, ex:RCPT-EVT-2150-004 .
+
+# EVT-2150-012 · Prepare the industrial plan
+
+ex:CTR-REL-MFG-01-r01 a ages:ExchangeContractVersion ;
+    ages:contractID "CTR-REL-MFG-01" ; ages:contractRevision "01" .
+
+ex:CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011 a ages:CEP ;
+    ages:cepc "CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011" ;
+    ages:usesContract ex:CTR-REL-MFG-01-r01 ;
+    ages:intendedUse "Prepare the industrial plan" ;
+    ages:transferScope "CUSTOM · MSNs 004–005 · study only" .
+
+ex:TCN-AMPEL360-0000000041 a ages:TCI ;
+    ages:tcn "TCN-AMPEL360-0000000041" ;
+    ages:inPackage ex:CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011 ;
+    ages:bindsAsset ex:KAM-BH0002 ; ages:bindsRevision ex:BH0002-r01 .
+
+ex:EVT-2150-012 a ages:HandoffEvent ;
+    ages:eventID "EVT-2150-012" ;
+    ages:transfers ex:CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011 ;
+    ages:hasReceipt ex:RCPT-EVT-2150-012 .
+
+ex:RCPT-EVT-2150-012 a ages:Receipt ;
+    ages:receiptID "RCPT-EVT-2150-012" ;
+    ages:receiptVerdict "ACCEPTED" ; ages:permittedUse "Prepare the industrial plan" ;
+    ages:receivingLocation "SSOT / Manufacturing planning repository" ;
+    ages:receiptSignerID "R-MFG" ;
+    ages:receiptTimestamp "2026-12-17T12:11:15Z"^^xsd:dateTime ;
+    ages:digest "3846d1eb0f805ba1f3cdac07f5fb49691e4ce135421e3b591d06d9e285cd32dd" .
+
+ex:CLDB ages:indexes ex:CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011, ex:EVT-2150-012, ex:RCPT-EVT-2150-012 .
+
+# EVT-2150-013 · Plan part manufacture
+
+ex:CTR-MFG-PRD-01-r01 a ages:ExchangeContractVersion ;
+    ages:contractID "CTR-MFG-PRD-01" ; ages:contractRevision "01" .
+
+ex:CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012 a ages:CEP ;
+    ages:cepc "CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012" ;
+    ages:usesContract ex:CTR-MFG-PRD-01-r01 ;
+    ages:intendedUse "Plan part manufacture" ;
+    ages:transferScope "CUSTOM · MSNs 004–005 · study only" .
+
+ex:TCN-AMPEL360-0000000051 a ages:TCI ;
+    ages:tcn "TCN-AMPEL360-0000000051" ;
+    ages:inPackage ex:CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012 ;
+    ages:bindsAsset ex:KAM-BH0002 ; ages:bindsRevision ex:BH0002-r01 .
+
+ex:EVT-2150-013 a ages:HandoffEvent ;
+    ages:eventID "EVT-2150-013" ;
+    ages:transfers ex:CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012 ;
+    ages:hasReceipt ex:RCPT-EVT-2150-013 .
+
+ex:RCPT-EVT-2150-013 a ages:Receipt ;
+    ages:receiptID "RCPT-EVT-2150-013" ;
+    ages:receiptVerdict "ACCEPTED" ; ages:permittedUse "Plan part manufacture" ;
+    ages:receivingLocation "SSOT / Manufacturing execution system" ;
+    ages:receiptSignerID "R-PRD" ;
+    ages:receiptTimestamp "2026-12-17T12:12:15Z"^^xsd:dateTime ;
+    ages:digest "d3ac97c00bbb8d4a38ff93d78d6584acc533254aac0bcbf5aa190dcfe8127a78" .
+
+ex:CLDB ages:indexes ex:CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012, ex:EVT-2150-013, ex:RCPT-EVT-2150-013 .
+
+# EVT-2150-014 · Plan station installation
+
+ex:CTR-MFG-FAL-01-r01 a ages:ExchangeContractVersion ;
+    ages:contractID "CTR-MFG-FAL-01" ; ages:contractRevision "01" .
+
+ex:CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013 a ages:CEP ;
+    ages:cepc "CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013" ;
+    ages:usesContract ex:CTR-MFG-FAL-01-r01 ;
+    ages:intendedUse "Plan station installation" ;
+    ages:transferScope "CUSTOM · MSNs 004–005 · study only" .
+
+ex:TCN-AMPEL360-0000000056 a ages:TCI ;
+    ages:tcn "TCN-AMPEL360-0000000056" ;
+    ages:inPackage ex:CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013 ;
+    ages:bindsAsset ex:KAM-BH0002 ; ages:bindsRevision ex:BH0002-r01 .
+
+ex:EVT-2150-014 a ages:HandoffEvent ;
+    ages:eventID "EVT-2150-014" ;
+    ages:transfers ex:CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013 ;
+    ages:hasReceipt ex:RCPT-EVT-2150-014 .
+
+ex:RCPT-EVT-2150-014 a ages:Receipt ;
+    ages:receiptID "RCPT-EVT-2150-014" ;
+    ages:receiptVerdict "ACCEPTED" ; ages:permittedUse "Plan station installation" ;
+    ages:receivingLocation "SSOT / FAL station records" ;
+    ages:receiptSignerID "R-FAL" ;
+    ages:receiptTimestamp "2026-12-17T12:13:15Z"^^xsd:dateTime ;
+    ages:digest "d57cfed2c2c12f688899715609283f83e8bd4adc39d8926158a9d3bb87d58214" .
+
+ex:CLDB ages:indexes ex:CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013, ex:EVT-2150-014, ex:RCPT-EVT-2150-014 .
+
+# EVT-2150-016 · Assess publication impact
+
+ex:CTR-FAL-PUB-01-r01 a ages:ExchangeContractVersion ;
+    ages:contractID "CTR-FAL-PUB-01" ; ages:contractRevision "01" .
+
+ex:CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015 a ages:CEP ;
+    ages:cepc "CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015" ;
+    ages:usesContract ex:CTR-FAL-PUB-01-r01 ;
+    ages:intendedUse "Assess publication impact" ;
+    ages:transferScope "CUSTOM · MSN 004 · synthetic" .
+
+ex:TCN-AMPEL360-0000000067 a ages:TCI ;
+    ages:tcn "TCN-AMPEL360-0000000067" ;
+    ages:inPackage ex:CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015 ;
+    ages:bindsAsset ex:KAM-BH0002 ; ages:bindsRevision ex:BH0002-r01 .
+
+ex:EVT-2150-016 a ages:HandoffEvent ;
+    ages:eventID "EVT-2150-016" ;
+    ages:transfers ex:CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015 ;
+    ages:hasReceipt ex:RCPT-EVT-2150-016 .
+
+ex:RCPT-EVT-2150-016 a ages:Receipt ;
+    ages:receiptID "RCPT-EVT-2150-016" ;
+    ages:receiptVerdict "ACCEPTED" ; ages:permittedUse "Assess publication impact" ;
+    ages:receivingLocation "CSDB / publication intake" ;
+    ages:receiptSignerID "R-PUB" ;
+    ages:receiptTimestamp "2026-12-17T12:15:15Z"^^xsd:dateTime ;
+    ages:digest "1ba19ac1c837bccf83a986263cf5d865398a392f0be35a98ce901b02d04ac573" .
+
+ex:CLDB ages:indexes ex:CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015, ex:EVT-2150-016, ex:RCPT-EVT-2150-016 .

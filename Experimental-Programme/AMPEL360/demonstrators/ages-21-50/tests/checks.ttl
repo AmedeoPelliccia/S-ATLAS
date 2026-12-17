@@ -1,0 +1,31 @@
+@prefix ages: <https://s-atlas.example/ages#> .
+@prefix ex: <https://s-atlas.example/21-50/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+# Regression assertions for this fixture only. A stale HOLD can hide a new cause.
+ex:SameCheckBasis a sh:NodeShape ;
+    sh:targetNode ex:check001-prior, ex:check001-proposed ;
+    sh:property [ sh:path ages:checkedEventID ; sh:hasValue "EVT-2150-001" ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:sourceEvidenceDigest ; sh:maxCount 1 ;
+        sh:hasValue "b98076ea4f86e9578097ee70209537c7ea8a34bd9460a0d8d15133a54919fb10" ] ;
+    sh:property [ sh:path ages:checkOutcome ; sh:hasValue "HOLD" ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:hasFinding ;
+        sh:qualifiedValueShape [
+            sh:property [ sh:path ages:findingKind ; sh:hasValue "FAILED" ] ;
+            sh:property [ sh:path ages:findingDetail ; sh:hasValue "BOM rows CAB-STD, expected CAB-ISO" ]
+        ] ; sh:qualifiedMinCount 1 ] .
+
+ex:PriorCheck a sh:NodeShape ;
+    sh:targetNode ex:check001-prior ;
+    sh:property [ sh:path ages:evaluatedRule ; sh:hasValue ex:LB006-r02 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:hasFinding ; sh:maxCount 1 ] .
+
+ex:ProposedCheck a sh:NodeShape ;
+    sh:targetNode ex:check001-proposed ;
+    sh:property [ sh:path ages:evaluatedRule ; sh:hasValue ex:LB006-proposed ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ages:hasFinding ; sh:minCount 2 ; sh:maxCount 2 ;
+        sh:qualifiedValueShape [
+            sh:property [ sh:path ages:findingKind ; sh:hasValue "MISSING" ] ;
+            sh:property [ sh:path ages:findingDetail ; sh:hasValue "bom_review_ref" ]
+        ] ; sh:qualifiedMinCount 1 ;
+        sh:message "The proposed check must also report the missing second review reference."@en ] .

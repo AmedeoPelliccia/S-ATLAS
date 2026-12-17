@@ -1,0 +1,9 @@
+# Load local plcs/ages-plcs.owl as RDF. No remote import dereferencing is required.
+PREFIX map: <https://s-atlas.example/ages-plcs#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?template ?condition ?limitation ?source
+WHERE {
+  ?r a map:TemplateReview ; map:status "candidate" ; rdfs:label ?template ;
+     map:condition ?condition ; map:limitation ?limitation ; rdfs:seeAlso ?source .
+}
+ORDER BY ?template

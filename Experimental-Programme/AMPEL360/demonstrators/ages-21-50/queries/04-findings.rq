@@ -1,0 +1,19 @@
+PREFIX ages: <https://s-atlas.example/ages#>
+
+# Compare the recorded diagnostics. An empty cell means no such finding is recorded.
+SELECT ?event ?rule ?revision ?outcome ?confirmed ?missing
+WHERE {
+  VALUES (?event ?rule) { ("EVT-2150-001" "LB-006") }
+  ?run a ages:CheckRun ; ages:checkedEventID ?event ;
+       ages:evaluatedRule ?version ; ages:checkOutcome ?outcome .
+  ?version ages:ruleCode ?rule ; ages:ruleIssue ?revision .
+  OPTIONAL {
+    ?run ages:hasFinding ?failure .
+    ?failure ages:findingKind "FAILED" ; ages:findingDetail ?confirmed .
+  }
+  OPTIONAL {
+    ?run ages:hasFinding ?gap .
+    ?gap ages:findingKind "MISSING" ; ages:findingDetail ?missing .
+  }
+}
+ORDER BY ?revision

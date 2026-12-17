@@ -1,0 +1,292 @@
+@prefix ages: <https://s-atlas.example/ages#> .
+@prefix ex: <https://s-atlas.example/21-50/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:CLDB a ages:CLDB ;
+    ages:indexes ex:assessment-A-341,
+        ex:assessment-A-869,
+        ex:assessment-A-918,
+        ex:assessment-A-921,
+        ex:assessment-A-922,
+        ex:assessment-A-937,
+        ex:assessment-B-341,
+        ex:assessment-C-869,
+        ex:assessment-C-918,
+        ex:assessment-C-921,
+        ex:assessment-C-922,
+        ex:assessment-C-937,
+        ex:review-B,
+        ex:review-C .
+
+ex:CSDB a ages:CSDB .
+
+ex:configurationSSOT a ages:DomainSSOT .
+
+ex:engineeringSSOT a ages:DomainSSOT .
+
+ex:change-B a ages:ChangeEvent ;
+    ages:fromContext ex:G1-A ;
+    ages:identifier "9d7af3c408582f0e5748f4842cd42bb97dc15f2eb9069122d068675e1a253638" ;
+    ages:toContext ex:G1-B .
+
+ex:criterion-99abb8ddd118 a ages:CriterionRevision ;
+    ages:identifier "99abb8ddd118d251b040ca79f92863ef891e85a08377de3c75599e0d6f77bfdd" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:upperLimit 0.65 .
+
+ex:physics-526b416b3d5b a ages:PhysicalContext ;
+    ages:identifier "526b416b3d5b2f5e10e851897d0a9a2fe83422d2f2878d606baa792144f718d9" ;
+    ages:loadFactor 1.15 .
+
+ex:response-125ed8fcf131 a ages:Prediction ;
+    ages:digest "125ed8fcf13196add6707dada424f308b3dbb825d67a23c8e82420671270e7c7" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.4719823886395994 .
+
+ex:response-38eb355d5f1a a ages:Prediction ;
+    ages:digest "38eb355d5f1a1390d9147ff5a8fdc4cca7d7da93a7345d88db52fc7d53e51a1e" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.5475312942221441 .
+
+ex:response-3aa1cf758468 a ages:Prediction ;
+    ages:digest "3aa1cf758468220c413282825c9277ab602b13564c77bfcc5a3035545d868f3e" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.47773877089999206 .
+
+ex:response-48a443a4f5ea a ages:Prediction ;
+    ages:digest "48a443a4f5eae53f8e25c09d955c89d9799c3ef35f8d261e8e1e2f2057cc001c" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.5271180557886496 .
+
+ex:response-5dcd9809e9ef a ages:Prediction ;
+    ages:digest "5dcd9809e9ef9dfcf846ea8e4c9e1d965b9a5b37b8fa4611defd106f7f383f5d" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.46441897863967707 .
+
+ex:response-952e476f435d a ages:Prediction ;
+    ages:digest "952e476f435dae0885855de4cdf23a33c259c1adfe2126b26f4098641f3f6d87" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.5427797469355394 .
+
+ex:response-989c1e23acbb a ages:Prediction ;
+    ages:digest "989c1e23acbb1c56ae2369d0aacf3cd4e22a4de0663c1fb1e1272c1a5461d995" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.4583635267727387 .
+
+ex:response-a9193e5000fe a ages:Prediction ;
+    ages:digest "a9193e5000fe776c5076bec2c23547b3305593388996959736cf850063dd7dbe" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.5340818254356287 .
+
+ex:response-bc2367b619a5 a ages:Prediction ;
+    ages:digest "bc2367b619a5b5ea4fee9ccb4c4ce954396de556ccb6cd990d3da6a4c73a5089" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.5493995865349909 .
+
+ex:response-fd8df0384ed8 a ages:Prediction ;
+    ages:digest "fd8df0384ed8f5a617865b1dbfcac0651b58b0432e127c703bc51f7bf0137d20" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.47611416888882097 .
+
+ex:review-B a ages:ReviewProposal ;
+    ages:concernsSystem ex:PackSupport ;
+    ages:identifier "0f6fdada1cdf7a5cdb1c32a376fb9d6a5c92ce1a4a200f2852275fd57c61f96b" ;
+    ages:requestsReviewOf ex:assessment-B-341 ;
+    ages:reviewRequired true ;
+    ages:reviewRole "ECS_REVIEW" ;
+    ages:writeBack false .
+
+ex:review-C a ages:ReviewProposal ;
+    ages:concernsSystem ex:PackSupport ;
+    ages:identifier "2aa518fa9aa7931b9ba44fe73416a34cfef4cb6d688bba67849a61b6037caecb" ;
+    ages:requestsReviewOf ex:assessment-C-869,
+        ex:assessment-C-918,
+        ex:assessment-C-921,
+        ex:assessment-C-922,
+        ex:assessment-C-937 ;
+    ages:reviewRequired true ;
+    ages:reviewRole "ECS_REVIEW" ;
+    ages:writeBack false .
+
+ex:G1-B a ages:AssessmentContext ;
+    ages:applicability "G1-family-only" ;
+    ages:appliesCriterion ex:criterion-99abb8ddd118 ;
+    ages:identifier "G1-B" ;
+    ages:populationKey "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362" ;
+    ages:usesPhysics ex:physics-ff8a5f11eece .
+
+ex:assessment-A-341 a ages:Assessment ;
+    ages:assesses ex:option-341 ;
+    ages:inContext ex:G1-A ;
+    ages:method "SOLVE" ;
+    ages:outcome "reject" ;
+    ages:rationale "displacement" ;
+    ages:reliesOn ex:response-119a7a88c7a6 .
+
+ex:assessment-A-869 a ages:Assessment ;
+    ages:assesses ex:option-869 ;
+    ages:inContext ex:G1-A ;
+    ages:method "SOLVE" ;
+    ages:outcome "dominated" ;
+    ages:reliesOn ex:response-3aa1cf758468 .
+
+ex:assessment-A-918 a ages:Assessment ;
+    ages:assesses ex:option-918 ;
+    ages:inContext ex:G1-A ;
+    ages:method "SOLVE" ;
+    ages:outcome "dominated" ;
+    ages:reliesOn ex:response-125ed8fcf131 .
+
+ex:assessment-A-921 a ages:Assessment ;
+    ages:assesses ex:option-921 ;
+    ages:inContext ex:G1-A ;
+    ages:method "SOLVE" ;
+    ages:outcome "dominated" ;
+    ages:reliesOn ex:response-989c1e23acbb .
+
+ex:assessment-A-922 a ages:Assessment ;
+    ages:assesses ex:option-922 ;
+    ages:inContext ex:G1-A ;
+    ages:method "SOLVE" ;
+    ages:outcome "dominated" ;
+    ages:reliesOn ex:response-5dcd9809e9ef .
+
+ex:assessment-A-937 a ages:Assessment ;
+    ages:assesses ex:option-937 ;
+    ages:inContext ex:G1-A ;
+    ages:method "SOLVE" ;
+    ages:outcome "dominated" ;
+    ages:reliesOn ex:response-fd8df0384ed8 .
+
+ex:assessment-B-341 a ages:Assessment,
+        ages:Reassessment ;
+    ages:assesses ex:option-341 ;
+    ages:inContext ex:G1-B ;
+    ages:method "REUSE" ;
+    ages:outcome "pareto" ;
+    ages:reliesOn ex:response-119a7a88c7a6 ;
+    ages:revisits ex:assessment-A-341 ;
+    ages:triggeredBy ex:change-B .
+
+ex:assessment-C-869 a ages:Assessment,
+        ages:Reassessment ;
+    ages:assesses ex:option-869 ;
+    ages:inContext ex:G1-C ;
+    ages:method "SOLVE" ;
+    ages:outcome "pareto" ;
+    ages:reliesOn ex:response-bc2367b619a5 ;
+    ages:revisits ex:assessment-A-869 ;
+    ages:triggeredBy ex:change-C .
+
+ex:assessment-C-918 a ages:Assessment,
+        ages:Reassessment ;
+    ages:assesses ex:option-918 ;
+    ages:inContext ex:G1-C ;
+    ages:method "SOLVE" ;
+    ages:outcome "pareto" ;
+    ages:reliesOn ex:response-952e476f435d ;
+    ages:revisits ex:assessment-A-918 ;
+    ages:triggeredBy ex:change-C .
+
+ex:assessment-C-921 a ages:Assessment,
+        ages:Reassessment ;
+    ages:assesses ex:option-921 ;
+    ages:inContext ex:G1-C ;
+    ages:method "SOLVE" ;
+    ages:outcome "pareto" ;
+    ages:reliesOn ex:response-48a443a4f5ea ;
+    ages:revisits ex:assessment-A-921 ;
+    ages:triggeredBy ex:change-C .
+
+ex:assessment-C-922 a ages:Assessment,
+        ages:Reassessment ;
+    ages:assesses ex:option-922 ;
+    ages:inContext ex:G1-C ;
+    ages:method "SOLVE" ;
+    ages:outcome "pareto" ;
+    ages:reliesOn ex:response-a9193e5000fe ;
+    ages:revisits ex:assessment-A-922 ;
+    ages:triggeredBy ex:change-C .
+
+ex:assessment-C-937 a ages:Assessment,
+        ages:Reassessment ;
+    ages:assesses ex:option-937 ;
+    ages:inContext ex:G1-C ;
+    ages:method "SOLVE" ;
+    ages:outcome "pareto" ;
+    ages:reliesOn ex:response-38eb355d5f1a ;
+    ages:revisits ex:assessment-A-937 ;
+    ages:triggeredBy ex:change-C .
+
+ex:criterion-69f949fee5cf a ages:CriterionRevision ;
+    ages:identifier "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:upperLimit 0.55 .
+
+ex:option-341 a ages:Candidate ;
+    ages:candidateFor ex:PackSupport ;
+    ages:identifier "G1-1010101010" .
+
+ex:option-869 a ages:Candidate ;
+    ages:candidateFor ex:PackSupport ;
+    ages:identifier "G1-1010011011" .
+
+ex:option-918 a ages:Candidate ;
+    ages:candidateFor ex:PackSupport ;
+    ages:identifier "G1-0110100111" .
+
+ex:option-921 a ages:Candidate ;
+    ages:candidateFor ex:PackSupport ;
+    ages:identifier "G1-1001100111" .
+
+ex:option-922 a ages:Candidate ;
+    ages:candidateFor ex:PackSupport ;
+    ages:identifier "G1-0101100111" .
+
+ex:option-937 a ages:Candidate ;
+    ages:candidateFor ex:PackSupport ;
+    ages:identifier "G1-1001010111" .
+
+ex:physics-ff8a5f11eece a ages:PhysicalContext ;
+    ages:identifier "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef" ;
+    ages:loadFactor 1.0 .
+
+ex:response-119a7a88c7a6 a ages:Prediction ;
+    ages:digest "119a7a88c7a68b0159952445bea21fe1bb11ec0a55f53ce37d73331afa6f04da" ;
+    ages:metric "Predicted tip displacement" ;
+    ages:unit "mm" ;
+    ages:value 0.5557893940883639 .
+
+ex:change-C a ages:ChangeEvent ;
+    ages:fromContext ex:G1-A ;
+    ages:identifier "411e7b6777d5e8640453e33f96d54305655d2b3a5cb7a51aba191bd9f267ac9e" ;
+    ages:toContext ex:G1-C .
+
+ex:G1-C a ages:AssessmentContext ;
+    ages:applicability "G1-family-only" ;
+    ages:appliesCriterion ex:criterion-69f949fee5cf ;
+    ages:identifier "G1-C" ;
+    ages:populationKey "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362" ;
+    ages:usesPhysics ex:physics-526b416b3d5b .
+
+ex:G1-A a ages:AssessmentContext ;
+    ages:applicability "G1-family-only" ;
+    ages:appliesCriterion ex:criterion-69f949fee5cf ;
+    ages:identifier "G1-A" ;
+    ages:populationKey "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362" ;
+    ages:usesPhysics ex:physics-ff8a5f11eece .
+
+ex:PackSupport a ages:EngineeredSystem ;
+    ages:identifier "21-50/G1" .
