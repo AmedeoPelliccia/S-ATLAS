@@ -1,13 +1,13 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../docs/REPRODUCE.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../docs/REPRODUCE.md)
 
-# Guida alla riproduzione
+# Reproduction guide
 
 `AMPEL360/REPLAY`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../docs/REPRODUCE.md)
+[Open the full document](../../../docs/REPRODUCE.md)
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`

@@ -1,22 +1,22 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Contratto di scambio
+# Exchange contract
 
 `core/CONTRACT`
 
-Fonte e destinatario concordano quali identità, unità, condizioni e relazioni devono essere preservate.
+The source and recipient agree which identities, units, conditions and relationships the handoff must preserve.
 
-### Prova ripetibile
+### Repeatable test
 
-Usare un riferimento valido, un errore deliberato e un controllo indipendente che deve rimanere invariato. Registrare le versioni degli strumenti, i dati ricevuti, l’esito e il motivo. Una ricezione sintatticamente corretta non basta a dimostrare la conservazione del significato.
+Use a valid reference case, a deliberate error and an independent control that must remain unchanged. Record the tool versions, data received, outcome and rationale. Correct syntax alone cannot establish that the information has retained its meaning.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → richiede → [Evidenze](EVIDENCE.md) · `EVIDENCE`
-- Qui → verifica → [Filo digitale](THREAD.md) · `THREAD`
+- This node → requires → [Evidence](EVIDENCE.md) · `EVIDENCE`
+- This node → checks → [Digital thread](THREAD.md) · `THREAD`
 
-## In ingresso
+## Incoming relationships
 
-- [S-ATLAS](S-ATLAS.md) → definisce scambi → Qui · `S-ATLAS`
-- [Profilo di programma](PROFILE.md) → specializza → Qui · `PROFILE`
-- [Contratto di navigazione](../doc/INTERFACE.md) → descrive → Qui · `INTERFACE`
+- [S-ATLAS](S-ATLAS.md) → defines handoffs through → This node · `S-ATLAS`
+- [Programme profile](PROFILE.md) → tailors → This node · `PROFILE`
+- [Navigation contract](../doc/INTERFACE.md) → describes → This node · `INTERFACE`

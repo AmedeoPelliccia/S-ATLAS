@@ -1,21 +1,21 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
 # AGES
 
 `core/AGES`
 
-L’esperienza ingegneristica può restare utile anche dopo che una decisione ha perso validità.
+Engineering experience can remain valuable after the original decision loses its validity.
 
-### Due storie collegate
+### Two linked histories
 
-La storia della configurazione descrive ciò che era autorizzato nel tempo. La storia dell’esperienza descrive ciò che è stato valutato, scartato o superato e perché. AGES collega le due storie mediante proposte di riesame. La ratifica resta una decisione esterna.
+The configuration history records what was authorised at each point in time. The engineering history records which alternatives were assessed, rejected or superseded and why. AGES links these histories through proposals for reassessment. Ratification remains the responsibility of an external authority.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → consulta → [CLDB](CLDB.md) · `CLDB`
+- This node → consults → [CLDB](CLDB.md) · `CLDB`
 
-## In ingresso
+## Incoming relationships
 
-- [S-ATLAS](S-ATLAS.md) → conserva esperienza → Qui · `S-ATLAS`
-- [Identità e configurazione](IDENTITY.md) → preserva la storia → Qui · `IDENTITY`
-- [Ontologia evolutiva](../doc/ONTOLOGY.md) → descrive → Qui · `ONTOLOGY`
+- [S-ATLAS](S-ATLAS.md) → preserves experience through → This node · `S-ATLAS`
+- [Identity and configuration](IDENTITY.md) → preserves the history for → This node · `IDENTITY`
+- [Evolution ontology](../doc/ONTOLOGY.md) → describes → This node · `ONTOLOGY`

@@ -30,12 +30,12 @@ def build(root):
     def check(rel, sha):
         data = (base / rel).read_bytes()
         if hashlib.sha256(data).hexdigest() != sha:
-            raise ValueError(f"X21 SHA-256 incoerente per {rel}")
+            raise ValueError(f"X21 SHA-256 mismatch for {rel}")
         return data
 
     def add(key, kind, title, summary, body, src, msns=(), sns="21-50", **extra):
         if key in ids:
-            raise ValueError(f"X21 ID duplicato {key}")
+            raise ValueError(f"Duplicate X21 ID {key}")
         ids.add(key)
         nodes.append(dict(id=key, type=kind, title=title, summary=summary, body=body,
                           source="demonstrators/x21/" + src, msns=list(msns), sns=sns, **extra))
@@ -66,22 +66,22 @@ def build(root):
         locale = dm.find(".//dmIdent/language")
         lang = locale.get("languageIsoCode").upper() + "-" + locale.get("countryIsoCode")
         if key != f"{dmc}_{issue}_{lang}":
-            raise ValueError(f"Identità XML incoerente {key}")
-        status = "Corrente" if state == "current" else "Storico"
+            raise ValueError(f"XML identity mismatch for {key}")
+        status = "Current" if state == "current" else "Historical"
         detail = dm.findtext(".//dmTitle/techName") + " · " + dm.findtext(".//dmTitle/infoName")
         scope = dm.findtext(".//dmStatus/applic/displayText/simplePara")
-        body = [f"**{detail}**", f"Applicabilità dichiarata nel DM — {scope}."]
+        body = [f"**{detail}**", f"Applicability stated in the DM — {scope}."]
         sns = "-".join(dmc.split("-")[3:5])
         msns = sorted(products)
         kind = code.get("infoCode")
         if kind == "00W":
-            topic, sns = "ACT · Attributi di applicabilità", "00-00"
-            edge("S1000D", key, "struttura")
-            body.append(_table(["Identificatore", "Nome", "Descrizione"],
+            topic, sns = "ACT · Applicability attributes", "00-00"
+            edge("S1000D", key, "defines the structure of")
+            body.append(_table(["Identifier", "Name", "Description"],
                                [(a.get("id"), a.findtext("name"), a.findtext("descr"))
                                 for a in dm.findall(".//productAttribute")]))
         elif kind == "00P":
-            topic, sns = "PCT · Configurazioni di serie", "00-00"
+            topic, sns = "PCT · Configurations by serial number", "00-00"
             rows = [{a.get("applicPropertyIdent"): a.get("applicPropertyValue")
                      for a in row.findall("assign")} for row in dm.findall(".//product")]
             msns = [r["SerialNo"] for r in rows]
@@ -90,9 +90,9 @@ def build(root):
             if state == "current":
                 if set(msns) != set(products) or any(
                         r[k] != products[r["SerialNo"]][k] for r in rows for k in keys):
-                    raise ValueError("PCT e indice X21 divergenti")
+                    raise ValueError("The PCT and X21 index disagree")
                 for serial in msns:
-                    edge(key, "MSN-" + serial, "identifica")
+                    edge(key, "MSN-" + serial, "identifies")
         else:
             tests = dm.findall(".//dmStatus/applic/evaluate/assert")
             msns = [s for s, p in products.items() if all(
@@ -100,39 +100,39 @@ def build(root):
             if state == "current":
                 for s in msns:
                     applicable[s].add(name)
-            topic = {"21-50": "Supporto del pack", "21-20": "Distribuzione dell’aria",
-                     "21-90": "Trasmissione delle vibrazioni"}[sns]
-            topic += " · " + (products[msns[0]]["series"] if tests else "Comune")
-            edge(key, "SNS-" + sns, "descrive")
+            topic = {"21-50": "Cooling pack support", "21-20": "Air distribution",
+                     "21-90": "Vibration transmission"}[sns]
+            topic += " · " + (products[msns[0]]["series"] if tests else "Common")
+            edge(key, "SNS-" + sns, "describes")
             for section in dm.findall("./content/description/levelledPara"):
                 body.append("### " + section.findtext("title"))
                 body.extend("".join(p.itertext()) for p in section.findall("para"))
-        body += ["### Identità XML", f"`{key}`", f"`demonstrators/x21/{src}`",
-                 f"SHA-256 `{digest}`", f"BREX esterna `{idx['external_brex']}`."]
+        body += ["### XML identity", f"`{key}`", f"`demonstrators/x21/{src}`",
+                 f"SHA-256 `{digest}`", f"External BREX `{idx['external_brex']}`."]
         if state == "history":
-            edge(active[dmc], key, "sostituisce")
-            body.append("Copia storica esclusa dalla selezione corrente per matricola.")
+            edge(active[dmc], key, "supersedes")
+            body.append("The current selection by serial number excludes this historical version.")
         for ref in dm.findall(".//dmRefIdent/dmCode"):
             target = _dmc(ref)
             if target != "DMC-" + idx["external_brex"]:
-                edge(key, active[target], "rimanda a")
-        edge("CSDB", key, "conserva" if state == "history" else "gestisce")
-        add(key, "dm", f"{topic} · {issue}", f"{status} · {lang} · Bozza non verificata.",
+                edge(key, active[target], "refers to")
+        edge("CSDB", key, "retains" if state == "history" else "manages")
+        add(key, "dm", f"{topic} · {issue}", f"{status} · {lang} · Unverified draft.",
             "\n\n".join(body), src, msns, sns, dmc=dmc, issue=issue, lang=lang, state=state)
 
     for s, p in products.items():
         key = "MSN-" + s
         if len(apps[s]) != 3 or applicable[s] != set(apps[s]):
-            raise ValueError(f"Applicabilità X21 incoerente {key}")
+            raise ValueError(f"X21 applicability mismatch for {key}")
         summary = f"{p['series']} · {p['mountCode']} · {p['cabinConfig']}"
-        body = [f"La configurazione simulata usa la staffa `{p['part_number']}` e il supporto "
-                f"`{p['mountCode']}` all’interfaccia `{p['cabinConfig']}`.",
-                "### Tre DM descrittivi correnti",
-                _table(["SNS", "Identificatore XML"], [
+        body = [f"The simulated configuration uses bracket `{p['part_number']}` and support "
+                f"`{p['mountCode']}` at interface `{p['cabinConfig']}`.",
+                "### Three current descriptive DMs",
+                _table(["SNS", "XML identifier"], [
                     ("-".join(name.split("-")[3:5]), f"`{Path(name).stem}`") for name in apps[s]])]
         add(key, "msn", f"MSN {s} · {p['series']}", summary, "\n\n".join(body), index_file, [s])
         for name in apps[s]:
-            edge(key, Path(name).stem, "applica")
+            edge(key, Path(name).stem, "applies")
 
     srcs = {f.stem: read("sources/" + f.name) for f in sorted((base / "sources").glob("*.json"))}
     for name, record in srcs.items():
@@ -143,78 +143,78 @@ def build(root):
         series = scope.get("series", record.get("series"))
         msns = record.get("msns", scope.get("msns", ()))
         if name == "comfort_requirement":
-            title = "Requisito di comfort al pavimento"
+            title = "Floor vibration comfort requirement"
             hz = record["required_hz"]
-            summary = f"Limite simulato {record['limit_m_s2']:.3f} m/s² su {len(hz)} frequenze."
-            body = (f"Il modello valuta l’accelerazione RMS non ponderata in `{record['sensor']}` "
-                    f"da {min(hz)} a {max(hz)} Hz con una forza di {record['force_rms_N']:g} N RMS. "
-                    f"La maggiorazione del {record['amplitude_allowance_fraction']:.0%} si applica "
-                    "all’ampiezza. Basta un superamento per respingere la proposta.")
-            edge("REPORT-X21", key, "esamina")
+            summary = f"Simulated limit of {record['limit_m_s2']:.3f} m/s² at {len(hz)} frequencies."
+            body = (f"The model evaluates unweighted RMS acceleration at `{record['sensor']}` "
+                    f"from {min(hz)} to {max(hz)} Hz under an RMS force of {record['force_rms_N']:g} N. "
+                    f"It increases the amplitude by {record['amplitude_allowance_fraction']:.0%} "
+                    "and rejects the proposal if the adjusted value exceeds the limit at any frequency.")
+            edge("REPORT-X21", key, "examines")
         elif name == "baseline":
-            title = "Configurazione iniziale del pack"
-            summary = "Riferimento comune alle due richieste di modifica."
-            body = (f"Staffa `{record['predecessor']['bracket']}` e supporto `{record['predecessor']['support']}`. "
-                    "Le modifiche mantengono il percorso dei condotti e la geometria delle uscite.")
-            edge(key, "SNS-21-20", "preserva")
+            title = "Initial cooling pack configuration"
+            summary = "Both change requests use the same baseline."
+            body = (f"Bracket `{record['predecessor']['bracket']}` and support `{record['predecessor']['support']}`. "
+                    "The changes preserve the duct routing and outlet geometry.")
+            edge(key, "SNS-21-20", "preserves")
         elif name == "dynamics":
-            title = "Modello dinamico a due gradi di libertà"
-            summary = f"Pack da {record['pack_mass_kg']:g} kg · Sensore {record['sensor']}."
-            body = "La simulazione combina i parametri del supporto e quelli del pavimento. Le risposte sono calcolate a regime per singole frequenze."
-            edge(key, "SNS-21-90", "modella")
+            title = "Dynamic model with two degrees of freedom"
+            summary = f"Pack mass {record['pack_mass_kg']:g} kg · Sensor {record['sensor']}."
+            body = "The simulation combines support and floor parameters to calculate the steady-state response at each frequency."
+            edge(key, "SNS-21-90", "models")
         elif name == "static":
-            title = "Verifica statica ereditata da G1"
-            summary = "Il filtro statico precede il confronto dinamico."
-            body = _table(["Layout", "Bit", "Scenario", "Esito"], [
+            title = "Static check inherited from G1"
+            summary = "Static screening precedes the dynamic comparison."
+            body = _table(["Layout", "Bits", "Scenario", "Result"], [
                 (i, a["assessment"]["bits"], a["assessment"]["scenario"], a["assessment"]["status"])
                 for i, a in record["records"].items()])
             for i in record["records"]:
-                edge(key, "LAYOUT-" + i, "valuta")
-            edge("CLDB", key, "conserva")
+                edge(key, "LAYOUT-" + i, "assesses")
+            edge("CLDB", key, "retains")
         elif name.startswith("stack_"):
-            title = f"{key} · Staffa {record['layout_id']}"
-            summary = f"Massa della staffa {record['bracket_mass_g']:.3f} g · Supporto {record['support_id']}."
-            body = _table(["Ordine", "Modifica", "Da", "A"], [
+            title = f"{key} · Bracket {record['layout_id']}"
+            summary = f"Bracket mass {record['bracket_mass_g']:.3f} g · Support {record['support_id']}."
+            body = _table(["Order", "Change", "From", "To"], [
                 (m["order"], m["mod"], m["from_id"], m["to_id"]) for m in record["modifications"]])
-            body += (f"\n\nRigidezza del supporto {record['support_k_N_m']:g} N/m. "
-                     f"Smorzamento {record['support_c_Ns_m']:g} N·s/m.")
-            edge(key, "LAYOUT-" + str(record["layout_id"]), "integra")
-            edge(key, record["support_id"], "include")
-            edge(key, record["baseline"], "modifica")
+            body += (f"\n\nSupport stiffness {record['support_k_N_m']:g} N/m. "
+                     f"Damping {record['support_c_Ns_m']:g} N·s/m.")
+            edge(key, "LAYOUT-" + str(record["layout_id"]), "incorporates")
+            edge(key, record["support_id"], "includes")
+            edge(key, record["baseline"], "changes")
         elif name.startswith("cabin_"):
             p = record["profile"]
-            title = f"{series} · Interfaccia {p['id']}"
-            summary = f"{record['request']} · Minima massa della staffa fra le alternative ammissibili."
-            body = (f"Massa modale del pavimento {p['floor_modal_mass_kg']:g} kg. "
-                    f"Rigidezza {p['floor_k_N_m']:g} N/m. Smorzamento {p['floor_c_Ns_m']:g} N·s/m.")
-            edge(key, record["inherited_static"], "eredita")
+            title = f"{series} · Interface {p['id']}"
+            summary = f"{record['request']} · Select the lightest bracket among the feasible alternatives."
+            body = (f"Floor modal mass {p['floor_modal_mass_kg']:g} kg. "
+                    f"Stiffness {p['floor_k_N_m']:g} N/m. Damping {p['floor_c_Ns_m']:g} N·s/m.")
+            edge(key, record["inherited_static"], "inherits")
         elif name.startswith("disposition_"):
-            title = f"Decisione di configurazione · {record['choice']}"
-            summary = "L’autorità simulata autorizza esclusivamente la preparazione della bozza."
-            body = f"Emittente `{record['issuer']}`. Mandato `{record['purpose']}`. Pubblicazione disabilitata."
-            edge(key, record["choice"], "seleziona")
+            title = f"Configuration decision · {record['choice']}"
+            summary = "The simulated authority authorises preparation of the draft only."
+            body = f"Issuer `{record['issuer']}`. Purpose `{record['purpose']}`. Publication is disabled."
+            edge(key, record["choice"], "selects")
             for alt in record["rejected"]:
-                edge(key, alt, "respinge")
+                edge(key, alt, "rejects")
         elif name.startswith("catalog_"):
-            title = f"Catalogo delle occorrenze · {series}"
-            summary = f"{len(record['nodes'])} elementi alla stazione {scope['station']}."
-            body = _table(["Elemento", "Occorrenza", "Rev."],
+            title = f"Occurrence catalogue · {series}"
+            summary = f"{len(record['nodes'])} items at station {scope['station']}."
+            body = _table(["Item", "Occurrence", "Rev."],
                           [(n["id"], n["occurrence"], n["revision"]) for n in record["nodes"]])
             for n in record["nodes"]:
                 add(n["id"], "evidence", f"{n['id']} · {series}", n["name"],
-                    f"Occorrenza `{n['occurrence']}`, revisione `{n['revision']}`. "
-                    f"Configurazione `{scope['stack']}` all’interfaccia `{scope['cabin']}`.", src, msns)
-                edge(key, n["id"], "identifica")
+                    f"Occurrence `{n['occurrence']}`, revision `{n['revision']}`. "
+                    f"Configuration `{scope['stack']}` at interface `{scope['cabin']}`.", src, msns)
+                edge(key, n["id"], "identifies")
         elif name.startswith(("plm_", "stress_")):
             is_plm = record["relation"] == "PART_OF"
-            title = ("Assieme superiore" if is_plm else "Destinatario dei carichi") + f" · {series}"
+            title = ("Next higher assembly" if is_plm else "Load receiver") + f" · {series}"
             subject, target = record["subject"], record["targets"][0]
             summary = f"{subject['id']} → {target['id']} · {record['relation']}"
-            body = (f"Fonte `{record['owner']}`, stazione `{scope['station']}`. "
-                    f"Relazione diretta tra `{subject['occurrence']}` e `{target['occurrence']}`.")
-            edge(subject["id"], target["id"], "appartiene a" if is_plm else "trasferisce carichi a")
-            edge(key, subject["id"], "riguarda")
-            edge(key, target["id"], "individua")
+            body = (f"Source `{record['owner']}`, station `{scope['station']}`. "
+                    f"Direct relationship between `{subject['occurrence']}` and `{target['occurrence']}`.")
+            edge(subject["id"], target["id"], "is part of" if is_plm else "transfers loads to")
+            edge(key, subject["id"], "concerns")
+            edge(key, target["id"], "identifies")
         else:
             continue
         add(key, "evidence", title, summary, body, src, msns)
@@ -224,45 +224,45 @@ def build(root):
     verified = "checks/verification.json"
     false = read(verified)["readback"]["FALSE_NHA"]
     rule = records[0]["decision"]["rule"]
-    add(rule, "evidence", "Quando il DM può indicare la NHA",
-        "L’assieme superiore e il destinatario dei carichi devono coincidere nella stessa configurazione.",
-        "Si confrontano identificatore, revisione e occorrenza delle due destinazioni. "
-        "Se divergono, il DM nomina il destinatario documentato dall’analisi dei carichi.\n\n"
-        "### Controllo negativo CUSTOM\n\n"
+    add(rule, "evidence", "When the DM can name the NHA as the load receiver",
+        "The next higher assembly and the load receiver must be the same occurrence in the applicable configuration.",
+        "Compare the identifier, revision and occurrence of both targets. "
+        "If the targets differ, the DM names the receiver documented in the load analysis.\n\n"
+        "### CUSTOM negative control\n\n"
         f"**{false['semantic_verdict']}** · {false['received'][0]}\n\n"
-        f"**Testo atteso** · {false['expected'][0]}", verified)
-    edge("X21", rule, "applica")
+        f"**Expected wording** · {false['expected'][0]}", verified)
+    edge("X21", rule, "applies")
     for record in records:
         series, d = record["series"], record["decision"]
         key = "PATH-" + series
         dm_id = Path(record["current_dm"]["ref"]).stem
         same = d["nha"] == d["receiver"]
         if same != (d["mode"] == "NHA") or d["rule"] != rule:
-            raise ValueError(f"Decisione NHA incoerente {key}")
+            raise ValueError(f"NHA decision mismatch for {key}")
         for ref in record["bindings"]:
             check(ref["ref"], ref["sha256"])
-            edge(key, srcs[Path(ref["ref"]).stem]["id"], "si basa su")
+            edge(key, srcs[Path(ref["ref"]).stem]["id"], "relies on")
         for field in ("current_dm", "prior_dm"):
             ref = record[field]
             if xml_files[Path(ref["ref"]).stem] != ref["sha256"]:
-                raise ValueError(f"Traccia XML incoerente {key}")
+                raise ValueError(f"XML trace mismatch for {key}")
         actual = ET.parse(base / "output" / record["current_dm"]["ref"])
         if [p.text for p in actual.findall("./content/description/levelledPara[1]/para")[2:]] != d["sentences"]:
-            raise ValueError(f"Testo dei carichi incoerente {key}")
-        body = _table(["Ruolo", "ID", "Rev.", "Occorrenza"],
+            raise ValueError(f"Load path wording mismatch for {key}")
+        body = _table(["Role", "ID", "Rev.", "Occurrence"],
                       [(role, n["id"], n["revision"], n["occurrence"]) for role, n in (
-                          ("Supporto", d["subject"]), ("NHA", d["nha"]), ("Destinatario", d["receiver"]))])
-        body += "\n\n### Testo nel DM\n\n" + "\n\n".join(d["sentences"])
+                          ("Support", d["subject"]), ("NHA", d["nha"]), ("Load receiver", d["receiver"]))])
+        body += "\n\n### Wording in the DM\n\n" + "\n\n".join(d["sentences"])
         body += f"\n\nXPath `{record['claim_xpath']}`"
-        summary = ("Il telaio è sia NHA sia destinatario dei carichi." if same else
-                   "I carichi passano alla traversa del pavimento. La NHA è l’assieme di installazione.")
-        add(key, "evidence", f"Percorso dei carichi · {series}", summary, body, trace_file, record["msns"])
-        edge(key, rule, "applica")
-        edge(key, d["receiver"]["id"], "raggiunge")
-        edge(key, record["assessment"], "richiama")
-        edge(key, record["disposition"], "richiama")
-        edge(record["draft_request"], key, "specifica")
-        edge(dm_id, key, "documenta")
+        summary = ("The mounting frame is both the NHA and the load receiver." if same else
+                   "The cabin floor crossbeam receives the loads. The cooling pack installation assembly is the NHA.")
+        add(key, "evidence", f"Load path · {series}", summary, body, trace_file, record["msns"])
+        edge(key, rule, "applies")
+        edge(key, d["receiver"]["id"], "reaches")
+        edge(key, record["assessment"], "references")
+        edge(key, record["disposition"], "references")
+        edge(record["draft_request"], key, "specifies")
+        edge(dm_id, key, "documents")
 
     journal = "output/events.jsonl"
     past = {}
@@ -272,78 +272,78 @@ def build(root):
         canonical = json.dumps({k: v for k, v in e.items() if k != "sha256"},
                                sort_keys=True, separators=(",", ":"), allow_nan=False)
         if hashlib.sha256(canonical.encode()).hexdigest() != e["sha256"]:
-            raise ValueError(f"Hash evento incoerente {key}")
+            raise ValueError(f"Event hash mismatch for {key}")
         for ref in e["sources"]:
             check(ref["ref"], ref["sha256"])
         for parent in e["parents"]:
             if past[parent["id"]] != parent["sha256"]:
-                raise ValueError(f"Evento padre incoerente {key}")
-            edge(key, parent["id"], "deriva da")
+                raise ValueError(f"Parent event mismatch for {key}")
+            edge(key, parent["id"], "derives from")
         past[key] = e["sha256"]
         if kind == "CHANGE":
-            title = f"Richiesta di modifica {p['request']}"
-            summary = f"Si confrontano due alternative sulla cabina {p['interface']}."
-            edge("X21", key, "avvia")
-            edge(key, p["baseline"], "modifica")
-            edge(key, srcs["cabin_" + series]["id"], "configura")
+            title = f"Change request {p['request']}"
+            summary = f"The study compares two alternatives for cabin interface {p['interface']}."
+            edge("X21", key, "initiates")
+            edge(key, p["baseline"], "changes")
+            edge(key, srcs["cabin_" + series]["id"], "configures")
         elif kind == "ASSESSMENT":
             title = f"{p['stack']} · {p['verdict']}"
-            summary = (f"Picco maggiorato {p['peak_m_s2']:.6f} m/s² a {p['frequency_hz']} Hz. "
-                       f"Margine {p['margin_m_s2']:+.6f} m/s².")
+            summary = (f"Adjusted peak {p['peak_m_s2']:.6f} m/s² at {p['frequency_hz']} Hz. "
+                       f"Margin {p['margin_m_s2']:+.6f} m/s².")
             src = "output/" + p["response"]["ref"]
             data = json.loads(check(src, p["response"]["sha256"]))
             if data["context_sha256"] != p["context_sha256"] or data["verdict"] != p["verdict"]:
-                raise ValueError(f"Valutazione incoerente {key}")
+                raise ValueError(f"Assessment mismatch for {key}")
             response = "VIB-" + series + "-" + p["stack"]
-            body = (f"{p['failed']} superamenti su {len(data['points'])} frequenze al punto "
-                    f"`{data['sensor']}`. Accelerazioni e margini in m/s².\n\n")
-            body += _table(["Hz", "RMS", "Maggiorata", "Margine", "Esito"], [
+            body = (f"{p['failed']} exceedances across {len(data['points'])} frequencies at "
+                    f"`{data['sensor']}`. Accelerations and margins are in m/s².\n\n")
+            body += _table(["Hz", "RMS", "Adjusted", "Margin", "Result"], [
                 (a["frequency_hz"], f"{a['accel_rms_m_s2']:.6f}", f"{a['upper_m_s2']:.6f}",
                  f"{a['margin_m_s2']:+.6f}", a["verdict"]) for a in data["points"]])
-            add(response, "evidence", f"Risposta in frequenza · {series} · {p['stack']}",
+            add(response, "evidence", f"Frequency response · {series} · {p['stack']}",
                 summary, body, src, e["msns"])
-            edge(key, response, "registra")
-            edge(key, p["stack"], "valuta")
-            edge(response, data["requirement_id"], "verifica")
-            edge(response, data["model_id"], "usa")
-            edge(response, srcs["cabin_" + series]["id"], "simula")
+            edge(key, response, "records")
+            edge(key, p["stack"], "assesses")
+            edge(response, data["requirement_id"], "checks")
+            edge(response, data["model_id"], "uses")
+            edge(response, srcs["cabin_" + series]["id"], "simulates")
         elif kind == "REACTIVATION":
-            title = f"Riattivazione di {p['stack']}"
-            summary = (f"Il passaggio da {p['old_interface']} a {p['new_interface']} avvia un nuovo calcolo. "
-                       f"Resta valido lo scarto originale {p['original']} nel contesto iniziale.")
-            edge("AGES", key, "riattiva")
-            edge(key, p["blocker"], "riesamina")
-            edge(key, p["stack"], "recupera")
+            title = f"Reactivation of {p['stack']}"
+            summary = (f"Changing the interface from {p['old_interface']} to {p['new_interface']} triggers a new calculation. "
+                       f"The original rejection {p['original']} remains valid in its original context.")
+            edge("AGES", key, "reactivates")
+            edge(key, p["blocker"], "reassesses")
+            edge(key, p["stack"], "retrieves")
         elif kind == "REVIEW":
-            title = "Confronto delle alternative"
-            summary = (f"Fra le soluzioni ammissibili ({', '.join(p['feasible'])}) la massa minima "
-                       f"della staffa corrisponde a {p['recommended']}.")
-            edge(key, p["recommended"], "raccomanda")
+            title = "Comparison of alternatives"
+            summary = (f"Among the feasible options ({', '.join(p['feasible'])}), "
+                       f"{p['recommended']} has the lightest bracket.")
+            edge(key, p["recommended"], "recommends")
         elif kind == "DISPOSITION":
-            title = f"Decisione su {p['choice']}"
-            summary = f"{p['record']} autorizza la sola bozza per {p['choice']}."
-            edge(key, p["record"], "registra")
+            title = f"Decision on {p['choice']}"
+            summary = f"{p['record']} authorises drafting only for {p['choice']}."
+            edge(key, p["record"], "records")
         elif kind == "DRAFT_REQUEST":
-            title = "Richiesta di bozza alla CSDB"
-            summary = f"Staffa {p['part_number']} e supporto {p['support']} per i temi {', '.join(p['topics'])}."
-            edge(key, p["record"], "attua")
+            title = "Draft request to the CSDB"
+            summary = f"Bracket {p['part_number']} and support {p['support']} for topics {', '.join(p['topics'])}."
+            edge(key, p["record"], "implements")
         elif kind == "RECEIPT":
-            title = "Ricevuta CSDB"
-            summary = (f"{len(p['created'])} bozze create, {len(p['retained'])} mantenute, "
-                       f"{len(p['archived'])} archiviate. Stato {p['status']}.")
-            for field, label in (("created", "crea"), ("retained", "mantiene"), ("archived", "archivia")):
+            title = "CSDB receipt"
+            summary = (f"{len(p['created'])} drafts created, {len(p['retained'])} retained, "
+                       f"{len(p['archived'])} archived. Status {p['status']}.")
+            for field, label in (("created", "creates"), ("retained", "retains"), ("archived", "archives")):
                 for ref in p[field]:
                     target = Path(ref["ref"]).stem
                     if xml_files[target] != ref["sha256"]:
-                        raise ValueError(f"Ricevuta incoerente {target}")
+                        raise ValueError(f"Receipt mismatch for {target}")
                     edge(key, target, label)
         else:
             raise ValueError(kind)
         body = f"**{kind}** · `{e['sender']}` → `{e['receiver']}` · MSN {', '.join(e['msns'])}."
-        body += f"\n\nEvento simulato. Nessun rilascio o aggiornamento delle fonti.\n\nSHA-256 `{e['sha256']}`"
+        body += f"\n\nSimulated event. No release or update to source records.\n\nSHA-256 `{e['sha256']}`"
         add(key, "event", f"{series} · {title}", summary, body, journal, e["msns"])
         if e["receiver"] in ("CLDB", "CSDB"):
-            edge(key, e["receiver"], "invia a")
+            edge(key, e["receiver"], "sends to")
         if e["sender"] in ("CLDB", "CSDB"):
-            edge(e["sender"], key, "emette")
+            edge(e["sender"], key, "issues")
     return nodes, edges

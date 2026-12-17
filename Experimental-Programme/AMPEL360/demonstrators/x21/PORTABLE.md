@@ -1,6 +1,6 @@
 # Portable replay · X21 0.2.0
 
-Start with [the viewer](X21_NHA.html) or the [full profile](README.md). The PDF is the historical X21 0.1.0 report, with eight XML files at that point. The current profile contains seven current and three historical files. This package uses the original locally generated report, whose extracted text was compared with the resupplied PDF. The PDFs have different byte streams.
+Start with [the viewer](X21_NHA.html) or the [full profile](README.md). The [English PDF edition](S-ATLAS_X21_v0.1.0.pdf) covers the original X21 0.1.0 study and its eight XML files. The X21 0.2.0 profile includes seven current and three historical XML files. The English report has its own file hash. The replay compares the underlying records and XML files independently of the report layout.
 
 ## Reproduce the portable subset
 

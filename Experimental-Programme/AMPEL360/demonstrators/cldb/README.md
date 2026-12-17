@@ -5,7 +5,7 @@
 
 A candidate is stable across analyses. Its physical response depends on a context. Its assessment also depends on a rule and comparison population. A change to any of these can alter the decision. An analytical scenario is separate from the product configuration history.
 
-[Read the validation report in Italian](../../docs/S-ATLAS_CLDB_v0.1.0.md) · [Original PDF](S-ATLAS_CLDB_v0.1.0.pdf)
+[Read the validation report](../../docs/S-ATLAS_CLDB_v0.1.0.md) · [PDF edition](S-ATLAS_CLDB_v0.1.0.pdf)
 
 ## Run locally
 
@@ -85,7 +85,7 @@ Only A, B and C are in the packaged snapshot. D, E and F are new counterfactual 
 - **reports/validation.json** lists 50 checks, numerical tolerances, reconstruction digest and additional scenario results. Use python validate.py --json for a fresh report on stdout. Tests mutate temporary databases only.
 - **reports/assessments.csv** contains the 3,072 assessments with evidence digests. **delta.csv** records all 75 verdict changes. **review_queue.csv** records the 25 subjects requiring review. Fifty dominated layouts become infeasible in C without leaving the original front, since they were never on it.
 - **reports/proposal_B.json** and **proposal_C.json** bind each subject to previous and new responses, verdicts, decision rules, populations, source hashes and prior front dominators. The proposal hash is an integrity aid.
-- **evidence/results/** and **reference/** are a subset of the archived evidence. The old SHA256.txt lists the original experiment, including items outside this package. The new package manifest is at the root. The input archive SHA-256 was eb6de63d5b3efa070d05ad5b4e242fd7e4625de1cbc19ad9ab24388826b70deb.
+- **evidence/results/** and **reference/** are a subset of the archived evidence. The old SHA256.txt lists the original experiment, including items outside this package. The manifest at the root covers this CLDB package. The English AGES archive has its own manifest for the translated README, generator and report. The input archive SHA-256 was eb6de63d5b3efa070d05ad5b4e242fd7e4625de1cbc19ad9ab24388826b70deb.
 - **oracle.py** independently assembles the synthetic planar beam model and uses banded Cholesky. No original solver code is imported. Run python oracle.py evidence for a separate numerical comparison. Check tolerances by quantity in the JSON report. Reproducing the logical digest requires identical numeric results and file bytes. Keep original line endings and encoding.
 
 ## Limits of the demonstration

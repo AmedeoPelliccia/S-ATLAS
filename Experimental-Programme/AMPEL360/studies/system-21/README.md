@@ -1,33 +1,33 @@
 # S-ATLAS • 21 Environmental control
 
-Prima proposta LC-A, versione 0.1.0 del 16 dicembre 2026. Si assume un solo albero PBS e una configurazione attiva. I record forniti sono esempi indipendenti dalla configurazione di un velivolo reale.
+This first LC-A proposal, version 0.1.0 of 16 December 2026, assumes one PBS tree and one active configuration. The sample records are independent of any actual aircraft configuration.
 
-## Come usare il dossier
+## Using the dossier
 
-1. Aprire il [dossier in Markdown](S-ATLAS_21_ECS_v0.1.0.md) o il [PDF originale](S-ATLAS_21_ECS_v0.1.0.pdf). Le pagine indicate si riferiscono al PDF.
-2. In `dossier.json` scegliere la scheda da `subsystems` tramite `sns`. Ogni elemento `links` conserva la chiave del rischio, l’ambiente, lo scambio, l’ipotesi da provare e lo stato. Unire `stage` al dizionario `stages` per ricostruire il contratto comune e le relative fonti. Le fonti specifiche della scheda si sommano a quelle comuni. I codici delle fonti si risolvono in `sources`.
-3. Il campo `owner` è il ruolo proposto per coordinare la scheda. `exchange_keys` elenca gli attributi da implementare nei connettori. `p0` contiene una proposta per la DMRL. I nomi delle chiavi di prova sono convenzioni locali.
-4. Per registrare un risultato reale, duplicare `review-template.json` in un ambiente di studio, riferirlo a uno dei 70 ID e compilare i campi con file reali. Mantenere separati dati di prova, revisioni di progetto e stato di approvazione.
+1. Open the [Markdown dossier](S-ATLAS_21_ECS_v0.1.0.md) or the [PDF](S-ATLAS_21_ECS_v0.1.0.pdf). Page numbers refer to the PDF.
+2. In `dossier.json`, select a record in `subsystems` by its `sns` value. Each entry in `links` records the risk ID, work environment, exchange, hypothesis to test and status. Look up `stage` in the `stages` dictionary to retrieve the common contract and its references. The references for each subsystem supplement the common ones. Look up each reference ID in `sources`.
+3. The `owner` field identifies the proposed coordinator for the subsystem. The `exchange_keys` list names the attributes that the connectors must handle. The `p0` object proposes a DMRL entry. The test key names are local conventions.
+4. To record a real result, copy `review-template.json` into a study environment, link it to one of the 70 handoff IDs and complete it using actual exchange files. Keep test data, design revisions and approval status separate.
 
-## Ripetere i controlli
+## Repeating the checks
 
-Con Python 3.10 o successivo, dalla cartella estratta, eseguire `python validate.py`. Il programma legge i due JSON, controlla la copertura e termina con errore se le attese non sono rispettate. `test-results.txt` conserva l’esito di riferimento.
+Run `python validate.py` from the extracted directory with Python 3.10 or later. The script reads both JSON files, checks coverage and exits with an error if any result differs from the expected outcome. See `test-results.txt` for the reference run.
 
-Per ogni SNS il contratto di prova in `test.required` definisce un confronto esatto di quattro chiavi con il record in `synthetic.json`. Il programma modifica e poi omette il campo discriminante in due copie indipendenti. Il test di propagazione percorre i collegamenti espliciti da CP-A. Verifica cinque oggetti da riesaminare e un controllo indipendente. Il programma non esegue conversioni dimensionali, calcoli aerotermodinamici, importazioni STEP, controlli XML o decisioni di conformità. Gli scenari estesi restano proposte.
+For each SNS entry, the contract in `test.required` specifies an exact match on four keys in the corresponding `synthetic.json` record. The script changes the distinguishing field in one copy of the record and omits it from another. The change propagation test follows explicit links from CP-A. It checks five objects that require review and one independent control. The script does not convert units, perform aerothermodynamic calculations, import STEP files, validate XML or make compliance decisions. The extended scenarios remain proposals.
 
-## Rigenerare la vista
+## Regenerating the report
 
-Il file facoltativo `render.py` rigenera PDF, Markdown e log nella cartella corrente usando ReportLab 4.4.10 e i font Calibri, Calibri Bold e Calibri Light. La directory dei font è configurabile con la variabile FONTDIR. Usare una copia di lavoro. Le tabelle derivano dal JSON, mentre le parti narrative appartengono al modello di stampa. Controllare nuovamente l’impaginazione dopo le modifiche.
+Run `python render.py` in a working copy of this directory to regenerate the PDF, Markdown and test log. The renderer uses ReportLab 4.4.10 and the Calibri, Calibri Bold and Calibri Light fonts. Set `FONTDIR` to specify the font directory. The tables use the JSON records and the narrative comes from the print template. Check the page layout after any change.
 
-## Sigle operative
+## Working abbreviations
 
-- RM, MBSE, ICD — gestione requisiti, ingegneria di sistema basata su modelli, documento di controllo interfacce.
-- PDM, PLM, MES — gestione dati di prodotto, gestione ciclo di vita, sistema di esecuzione della produzione.
-- EBOM e MBOM — distinta di progetto e distinta di produzione. HIL — hardware-in-the-loop.
-- V&V — verifica e validazione. CM — gestione della configurazione. ICA — istruzioni per il mantenimento dell’aeronavigabilità.
-- LSA — analisi del supporto logistico. DMRL — Data Module Requirements List. P0 — livello locale di pianificazione.
-- CSDB e IETP — banca dati comune dei contenuti e pubblicazione tecnica elettronica interattiva.
-- PBS e TPuBS — struttura di prodotto e vista delle pubblicazioni tecniche. DMC e ICN — identificatori dei Data Module e degli oggetti informativi per le illustrazioni.
-- KNOT e KNU — nodo decisionale e unità di lavoro o evidenza collegata nel modello di programma.
+- RM, MBSE and ICD stand for requirements management, model-based systems engineering and interface control document.
+- PDM, PLM and MES stand for product data management, product lifecycle management and manufacturing execution system.
+- EBOM and MBOM refer to the engineering and manufacturing bills of materials. HIL means hardware-in-the-loop.
+- V&V means verification and validation. CM means configuration management. ICA are the instructions for continued airworthiness.
+- LSA means logistics support analysis. DMRL stands for Data Module Requirements List. P0 is a local planning level.
+- CSDB and IETP stand for Common Source Data Base and Interactive Electronic Technical Publication.
+- PBS denotes the product breakdown structure. TPuBS is the technical publications view. The DMC identifies a Data Module and the ICN identifies an information object such as an illustration.
+- In the programme model a KNOT records a decision. A KNU is a linked unit of work or evidence.
 
-L’archivio non include testi normativi integrali o file di progetto del repository. `SHA256.txt` identifica i file forniti prima di eventuali modifiche.
+The archive excludes the full text of standards and the repository’s design files. `SHA256.txt` identifies the files as supplied before any local changes.

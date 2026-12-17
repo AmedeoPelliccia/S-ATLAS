@@ -1,17 +1,17 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/COMFORT.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/COMFORT.md)
 
-# Verifica della vibrazione
+# Vibration check
 
 `AMPEL360/COMFORT`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../demonstrators/x21/COMFORT.md)
+[Open the full document](../../../demonstrators/x21/COMFORT.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → descrive → [Modello dinamico a due gradi di libertà](../evidence/VIB-2DOF-21-50.md) · `VIB-2DOF-21-50`
+- This node → describes → [Dynamic model with two degrees of freedom](../evidence/VIB-2DOF-21-50.md) · `VIB-2DOF-21-50`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`

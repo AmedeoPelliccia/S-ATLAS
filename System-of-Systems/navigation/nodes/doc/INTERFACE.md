@@ -1,13 +1,13 @@
-[System of Systems](../../README.md) · [Fonte](../../CONTRACT.md)
+[System of Systems](../../README.md) · [Source](../../CONTRACT.md)
 
-# Contratto di navigazione
+# Navigation contract
 
 `core/INTERFACE`
 
-Documento di riferimento · Inglese
+Reference document · English
 
-[Apri il documento integrale](../../CONTRACT.md)
+[Open the full document](../../CONTRACT.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → descrive → [Contratto di scambio](../core/CONTRACT.md) · `CONTRACT`
+- This node → describes → [Exchange contract](../core/CONTRACT.md) · `CONTRACT`

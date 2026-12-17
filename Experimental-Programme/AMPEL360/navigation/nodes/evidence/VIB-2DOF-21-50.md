@@ -1,21 +1,21 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/sources/dynamics.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/sources/dynamics.json)
 
-# Modello dinamico a due gradi di libertà
+# Dynamic model with two degrees of freedom
 
 `AMPEL360/VIB-2DOF-21-50`
 
-Pack da 20 kg · Sensore FLOOR-P01-Z.
+Pack mass 20 kg · Sensor FLOOR-P01-Z.
 
-La simulazione combina i parametri del supporto e quelli del pavimento. Le risposte sono calcolate a regime per singole frequenze.
+The simulation combines support and floor parameters to calculate the steady-state response at each frequency.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → modella → [ECS integrato](../sns/SNS-21-90.md) · `SNS-21-90`
+- This node → models → [Integrated ECS](../sns/SNS-21-90.md) · `SNS-21-90`
 
-## In ingresso
+## Incoming relationships
 
-- [Risposta in frequenza · STD · STACK-L](VIB-STD-STACK-L.md) → usa → Qui · `VIB-STD-STACK-L`
-- [Risposta in frequenza · STD · STACK-I](VIB-STD-STACK-I.md) → usa → Qui · `VIB-STD-STACK-I`
-- [Risposta in frequenza · CUSTOM · STACK-L](VIB-CUSTOM-STACK-L.md) → usa → Qui · `VIB-CUSTOM-STACK-L`
-- [Risposta in frequenza · CUSTOM · STACK-I](VIB-CUSTOM-STACK-I.md) → usa → Qui · `VIB-CUSTOM-STACK-I`
-- [Verifica della vibrazione](../doc/COMFORT.md) → descrive → Qui · `COMFORT`
+- [Frequency response · STD · STACK-L](VIB-STD-STACK-L.md) → uses → This node · `VIB-STD-STACK-L`
+- [Frequency response · STD · STACK-I](VIB-STD-STACK-I.md) → uses → This node · `VIB-STD-STACK-I`
+- [Frequency response · CUSTOM · STACK-L](VIB-CUSTOM-STACK-L.md) → uses → This node · `VIB-CUSTOM-STACK-L`
+- [Frequency response · CUSTOM · STACK-I](VIB-CUSTOM-STACK-I.md) → uses → This node · `VIB-CUSTOM-STACK-I`
+- [Vibration check](../doc/COMFORT.md) → describes → This node · `COMFORT`

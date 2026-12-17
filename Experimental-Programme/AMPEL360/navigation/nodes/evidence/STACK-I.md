@@ -1,27 +1,27 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/sources/stack_I.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/sources/stack_I.json)
 
-# STACK-I · Staffa 682
+# STACK-I · Bracket 682
 
 `AMPEL360/STACK-I`
 
-Massa della staffa 162.631 g · Supporto SUP-I.
+Bracket mass 162.631 g · Support SUP-I.
 
-| Ordine | Modifica | Da | A |
+| Order | Change | From | To |
 | --- | --- | --- | --- |
 | 1 | MOD-2150-I1 | SIM-2150-BASE | SIM-2150-682 |
 | 2 | MOD-2150-I2 | SUP-BASE | SUP-I |
 
-Rigidezza del supporto 400000 N/m. Smorzamento 700 N·s/m.
+Support stiffness 400000 N/m. Damping 700 N·s/m.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → integra → [Staffa 682 · G1](../layout/LAYOUT-682.md) · `LAYOUT-682`
-- Qui → include → [SUP-I · STD](SUP-I.md) · `SUP-I`
-- Qui → modifica → [Configurazione iniziale del pack](PACK-REF-00.md) · `PACK-REF-00`
+- This node → incorporates → [Bracket 682 · G1](../layout/LAYOUT-682.md) · `LAYOUT-682`
+- This node → includes → [SUP-I · STD](SUP-I.md) · `SUP-I`
+- This node → changes → [Initial cooling pack configuration](PACK-REF-00.md) · `PACK-REF-00`
 
-## In ingresso
+## Incoming relationships
 
-- [Decisione di configurazione · STACK-I](SIM-CM-STD.md) → seleziona → Qui · `SIM-CM-STD`
-- [STD · STACK-I · PASS](../event/X21-003.md) → valuta → Qui · `X21-003`
-- [STD · Confronto delle alternative](../event/X21-004.md) → raccomanda → Qui · `X21-004`
-- [CUSTOM · STACK-I · PASS](../event/X21-011.md) → valuta → Qui · `X21-011`
+- [Configuration decision · STACK-I](SIM-CM-STD.md) → selects → This node · `SIM-CM-STD`
+- [STD · STACK-I · PASS](../event/X21-003.md) → assesses → This node · `X21-003`
+- [STD · Comparison of alternatives](../event/X21-004.md) → recommends → This node · `X21-004`
+- [CUSTOM · STACK-I · PASS](../event/X21-011.md) → assesses → This node · `X21-011`

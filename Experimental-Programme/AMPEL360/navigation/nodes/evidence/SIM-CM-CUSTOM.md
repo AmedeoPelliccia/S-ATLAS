@@ -1,18 +1,18 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/sources/disposition_CUSTOM.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/sources/disposition_CUSTOM.json)
 
-# Decisione di configurazione · STACK-L
+# Configuration decision · STACK-L
 
 `AMPEL360/SIM-CM-CUSTOM`
 
-L’autorità simulata autorizza esclusivamente la preparazione della bozza.
+The simulated authority authorises preparation of the draft only.
 
-Emittente `SIMULATED_CONFIGURATION_AUTHORITY`. Mandato `AUTHORISE_DRAFT_ONLY`. Pubblicazione disabilitata.
+Issuer `SIMULATED_CONFIGURATION_AUTHORITY`. Purpose `AUTHORISE_DRAFT_ONLY`. Publication is disabled.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → seleziona → [STACK-L · Staffa 597](STACK-L.md) · `STACK-L`
+- This node → selects → [STACK-L · Bracket 597](STACK-L.md) · `STACK-L`
 
-## In ingresso
+## Incoming relationships
 
-- [CUSTOM · Decisione su STACK-L](../event/X21-013.md) → registra → Qui · `X21-013`
-- [CUSTOM · Richiesta di bozza alla CSDB](../event/X21-014.md) → attua → Qui · `X21-014`
+- [CUSTOM · Decision on STACK-L](../event/X21-013.md) → records → This node · `X21-013`
+- [CUSTOM · Draft request to the CSDB](../event/X21-014.md) → implements → This node · `X21-014`

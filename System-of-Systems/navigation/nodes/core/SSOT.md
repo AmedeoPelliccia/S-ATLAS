@@ -1,19 +1,20 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Fonti autorevoli
+# Authoritative sources
 
 `core/SSOT`
 
-Per ogni fatto occorre poter indicare la fonte responsabile e la sua revisione.
+Every fact must be traceable to its authoritative source and the applicable revision.
 
-Requisiti, struttura del prodotto, calcoli e pubblicazioni possono avere proprietari diversi. Collegare l’identità dell’oggetto alla sua fonte, alla revisione e alle condizioni di validità consente di gestire le divergenze.
+Requirements, product structure, calculations and publications may have different owners. To resolve discrepancies, link the identity of each object to its source, revision and conditions of validity.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → fornisce i fatti → [S-ATLAS](S-ATLAS.md) · `S-ATLAS`
-- Qui → governa → [Requisito](REQ.md) · `REQ`
-- Qui → identifica → [Definizione del prodotto](DESIGN.md) · `DESIGN`
+- This node → supplies facts to → [S-ATLAS](S-ATLAS.md) · `S-ATLAS`
+- This node → governs → [Requirement](REQ.md) · `REQ`
+- This node → identifies → [Product definition](DESIGN.md) · `DESIGN`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo di programma](PROFILE.md) → designa le fonti → Qui · `PROFILE`
+- [Programme profile](PROFILE.md) → designates → This node · `PROFILE`
+- [Lifecycle Database List](../doc/LDBL.md) → identifies the owner of each fact in → This node · `LDBL`

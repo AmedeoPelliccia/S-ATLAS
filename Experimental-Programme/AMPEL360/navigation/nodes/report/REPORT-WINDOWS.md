@@ -1,21 +1,21 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../experiments/21-50-windows/S-ATLAS_AGES_CLDB_21-50.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../experiments/21-50-windows/S-ATLAS_AGES_CLDB_21-50.md)
 
-# Quando una staffa torna in gioco
+# When to reconsider a bracket
 
 `AMPEL360/REPORT-WINDOWS`
 
-Come può cambiare il fronte di Pareto.
+How the Pareto front can change.
 
-[Apri il documento integrale](../../../experiments/21-50-windows/S-ATLAS_AGES_CLDB_21-50.md)
+[Open the full document](../../../experiments/21-50-windows/S-ATLAS_AGES_CLDB_21-50.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → si riproduce con → [Intervalli di riesame della staffa](../doc/WINDOW-GUIDE.md) · `WINDOW-GUIDE`
-- Qui → documenta → [933 → 921 · Cambia la composizione del fronte](../review/REVIEW-921.md) · `REVIEW-921`
+- This node → can be reproduced with → [Load intervals for bracket reassessment](../doc/WINDOW-GUIDE.md) · `WINDOW-GUIDE`
+- This node → documents → [933 → 921 · Change in Pareto front membership](../review/REVIEW-921.md) · `REVIEW-921`
 
-## In ingresso
+## Incoming relationships
 
-- [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) → rimanda a → Qui · `FAMILY-G1`
-- [597 → 405 · Cambia la composizione del fronte](../review/REVIEW-405.md) → rimanda a → Qui · `REVIEW-405`
-- [933 → 921 · Cambia la composizione del fronte](../review/REVIEW-921.md) → rimanda a → Qui · `REVIEW-921`
-- [Rapporti tecnici](../doc/REPORTS.md) → include → Qui · `REPORTS`
+- [G1 · Cooling pack bracket](../family/FAMILY-G1.md) → refers to → This node · `FAMILY-G1`
+- [597 → 405 · Change in Pareto front membership](../review/REVIEW-405.md) → refers to → This node · `REVIEW-405`
+- [933 → 921 · Change in Pareto front membership](../review/REVIEW-921.md) → refers to → This node · `REVIEW-921`
+- [Technical reports](../doc/REPORTS.md) → includes → This node · `REPORTS`

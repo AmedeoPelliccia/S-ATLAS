@@ -1,5 +1,5 @@
 # Keep archived input bytes stable across checkouts, including text inputs to digests.
-* text=auto
+* text=auto eol=lf
 Experimental-Programme/AMPEL360/demonstrators/** -text
 Experimental-Programme/AMPEL360/experiments/21-50-windows/** -text
 Experimental-Programme/AMPEL360/studies/system-21/** -text

@@ -1,19 +1,19 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../specs/X21_COOLING_HANDOFF.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../specs/X21_COOLING_HANDOFF.md)
 
-# Capacità di raffreddamento e umidità
+# Cooling capacity and humidity
 
 `AMPEL360/COOLING`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../specs/X21_COOLING_HANDOFF.md)
+[Open the full document](../../../specs/X21_COOLING_HANDOFF.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → esamina → [Prova · Raffreddamento](../test/T50.md) · `T50`
-- Qui → motiva → [Stima di potenza e umidità in ingresso](HUMIDITY.md) · `HUMIDITY`
+- This node → examines → [Test · Cooling](../test/T50.md) · `T50`
+- This node → motivates → [Power estimation and inlet humidity](HUMIDITY.md) · `HUMIDITY`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
-- [Raffreddamento](../sns/SNS-21-50.md) → propone → Qui · `SNS-21-50`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`
+- [Cooling](../sns/SNS-21-50.md) → proposes → This node · `SNS-21-50`

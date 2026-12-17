@@ -1,14 +1,15 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
 # CSDB
 
 `core/CSDB`
 
-La CSDB governa i moduli e gli altri oggetti editoriali, con versioni, riferimenti e applicabilità.
+The CSDB manages Data Modules and other publication objects, including their versions, references and applicability.
 
-Tenere separate la selezione di una versione corrente, il controllo tecnico e l’autorizzazione al rilascio. Una bozza corrente può essere ancora da verificare.
+Keep selection of the current version, technical review and release authorisation separate. A current draft may still need verification.
 
-## In ingresso
+## Incoming relationships
 
-- [S1000D](S1000D.md) → organizza i contenuti → Qui · `S1000D`
-- [Data Module Code](DMC.md) → identifica nella → Qui · `DMC`
+- [S1000D](S1000D.md) → organises content in → This node · `S1000D`
+- [Data Module Code](DMC.md) → identifies a module in → This node · `DMC`
+- [Lifecycle Database List](../doc/LDBL.md) → defines publication intake into → This node · `LDBL`

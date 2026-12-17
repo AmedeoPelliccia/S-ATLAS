@@ -1,17 +1,17 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Conformità
+# Compliance
 
 `core/COMPLIANCE`
 
-Il dossier di conformità collega le prescrizioni applicabili alle dimostrazioni e alle disposizioni autorizzate.
+The compliance dossier links applicable requirements to demonstrations of compliance and authorised dispositions.
 
-Conservare base di certificazione, criterio, mezzo di rispondenza, configurazione, scostamenti, evidenze, stato e autorità. Il grafo permette il riesame senza conferire approvazioni.
+Record the certification basis, criterion, means of compliance, configuration, deviations, evidence, status and responsible authority. The graph supports review. Approval rests with the competent authority.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → sottopone a revisione → [Decisione autorizzata](DECISION.md) · `DECISION`
+- This node → submits findings for → [Authorised decision](DECISION.md) · `DECISION`
 
-## In ingresso
+## Incoming relationships
 
-- [Evidenze](EVIDENCE.md) → sostiene → Qui · `EVIDENCE`
+- [Evidence](EVIDENCE.md) → supports → This node · `EVIDENCE`

@@ -1,34 +1,34 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/cldb/reports/assessments.csv)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/cldb/reports/assessments.csv)
 
-# Staffa 655 · G1
+# Bracket 655 · G1
 
 `AMPEL360/LAYOUT-655`
 
-A esclusa · B esclusa · C esclusa
+A rejected · B rejected · C rejected
 
-### Geometria G1
+### G1 layout
 
-`1111000101` da R01 a R10. Nervature presenti: R01, R02, R03, R04, R08, R10. Massa **165,109 g**. Indice di costo **194,194**.
+`1111000101` from R01 to R10. Ribs present · R01, R02, R03, R04, R08, R10. Mass **165.109 g**. Cost index **194.194**.
 
-### Risposte e giudizi
+### Responses and assessments
 
-| Caso | Esito | Freccia (mm) | Margine (mm) | Tensione (MPa) | Varchi ostruiti | Vincoli violati |
+| Case | Result | Tip deflection (mm) | Margin (mm) | Nominal stress (MPa) | Blocked openings | Violated constraints |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | Esclusa | 0,81657039 | -0,26657039 | 233,43540 | 1 | freccia, tensione, accesso |
-| B | Esclusa | 0,81657039 | -0,16657039 | 233,43540 | 1 | freccia, tensione, accesso |
-| C | Esclusa | 0,93905595 | -0,38905595 | 268,45072 | 1 | freccia, tensione, accesso |
+| A | Rejected | 0.81657039 | -0.26657039 | 233.43540 | 1 | tip deflection, nominal stress, access |
+| B | Rejected | 0.81657039 | -0.16657039 | 233.43540 | 1 | tip deflection, nominal stress, access |
+| C | Rejected | 0.93905595 | -0.38905595 | 268.45072 | 1 | tip deflection, nominal stress, access |
 
-Il margine è il limite di freccia meno la risposta. B cambia la soglia di A. C aumenta i carichi di A del 15%. Studio statico sintetico, senza approvazione di prodotto.
+The margin is the deflection limit minus the calculated tip deflection. B revises the limit used in A. C increases the loads in A by 15%. This synthetic static study confers no product approval.
 
-### Carichi proporzionali
+### Proportional loading
 
-Esclusa già in A. A vincoli invariati, aumentare i carichi proporzionalmente non può renderla ammissibile. La soglia diversa di B richiede un confronto separato.
+Scenario A already excludes this layout. Under the same constraints, increasing all loads proportionally cannot make it feasible. The revised limit in B requires a separate assessment.
 
-### Impronte SHA-256 delle risposte
+### SHA-256 hashes of the responses
 
-- A e B · `0cc90ace6f0b97b513c8d55ae43a282ed4bd8f5a07cdf62538ddefc9bc198e6a`
+- A and B · `0cc90ace6f0b97b513c8d55ae43a282ed4bd8f5a07cdf62538ddefc9bc198e6a`
 - C · `3c5d5a4bb1ce40e09ed79cf23e0bf4ab31b35802c499ea3e053b0380b1ad4b58`
 
-## In uscita
+## Outgoing relationships
 
-- Qui → appartiene a → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → belongs to → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`

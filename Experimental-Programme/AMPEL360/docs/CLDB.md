@@ -50,7 +50,7 @@ This policy detects changes in **membership**, even when the number of points st
 | A → C | 74 | 5 | 19 | 24 |
 | **Total** | **75** | **6** | **19** | **25** |
 
-Both proposals remain `PROPOSED` with `write_back = 0`. No product baseline or publication was changed. The [validation report in Italian](S-ATLAS_CLDB_v0.1.0.md) gives the measured discrepancies and tolerances. The package includes the individual checks in [reports/validation.json](../demonstrators/cldb/reports/validation.json).
+Both proposals remain `PROPOSED` with `write_back = 0`. No product baseline or publication was changed. The [validation report](S-ATLAS_CLDB_v0.1.0.md) gives the measured discrepancies and tolerances. The package includes the individual checks in [reports/validation.json](../demonstrators/cldb/reports/validation.json).
 
 ### Three additional tests of the decision rules
 

@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="it">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>S-ATLAS · Navigatore</title>
+<title>S-ATLAS · Navigator</title>
 <style>
 *{box-sizing:border-box}html{--bg:#f4f6f7;--ink:#112b3d;--muted:#526a79;--hair:#dbe3e7;--teal:#086956;--nav:#102d3e;--nav2:#1d4655;--sand:#945122;--mint:#d6f1e7;--mono:ui-monospace,Consolas,monospace;font:15px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);scroll-padding-top:92px}body,h1,h2,h3,p{margin:0}a{color:var(--teal);text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:none;border:0;text-align:left;padding:0}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d88a30;outline-offset:3px}svg{display:block;flex-shrink:0}button:disabled{opacity:.42;cursor:default}.bar{height:66px;background:var(--nav);display:flex;align-items:center;color:#fff;gap:22px;padding:0 3.2vw;position:sticky;top:0;z-index:10}.logo{display:flex;align-items:center;gap:9px;color:white;font-size:20px;letter-spacing:1.6px;font-weight:750;text-decoration:none}.tag{font:11px var(--mono);letter-spacing:1.6px;text-transform:uppercase;display:flex;align-items:center;gap:7px}.bar .tag{font-size:10px;color:#c5d5dd}.status:before{content:"";height:7px;width:7px;border-radius:20px;background:#67d3b3}.search{margin-left:auto;background:#244456;color:#daeaed;border:1px solid #486170;border-radius:7px;display:flex;gap:10px;align-items:center;min-height:38px;padding:0 12px;width:min(34vw,400px);font-size:13px}.search kbd{border:1px solid #71919e;background:#345564;margin-left:auto;border-radius:4px;padding:0 6px}.ico{display:inline-flex;align-items:center;justify-content:center}.bar .ico{width:32px;height:36px;color:white}.menu{display:none}.home{max-width:1180px;padding:clamp(35px,6vh,74px) 36px 26px;margin:auto}.home .tag,.view .tag{color:var(--teal);font-weight:bold}.home h1{font-size:clamp(34px,4.2vw,56px);font-weight:680;line-height:1.1;letter-spacing:-.043em;margin:19px 0 15px;max-width:870px}.lead{color:var(--muted);max-width:760px;font-size:17px}.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:35px}.door{display:flex;flex-direction:column;background:#fff;color:inherit;text-decoration:none;border:1px solid #d5e0e5;border-radius:13px;overflow:hidden;transition:box-shadow .16s,transform .16s}.door:hover{transform:translateY(-3px);box-shadow:0 8px 26px #162c3915}.art{height:156px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background-color:#11384a;background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:22px 22px}.art svg{height:100%;width:100%;max-width:510px}.door:nth-child(2) .art{background-color:#194f4d}.badge{position:absolute;top:14px;left:16px;border:1px solid #ffffff50;border-radius:5px;background:#0a2336aa;color:white;font:12px var(--mono);padding:4px 8px}.copy{padding:23px 25px;display:flex;flex-direction:column;flex:1}.door h2{font-size:26px;letter-spacing:-.8px;line-height:1.25;margin:10px 0}.copy p{font-size:15px;margin-bottom:21px;color:var(--muted)}.more{font-weight:650;font-size:14px;color:var(--teal);margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--hair);padding-top:16px}.foot{margin-top:24px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .frame{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1710px;margin:auto}.rail{height:calc(100vh - 66px);overflow-y:auto;position:sticky;top:66px;scrollbar-width:thin;background:#fff;border-right:1px solid var(--hair);padding:22px 15px 48px;z-index:3}.rail .sep{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:1px;margin:22px 9px 6px;color:#536b79}.rail a,.rail button{font-size:13px;padding:8px 10px;display:flex;align-items:center;text-decoration:none;gap:8px;line-height:1.4;width:100%;color:#355065;border-radius:6px;overflow-wrap:anywhere}.rail a:hover,.rail button:hover,.cmd:hover,.nrow:hover,.choice:hover{background:#edf4f5}.rail a.chosen{color:#056351;background:#e1f3ed;font-weight:700}.rail a macro{font-family:var(--mono)}.rail .right{font:11px var(--mono);color:#516c7c;margin-left:auto}.rail .root{background:#eff3f5;margin-bottom:6px;color:var(--ink);font-weight:650}.rail .root.first{border:1px solid #cfe0e5;background:white}.rail details>summary{cursor:pointer;color:var(--muted);font-size:13px;padding:7px}.rail .ss{font:11px var(--mono);min-width:36px}.view{width:100%;max-width:1210px;margin:0 auto;padding:24px clamp(22px,3vw,54px) 90px;min-width:0}.bread{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted);flex-wrap:wrap}.bread a{text-decoration:none;color:#365363}.bread a:hover{text-decoration:underline}.bread .grow{flex:1}.cmd,.select{display:inline-flex;align-items:center;gap:7px;background:white;border:1px solid #d4dfe3;padding:6px 11px;font-size:13px;border-radius:6px;color:var(--ink);text-decoration:none}.idline{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:25px 0 8px}.idline code,.badge2{font:12px var(--mono);background:#dce7ec;color:#28485a;border-radius:5px;padding:4px 7px;overflow-wrap:anywhere}.badge2{font:600 11px/1.45 "Segoe UI",sans-serif;background:#f8ecd9;color:#80501e}.badge2.good{background:#e2f2ec;color:var(--teal)}.view h1{font-size:clamp(26px,3vw,37px);letter-spacing:-.035em;font-weight:680;line-height:1.18;overflow-wrap:anywhere}.summary{color:var(--muted);max-width:850px;line-height:1.6;font-size:16px;margin:10px 0 20px;overflow-wrap:anywhere}.switches{display:flex;overflow:auto;gap:24px;border-bottom:1px solid #cdd8dd;margin-bottom:20px}.switches button{padding:11px 1px;white-space:nowrap;font-size:14px;color:var(--muted);font-weight:580;border-bottom:3px solid transparent}.switches .active{color:var(--teal);border-color:#087960}.paper{background:white;border:1px solid var(--hair);border-radius:11px;padding:clamp(16px,2.4vw,36px);min-width:0;overflow-wrap:anywhere;line-height:1.72}.paper+.paper,.paper+.hint,.map+.paper{margin-top:18px}.paper h1{font-size:26px}.paper h2,.view h2{font-size:20px;letter-spacing:-.4px;line-height:1.35}.paper h3{font-size:17px}.paper h1,.paper h2,.paper h3,.paper h4{margin:24px 0 11px}.paper h2{border-top:1px solid var(--hair);padding-top:18px}.paper>*:first-child{margin-top:0;border-top:none;padding-top:0}.paper p,.paper li{margin-bottom:10px}.paper ul,.paper ol{padding-left:22px}.paper blockquote{margin:15px 0;background:#f0f7f5;border-left:3px solid #00816a;padding:14px 18px}.paper blockquote p{margin:0}.paper img{max-width:100%;height:auto}.scroller{overflow-x:auto;margin:14px 0;border-radius:6px}.paper table{border-collapse:collapse;font-size:13.6px;line-height:1.5;width:100%}.paper td,.paper th{padding:9px 12px;border:1px solid var(--hair);min-width:85px}.paper th{background:#e9f1f3;text-align:left}.paper tr:nth-child(even){background:#f8fafb}.paper code{font:12.5px/1.45 var(--mono);background:#edf3f5;padding:2px 4px;overflow-wrap:anywhere}.paper pre,.src{background:#102e40;padding:17px;border-radius:6px;color:#e5f4f7;max-height:68vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 var(--mono)}.paper pre code{background:none;padding:0}.src{white-space:pre;tab-size:2}.hint{font-size:13px;color:var(--muted)}.srcpath{font:12px/1.55 var(--mono);color:var(--muted);overflow-wrap:anywhere}.mapshell{background:#e0e9ed;border:1px solid var(--hair);border-radius:9px;margin-bottom:18px;overflow:hidden}.map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.84fr) minmax(0,1fr);align-items:center;gap:42px;padding:18px;border:1px solid var(--hair);border-radius:11px;position:relative;background:radial-gradient(#d7e2e8 1px, transparent 1px) #fafcfc 0 0/14px 14px;margin-bottom:19px}.map .tag{font-size:10px;letter-spacing:1px;margin-bottom:9px;color:#536b79}.map section{min-width:0}.tile{display:flex;flex-direction:column;position:relative;background:white;border:1px solid #cddddd;box-shadow:0 2px 2px #122c3707;border-radius:8px;padding:10px 13px;text-decoration:none;color:var(--ink);margin-bottom:8px;line-height:1.3;overflow-wrap:anywhere}.tile strong{font-size:13.5px}.tile small,.nrow small{font-size:11.5px;color:var(--muted)}.tile:hover,.choice:hover,.routebar a:hover{border-color:var(--teal);box-shadow:0 2px 6px #11574e10}.tile .pred{font-size:11.5px;color:var(--teal);margin-bottom:4px}.mid{background:#14374a;color:white;text-align:center;border-radius:10px;padding:20px 10px;overflow-wrap:anywhere;position:relative}.mid svg{margin:0 auto 10px;color:#81debe}.mid strong{font-size:16px;line-height:1.3;display:block}.mid small{font:11px var(--mono);display:block;color:#a6d9d4;margin:8px 0 0}.all{font-size:12px;color:var(--teal);font-weight:600}.wires{position:absolute;width:100%;height:100%;pointer-events:none;inset:0}.choice{display:block;border:1px solid var(--hair);border-radius:7px;padding:14px 17px;background:white;color:var(--ink);text-decoration:none;width:100%;margin-bottom:9px;font-size:14px}.choice strong{display:block}.choice small{color:var(--muted);display:block;margin:4px 0 0}.nrow{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--hair);padding:12px 8px;text-decoration:none;color:var(--ink);line-height:1.38;font-size:14px;overflow-wrap:anywhere}.nrow span{flex:1;min-width:0}.nrow small{display:block;margin:3px 0}.nrow .ico{flex:0 0 18px;color:var(--teal)}.nrow em{color:var(--teal);font-style:normal;font-size:12px;max-width:30%}.tools{display:flex;align-items:center;gap:9px;justify-content:space-between;flex-wrap:wrap;margin:0 0 13px}.filter{width:100%;border:1px solid var(--hair);font-size:15px;border-radius:6px;background:white;padding:10px 12px}.routebar{margin:14px 0 19px;background:#e2f2ec;color:#1a544a;border-radius:9px;padding:13px 15px;font-size:13px}.routebar .tools{margin:0}.routebar strong{font-size:14px}.routebar .cmd{border-color:#b9d8d1}.step{display:flex;gap:5px;margin:11px 0 0}.step a{height:6px;flex:1;background:#c1dfd4;border-radius:4px}.step a.on{background:#117b65}.mini{font-size:12px;line-height:1.4;margin:10px 0 0;color:var(--muted)}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.aux{padding:15px;border-radius:10px;margin-bottom:15px;background:#e2efee}.aux h3{font-size:16px;margin-bottom:9px}.aux .cmd{margin:3px}.modal{width:min(685px,94vw);padding:20px;border:1px solid var(--hair);border-radius:13px;color:inherit;max-height:85vh;overflow:auto}.modal::backdrop{background:#0b283d8a;backdrop-filter:blur(2px)}.modal .filter{background:#f2f6f8}.results{max-height:53vh;overflow:auto}.cross{font-size:23px;line-height:1}.smenu{display:none}.blank{padding:12px;color:var(--muted);font-size:13px}.dim{font-size:12px;color:var(--muted);margin:10px 0}.view .hlabel{font-size:12px;letter-spacing:1.4px;color:#287461;text-transform:uppercase;font-weight:bold}.now{background:var(--mint)}.scroll{overflow:auto}
@@ -25,12 +25,19 @@
 .two .choice{margin-bottom:0}.aux .two{margin:0 3px 4px}
 @media(max-width:650px){.switches button+button{margin-left:15px}.bar .logo svg{margin-right:4px}.bar .menu{margin-right:6px}.bar .tag{margin-left:7px}.tools{row-gap:7px}.tools>*+*{margin-left:4px}.routebar>.tools>.tools{padding-top:8px;margin-left:0}.search #glass{margin-right:5px}}
 @media(max-width:360px){.switches button+button{margin-left:10px}.switches button{font-size:12px}.bar .logo{font-size:15px}.bread .cmd{padding:6px}.bread>a{margin:0 4px}}
+.paper .diagram-toggle{margin:8px 0 0;padding:6px 12px}
+.paper .diagram-scroll{display:block;overflow:auto;max-width:100%;margin:0 auto}
+@media screen{
+ .paper .diagram-scroll.expanded{max-height:70vh;border:1px solid var(--hair)}
+ .paper .diagram-scroll.expanded img{min-width:125%;max-width:none;margin:0}
+}
+@media print{.paper .diagram-toggle{display:none}.paper .diagram-scroll{overflow:visible}}
 </style></head>
 <body>
-<header class="bar"><button class="menu" id="menu" aria-label="Indice"></button><a class="logo" href="#/" aria-label="S-ATLAS · Inizio"><svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M2 25 18 2l16 23-16-8Z" fill="#80dfc6"/><path d="m3 32 15-10 15 10-15-5Z" fill="#fff"/></svg>S-ATLAS</a><span class="tag">Navigatore</span><button class="search" id="search"><span id="glass"></span><span>Cerca<span class="long"> nodi, documenti o codici</span></span><kbd>/</kbd></button><span class="tag status">Offline</span><button class="ico print" id="print" aria-label="Stampa" title="Stampa"></button></header>
+<header class="bar"><button class="menu" id="menu" aria-label="Index"></button><a class="logo" href="#/" aria-label="S-ATLAS · Home"><svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M2 25 18 2l16 23-16-8Z" fill="#80dfc6"/><path d="m3 32 15-10 15 10-15-5Z" fill="#fff"/></svg>S-ATLAS</a><span class="tag">Navigator</span><button class="search" id="search"><span id="glass"></span><span>Search<span class="long"> nodes, documents or codes</span></span><kbd>/</kbd></button><span class="tag status">Offline</span><button class="ico print" id="print" aria-label="Print" title="Print"></button></header>
 <div id="app"></div>
 <dialog id="modal" class="modal"></dialog>
-<noscript>Apri il file in un browser con JavaScript attivo oppure consulta la navigazione Markdown del pacchetto.</noscript>
+<noscript>Open the file in a browser with JavaScript enabled or follow the Markdown links in the package.</noscript>
 <script>
 const data=/*__DATA__*/;
 
@@ -38,8 +45,8 @@ const data=/*__DATA__*/;
 const $=q=>document.querySelector(q),app=$('#app'),modal=$('#modal');
 const nodes=new Map(data.nodes.map(n=>[n.id,n])),profiles=data.nodes.filter(n=>n.type==='programme'),profile=profiles[0],root=nodes.get('S-ATLAS');
 const paths=new Map(data.nodes.filter(n=>n.article||n.type==='dm').map(n=>[n.path,n.id]));
-const types={core:'Architettura',doc:'Documento',programme:'Programma sperimentale',system:'Sistema',sns:'Sottosistema',event:'Evento',handoff:'Passaggio',reference:'Riferimento',test:'Prova',plan:'Pianificazione',layout:'Geometria',review:'Riesame',scenario:'Scenario',family:'Famiglia',dm:'Data Module',msn:'Matricola',evidence:'Evidenza',report:'Rapporto'};
-const plural={core:'Concetti',doc:'Documenti',system:'Sistemi',sns:'Voci SNS',event:'Eventi',handoff:'Passaggi',reference:'Riferimenti',test:'Prove',plan:'Pianificazione',layout:'Geometrie',review:'Riesami',scenario:'Scenari',family:'Famiglie',dm:'Data Module',msn:'Matricole',evidence:'Evidenze',report:'Rapporti'};
+const types={core:'Architecture',doc:'Document',programme:'Experimental programme',system:'System',sns:'Subsystem',event:'Event',handoff:'Handoff',reference:'Reference',test:'Test',plan:'Planning',layout:'Layout',review:'Review',scenario:'Scenario',family:'Family',dm:'Data Module',msn:'Serial number',evidence:'Evidence',report:'Report'};
+const plural={core:'Concepts',doc:'Documents',system:'Systems',sns:'SNS entries',event:'Events',handoff:'Handoffs',reference:'References',test:'Tests',plan:'Planning',layout:'Layouts',review:'Reviews',scenario:'Scenarios',family:'Families',dm:'Data Modules',msn:'Serial numbers',evidence:'Evidence',report:'Reports'};
 const index=new Map(),edges=new Map(),ic={menu:'M4 6h16M4 12h16M4 18h16',search:'M20 20l-5-5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0',back:'M19 12H5M12 5l-7 7 7 7',go:'M5 12h14M12 5l7 7-7 7',home:'M3 11l9-8 9 8v10H3z M9 21v-8h6v8',down:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',print:'M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6z',node:'M12 7v4M5 17v-6h14v6 M9 3h6v4H9z M2 17h6v4H2z M16 17h6v4h-6z',trace:'M4 4h16v5H4z M4 15h16v5H4z M12 9v6',folder:'M3 5h7l3 3h8v12H3z'};
 const icon=(k,s=18)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="'+s+'" height="'+s+'" aria-hidden="true"><path d="'+ic[k]+'"/></svg>';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -64,35 +71,37 @@ function art(prog){
  return '<svg viewBox="0 0 470 158" aria-hidden="true">'+b+'</svg>'
 }
 function home(){
- let cards=[['System of Systems','Nucleo indipendente','Segui i requisiti, le evidenze e le decisioni. Consulta le regole comuni, AGES e le fonti autorevoli.','Apri l’architettura',root]];
- if(profile)cards.push([profile.title,'Experimental Programme',profile.summary+'. '+(profile.owner||"Profilo sperimentale")+'.','Esplora il programma',profile]);
- return '<main class="home"><div class="tag">Sustainable Aviation Top-Level Architecture Schema</div><h1>Esplora S-ATLAS</h1><p class="lead">Segui una decisione dalle fonti alla pubblicazione. Puoi anche partire da una frase tecnica e risalire alle prove che la giustificano.</p><div class="doors">'+cards.map(([name,group,text,action,n],i)=>navLink(n,'<div class="art"><span class="badge">0'+(i+1)+'</span>'+art(i)+'</div><div class="copy"><div class="tag">'+group+'</div><h2>'+esc(name)+'</h2><p>'+esc(text)+'</p><div class="more">'+action+icon('go')+'</div></div>','door')).join('')+'</div><div class="foot"><span>Proposta di Amedeo Pelliccia · Ricerca indipendente</span><span>'+data.routes.length+' percorsi guidati · '+nodes.size.toLocaleString('it-IT')+' nodi · '+data.edges.length.toLocaleString('it-IT')+' relazioni</span></div></main>'
+ let cards=[['System of Systems','Programme-independent core','Trace requirements, evidence and decisions. Explore the shared rules, AGES and the authoritative sources.','Explore the architecture',root]];
+ if(profile)cards.push([profile.title,'Experimental Programme',profile.summary+'. '+(profile.owner||"Experimental profile")+'.','Explore the programme',profile]);
+ return '<main class="home"><div class="tag">Sustainable Aviation Top-Level Architecture Schema</div><h1>Explore S-ATLAS</h1><p class="lead">Follow a decision from its sources to publication, or trace a technical statement back to the evidence that supports it.</p><div class="doors">'+cards.map(([name,group,text,action,n],i)=>navLink(n,'<div class="art"><span class="badge">0'+(i+1)+'</span>'+art(i)+'</div><div class="copy"><div class="tag">'+group+'</div><h2>'+esc(name)+'</h2><p>'+esc(text)+'</p><div class="more">'+action+icon('go')+'</div></div>','door')).join('')+'</div><div class="foot"><span>Proposed by Amedeo Pelliccia · Independent research</span><span>'+data.routes.length+' guided routes · '+nodes.size.toLocaleString('en-GB')+' nodes · '+data.edges.length.toLocaleString('en-GB')+' relationships</span></div></main>'
 }
 function side(n){
- let isCore=n.space==='core',o='<aside class="rail" aria-label="Navigazione"><a class="root first" href="#/">'+icon('home',15)+' Pagina iniziale</a>';
+ let isCore=n.space==='core',o='<aside class="rail" aria-label="Navigation"><a class="root first" href="#/">'+icon('home',15)+' Home</a>';
  const a=(x,t)=>navLink(x,t||esc(x.title),x.id===n.id?'chosen':'');
  const group=t=>'<div class="sep">'+t+'</div>';
  const listing=(t)=>{let arr=byType(t).filter(k=>k.space===n.space);return arr.length?'<button data-list="'+t+'">'+(plural[t]||t)+'<span class="right">'+arr.length+'</span></button>':''};
- o+=a(isCore?root:profile,icon('node',17)+(isCore?'System of Systems':esc(profile.title)))+'<button data-act="routes">'+icon('trace',17)+' Percorsi guidati<span class="right">'+data.routes.filter(t=>t.space===n.space).length+'</span></button>';
+ o+=a(isCore?root:profile,icon('node',17)+(isCore?'System of Systems':esc(profile.title)))+'<button data-act="routes">'+icon('trace',17)+' Guided routes<span class="right">'+data.routes.filter(t=>t.space===n.space).length+'</span></button>';
  if(isCore){
- o+=group('Architettura')+['THREAD','PROFILE','CONTRACT','SSOT','IDENTITY'].map(i=>a(nodes.get(i))).join('')+group('Ingegneria')+['REQ','DESIGN','ANALYSIS','PRODUCTION','VV','EVIDENCE','COMPLIANCE','DECISION','SUSTAIN'].map(i=>a(nodes.get(i))).join('')+group('Memoria e pubblicazioni')+['AGES','CLDB','REVIEW','PUB','S1000D','SNS','DMC','CSDB'].map(i=>a(nodes.get(i))).join('')+group('Riferimenti')+byType('doc').filter(t=>t.space==='core').map(x=>a(x)).join('')
+ const lifecycle=['APLM','LDBL'];
+ o+=group('Lifecycle')+lifecycle.map(i=>a(nodes.get(i))).join('');
+ o+=group('Architecture')+['THREAD','PROFILE','CONTRACT','SSOT','IDENTITY'].map(i=>a(nodes.get(i))).join('')+group('Engineering')+['REQ','DESIGN','ANALYSIS','PRODUCTION','VV','EVIDENCE','COMPLIANCE','DECISION','SUSTAIN'].map(i=>a(nodes.get(i))).join('')+group('Memory and publications')+['AGES','CLDB','REVIEW','PUB','S1000D','SNS','DMC','CSDB'].map(i=>a(nodes.get(i))).join('')+group('References')+byType('doc').filter(t=>t.space==='core'&&!lifecycle.includes(t.id)).map(x=>a(x)).join('')
  }else{
- o+=group('Accesso diretto')+['msn','dm','report'].map(listing).join('')+group('Classificazione SNS')+byType('system').map(x=>a(x)).join('')+byType('sns').map(x=>a(x,'<span class="ss">'+x.sns+'</span>'+esc(x.title))).join('')+group('Tracciabilità')+['handoff','test','plan','event','evidence','family','scenario','review','layout','reference','doc'].map(listing).join('')
+ o+=group('Quick access')+['msn','dm','report'].map(listing).join('')+group('SNS classification')+byType('system').map(x=>a(x)).join('')+byType('sns').map(x=>a(x,'<span class="ss">'+x.sns+'</span>'+esc(x.title))).join('')+group('Traceability')+['handoff','test','plan','event','evidence','family','scenario','review','layout','reference','doc'].map(listing).join('')
  }
- if(profile)o+=group('Cambia ambito')+a(isCore?profile:root,icon('go',16)+(isCore?esc(profile.title):'System of Systems'))
+ if(profile)o+=group('Switch scope')+a(isCore?profile:root,icon('go',16)+(isCore?esc(profile.title):'System of Systems'))
  return o+'</aside>'
 }
 function modalOpen(title,markup){
- modal.innerHTML='<div class="tools"><h2 style="font-size:19px">'+esc(title)+'</h2><button class="cross" aria-label="Chiudi" data-act="close">×</button></div>'+markup;
+ modal.innerHTML='<div class="tools"><h2 style="font-size:19px">'+esc(title)+'</h2><button class="cross" aria-label="Close" data-act="close">×</button></div>'+markup;
  if(!modal.open)modal.showModal();modal.scrollTop=0
 }
 function row(n,info='',q=''){
- return navLink(n,'<span><strong>'+esc(n.title)+'</strong><small>'+esc(n.id)+' · '+esc(n.space==='core'?'Nucleo':n.space)+(n.state?' · '+(n.state==='history'?'Storico':'Corrente'):'')+'</small></span>'+(info?'<em>'+esc(info)+'</em>':'')+'<span class="ico">'+icon('go',15)+'</span>','nrow',q)
+ return navLink(n,'<span><strong>'+esc(n.title)+'</strong><small>'+esc(n.id)+' · '+esc(n.space==='core'?'Core':n.space)+(n.state?' · '+(n.state==='history'?'Historical':'Current'):'')+'</small></span>'+(info?'<em>'+esc(info)+'</em>':'')+'<span class="ico">'+icon('go',15)+'</span>','nrow',q)
 }
 function searchDialog(kind='',value=''){
  const inSpace=active?.space;
- let title=kind?plural[kind]||types[kind]:'Cerca nel navigatore';
- modalOpen(title,'<input class="filter" id="query" type="search" autocomplete="off" placeholder="Titolo, codice o parola chiave" aria-label="Cerca">'+(kind==='dm'?'<div class="tools" style="margin-top:12px"><select class="select" id="series" aria-label="Matricola"><option value="">Tutte le matricole</option>'+msnNodes.map(n=>'<option value="'+n.id+'">'+esc(n.title)+'</option>').join('')+'</select><select id="revision" class="select" aria-label="Versioni"><option value="current">Correnti</option><option value="history">Storico</option><option value="">Tutte le versioni</option></select></div>':'')+'<div class="dim" id="hits"></div><div class="results" id="found"></div>');
+ let title=kind?plural[kind]||types[kind]:'Search the navigator';
+ modalOpen(title,'<input class="filter" id="query" type="search" autocomplete="off" placeholder="Title, code or keyword" aria-label="Search">'+(kind==='dm'?'<div class="tools" style="margin-top:12px"><select class="select" id="series" aria-label="Serial number"><option value="">All serial numbers</option>'+msnNodes.map(n=>'<option value="'+n.id+'">'+esc(n.title)+'</option>').join('')+'</select><select id="revision" class="select" aria-label="Versions"><option value="current">Current</option><option value="history">Historical</option><option value="">All versions</option></select></div>':'')+'<div class="dim" id="hits"></div><div class="results" id="found"></div>');
  const input=$('#query'),out=$('#found');input.value=value;
  let max=60;
  function update(){
@@ -106,8 +115,8 @@ function searchDialog(kind='',value=''){
  const rank=n=>{let i=norm(n.id),t=norm(n.title);if(i===q||i==='layout '+q||i==='msn '+q||i==='sns '+q)return -10;if(norm(n.dmc||'')===q)return n.state==='current'?-9:-8;if(i.startsWith(q)||t.startsWith(q))return -7;if(i.includes(q)||t.includes(q))return -5;return n.type==='layout'?2:1};
  arr=arr.filter(n=>tokens.every(x=>index.get(n.id).includes(x))).sort((a,b)=>rank(a)-rank(b))
  }else if(!kind)arr=arr.filter(n=>['core','programme','system','report','sns','review','scenario','family'].includes(n.type)).sort((a,b)=>Number(b.space===inSpace)-Number(a.space===inSpace));
- $('#hits').textContent=(!q&&!kind?'Scelte rapide · ':'')+arr.length+' nodi'+(serial?' · Moduli descrittivi correnti applicabili':'');
- out.innerHTML=arr.slice(0,max).map(x=>row(x,types[x.type])).join('')+(max<arr.length?'<button class="choice" id="showmore">Mostra altri risultati</button>':'')+(!arr.length?'<div class="blank">Nessun risultato. Prova con una parte del codice.</div>':'');
+ $('#hits').textContent=(!q&&!kind?'Quick links · ':'')+arr.length+(arr.length===1?' node':' nodes')+(serial?' · Applicable current descriptive Data Modules':'');
+ out.innerHTML=arr.slice(0,max).map(x=>row(x,types[x.type])).join('')+(max<arr.length?'<button class="choice" id="showmore">Show more results</button>':'')+(!arr.length?'<div class="blank">No results. Try entering part of the code.</div>':'');
  if($('#showmore'))$('#showmore').onclick=()=>{max+=100;update()}
  }
  input.oninput=()=>{max=60;update();out.scrollTop=0};input.onkeydown=e=>{if(e.key==='Enter')out.querySelector('a')?.click();if(e.key==='ArrowDown'){e.preventDefault();out.querySelector('a')?.focus()}};
@@ -116,10 +125,10 @@ function searchDialog(kind='',value=''){
 }
 function routeLink(i,p,text,cl='cmd'){return navLink(data.routes[i].path[p],text,cl,'route='+i+'&step='+p)}
 function routesDialog(){
- modalOpen('Percorsi guidati',data.routes.map((t,i)=>t.space===active?.space?routeLink(i,0,'<strong>'+esc(t.title)+'</strong><small>'+t.path.length+' nodi · '+esc(nodes.get(t.path[0]).title)+' → '+esc(nodes.get(t.path[t.path.length-1]).title)+'</small>','choice'):'').join(''))
+ modalOpen('Guided routes',data.routes.map((t,i)=>t.space===active?.space?routeLink(i,0,'<strong>'+esc(t.title)+'</strong><small>'+t.path.length+' nodes · '+esc(nodes.get(t.path[0]).title)+' → '+esc(nodes.get(t.path[t.path.length-1]).title)+'</small>','choice'):'').join(''))
 }
 function itinerary(){
- if(route<0)return '';let t=data.routes[route];return '<div class="routebar"><div class="tools"><div><strong>'+esc(t.title)+'</strong><div>Passo '+(step+1)+' di '+t.path.length+'</div></div><div class="tools">'+(step?routeLink(route,step-1,'Indietro'):'')+(step<t.path.length-1?routeLink(route,step+1,'Avanti '+icon('go',14)):btn('Altri percorsi','routes'))+navLink(active,'Esci','cmd')+'</div></div><div class="step">'+t.path.map((x,j)=>routeLink(route,j,'<span title="'+esc(nodes.get(x).title)+'" style="display:block;height:100%"></span>',j<=step?'on':'')).join('')+'</div></div>'
+ if(route<0)return '';let t=data.routes[route];return '<div class="routebar"><div class="tools"><div><strong>'+esc(t.title)+'</strong><div>Step '+(step+1)+' of '+t.path.length+'</div></div><div class="tools">'+(step?routeLink(route,step-1,'Back'):'')+(step<t.path.length-1?routeLink(route,step+1,'Next '+icon('go',14)):btn('More routes','routes'))+navLink(active,'Exit','cmd')+'</div></div><div class="step">'+t.path.map((x,j)=>routeLink(route,j,'<span title="'+esc(nodes.get(x).title)+'" style="display:block;height:100%"></span>',j<=step?'on':'')).join('')+'</div></div>'
 }
 function graph(n){
  let list=neighbours(n), isMSN=n.type==='msn';
@@ -127,7 +136,7 @@ function graph(n){
  const arr=list.filter(z=>z.out===out);
  const prioritize=z=>isMSN&&z.n.type==='dm'&&z.n.state==='current'?0:z.n.type==='evidence'&&z.n.id.startsWith('PATH-')?0:z.n.type==='dm'&&z.n.state==='current'?1:z.n.type==='doc'?4:z.n.type==='reference'?5:3;
  arr.sort((a,b)=>prioritize(a)-prioritize(b));
- return '<section><div class="tag">'+(out?'Uscita':'Ingresso')+' · '+arr.length+'</div>'+arr.slice(0,3).map(z=>navLink(z.n,'<span class="pred">'+esc(z.label)+'</span><strong>'+esc(z.n.title)+'</strong>','tile')).join('')+(arr.length>3?'<button class="all" data-act="'+(out?'out':'in')+'">Tutte le '+arr.length+' relazioni →</button>':!arr.length?'<div class="blank">Nessun collegamento</div>':'')+'</section>'
+ return '<section><div class="tag">'+(out?'Outgoing':'Incoming')+' · '+arr.length+'</div>'+arr.slice(0,3).map(z=>navLink(z.n,'<span class="pred">'+esc(z.label)+'</span><strong>'+esc(z.n.title)+'</strong>','tile')).join('')+(arr.length>3?'<button class="all" data-act="'+(out?'out':'in')+'">Show all '+arr.length+' relationships →</button>':!arr.length?'<div class="blank">No links</div>':'')+'</section>'
  }
  return '<div class="map"><svg class="wires" aria-hidden="true"></svg>'+sideNodes(false)+'<div class="mid">'+icon('node',26)+'<strong>'+esc(n.title)+'</strong><small>'+esc(n.id)+'</small></div>'+sideNodes(true)+'</div>';
 }
@@ -147,21 +156,21 @@ function macro(n){return n.space==='core'?root:profile}
 function guides(){
  const choices=data.routes.map((t,i)=>t.space===active.space?routeLink(i,0,'<strong>'+esc(t.title)+'</strong><small>'+esc(t.path[0])+' → '+esc(t.path[t.path.length-1])+'</small>','choice'):'').join('');
  const docID=active===root?"GUIDE":paths.get(active.path);
- return '<div class="aux"><div class="tools"><strong>Da dove vuoi iniziare?</strong>'+(docID?navLink(docID,'Apri il README '+icon('go',16),'cmd'):'')+'</div><div class="two">'+choices+'</div></div>'
+ return '<div class="aux"><div class="tools"><strong>Where would you like to start?</strong>'+(docID?navLink(docID,'Open the README '+icon('go',16),'cmd'):'')+'</div><div class="two">'+choices+'</div></div>'
 }
 function related(){
  let list=neighbours(active),filter=$('#relfilter'),out=$('#relout'),amount=50;
  function update(){
  let filterVal=norm(filter.value),sub=list.filter(z=>(mode==='both'||z.out===(mode==='out'))&&norm([z.n.id,z.n.title,z.label].join(' ')).includes(filterVal));
- $('#relcount').textContent=sub.length+' relazioni';
- out.innerHTML=sub.slice(0,amount).map(z=>row(z.n,(z.out?'→ ':'← ')+z.label)).join('')+(sub.length>amount?'<button id="expand" class="cmd">Mostra altre relazioni</button>':'');
+ $('#relcount').textContent=sub.length+(sub.length===1?' relationship':' relationships');
+ out.innerHTML=sub.slice(0,amount).map(z=>row(z.n,(z.out?'→ ':'← ')+z.label)).join('')+(sub.length>amount?'<button id="expand" class="cmd">Show more relationships</button>':'');
  if($('#expand'))$('#expand').onclick=()=>{amount+=100;update()}
  }
  filter.oninput=()=>{amount=50;update()};$('#direction').value=mode;$('#direction').onchange=e=>{mode=e.target.value;amount=50;update()};update()
 }
 async function file(path){
- if(!data.files[path])throw Error('Fonte disponibile nel pacchetto completo.');
- if(!window.DecompressionStream)throw Error('Apri il pacchetto ZIP o usa un browser che supporti DecompressionStream.');
+ if(!data.files[path])throw Error('The source is available in the full package.');
+ if(!window.DecompressionStream)throw Error('Open the ZIP package or use a browser that supports DecompressionStream.');
  let bytes=Uint8Array.from(atob(data.files[path]),c=>c.charCodeAt(0));
  let arr=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
  let ext=path.split('.').pop().toLowerCase();
@@ -170,14 +179,14 @@ async function file(path){
 let images=[];
 async function download(path){
  try{let a=document.createElement('a');a.href=URL.createObjectURL(await file(path));a.download=path.split('/').pop();document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),20000)}
- catch(e){modalOpen('Fonte','<p>'+esc(e.message)+'</p>')}
+ catch(e){modalOpen('Source','<p>'+esc(e.message)+'</p>')}
 }
 async function preview(p,token){
  try{const b=await file(p);if(token!==epoch)return;
- if(b.type.startsWith('image/')){const u=URL.createObjectURL(b);images.push(u);$('#raw').outerHTML='<img alt="Fonte" style="max-width:100%" src="'+u+'">';return}
- if(!/\.(xml|md|json|jsonl|csv|tsv|py|sql|txt|yaml|xsd|sch|toml)$/i.test(p)){$('#raw').textContent='Usa Scarica per aprire il file originale.';return}
+ if(b.type.startsWith('image/')){const u=URL.createObjectURL(b);images.push(u);$('#raw').outerHTML='<img alt="Source" style="max-width:100%" src="'+u+'">';return}
+ if(!/\.(xml|md|json|jsonl|csv|tsv|py|sql|txt|yaml|xsd|sch|toml)$/i.test(p)){$('#raw').textContent='Select Download to open the original file.';return}
  const s=await b.slice(0,150000).text();
- if(token===epoch)$('#raw').textContent=s+(b.size>150000?'\n\n… Anteprima parziale. Scarica il file per il contenuto completo.':'')
+ if(token===epoch)$('#raw').textContent=s+(b.size>150000?'\n\n… Partial preview. Download the file to view the full contents.':'')
  }catch(e){if(token===epoch)$('#raw').textContent=e.message}
 }
 function resolve(ref,n){
@@ -186,6 +195,27 @@ function resolve(ref,n){
 }
 function hydrate(n,token){
  let paper=$('.paper');
+ paper.querySelectorAll('img[src^="data:image/svg+xml;base64,"]').forEach((img,i)=>{
+   const pane=document.createElement('span'),toggle=document.createElement('button');
+   pane.id='diagram-'+i;
+   pane.className='diagram-scroll';
+   pane.tabIndex=0;
+   pane.setAttribute('role','region');
+   pane.setAttribute('aria-label','Diagram '+(i+1));
+   toggle.type='button';
+   toggle.className='cmd diagram-toggle';
+   toggle.setAttribute('aria-controls',pane.id);
+   toggle.setAttribute('aria-expanded','false');
+   toggle.textContent='Enlarge diagram';
+   toggle.onclick=()=>{
+     const expanded=pane.classList.toggle('expanded');
+     toggle.setAttribute('aria-expanded',String(expanded));
+     toggle.textContent=expanded?'Fit diagram to page':'Enlarge diagram';
+     pane.scrollTo(0,0);
+   };
+   img.before(toggle,pane);
+   pane.append(img);
+ });
  paper.querySelectorAll('table').forEach(t=>{let div=document.createElement('div');div.className='scroller';div.tabIndex=0;t.before(div);div.append(t)});
  paper.querySelectorAll('img').forEach(async img=>{
  if(!img.dataset.local)return;let p=resolve(img.dataset.local,n)?.[0];if(!data.files[p])return;
@@ -202,10 +232,10 @@ function hydrate(n,token){
  if(/\/navigation\/(README\.md)?$/.test(path))key=path.startsWith(root.path.split('/')[0]+'/')?root.id:profile?.id;
  if(s.startsWith('#'))key=n.id;
  if(key){a.href=href(key,anchor?'tab=read&anchor='+encodeURIComponent(anchor):'');return}
- if(data.files[path]){a.href='#';a.dataset.dl=path;a.title='Scarica '+path.split('/').pop();return}
+ if(data.files[path]){a.href='#';a.dataset.dl=path;a.title='Download '+path.split('/').pop();return}
  let prefix=path.replace(/\/?$/,'/');
  if(Object.keys(data.files).some(p=>p.startsWith(prefix))){a.href='#';a.dataset.folder=prefix;return}
- a.title='Consulta il percorso nel pacchetto ZIP · '+path
+ a.title='See the path in the ZIP package · '+path
  });
  paper.querySelectorAll('code').forEach(c=>{
  if(c.closest('pre,a'))return;let ref=nodes.get(c.textContent.trim());
@@ -224,25 +254,25 @@ function render(){
  let oldScroll=$('.rail')?.scrollTop||0;if(active?.space!==n?.space)oldScroll=0;
  active=n&&n.uri===hash?n:null;window.scrollTo(0,0);
  $('#menu').style.display=active?'':'none';
- document.title='S-ATLAS · '+(active?active.title:'Navigatore');
- if(!active){app.innerHTML=home();if(hash)modalOpen('Nodo non disponibile','Il collegamento non corrisponde a questa edizione. Usa la ricerca per individuare un nodo.');return}
+ document.title='S-ATLAS · '+(active?active.title:'Navigator');
+ if(!active){app.innerHTML=home();if(hash)modalOpen('Node unavailable','This link does not match the current edition. Use Search to find a node.');return}
  let v=args.get('tab');tab=['map','read','rel','source'].includes(v)?v:n.article?'read':'map';
  mode=['in','out'].includes(args.get('dir'))?args.get('dir'):'both';
  route=parseInt(args.get('route'),10);step=parseInt(args.get('step'),10);
  if(data.routes[route]?.path[step]!==n.id)route=-1;
  let group=macro(n),isRoot=group===n;
- let crumbs='<div class="bread"><a href="#/">Inizio</a> / '+navLink(group,group===root?'System of Systems':esc(group.title))+(n.sns&&n.type!=='sns'&&nodes.has('SNS-'+n.sns)?' / '+navLink('SNS-'+n.sns,esc(n.sns)):'')+'<span class="grow"></span>'+btn('Percorsi','routes','trace')+'</div>';
- let head='<div class="idline"><span class="tag">'+esc(types[n.type]||n.type)+'</span><code>'+esc(n.id)+'</code>'+(n.space==='core'?'':'<span class="badge2">'+(n.type==='dm'?'Bozza non verificata':'Studio sperimentale')+'</span>')+'</div><h1>'+esc(n.title)+'</h1><p class="summary">'+esc(n.summary)+'</p>';
- let tabs='<div class="switches">'+[['map','Mappa'],['read','Lettura'],['rel','Relazioni · '+neighbours(n).length],['source',n.type==='dm'?'XML':'Fonte']].map(([id,t])=>'<button data-act="'+id+'" class="'+(tab===id?'active':'')+'" aria-pressed="'+(tab===id)+'">'+t+'</button>').join('')+'</div>';
+ let crumbs='<div class="bread"><a href="#/">Home</a> / '+navLink(group,group===root?'System of Systems':esc(group.title))+(n.sns&&n.type!=='sns'&&nodes.has('SNS-'+n.sns)?' / '+navLink('SNS-'+n.sns,esc(n.sns)):'')+'<span class="grow"></span>'+btn('Routes','routes','trace')+'</div>';
+ let head='<div class="idline"><span class="tag">'+esc(types[n.type]||n.type)+'</span><code>'+esc(n.id)+'</code>'+(n.space==='core'?'':'<span class="badge2">'+(n.type==='dm'?'Unverified draft':'Experimental study')+'</span>')+'</div><h1>'+esc(n.title)+'</h1><p class="summary">'+esc(n.summary)+'</p>';
+ let tabs='<div class="switches">'+[['map','Map'],['read','Read'],['rel','Relationships · '+neighbours(n).length],['source',n.type==='dm'?'XML':'Source']].map(([id,t])=>'<button data-act="'+id+'" class="'+(tab===id?'active':'')+'" aria-pressed="'+(tab===id)+'">'+t+'</button>').join('')+'</div>';
  let body='';
  if(tab==='map'||tab==='read'){
  let paper='<article class="paper">'+n.html.replace(/<img src=/g,'<img data-local=')+'</article>';
  if(tab==='map')body=(isRoot?guides():'')+graph(n);
  body+=paper;
  }else if(tab==='rel'){
- body='<article class="paper"><div class="tools"><select class="select" aria-label="Direzione" id="direction"><option value="both">Tutte le direzioni</option><option value="in">Ingresso</option><option value="out">Uscita</option></select><span id="relcount" class="hint"></span></div><input id="relfilter" class="filter" type="search" aria-label="Filtra relazioni" placeholder="Filtra per nodo, codice o relazione"><div id="relout"></div></article>'
+ body='<article class="paper"><div class="tools"><select class="select" aria-label="Direction" id="direction"><option value="both">Both directions</option><option value="in">Incoming</option><option value="out">Outgoing</option></select><span id="relcount" class="hint"></span></div><input id="relfilter" class="filter" type="search" aria-label="Filter relationships" placeholder="Filter by node, code or relationship"><div id="relout"></div></article>'
  }else{
- body='<article class="paper"><div class="tools"><span class="srcpath">'+esc(n.path)+'</span>'+btn('Scarica','download','down')+'</div><pre id="raw" class="src" tabindex="0">Caricamento…</pre></article>'
+ body='<article class="paper"><div class="tools"><span class="srcpath">'+esc(n.path)+'</span>'+btn('Download','download','down')+'</div><pre id="raw" class="src" tabindex="0">Loading…</pre></article>'
  }
  app.innerHTML='<div class="frame">'+side(n)+'<main class="view">'+crumbs+itinerary()+head+tabs+body+'</main></div>';
  $('.rail').scrollTop=oldScroll;
@@ -256,7 +286,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.list){$('.rail')?.classList.remove('open');searchDialog(b.dataset.list);return}
  if(b.dataset.dl){e.preventDefault();download(b.dataset.dl);return}
  if(b.dataset.folder){
- e.preventDefault();let p=b.dataset.folder;modalOpen('File disponibili',Object.keys(data.files).filter(f=>f.startsWith(p)).map(f=>'<button class="choice" style="overflow-wrap:anywhere" data-dl="'+esc(f)+'">'+esc(f.slice(p.length))+' ↓</button>').join(''));return
+ e.preventDefault();let p=b.dataset.folder;modalOpen('Available files',Object.keys(data.files).filter(f=>f.startsWith(p)).map(f=>'<button class="choice" style="overflow-wrap:anywhere" data-dl="'+esc(f)+'">'+esc(f.slice(p.length))+' ↓</button>').join(''));return
  }
  if(a==='close')modal.close();
  if(a==='routes'){$('.rail')?.classList.remove('open');routesDialog()}

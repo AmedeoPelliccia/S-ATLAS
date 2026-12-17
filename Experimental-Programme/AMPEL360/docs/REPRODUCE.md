@@ -40,7 +40,7 @@ python experiments/21-50-windows/windows.py trial_windows
 
 The projection compares 3,584 relationships in A, 107 intervals and 221 fronts. The first two event examples reopen and then withdraw a review of 597. The third places 921 on the front and removes 933. The audit checks the vibration thresholds and deliberately reduces the retained frequencies to expose false acceptances. The last command requires a new output directory and performs 226,304 static model evaluations.
 
-[Recorded audit](../experiments/21-50-windows/derived/activation.json) · [Numerical verification](../experiments/21-50-windows/derived/summary.json) · [Method and assumptions in Italian](../experiments/21-50-windows/README.md)
+[Recorded audit](../experiments/21-50-windows/derived/activation.json) · [Numerical verification](../experiments/21-50-windows/derived/summary.json) · [Method and assumptions](../experiments/21-50-windows/README.md)
 
 ## X21 exchange and publication
 
@@ -85,6 +85,6 @@ Expect ten SNS entries, 70 mapped handoffs, 30 local record tests and one propag
 
 ## File integrity and scope
 
-The supplied Git attributes preserve bytes in the archived demonstrations. Keep the corresponding attributes when moving the studies into another repository. The CLDB file at `reference/SHA256.txt` describes the original bracket study held in the [AGES archive](../S-ATLAS_21-50_AGES.zip). The manifest at the top of the CLDB folder covers the actual CLDB distribution. These hashes detect differences from the packaged references. They do not authenticate an engineering authority.
+The supplied Git attributes preserve bytes in the archived demonstrations. Keep the corresponding attributes when moving the studies into another repository. The CLDB file at `reference/SHA256.txt` records the original study inputs. Use the manifest inside the [English AGES archive](../S-ATLAS_21-50_AGES.zip) to verify this edition. The README, report generator and PDF were translated. All numerical data, model inputs and solver files retain their original bytes. The manifest at the top of the CLDB folder covers the actual CLDB distribution. These hashes detect differences from the packaged references. They do not authenticate an engineering authority.
 
 Use the [architecture guide](../../../System-of-Systems/docs/ARCHITECTURE.md) for role boundaries. The simulated replays do not model approval credentials or release any files into a live CSDB.

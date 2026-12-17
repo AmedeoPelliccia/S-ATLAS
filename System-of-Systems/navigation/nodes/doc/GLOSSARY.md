@@ -1,13 +1,13 @@
-[System of Systems](../../README.md) · [Fonte](../../../docs/GLOSSARY.md)
+[System of Systems](../../README.md) · [Source](../../../docs/GLOSSARY.md)
 
-# Glossario
+# Glossary
 
 `core/GLOSSARY`
 
-Documento di riferimento · Inglese
+Reference document · English
 
-[Apri il documento integrale](../../../docs/GLOSSARY.md)
+[Open the full document](../../../docs/GLOSSARY.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → descrive → [S-ATLAS](../core/S-ATLAS.md) · `S-ATLAS`
+- This node → describes → [S-ATLAS](../core/S-ATLAS.md) · `S-ATLAS`

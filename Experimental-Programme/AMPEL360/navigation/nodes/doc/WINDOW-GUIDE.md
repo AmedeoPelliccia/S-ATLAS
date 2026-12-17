@@ -1,14 +1,14 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../experiments/21-50-windows/README.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../experiments/21-50-windows/README.md)
 
-# Intervalli di riesame della staffa
+# Load intervals for bracket reassessment
 
 `AMPEL360/WINDOW-GUIDE`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../experiments/21-50-windows/README.md)
+[Open the full document](../../../experiments/21-50-windows/README.md)
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
-- [Quando una staffa torna in gioco](../report/REPORT-WINDOWS.md) → si riproduce con → Qui · `REPORT-WINDOWS`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`
+- [When to reconsider a bracket](../report/REPORT-WINDOWS.md) → can be reproduced with → This node · `REPORT-WINDOWS`

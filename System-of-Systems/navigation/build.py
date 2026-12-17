@@ -39,11 +39,13 @@ def build(profile=None):
             for a,b in zip(t[1:],t[2:]):
                 check(any({e['from'],e['to']}=={a,b} for e in edges),'unconnected route '+a+' '+b)
             routes.append({'space':key,'title':t[0],'path':t[1:]})
-    articles=[('GUIDE','System of Systems','readme.md'),('GLOSSARY','Glossario','docs/GLOSSARY.md'),('ARCHITECTURE','Architettura di riferimento','docs/ARCHITECTURE.md'),('ONTOLOGY','Ontologia evolutiva','docs/AGES_Evolution_Ontology.md'),('INTERFACE','Contratto di navigazione','navigation/CONTRACT.md')]
-    for (i,t,s),dest in zip(articles,['S-ATLAS','S-ATLAS','THREAD','AGES','CONTRACT']):
-        raw['nodes'].append(dict(id=i,title=t,type='doc',source=s,body=(BASE/s).read_text('utf-8-sig'),article=True,summary='Documento di riferimento · Inglese',sns='',msns=[]))
-        raw['edges'].append({'from':i,'to':dest,'label':'descrive'})
+    # Articles share the same graph as concepts. Load their text only after
+    # register() has checked source containment and graph references.
     register('core',raw['nodes'],raw['edges'],raw['routes'])
+    for node in nodes.values():
+        if node['type']=='doc':
+            node.update(body=(BASE/node['source']).read_text('utf-8-sig'),
+                        article=True,sns='',msns=[])
     if profile:
         path=profile.resolve()
         check(path.is_relative_to(ROOT) and not path.is_relative_to(BASE),'profile must be outside the core and inside the distribution')
@@ -81,11 +83,11 @@ def export(roots,nodes,edges,routes):
             return '**'+t['title']+'**\n\n'+' → '.join(ref(index,i,True) for i in t['path'])
         home='readme.md' if ns=='core' else 'README.md'
         title="System of Systems" if ns=='core' else ns+" · Experimental Programme"
-        contents=[f'# {title} · Navigazione',f'[Pagina principale](../{home}) · [Grafo JSON](graph.json)', 'Le schede conservano la direzione di ciascuna relazione. Usa i riferimenti in ingresso per risalire alle fonti. I codici locali identificano i nodi del grafo. Il DMC resta riservato ai Data Module.', '## Percorsi guidati']
+        contents=[f'# {title} · Navigation',f'[Home](../{home}) · [JSON graph](graph.json)', 'Each card shows the direction of every relationship. Follow incoming links to trace the sources. Local codes identify graph nodes. DMCs are reserved for Data Modules.', '## Guided routes']
         contents.extend(tour(index,t) for t in tours)
         bytype=collections.defaultdict(list)
         for n in local:bytype[n['type']].append(n)
-        contents.append('## Indice delle schede')
+        contents.append('## Node index')
         for typ,group in bytype.items():
             if len(group)>150:
                 contents.append('### '+typ.capitalize()+' · '+str(len(group)))
@@ -101,15 +103,15 @@ def export(roots,nodes,edges,routes):
             adj[e['to']].append(('in',e['from'],e['label']))
         for n in local:
             i=n['id'];p=nodepath(n,roots);src=ROOT/n['path']
-            body=n['body'] if not n.get('article') else '[Apri il documento integrale]('+rel(p,src)+')'
-            lines=[f'[{title}]({rel(p,index)}) · [Fonte]({rel(p,src)})', '# '+n['title'],'\x60'+n['uri']+'\x60',n['summary'],body]
-            for direction,h in [('out','In uscita'),('in','In ingresso')]:
+            body=n['body'] if not n.get('article') else '[Open the full document]('+rel(p,src)+')'
+            lines=[f'[{title}]({rel(p,index)}) · [Source]({rel(p,src)})', '# '+n['title'],'\x60'+n['uri']+'\x60',n['summary'],body]
+            for direction,h in [('out','Outgoing relationships'),('in','Incoming relationships')]:
                 items=[(j,label) for way,j,label in adj[i] if way==direction]
                 if not items:continue
                 lines.append('## '+h)
                 rows=[]
                 for j,label in items:
-                    left,right=('Qui',ref(p,j)) if direction=='out' else (ref(p,j),'Qui')
+                    left,right=('This node',ref(p,j)) if direction=='out' else (ref(p,j),'This node')
                     rows.append('- '+left+' → '+label+' → '+right+' · \x60'+j+'\x60')
                 lines.append('\n'.join(rows))
             write(p,'\n\n'.join(lines)+'\n')
@@ -128,12 +130,13 @@ def render(roots,nodes,edges,routes,destination):
             if not (sep and re.fullmatch(r'\w+',src.strip()) and link):return m[0]
             conn.append((src.strip(),link[1] or '',link[2]))
         if not conn or any(a not in labels or b not in labels for a,l,b in conn):return m[0]
-        if not shutil.which('dot'):
+        dot_executable=shutil.which('dot')
+        if not dot_executable:
             return '| From | Relation | To |\n| --- | --- | --- |\n'+'\n'.join('| '+labels[a][1]+' | '+(l or '→')+' | '+labels[b][1]+' |' for a,l,b in conn)
         dot=['digraph { graph [pad=.15,ranksep=.42,bgcolor="white",nodesep=.22];node [shape=box,style="filled,rounded",fillcolor="#e2f2ef",color="#2b776d",fontcolor="#113648",fontname="Helvetica",fontsize=13,margin=".16,.10"];edge [color="#377875",fontname="Helvetica",fontsize=11,fontcolor="#1f5260",arrowsize=.7]']
         for k,(shape,caption) in labels.items():dot.append(k+' [label='+json.dumps(caption,ensure_ascii=False)+(',shape=diamond' if shape=='{' else '')+']')
         for a,l,b in conn:dot.append(a+' -> '+b+' [label='+json.dumps(l,ensure_ascii=False)+']')
-        svg=subprocess.check_output(['dot','-Tsvg'],input=('\n'.join(dot)+'\n}').encode())
+        svg=subprocess.check_output([dot_executable,'-Tsvg'],input=('\n'.join(dot)+'\n}').encode())
         token='NAVFIGURE'+str(len(diagrams))
         diagrams[token]='<img alt="'+html.escape(' · '.join(labels[k][1] for k in labels),quote=True)+'" src="data:image/svg+xml;base64,'+base64.b64encode(svg).decode()+'">'
         return token

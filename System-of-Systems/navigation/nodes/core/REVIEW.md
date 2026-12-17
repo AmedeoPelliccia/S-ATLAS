@@ -1,21 +1,21 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Riattivazione
+# Reactivation
 
 `core/REVIEW`
 
-Un’alternativa può tornare rilevante se cambia una soglia, la fisica o anche soltanto un concorrente.
+An alternative may become relevant again when a threshold, a physical condition or even a single competing design changes.
 
-1. Identificare cosa cambia e in quale ambito.
-2. Verificare fonti, revisioni, unità e delega.
-3. Riutilizzare soltanto prove ancora applicabili, altrimenti ricalcolare o sospendere.
-4. Riesaminare il confronto nella popolazione ammessa.
-5. Conservare il motivo ed emettere una proposta per l’autorità competente.
+1. Identify the change and its scope.
+2. Check the sources, revisions, units and delegated authority.
+3. Reuse only evidence that still applies. Otherwise, repeat the calculation or suspend the review.
+4. Repeat the comparison across the eligible population.
+5. Record the rationale and submit a proposal to the competent authority.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → propone → [Decisione autorizzata](DECISION.md) · `DECISION`
+- This node → proposes → [Authorised decision](DECISION.md) · `DECISION`
 
-## In ingresso
+## Incoming relationships
 
-- [CLDB](CLDB.md) → riapre il confronto → Qui · `CLDB`
+- [CLDB](CLDB.md) → reopens the comparison for → This node · `CLDB`

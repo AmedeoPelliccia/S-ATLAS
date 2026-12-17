@@ -17,6 +17,8 @@ The reference architecture stands on its own. Each [programme profile](Experimen
 
 ## Try a round trip
 
+Start with the [Aircraft Products Lifecycle Model](System-of-Systems/Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md) to see when a decision is needed. Follow the [Lifecycle Database List](System-of-Systems/Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md) to identify the source owner and the evidence required for publication review.
+
 **Does the next higher assembly always receive the loads?** Compare [MSN 001](Experimental-Programme/AMPEL360/navigation/nodes/msn/MSN-001.md) with [MSN 004](Experimental-Programme/AMPEL360/navigation/nodes/msn/MSN-004.md). Open the applicable cooling pack support description, follow the evidence for its load path, then return to the description. The two installations call for different wording. The [X21 contract](Experimental-Programme/AMPEL360/demonstrators/x21/CONTRACT.md) explains the rule.
 
 For an example of a rejected alternative that becomes relevant again, start from [the first rejection](Experimental-Programme/AMPEL360/navigation/nodes/event/X21-002.md) and follow the guided route for bracket 597. The CLDB preserves the earlier decision. A new review must establish whether the alternative is eligible in the new context.
@@ -24,9 +26,9 @@ For an example of a rejected alternative that becomes relevant again, start from
 ## Read locally
 
 - Open **S-ATLAS_Navigator.html** in a recent browser with JavaScript enabled. The file contains the reader, graph, study documents and source snapshots. No account or local server is required. External references open separately when selected.
-- Use **Percorsi** for guided walks, **Mappa** for nearby nodes, **Relazioni** for the complete list and **Fonte / XML** for the underlying record. Use **/** to search by code, serial number, term or document title. Use your browser’s Back button to return.
+- Use **Routes** for guided walks, **Map** for nearby nodes, **Relationships** for the complete list and **Source / XML** for the underlying record. Use **/** to search by code, serial number, term or document title. Use your browser’s Back button to return.
 - In a Markdown viewer, follow the relative links in either index. Incoming and outgoing links show the original direction. The core stays independent, so cross-profile references are listed in the implementation.
-- The interface is in Italian. The reference documents are in English. The five [technical reports](Experimental-Programme/AMPEL360/docs/REPORTS.md) are available in Italian as Markdown and PDF.
+- The interface and reference documents are in English. All five [technical reports](Experimental-Programme/AMPEL360/docs/REPORTS.md) are available in English as Markdown and PDF.
 
 ## Identification
 
@@ -41,8 +43,11 @@ python -B System-of-Systems/navigation/build.py --html System-of-Systems.html
 python -B System-of-Systems/navigation/build.py --profile Experimental-Programme/AMPEL360 --html S-ATLAS_Navigator.html
 python -B System-of-Systems/navigation/verify.py --html System-of-Systems.html
 python -B System-of-Systems/navigation/verify.py --profile Experimental-Programme/AMPEL360 --html S-ATLAS_Navigator.html
+python -B System-of-Systems/navigation/test_lifecycle.py
 ```
 
-The first command works with only the System-of-Systems directory present. The second includes the experimental profile. The builder checks source paths, node identities, reachability and consecutive steps in each route. The last two commands check the graph, routes, cards, embedded source bytes and invariance of the reference graph. Each build regenerates the Markdown index, node cards and graph in each selected namespace. See the [reproduction notes](Experimental-Programme/README.md#reproduction-notes) for the separate engineering checks.
+The first command works with only the System-of-Systems directory present. The second includes the experimental profile. The builder checks source paths, node identities, reachability and consecutive steps in each route. Each build regenerates the Markdown index, node cards and graph in each selected namespace.
+
+The two verification commands check article coverage, the graph, routes, cards, embedded source bytes and invariance of the reference graph. The lifecycle tests compare the diagrams with the stage register, decision matrix and data catalogue. They also check that the verifier rejects an unregistered article. See the [reproduction notes](Experimental-Programme/README.md#reproduction-notes) for the separate engineering checks.
 
 **Research status** · S-ATLAS is a proposal by Amedeo Pelliccia. The experimental outputs are synthetic. All XML examples are unverified drafts. Nothing here authorises maintenance, publication release or an airworthiness decision.

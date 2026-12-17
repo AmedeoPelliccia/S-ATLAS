@@ -1,19 +1,19 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Requisito
+# Requirement
 
 `core/REQ`
 
-Una soglia ha significato se sono definiti unità, condizione di misura e ambito.
+A threshold is meaningful only if its units, measurement conditions and scope are defined.
 
-Registrare la funzione interessata, il valore richiesto, il criterio, il metodo di verifica, il proprietario e l’applicabilità. In caso di modifica, distinguere il requisito dalla risposta fisica raccolta in precedenza.
+Record the affected function, required value, criterion, verification method, owner and applicability. If the requirement changes, keep the revised requirement distinct from the physical response recorded earlier.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → orienta → [Definizione del prodotto](DESIGN.md) · `DESIGN`
-- Qui → definisce il criterio → [Verifica e validazione](VV.md) · `VV`
+- This node → guides → [Product definition](DESIGN.md) · `DESIGN`
+- This node → defines the criterion for → [Verification and validation](VV.md) · `VV`
 
-## In ingresso
+## Incoming relationships
 
-- [Filo digitale](THREAD.md) → parte dal requisito → Qui · `THREAD`
-- [Fonti autorevoli](SSOT.md) → governa → Qui · `SSOT`
+- [Digital thread](THREAD.md) → starts with → This node · `THREAD`
+- [Authoritative sources](SSOT.md) → governs → This node · `SSOT`

@@ -1,14 +1,14 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/cldb/README.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/cldb/README.md)
 
-# Riproduzione della CLDB
+# Reproducing the CLDB study
 
 `AMPEL360/SQL-GUIDE`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../demonstrators/cldb/README.md)
+[Open the full document](../../../demonstrators/cldb/README.md)
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
-- [Modello SQLite](CLDB-SQL.md) → si riproduce con → Qui · `CLDB-SQL`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`
+- [SQLite model](CLDB-SQL.md) → can be reproduced with → This node · `CLDB-SQL`

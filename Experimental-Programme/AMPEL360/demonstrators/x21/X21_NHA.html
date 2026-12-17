@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="it"><head><meta charset="utf-8">
+<html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>S-ATLAS X21 · Dal supporto del pack al Data Module 21-50</title>
+<title>S-ATLAS X21 · From the cooling pack support to Data Module 21-50</title>
 <style>
 :root{--ink:#172e3e;--secondary:#425b67;--teal:#08675f;--wash:#e0f1ee;--blue:#255882;--mist:#eaf1f8;--amber:#9a461c;--line:#cbd9dc;--paper:#fbfcfc;--soft:#f0f5f6;--code:#112d3b;--sand:#f9eee2;--gutter:clamp(16px,4vw,48px)}
 *{box-sizing:border-box}
@@ -113,116 +113,116 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
  a{color:inherit;text-decoration:none}.tag{color:var(--ink)}
 }
 </style></head>
-<body><div class="masthead"><nav aria-label="Sezioni">
+<body><div class="masthead"><nav aria-label="Sections">
 <strong>S-ATLAS &nbsp; / &nbsp; X21</strong>
-<a href="#inizio">Inizio</a><a href="#nha">NHA</a><a href="#serie">Comfort</a><a href="#cldb">CLDB</a><a href="#csdb">XML S1000D</a><a href="#eventi">Eventi</a>
+<a href="#inizio">Home</a><a href="#nha">NHA</a><a href="#serie">Comfort</a><a href="#cldb">CLDB</a><a href="#csdb">S1000D XML</a><a href="#eventi">Events</a>
 </nav></div>
-<main tabindex="0" aria-label="Dossier scorrevole"><div class="page">
-<header id="inizio"><div class="tag">AMPEL360 &nbsp; / &nbsp; SNS 21-50 &nbsp; · &nbsp; Studio sintetico &nbsp; · &nbsp; Bozze senza rilascio</div>
-<h1>Chi riceve i carichi del pack?</h1>
-<p class="lead">Per scrivere il Data Module (DM) della staffa, S-ATLAS confronta l’assieme immediatamente superiore del supporto, o <b>Next Higher Assembly (NHA)</b>, con l’elemento che riceve i carichi. Il termine NHA è ammesso solo quando le due fonti identificano lo stesso elemento installato.</p>
+<main tabindex="0" aria-label="Scrollable report"><div class="page">
+<header id="inizio"><div class="tag">AMPEL360 &nbsp; / &nbsp; SNS 21-50 &nbsp; · &nbsp; Synthetic study &nbsp; · &nbsp; Unreleased drafts</div>
+<h1>What receives the cooling pack loads?</h1>
+<p class="lead">To draft the bracket Data Module (DM), S-ATLAS compares the support’s <b>next higher assembly (NHA)</b> with the component that receives the loads. The DM may name the NHA as the load receiver only if both sources identify the same installed item.</p>
 </header>
-<section id="nha"><div class="tag">01 &nbsp; / &nbsp; Regola S-ATLAS &nbsp; · &nbsp; SAT-X21-NHA-001</div>
-<h2>Due relazioni per lo stesso supporto</h2>
-<p>La distinta PLM identifica l’assieme superiore. L’analisi dei carichi identifica il ricevente diretto. Per ciascuna serie la regola confronta identificatore, revisione e posizione nella stessa configurazione. Le frasi in inglese sono estratte dai moduli XML.</p>
+<section id="nha"><div class="tag">01 &nbsp; / &nbsp; S-ATLAS rule &nbsp; · &nbsp; SAT-X21-NHA-001</div>
+<h2>Two relationships for the same support</h2>
+<p>The PLM bill of materials identifies the next higher assembly. The load analysis identifies the component that directly receives the loads. For each series, the rule compares the identifier, revision and occurrence within the same configuration. The quotations come from the XML modules.</p>
 <div class="double"><article class="case path">
-    <div class="tag">Caso A &nbsp; / &nbsp; STD &nbsp; · &nbsp; MSN 001 · 002 · 003</div>
-    <h3>La NHA riceve i carichi</h3>
-    <p class="context">Supporto <b>SUP-I</b> · rev. 01 · posizione PACK-01-SUPPORT-A</p>
-    <dl><div class="relation"><dt><code>PART_OF</code><small>Qual è l’assieme superiore?</small><small class="provenance">SIM-PLM-2150-A</small></dt>
+    <div class="tag">Case A &nbsp; / &nbsp; STD &nbsp; · &nbsp; MSN 001 · 002 · 003</div>
+    <h3>The NHA receives the loads</h3>
+    <p class="context">Support <b>SUP-I</b> · rev. 01 · occurrence PACK-01-SUPPORT-A</p>
+    <dl><div class="relation"><dt><code>PART_OF</code><small>What is the next higher assembly?</small><small class="provenance">SIM-PLM-2150-A</small></dt>
         <dd><b lang="en">cooling pack mounting frame</b>
-        <small>FRM-2150-01 · rev. 01<br>Posizione PACK-01-FRAME-A</small></dd></div>
-    <div class="relation"><dt><code>TRANSFERS_LOAD_TO</code><small>Chi riceve i carichi?</small><small class="provenance">SIM-STRESS-2150-A</small></dt>
+        <small>FRM-2150-01 · rev. 01<br>Occurrence PACK-01-FRAME-A</small></dd></div>
+    <div class="relation"><dt><code>TRANSFERS_LOAD_TO</code><small>What receives the loads?</small><small class="provenance">SIM-STRESS-2150-A</small></dt>
         <dd><b lang="en">cooling pack mounting frame</b>
-        <small>FRM-2150-01 · rev. 01<br>Posizione PACK-01-FRAME-A</small></dd></div></dl>
-    <div class="quote"><div class="tag">DM 21-50 &nbsp; / &nbsp; NHA ammessa</div>
+        <small>FRM-2150-01 · rev. 01<br>Occurrence PACK-01-FRAME-A</small></dd></div></dl>
+    <div class="quote"><div class="tag">DM 21-50 &nbsp; / &nbsp; Use NHA</div>
     <blockquote lang="en">The cooling pack mounting frame is the next higher assembly (NHA) of the support. The support transfers the cooling pack loads to the NHA.</blockquote></div>
     <div class="shortcut">
-    <a class="first" href="#dm-A">Apri XML A</a>
-    <a href="#X21-006">Richiesta X21-006</a>
-    <a href="#X21-007">Ricevuta X21-007</a></div>
+    <a class="first" href="#dm-A">Open XML A</a>
+    <a href="#X21-006">Request X21-006</a>
+    <a href="#X21-007">Receipt X21-007</a></div>
     </article><article class="case path different">
-    <div class="tag">Caso B &nbsp; / &nbsp; CUSTOM &nbsp; · &nbsp; MSN 004 · 005</div>
-    <h3>I carichi passano alla traversa</h3>
-    <p class="context">Supporto <b>SUP-L</b> · rev. 01 · posizione PACK-01-SUPPORT-B</p>
-    <dl><div class="relation"><dt><code>PART_OF</code><small>Qual è l’assieme superiore?</small><small class="provenance">SIM-PLM-2150-B</small></dt>
+    <div class="tag">Case B &nbsp; / &nbsp; CUSTOM &nbsp; · &nbsp; MSN 004 · 005</div>
+    <h3>The crossbeam receives the loads</h3>
+    <p class="context">Support <b>SUP-L</b> · rev. 01 · occurrence PACK-01-SUPPORT-B</p>
+    <dl><div class="relation"><dt><code>PART_OF</code><small>What is the next higher assembly?</small><small class="provenance">SIM-PLM-2150-B</small></dt>
         <dd><b lang="en">cooling pack installation assembly</b>
-        <small>ASSY-2150-02 · rev. 01<br>Posizione PACK-01-INSTALL-B</small></dd></div>
-    <div class="relation"><dt><code>TRANSFERS_LOAD_TO</code><small>Chi riceve i carichi?</small><small class="provenance">SIM-STRESS-2150-B</small></dt>
+        <small>ASSY-2150-02 · rev. 01<br>Occurrence PACK-01-INSTALL-B</small></dd></div>
+    <div class="relation"><dt><code>TRANSFERS_LOAD_TO</code><small>What receives the loads?</small><small class="provenance">SIM-STRESS-2150-B</small></dt>
         <dd><b lang="en">cabin floor crossbeam</b>
-        <small>XBM-5300-02 · rev. 01<br>Posizione FLOOR-01-XBEAM-B</small></dd></div></dl>
-    <div class="quote"><div class="tag">DM 21-50 &nbsp; / &nbsp; Indicare il ricevente</div>
+        <small>XBM-5300-02 · rev. 01<br>Occurrence FLOOR-01-XBEAM-B</small></dd></div></dl>
+    <div class="quote"><div class="tag">DM 21-50 &nbsp; / &nbsp; Name the load receiver</div>
     <blockquote lang="en">The support transfers the cooling pack loads to the cabin floor crossbeam.</blockquote></div>
     <div class="shortcut">
-    <a class="first" href="#dm-B">Apri XML B</a>
-    <a href="#X21-014">Richiesta X21-014</a>
-    <a href="#X21-015">Ricevuta X21-015</a></div>
+    <a class="first" href="#dm-B">Open XML B</a>
+    <a href="#X21-014">Request X21-014</a>
+    <a href="#X21-015">Receipt X21-015</a></div>
     </article></div>
-<div class="disclaimer"><strong>HOLD &nbsp;·&nbsp; Bozza sospesa</strong><span>Se un dato manca, è ambiguo o incoerente, serve un riscontro dell’ingegneria. Nessuna delle due relazioni basta per classificare un elemento come struttura primaria.</span></div>
-<details class="negative-test"><summary><b>Prova di controllo</b> · Una frase errata può superare la verifica XML?</summary>
+<div class="disclaimer"><strong>HOLD &nbsp;·&nbsp; Draft on hold</strong><span>Engineering must resolve any missing, ambiguous or inconsistent data. Neither relationship alone establishes that an item is part of the primary structure.</span></div>
+<details class="negative-test"><summary><b>Negative control</b> · Can incorrect wording pass XML validation?</summary>
     <div class="inset">
-    <p>In una copia di prova del modulo CUSTOM abbiamo sostituito la traversa con l’assieme superiore.</p>
-    <p class="txt"><b class="negative">Frase respinta</b> &nbsp; <q lang="en">The support transfers the cooling pack loads to the next higher assembly (NHA).</q></p>
-    <p>La copia supera lo schema XSD e i controlli strutturali del BREX di default eseguiti. La verifica semantica di S-ATLAS la respinge perché il destinatario dei carichi è la traversa del pavimento. La copia resta fuori dalla CSDB.</p>
-    <p class="txt"><a href="#dm-B">Leggi la frase corretta nel modulo B</a></p>
+    <p>In a test copy of the CUSTOM module we replaced the reference to the floor crossbeam with a reference to the next higher assembly.</p>
+    <p class="txt"><b class="negative">Rejected sentence</b> &nbsp; <q lang="en">The support transfers the cooling pack loads to the next higher assembly (NHA).</q></p>
+    <p>The copy passes XSD validation and the structural checks applied from the default BREX. The S-ATLAS semantic check rejects it because the cabin floor crossbeam receives the loads. The test copy stays outside the CSDB.</p>
+    <p class="txt"><a href="#dm-B">Read the correct statement in module B</a></p>
     </div></details>
 </section>
-<section id="serie"><div class="tag">02 &nbsp; / &nbsp; Ingegneria</div>
-<h2>Il comfort determina quali opzioni sono ammissibili</h2>
-<p>La staffa 597 supera il limite in 16 punti su 31 nella serie STD. Nella serie CUSTOM il maggiore smorzamento del pavimento la rende ammissibile a parità di requisito. La scelta del supporto e la redazione del DM sono decisioni distinte.</p>
-<p>Il limite sul pavimento della cabina è di <b>0,250 m/s² RMS</b>. Si confronta il massimo dell’accelerazione verticale efficace non ponderata sui 31 toni da 45 a 75 Hz. Il margine è il limite meno il valore massimo.</p>
+<section id="serie"><div class="tag">02 &nbsp; / &nbsp; Engineering</div>
+<h2>Comfort determines which options qualify</h2>
+<p>Bracket 597 exceeds the limit at 16 of the 31 points on the STD series. Greater floor damping on the CUSTOM series allows the same bracket to meet the unchanged requirement. Selecting the support and drafting the DM are separate decisions.</p>
+<p>The cabin floor limit is <b>0.250 m/s² RMS</b>. The check uses the highest unweighted vertical RMS acceleration, including the allowance, across 31 tones from 45 to 75 Hz. The margin equals the limit minus that peak.</p>
 <div class="double"><article class="case">
     <h3>STD <span>MSN 001 · 002 · 003</span></h3>
-    <p class="muted">CAB-STD · Smorzamento del pavimento 2.200 N·s/m</p><div class="candidate">
-        <div class="row"><strong>STACK-L · 597</strong><span class="chip bad">Esclusa</span></div>
-        <div class="row"><span><span class="value">0,3881</span> m/s² <small>a 54 Hz</small></span><strong class="negative">FAIL</strong></div>
-        <div class="row muted"><span>Margine −0,1381 m/s²</span><span>16/31 oltre soglia</span></div>
-        <div class="row muted"><span>Staffa da 155,689 g</span><a class="ref" href="#X21-002">X21-002</a></div>
+    <p class="muted">CAB-STD · Floor damping 2,200 N·s/m</p><div class="candidate">
+        <div class="row"><strong>STACK-L · 597</strong><span class="chip bad">Rejected</span></div>
+        <div class="row"><span><span class="value">0.3881</span> m/s² <small>at 54 Hz</small></span><strong class="negative">FAIL</strong></div>
+        <div class="row muted"><span>Margin −0.1381 m/s²</span><span>16/31 above limit</span></div>
+        <div class="row muted"><span>Bracket mass 155.689 g</span><a class="ref" href="#X21-002">X21-002</a></div>
         </div><div class="candidate">
-        <div class="row"><strong>STACK-I · 682</strong><span class="chip good">In bozza</span></div>
-        <div class="row"><span><span class="value">0,1575</span> m/s² <small>a 45 Hz</small></span><strong class="positive">PASS</strong></div>
-        <div class="row muted"><span>Margine +0,0925 m/s²</span><span>0/31 oltre soglia</span></div>
-        <div class="row muted"><span>Staffa da 162,631 g</span><a class="ref" href="#X21-003">X21-003</a></div>
+        <div class="row"><strong>STACK-I · 682</strong><span class="chip good">Draft</span></div>
+        <div class="row"><span><span class="value">0.1575</span> m/s² <small>at 45 Hz</small></span><strong class="positive">PASS</strong></div>
+        <div class="row muted"><span>Margin +0.0925 m/s²</span><span>0/31 above limit</span></div>
+        <div class="row muted"><span>Bracket mass 162.631 g</span><a class="ref" href="#X21-003">X21-003</a></div>
         </div><p class="choice"><b>SIM-2150-682 · SUP-I</b>
-    Solo STACK-I rispetta il limite in tutti i punti valutati.</p>
-    <div class="shortcut"><a href="#xml-STD">Bozze STD</a><a href="#X21-007">Ricevuta X21-007</a></div>
+    Only STACK-I meets the limit at every point assessed.</p>
+    <div class="shortcut"><a href="#xml-STD">STD drafts</a><a href="#X21-007">Receipt X21-007</a></div>
     </article><article class="case new">
     <h3>CUSTOM <span>MSN 004 · 005</span></h3>
-    <p class="muted">CAB-ISO · Smorzamento del pavimento 11.000 N·s/m</p><div class="candidate">
-        <div class="row"><strong>STACK-L · 597</strong><span class="chip good">In bozza</span></div>
-        <div class="row"><span><span class="value">0,2020</span> m/s² <small>a 45 Hz</small></span><strong class="positive">PASS</strong></div>
-        <div class="row muted"><span>Margine +0,0480 m/s²</span><span>0/31 oltre soglia</span></div>
-        <div class="row muted"><span>Staffa da 155,689 g</span><a class="ref" href="#X21-010">X21-010</a></div>
+    <p class="muted">CAB-ISO · Floor damping 11,000 N·s/m</p><div class="candidate">
+        <div class="row"><strong>STACK-L · 597</strong><span class="chip good">Draft</span></div>
+        <div class="row"><span><span class="value">0.2020</span> m/s² <small>at 45 Hz</small></span><strong class="positive">PASS</strong></div>
+        <div class="row muted"><span>Margin +0.0480 m/s²</span><span>0/31 above limit</span></div>
+        <div class="row muted"><span>Bracket mass 155.689 g</span><a class="ref" href="#X21-010">X21-010</a></div>
         </div><div class="candidate">
-        <div class="row"><strong>STACK-I · 682</strong><span class="chip ">Riserva</span></div>
-        <div class="row"><span><span class="value">0,0461</span> m/s² <small>a 45 Hz</small></span><strong class="positive">PASS</strong></div>
-        <div class="row muted"><span>Margine +0,2039 m/s²</span><span>0/31 oltre soglia</span></div>
-        <div class="row muted"><span>Staffa da 162,631 g</span><a class="ref" href="#X21-011">X21-011</a></div>
+        <div class="row"><strong>STACK-I · 682</strong><span class="chip ">Reserve</span></div>
+        <div class="row"><span><span class="value">0.0461</span> m/s² <small>at 45 Hz</small></span><strong class="positive">PASS</strong></div>
+        <div class="row muted"><span>Margin +0.2039 m/s²</span><span>0/31 above limit</span></div>
+        <div class="row muted"><span>Bracket mass 162.631 g</span><a class="ref" href="#X21-011">X21-011</a></div>
         </div><p class="choice"><b>SIM-2150-597 · SUP-L</b>
-    Entrambe le opzioni rispettano il limite. Si sceglie la staffa più leggera.</p>
-    <div class="shortcut"><a href="#xml-CUSTOM">Bozze CUSTOM</a><a href="#X21-015">Ricevuta X21-015</a></div>
+    Both options meet the limit. The lighter bracket is selected.</p>
+    <div class="shortcut"><a href="#xml-CUSTOM">CUSTOM drafts</a><a href="#X21-015">Receipt X21-015</a></div>
     </article></div>
-<p class="muted">REQ-COMF-21-50-001 · rev. 01 &nbsp; / &nbsp; FLOOR-P01-Z &nbsp; / &nbsp; Forza di 5 N RMS con maggiorazione del 10%. La verifica riguarda un singolo punto di misura e una sola metrica. Il codice CAB-ISO identifica l’interfaccia simulata.</p>
+<p class="muted">REQ-COMF-21-50-001 · rev. 01 &nbsp; / &nbsp; FLOOR-P01-Z &nbsp; / &nbsp; Excitation force of 5 N RMS with a 10% allowance. The check covers one measurement point and a single metric. CAB-ISO identifies the simulated interface.</p>
 </section>
-<section id="cldb"><div class="tag">03 &nbsp; / &nbsp; AGES e Common Latent Database</div>
-<h2>Quale evidenza ha riaperto la scelta?</h2>
+<section id="cldb"><div class="tag">03 &nbsp; / &nbsp; AGES and the Common Latent Database</div>
+<h2>What evidence prompted a review?</h2>
 <ol class="steps">
-<li><a class="ref" href="#X21-002">X21-002</a><b>Esclusione</b><span>STACK-L registra un margine di −0,1381 m/s² con CAB-STD. La disposizione <a class="ref" href="#X21-005">X21-005</a> seleziona STACK-I per la bozza STD.</span></li>
-<li><a class="ref" href="#X21-008">X21-008</a><b>Nuova interfaccia</b><span>La richiesta CR-002 riguarda le matricole 004 e 005. CAB-ISO aumenta lo smorzamento del pavimento. Le due alternative restano invariate.</span></li>
-<li><a class="ref" href="#X21-009">X21-009</a><b>Riattivazione</b><span>La CLDB recupera il motivo dell’esclusione di STACK-L e chiede un nuovo calcolo all’ingegneria. Il verdetto STD resta valido per la serie originaria.</span></li>
-<li><a class="ref" href="#X21-010">X21-010</a><b>Nuovo esito</b><span>Con CAB-ISO, il margine di STACK-L sale a +0,0480 m/s². Anche STACK-I supera la verifica in <a class="ref" href="#X21-011">X21-011</a>.</span></li>
-<li><a class="ref" href="#X21-013">X21-013</a><b>Solo redazione</b><span>La disposizione simulata autorizza la bozza CUSTOM. La richiesta <a class="ref" href="#X21-014">X21-014</a> collega il calcolo ai moduli 21-50 e 21-90.</span></li>
+<li><a class="ref" href="#X21-002">X21-002</a><b>Rejection</b><span>STACK-L has a margin of −0.1381 m/s² with CAB-STD. Disposition <a class="ref" href="#X21-005">X21-005</a> selects STACK-I for the STD draft.</span></li>
+<li><a class="ref" href="#X21-008">X21-008</a><b>New interface</b><span>Request CR-002 covers aircraft 004 and 005. CAB-ISO increases floor damping. Both alternatives remain unchanged.</span></li>
+<li><a class="ref" href="#X21-009">X21-009</a><b>Reactivation</b><span>The CLDB retrieves the reason for rejecting STACK-L and asks engineering to repeat the calculation. The STD verdict remains valid for the original series.</span></li>
+<li><a class="ref" href="#X21-010">X21-010</a><b>New result</b><span>With CAB-ISO, the STACK-L margin increases to +0.0480 m/s². STACK-I also passes in <a class="ref" href="#X21-011">X21-011</a>.</span></li>
+<li><a class="ref" href="#X21-013">X21-013</a><b>Drafting only</b><span>The simulated disposition authorises a CUSTOM draft. Request <a class="ref" href="#X21-014">X21-014</a> links the calculation to modules 21-50 and 21-90.</span></li>
 </ol>
-<p class="note"><strong>Perché vince STACK-L?</strong> La regola minimizza la massa della staffa tra le opzioni ammissibili. La 597 pesa 6,942 g in meno della 682. La differenza riguarda la sola staffa. Il bilancio di massa dell’intera installazione resta da valutare.</p>
+<p class="note"><strong>Why select STACK-L?</strong> The rule selects the lightest bracket among the eligible options. Bracket 597 weighs 6.942 g less than bracket 682. This difference covers the bracket alone. The total mass of the installation still needs to be assessed.</p>
 </section>
 <section id="csdb"><div class="tag">04 &nbsp; / &nbsp; Common Source Data Base</div>
-<h2>Bozze S1000D · Issue 6</h2>
-<p>Apri un modulo per leggere il testo e l’XML integrale. Le due bozze 21-50 passano da 000-01 a 000-02. Ciascuna matricola ha una coppia di moduli 21-50 e 21-90 specifica per la sua serie e un modulo 21-20 comune.</p>
+<h2>S1000D drafts · Issue 6</h2>
+<p>Open a module to read its text and full XML. Both 21-50 drafts advance from 000-01 to 000-02. Each aircraft has a pair of 21-50 and 21-90 modules specific to its series and a common 21-20 module.</p>
 <h3 id="xml-STD">STD · MSN 001 · 002 · 003</h3>
-    <div class="fold"><details class="dm"><summary><span class="fileTitle">21-50 · Supporto del pack</span>
-    <span class="muted">Variante A · 000-02</span></summary>
+    <div class="fold"><details class="dm"><summary><span class="fileTitle">21-50 · Cooling pack support</span>
+    <span class="muted">Variant A · 000-02</span></summary>
     <div class="inset" id="dm-A"><span class="filename">current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML</span><span class="hash">SHA-256 · b02ef85d8af31e64dd6733a1ac79f0e924c4e5035475a6b302941ab6c6167cfe</span>
-    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-682 and support SUP-I.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The cooling pack mounting frame is the next higher assembly (NHA) of the support.</p><p lang="en">The support transfers the cooling pack loads to the NHA.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-STD.</p><p lang="en">This combination applies to the STD configuration.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML" aria-label="Sorgente XML 21-50 · Supporto del pack">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-682 and support SUP-I.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The cooling pack mounting frame is the next higher assembly (NHA) of the support.</p><p lang="en">The support transfers the cooling pack loads to the NHA.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-STD.</p><p lang="en">This combination applies to the STD configuration.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML" aria-label="XML source for 21-50 · Cooling pack support">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -294,10 +294,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   &lt;/content&gt;
 &lt;/dmodule&gt;
 </pre>
-    </div></details><details class="dm"><summary><span class="fileTitle">21-90 · Sistema integrato</span>
-    <span class="muted">Variante A · 000-01</span></summary>
+    </div></details><details class="dm"><summary><span class="fileTitle">21-90 · Integrated system</span>
+    <span class="muted">Variant A · 000-01</span></summary>
     <div class="inset"><span class="filename">current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · e0ca0c33c89cbc7536eec36862ec22dfe67f9cf9e28bb6a7a4ad8b27740f59c5</span>
-    <h4 lang="en">Vibration transmission path</h4><p lang="en">The pack transmits vibration through support SUP-I to the cabin structure.</p><p lang="en">The cabin interface CAB-STD dissipates vibration energy.</p><h4 lang="en">Pack interface</h4><p lang="en">The compliant support limits the transmission of pack vibration to the cabin structure.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-90 · Sistema integrato">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <h4 lang="en">Vibration transmission path</h4><p lang="en">The pack transmits vibration through support SUP-I to the cabin structure.</p><p lang="en">The cabin interface CAB-STD dissipates vibration energy.</p><h4 lang="en">Pack interface</h4><p lang="en">The compliant support limits the transmission of pack vibration to the cabin structure.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML" aria-label="XML source for 21-90 · Integrated system">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -374,10 +374,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
 &lt;/dmodule&gt;
 </pre>
     </div></details></div><h3 id="xml-CUSTOM">CUSTOM · MSN 004 · 005</h3>
-    <div class="fold"><details class="dm"><summary><span class="fileTitle">21-50 · Supporto del pack</span>
-    <span class="muted">Variante B · 000-02</span></summary>
+    <div class="fold"><details class="dm"><summary><span class="fileTitle">21-50 · Cooling pack support</span>
+    <span class="muted">Variant B · 000-02</span></summary>
     <div class="inset" id="dm-B"><span class="filename">current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML</span><span class="hash">SHA-256 · f0254806bfda324b7f4c6e6ea4aeef026e158af068edf20984496074136f89e7</span>
-    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-597 and support SUP-L.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The support transfers the cooling pack loads to the cabin floor crossbeam.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-ISO.</p><p lang="en">This combination applies to the CUSTOM configuration.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML" aria-label="Sorgente XML 21-50 · Supporto del pack">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-597 and support SUP-L.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The support transfers the cooling pack loads to the cabin floor crossbeam.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-ISO.</p><p lang="en">This combination applies to the CUSTOM configuration.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML" aria-label="XML source for 21-50 · Cooling pack support">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -448,10 +448,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   &lt;/content&gt;
 &lt;/dmodule&gt;
 </pre>
-    </div></details><details class="dm"><summary><span class="fileTitle">21-90 · Sistema integrato</span>
-    <span class="muted">Variante B · 000-01</span></summary>
+    </div></details><details class="dm"><summary><span class="fileTitle">21-90 · Integrated system</span>
+    <span class="muted">Variant B · 000-01</span></summary>
     <div class="inset"><span class="filename">current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · bf2b6c09dd06f4f9bfca8fcf6109e935e55544a7691a8b1040a7ab4c8730d82b</span>
-    <h4 lang="en">Vibration transmission path</h4><p lang="en">The pack transmits vibration through support SUP-L to the cabin structure.</p><p lang="en">The cabin interface CAB-ISO dissipates vibration energy.</p><h4 lang="en">Cabin interface</h4><p lang="en">An additional damping treatment in the cabin structure limits the floor response to vibration from the pack.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-90 · Sistema integrato">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <h4 lang="en">Vibration transmission path</h4><p lang="en">The pack transmits vibration through support SUP-L to the cabin structure.</p><p lang="en">The cabin interface CAB-ISO dissipates vibration energy.</p><h4 lang="en">Cabin interface</h4><p lang="en">An additional damping treatment in the cabin structure limits the floor response to vibration from the pack.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML" aria-label="XML source for 21-90 · Integrated system">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -527,10 +527,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   &lt;/content&gt;
 &lt;/dmodule&gt;
 </pre>
-    </div></details></div><h3>Moduli comuni e storico</h3><div class="fold"><details class="dm"><summary><span class="fileTitle">21-20 · Distribuzione</span>
-    <span class="muted">Comune alle due serie · 000-01</span></summary>
+    </div></details></div><h3>Common modules and previous versions</h3><div class="fold"><details class="dm"><summary><span class="fileTitle">21-20 · Air distribution</span>
+    <span class="muted">Common to both series · 000-01</span></summary>
     <div class="inset"><span class="filename">current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98</span>
-    <h4 lang="en">Distribution path</h4><p lang="en">The distribution ducts carry conditioned air from the cooling pack to the cabin outlets.</p><p lang="en">The support assembly is outside the air flow path.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-20 · Distribuzione">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <h4 lang="en">Distribution path</h4><p lang="en">The distribution ducts carry conditioned air from the cooling pack to the cabin outlets.</p><p lang="en">The support assembly is outside the air flow path.</p><pre tabindex="0" data-xml="current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML" aria-label="XML source for 21-20 · Air distribution">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -590,10 +590,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   &lt;/content&gt;
 &lt;/dmodule&gt;
 </pre>
-    </div></details><details class="dm"><summary><span class="fileTitle">ACT · Attributi di applicabilità</span>
-    <span class="muted">Tabella comune · 000-01</span></summary>
+    </div></details><details class="dm"><summary><span class="fileTitle">ACT · Applicability attributes</span>
+    <span class="muted">Common table · 000-01</span></summary>
     <div class="inset"><span class="filename">current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML</span><span class="hash">SHA-256 · 9e3c093767803ca90b1cbd69daf0afa71bd1aa8b8e133ac60007649e7ffbf90a</span>
-    <pre tabindex="0" data-xml="current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML" aria-label="Sorgente XML ACT · Attributi di applicabilità">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <pre tabindex="0" data-xml="current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML" aria-label="XML source for ACT · Applicability attributes">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/appliccrossreftable.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -677,10 +677,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   &lt;/content&gt;
 &lt;/dmodule&gt;
 </pre>
-    </div></details><details class="dm"><summary><span class="fileTitle">PCT · Configurazioni di prodotto</span>
-    <span class="muted">Cinque matricole · 000-02</span></summary>
+    </div></details><details class="dm"><summary><span class="fileTitle">PCT · Product configurations</span>
+    <span class="muted">Five serial numbers · 000-02</span></summary>
     <div class="inset"><span class="filename">current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML</span><span class="hash">SHA-256 · 666ab5f9e0cf325b8ca959c265374e5e0b01375ebfd17bead8b891a1d0451bba</span>
-    <pre tabindex="0" data-xml="current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML" aria-label="Sorgente XML PCT · Configurazioni di prodotto">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <pre tabindex="0" data-xml="current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML" aria-label="XML source for PCT · Product configurations">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/prdcrossreftable.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -765,10 +765,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   &lt;/content&gt;
 &lt;/dmodule&gt;
 </pre>
-    </div></details><details class="dm"><summary><span class="fileTitle">PCT · Configurazioni di prodotto</span>
-    <span class="muted">Storico della serie STD · 000-01</span></summary>
+    </div></details><details class="dm"><summary><span class="fileTitle">PCT · Product configurations</span>
+    <span class="muted">STD series history · 000-01</span></summary>
     <div class="inset"><span class="filename">history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML</span><span class="hash">SHA-256 · 904934a97a820247f12da202a86b564664797fe003b20a79d1f4f62466bdac9e</span>
-    <pre tabindex="0" data-xml="history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML" aria-label="Sorgente XML PCT · Configurazioni di prodotto">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <pre tabindex="0" data-xml="history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML" aria-label="XML source for PCT · Product configurations">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/prdcrossreftable.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -841,10 +841,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   &lt;/content&gt;
 &lt;/dmodule&gt;
 </pre>
-    </div></details><details class="dm"><summary><span class="fileTitle">21-50 · Supporto del pack</span>
-    <span class="muted">Bozza precedente A · STD · 000-01</span></summary>
+    </div></details><details class="dm"><summary><span class="fileTitle">21-50 · Cooling pack support</span>
+    <span class="muted">Previous draft A · STD · 000-01</span></summary>
     <div class="inset"><span class="filename">history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · 6ef5d0554767bbc54283ec9548ad3dd8dbbeb92515c6be83da0ad5d696682157</span>
-    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-682 and support SUP-I.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The support transmits the pack loads to the supporting structure.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-STD.</p><p lang="en">This combination applies to the STD configuration.</p><pre tabindex="0" data-xml="history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-50 · Supporto del pack">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-682 and support SUP-I.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The support transmits the pack loads to the supporting structure.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-STD.</p><p lang="en">This combination applies to the STD configuration.</p><pre tabindex="0" data-xml="history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML" aria-label="XML source for 21-50 · Cooling pack support">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -915,10 +915,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   &lt;/content&gt;
 &lt;/dmodule&gt;
 </pre>
-    </div></details><details class="dm"><summary><span class="fileTitle">21-50 · Supporto del pack</span>
-    <span class="muted">Bozza precedente B · CUSTOM · 000-01</span></summary>
+    </div></details><details class="dm"><summary><span class="fileTitle">21-50 · Cooling pack support</span>
+    <span class="muted">Previous draft B · CUSTOM · 000-01</span></summary>
     <div class="inset"><span class="filename">history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML</span><span class="hash">SHA-256 · 42fbc2b6d0fe79b1a4e6ce6ce59506499970c9d40c6930d2adcb23f3eb5113bb</span>
-    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-597 and support SUP-L.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The support transmits the pack loads to the supporting structure.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-ISO.</p><p lang="en">This combination applies to the CUSTOM configuration.</p><pre tabindex="0" data-xml="history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML" aria-label="Sorgente XML 21-50 · Supporto del pack">&lt;?xml version='1.0' encoding='utf-8'?&gt;
+    <h4 lang="en">Support assembly</h4><p lang="en">The cooling pack has bracket SIM-2150-597 and support SUP-L.</p><p lang="en">The bracket has 5 diagonal ribs in five bays.</p><p lang="en">The support transmits the pack loads to the supporting structure.</p><h4 lang="en">Applicable interface</h4><p lang="en">The support connects the pack to the structure at interface CAB-ISO.</p><p lang="en">This combination applies to the CUSTOM configuration.</p><pre tabindex="0" data-xml="history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML" aria-label="XML source for 21-50 · Cooling pack support">&lt;?xml version='1.0' encoding='utf-8'?&gt;
 &lt;dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd"&gt;
   &lt;identAndStatusSection&gt;
     &lt;dmAddress&gt;
@@ -990,16 +990,16 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
 &lt;/dmodule&gt;
 </pre>
     </div></details></div>
-<p class="txt muted">7 file correnti e 3 versioni storiche. L’impronta SHA-256 identifica i byte del file XML originale. Le regole BREX esterne sono richiamate dai moduli. Le bozze richiedono la revisione tecnica prima di qualsiasi rilascio. Tutte le configurazioni e le matricole sono simulate.</p>
+<p class="txt muted">7 current files and 3 previous versions. The SHA-256 hash identifies the exact bytes of the original XML file. The modules reference external BREX rules. The drafts require technical review before release. All configurations and serial numbers are simulated.</p>
 </section>
-<section id="eventi"><div class="tag">05 &nbsp; / &nbsp; Tracciabilità</div>
-<h2>Registro dei 15 eventi</h2>
-<p>Apri una riga per consultare i riferimenti alle fonti, la revisione e le impronte del messaggio. ENG.CM indica la gestione della configurazione e ENG.VV la verifica ingegneristica.</p>
+<section id="eventi"><div class="tag">05 &nbsp; / &nbsp; Traceability</div>
+<h2>Event log · 15 events</h2>
+<p>Expand a row to inspect the source references, revision and message hashes. ENG.CM denotes configuration management and ENG.VV denotes engineering verification.</p>
 <h3>STD</h3><div class="fold">
-<details><summary><span class="fileTitle">X21-001 &nbsp; Richiesta di modifica</span>
+<details><summary><span class="fileTitle">X21-001 &nbsp; Change request</span>
     <span class="muted">ENG.CM → CLDB</span></summary>
-    <div class="inset" id="X21-001"><p class="txt">Eventi precedenti &nbsp; Origine della richiesta</p>
-    <pre tabindex="0" aria-label="Evento X21-001 in JSON" data-event="X21-001">{
+    <div class="inset" id="X21-001"><p class="txt">Preceding events &nbsp; Origin of request</p>
+    <pre tabindex="0" aria-label="Event X21-001 in JSON" data-event="X21-001">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-001",
   "kind": "CHANGE",
@@ -1075,10 +1075,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-002 &nbsp; Valutazione STACK-L</span>
+<details><summary><span class="fileTitle">X21-002 &nbsp; Assessment STACK-L</span>
     <span class="muted">ENG.VV → CLDB</span></summary>
-    <div class="inset" id="X21-002"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-001">X21-001</a></p>
-    <pre tabindex="0" aria-label="Evento X21-002 in JSON" data-event="X21-002">{
+    <div class="inset" id="X21-002"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-001">X21-001</a></p>
+    <pre tabindex="0" aria-label="Event X21-002 in JSON" data-event="X21-002">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-002",
   "kind": "ASSESSMENT",
@@ -1173,10 +1173,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-003 &nbsp; Valutazione STACK-I</span>
+<details><summary><span class="fileTitle">X21-003 &nbsp; Assessment STACK-I</span>
     <span class="muted">ENG.VV → CLDB</span></summary>
-    <div class="inset" id="X21-003"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-001">X21-001</a></p>
-    <pre tabindex="0" aria-label="Evento X21-003 in JSON" data-event="X21-003">{
+    <div class="inset" id="X21-003"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-001">X21-001</a></p>
+    <pre tabindex="0" aria-label="Event X21-003 in JSON" data-event="X21-003">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-003",
   "kind": "ASSESSMENT",
@@ -1271,10 +1271,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-004 &nbsp; Proposta di riesame</span>
+<details><summary><span class="fileTitle">X21-004 &nbsp; Review proposal</span>
     <span class="muted">CLDB → ENG.CM</span></summary>
-    <div class="inset" id="X21-004"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-002">X21-002</a> · <a class="ref" href="#X21-003">X21-003</a></p>
-    <pre tabindex="0" aria-label="Evento X21-004 in JSON" data-event="X21-004">{
+    <div class="inset" id="X21-004"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-002">X21-002</a> · <a class="ref" href="#X21-003">X21-003</a></p>
+    <pre tabindex="0" aria-label="Event X21-004 in JSON" data-event="X21-004">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-004",
   "kind": "REVIEW",
@@ -1360,10 +1360,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-005 &nbsp; Disposizione simulata</span>
+<details><summary><span class="fileTitle">X21-005 &nbsp; Simulated disposition</span>
     <span class="muted">ENG.CM → CLDB</span></summary>
-    <div class="inset" id="X21-005"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-004">X21-004</a></p>
-    <pre tabindex="0" aria-label="Evento X21-005 in JSON" data-event="X21-005">{
+    <div class="inset" id="X21-005"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-004">X21-004</a></p>
+    <pre tabindex="0" aria-label="Event X21-005 in JSON" data-event="X21-005">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-005",
   "kind": "DISPOSITION",
@@ -1451,10 +1451,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-006 &nbsp; Richiesta di bozza</span>
+<details><summary><span class="fileTitle">X21-006 &nbsp; Draft request</span>
     <span class="muted">ENG.CM → CSDB</span></summary>
-    <div class="inset" id="X21-006"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-005">X21-005</a> · <a class="ref" href="#X21-003">X21-003</a></p>
-    <pre tabindex="0" aria-label="Evento X21-006 in JSON" data-event="X21-006">{
+    <div class="inset" id="X21-006"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-005">X21-005</a> · <a class="ref" href="#X21-003">X21-003</a></p>
+    <pre tabindex="0" aria-label="Event X21-006 in JSON" data-event="X21-006">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-006",
   "kind": "DRAFT_REQUEST",
@@ -1579,10 +1579,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-007 &nbsp; Ricevuta delle bozze</span>
+<details><summary><span class="fileTitle">X21-007 &nbsp; Draft receipt</span>
     <span class="muted">CSDB → CLDB</span></summary>
-    <div class="inset" id="X21-007"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-006">X21-006</a></p>
-    <pre tabindex="0" aria-label="Evento X21-007 in JSON" data-event="X21-007">{
+    <div class="inset" id="X21-007"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-006">X21-006</a></p>
+    <pre tabindex="0" aria-label="Event X21-007 in JSON" data-event="X21-007">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-007",
   "kind": "RECEIPT",
@@ -1699,10 +1699,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
 }</pre></div></details>
 </div>
 <h3>CUSTOM</h3><div class="fold">
-<details><summary><span class="fileTitle">X21-008 &nbsp; Richiesta di modifica</span>
+<details><summary><span class="fileTitle">X21-008 &nbsp; Change request</span>
     <span class="muted">ENG.CM → CLDB</span></summary>
-    <div class="inset" id="X21-008"><p class="txt">Eventi precedenti &nbsp; Origine della richiesta</p>
-    <pre tabindex="0" aria-label="Evento X21-008 in JSON" data-event="X21-008">{
+    <div class="inset" id="X21-008"><p class="txt">Preceding events &nbsp; Origin of request</p>
+    <pre tabindex="0" aria-label="Event X21-008 in JSON" data-event="X21-008">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-008",
   "kind": "CHANGE",
@@ -1777,10 +1777,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-009 &nbsp; Riattivazione di STACK-L</span>
+<details><summary><span class="fileTitle">X21-009 &nbsp; Reactivation of STACK-L</span>
     <span class="muted">CLDB → ENG.VV</span></summary>
-    <div class="inset" id="X21-009"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-008">X21-008</a> · <a class="ref" href="#X21-002">X21-002</a> · <a class="ref" href="#X21-005">X21-005</a></p>
-    <pre tabindex="0" aria-label="Evento X21-009 in JSON" data-event="X21-009">{
+    <div class="inset" id="X21-009"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-008">X21-008</a> · <a class="ref" href="#X21-002">X21-002</a> · <a class="ref" href="#X21-005">X21-005</a></p>
+    <pre tabindex="0" aria-label="Event X21-009 in JSON" data-event="X21-009">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-009",
   "kind": "REACTIVATION",
@@ -1872,10 +1872,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-010 &nbsp; Valutazione STACK-L</span>
+<details><summary><span class="fileTitle">X21-010 &nbsp; Assessment STACK-L</span>
     <span class="muted">ENG.VV → CLDB</span></summary>
-    <div class="inset" id="X21-010"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-009">X21-009</a></p>
-    <pre tabindex="0" aria-label="Evento X21-010 in JSON" data-event="X21-010">{
+    <div class="inset" id="X21-010"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-009">X21-009</a></p>
+    <pre tabindex="0" aria-label="Event X21-010 in JSON" data-event="X21-010">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-010",
   "kind": "ASSESSMENT",
@@ -1969,10 +1969,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-011 &nbsp; Valutazione STACK-I</span>
+<details><summary><span class="fileTitle">X21-011 &nbsp; Assessment STACK-I</span>
     <span class="muted">ENG.VV → CLDB</span></summary>
-    <div class="inset" id="X21-011"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-008">X21-008</a></p>
-    <pre tabindex="0" aria-label="Evento X21-011 in JSON" data-event="X21-011">{
+    <div class="inset" id="X21-011"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-008">X21-008</a></p>
+    <pre tabindex="0" aria-label="Event X21-011 in JSON" data-event="X21-011">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-011",
   "kind": "ASSESSMENT",
@@ -2066,10 +2066,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-012 &nbsp; Proposta di riesame</span>
+<details><summary><span class="fileTitle">X21-012 &nbsp; Review proposal</span>
     <span class="muted">CLDB → ENG.CM</span></summary>
-    <div class="inset" id="X21-012"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-010">X21-010</a> · <a class="ref" href="#X21-011">X21-011</a></p>
-    <pre tabindex="0" aria-label="Evento X21-012 in JSON" data-event="X21-012">{
+    <div class="inset" id="X21-012"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-010">X21-010</a> · <a class="ref" href="#X21-011">X21-011</a></p>
+    <pre tabindex="0" aria-label="Event X21-012 in JSON" data-event="X21-012">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-012",
   "kind": "REVIEW",
@@ -2155,10 +2155,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-013 &nbsp; Disposizione simulata</span>
+<details><summary><span class="fileTitle">X21-013 &nbsp; Simulated disposition</span>
     <span class="muted">ENG.CM → CLDB</span></summary>
-    <div class="inset" id="X21-013"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-012">X21-012</a></p>
-    <pre tabindex="0" aria-label="Evento X21-013 in JSON" data-event="X21-013">{
+    <div class="inset" id="X21-013"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-012">X21-012</a></p>
+    <pre tabindex="0" aria-label="Event X21-013 in JSON" data-event="X21-013">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-013",
   "kind": "DISPOSITION",
@@ -2243,10 +2243,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-014 &nbsp; Richiesta di bozza</span>
+<details><summary><span class="fileTitle">X21-014 &nbsp; Draft request</span>
     <span class="muted">ENG.CM → CSDB</span></summary>
-    <div class="inset" id="X21-014"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-013">X21-013</a> · <a class="ref" href="#X21-010">X21-010</a></p>
-    <pre tabindex="0" aria-label="Evento X21-014 in JSON" data-event="X21-014">{
+    <div class="inset" id="X21-014"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-013">X21-013</a> · <a class="ref" href="#X21-010">X21-010</a></p>
+    <pre tabindex="0" aria-label="Event X21-014 in JSON" data-event="X21-014">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-014",
   "kind": "DRAFT_REQUEST",
@@ -2369,10 +2369,10 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   ],
   "write_back": false
 }</pre></div></details>
-<details><summary><span class="fileTitle">X21-015 &nbsp; Ricevuta delle bozze</span>
+<details><summary><span class="fileTitle">X21-015 &nbsp; Draft receipt</span>
     <span class="muted">CSDB → CLDB</span></summary>
-    <div class="inset" id="X21-015"><p class="txt">Eventi precedenti &nbsp; <a class="ref" href="#X21-014">X21-014</a></p>
-    <pre tabindex="0" aria-label="Evento X21-015 in JSON" data-event="X21-015">{
+    <div class="inset" id="X21-015"><p class="txt">Preceding events &nbsp; <a class="ref" href="#X21-014">X21-014</a></p>
+    <pre tabindex="0" aria-label="Event X21-015 in JSON" data-event="X21-015">{
   "contract": "S-ATLAS/X21/0.2.0",
   "id": "X21-015",
   "kind": "RECEIPT",
@@ -2499,5 +2499,5 @@ footer{padding:20px 0 35px;border-top:1px solid var(--line);display:flex;gap:8px
   "write_back": false
 }</pre></div></details>
 </div>
-</section><footer><span>S-ATLAS/X21/0.2.0 &nbsp; · &nbsp; 124 punti di calcolo &nbsp; · &nbsp; Uso dimostrativo</span>
-<a href="#inizio">Torna all’inizio ↑</a></footer></div></main></body></html>
+</section><footer><span>S-ATLAS/X21/0.2.0 &nbsp; · &nbsp; 124 calculation points &nbsp; · &nbsp; Demonstration only</span>
+<a href="#inizio">Back to top ↑</a></footer></div></main></body></html>

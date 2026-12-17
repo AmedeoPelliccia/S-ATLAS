@@ -1,19 +1,19 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../docs/CLDB.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../docs/CLDB.md)
 
-# Modello SQLite
+# SQLite model
 
 `AMPEL360/CLDB-SQL`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../docs/CLDB.md)
+[Open the full document](../../../docs/CLDB.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → si riproduce con → [Riproduzione della CLDB](SQL-GUIDE.md) · `SQL-GUIDE`
-- Qui → indicizza → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → can be reproduced with → [Reproducing the CLDB study](SQL-GUIDE.md) · `SQL-GUIDE`
+- This node → indexes → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
-- [Schema e validazione CLDB](../report/REPORT-CLDB.md) → illustra → Qui · `REPORT-CLDB`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`
+- [CLDB schema and validation](../report/REPORT-CLDB.md) → illustrates → This node · `REPORT-CLDB`

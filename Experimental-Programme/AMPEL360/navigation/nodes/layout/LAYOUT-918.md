@@ -1,41 +1,41 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/cldb/reports/assessments.csv)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/cldb/reports/assessments.csv)
 
-# Staffa 918 · G1
+# Bracket 918 · G1
 
 `AMPEL360/LAYOUT-918`
 
-A dominata · B dominata · C sul fronte
+A dominated · B dominated · C on the front
 
-### Geometria G1
+### G1 layout
 
-`0110100111` da R01 a R10. Nervature presenti: R02, R03, R05, R08, R09, R10. Massa **161,016 g**. Indice di costo **190,034**.
+`0110100111` from R01 to R10. Ribs present · R02, R03, R05, R08, R09, R10. Mass **161.016 g**. Cost index **190.034**.
 
-### Risposte e giudizi
+### Responses and assessments
 
-| Caso | Esito | Freccia (mm) | Margine (mm) | Tensione (MPa) | Varchi ostruiti | Vincoli violati |
+| Case | Result | Tip deflection (mm) | Margin (mm) | Nominal stress (MPa) | Blocked openings | Violated constraints |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | Dominata | 0,47198239 | 0,07801761 | 85,11229 | 0 | — |
-| B | Dominata | 0,47198239 | 0,17801761 | 85,11229 | 0 | — |
-| C | Sul fronte | 0,54277975 | 0,00722025 | 97,87913 | 0 | — |
+| A | Dominated | 0.47198239 | 0.07801761 | 85.11229 | 0 | — |
+| B | Dominated | 0.47198239 | 0.17801761 | 85.11229 | 0 | — |
+| C | On the front | 0.54277975 | 0.00722025 | 97.87913 | 0 | — |
 
-Il margine è il limite di freccia meno la risposta. B cambia la soglia di A. C aumenta i carichi di A del 15%. Studio statico sintetico, senza approvazione di prodotto.
+The margin is the deflection limit minus the calculated tip deflection. B revises the limit used in A. C increases the loads in A by 15%. This synthetic static study confers no product approval.
 
-### Carichi proporzionali
+### Proportional loading
 
-**Fronte di Pareto** · `(1,1296824037349191 ; 1,15]`. Dominatori in A: 24. L’ultima geometria dominante è la 409. Al limite inferiore è ancora ammissibile. La candidata entra nel fronte solo oltre quel valore. L’intervallo vale per λ da 1 a 1,15, con i vincoli di A. Gli estremi tra parentesi quadre sono inclusi.
+**Pareto interval** · `(1.1296824037349191, 1.15]`. Number of layouts that dominate this candidate in A · 24. Layout 409 is the last to dominate the candidate. It remains feasible at the lower bound. The candidate joins the front only above that bound. The interval applies to load factors λ from 1 to 1.15 under the constraints of A. Square brackets indicate inclusive bounds.
 
-### Impronte SHA-256 delle risposte
+### SHA-256 hashes of the responses
 
-- A e B · `125ed8fcf13196add6707dada424f308b3dbb825d67a23c8e82420671270e7c7`
+- A and B · `125ed8fcf13196add6707dada424f308b3dbb825d67a23c8e82420671270e7c7`
 - C · `952e476f435dae0885855de4cdf23a33c259c1adfe2126b26f4098641f3f6d87`
 
-## In uscita
+## Outgoing relationships
 
-- Qui → appartiene a → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
-- Qui → ha come ultimo dominatore → [Staffa 409 · G1](LAYOUT-409.md) · `LAYOUT-409`
+- This node → belongs to → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → has as its last dominating layout → [Bracket 409 · G1](LAYOUT-409.md) · `LAYOUT-409`
 
-## In ingresso
+## Incoming relationships
 
-- [Scenario C · Carichi maggiorati del 15%](../scenario/SCENARIO-C.md) → include nel fronte → Qui · `SCENARIO-C`
-- [Staffa 870 · G1](LAYOUT-870.md) → ha come ultimo dominatore → Qui · `LAYOUT-870`
-- [Staffa 873 · G1](LAYOUT-873.md) → ha come ultimo dominatore → Qui · `LAYOUT-873`
+- [Scenario C · 15% higher loads](../scenario/SCENARIO-C.md) → includes on the front → This node · `SCENARIO-C`
+- [Bracket 870 · G1](LAYOUT-870.md) → has as its last dominating layout → This node · `LAYOUT-870`
+- [Bracket 873 · G1](LAYOUT-873.md) → has as its last dominating layout → This node · `LAYOUT-873`

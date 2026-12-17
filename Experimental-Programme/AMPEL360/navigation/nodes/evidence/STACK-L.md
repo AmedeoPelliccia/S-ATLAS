@@ -1,29 +1,29 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/sources/stack_L.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/sources/stack_L.json)
 
-# STACK-L · Staffa 597
+# STACK-L · Bracket 597
 
 `AMPEL360/STACK-L`
 
-Massa della staffa 155.689 g · Supporto SUP-L.
+Bracket mass 155.689 g · Support SUP-L.
 
-| Ordine | Modifica | Da | A |
+| Order | Change | From | To |
 | --- | --- | --- | --- |
 | 1 | MOD-2150-L1 | SIM-2150-BASE | SIM-2150-597 |
 | 2 | MOD-2150-L2 | SUP-BASE | SUP-L |
 
-Rigidezza del supporto 1.4e+06 N/m. Smorzamento 850 N·s/m.
+Support stiffness 1.4e+06 N/m. Damping 850 N·s/m.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → integra → [Staffa 597 · G1](../layout/LAYOUT-597.md) · `LAYOUT-597`
-- Qui → include → [SUP-L · CUSTOM](SUP-L.md) · `SUP-L`
-- Qui → modifica → [Configurazione iniziale del pack](PACK-REF-00.md) · `PACK-REF-00`
+- This node → incorporates → [Bracket 597 · G1](../layout/LAYOUT-597.md) · `LAYOUT-597`
+- This node → includes → [SUP-L · CUSTOM](SUP-L.md) · `SUP-L`
+- This node → changes → [Initial cooling pack configuration](PACK-REF-00.md) · `PACK-REF-00`
 
-## In ingresso
+## Incoming relationships
 
-- [Decisione di configurazione · STACK-L](SIM-CM-CUSTOM.md) → seleziona → Qui · `SIM-CM-CUSTOM`
-- [Decisione di configurazione · STACK-I](SIM-CM-STD.md) → respinge → Qui · `SIM-CM-STD`
-- [STD · STACK-L · FAIL](../event/X21-002.md) → valuta → Qui · `X21-002`
-- [CUSTOM · Riattivazione di STACK-L](../event/X21-009.md) → recupera → Qui · `X21-009`
-- [CUSTOM · STACK-L · PASS](../event/X21-010.md) → valuta → Qui · `X21-010`
-- [CUSTOM · Confronto delle alternative](../event/X21-012.md) → raccomanda → Qui · `X21-012`
+- [Configuration decision · STACK-L](SIM-CM-CUSTOM.md) → selects → This node · `SIM-CM-CUSTOM`
+- [Configuration decision · STACK-I](SIM-CM-STD.md) → rejects → This node · `SIM-CM-STD`
+- [STD · STACK-L · FAIL](../event/X21-002.md) → assesses → This node · `X21-002`
+- [CUSTOM · Reactivation of STACK-L](../event/X21-009.md) → retrieves → This node · `X21-009`
+- [CUSTOM · STACK-L · PASS](../event/X21-010.md) → assesses → This node · `X21-010`
+- [CUSTOM · Comparison of alternatives](../event/X21-012.md) → recommends → This node · `X21-012`

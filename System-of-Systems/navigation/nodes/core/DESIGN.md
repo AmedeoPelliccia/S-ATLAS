@@ -1,19 +1,19 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Definizione del prodotto
+# Product definition
 
 `core/DESIGN`
 
-Il modello di progetto identifica componenti, occorrenze installate e relazioni di assemblaggio.
+The design model identifies components, installed occurrences and assembly relationships.
 
-La classificazione funzionale e la distinta di prodotto possono incrociarsi in più punti. Tenere separati i riferimenti di funzione, disegno, occorrenza e revisione. Una relazione di montaggio da sola non prova un percorso di carico.
+The functional classification and the bill of materials may intersect at several points. Keep separate references for the function, drawing, occurrence and revision. An assembly relationship alone does not establish a load path.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → alimenta → [Calcolo](ANALYSIS.md) · `ANALYSIS`
-- Qui → specifica → [Produzione](PRODUCTION.md) · `PRODUCTION`
+- This node → provides inputs to → [Engineering analysis](ANALYSIS.md) · `ANALYSIS`
+- This node → specifies the product for → [Production](PRODUCTION.md) · `PRODUCTION`
 
-## In ingresso
+## Incoming relationships
 
-- [Fonti autorevoli](SSOT.md) → identifica → Qui · `SSOT`
-- [Requisito](REQ.md) → orienta → Qui · `REQ`
+- [Authoritative sources](SSOT.md) → identifies → This node · `SSOT`
+- [Requirement](REQ.md) → guides → This node · `REQ`

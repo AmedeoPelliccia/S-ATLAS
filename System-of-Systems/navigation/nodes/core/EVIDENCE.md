@@ -1,19 +1,19 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Evidenze
+# Evidence
 
 `core/EVIDENCE`
 
-Ogni conclusione deve indicare quali prove la sostengono, per quali configurazioni e con quale incertezza.
+Every conclusion must identify its supporting evidence, the configurations it covers and the associated uncertainty.
 
-Un hash permette di rilevare cambiamenti dei byte rispetto a un riferimento. Restano da verificare la provenienza, l’autorità, la copertura e la validità tecnica della prova.
+A hash comparison can detect changes to the bytes of a reference file. You must still check the provenance, authority, coverage and technical validity of the evidence.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → sostiene → [Conformità](COMPLIANCE.md) · `COMPLIANCE`
-- Qui → è indicizzata in → [CLDB](CLDB.md) · `CLDB`
+- This node → supports → [Compliance](COMPLIANCE.md) · `COMPLIANCE`
+- This node → is indexed in → [CLDB](CLDB.md) · `CLDB`
 
-## In ingresso
+## Incoming relationships
 
-- [Verifica e validazione](VV.md) → documenta → Qui · `VV`
-- [Contratto di scambio](CONTRACT.md) → richiede → Qui · `CONTRACT`
+- [Verification and validation](VV.md) → documents → This node · `VV`
+- [Exchange contract](CONTRACT.md) → requires → This node · `CONTRACT`

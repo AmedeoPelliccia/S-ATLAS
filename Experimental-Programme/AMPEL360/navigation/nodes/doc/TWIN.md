@@ -1,18 +1,18 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../docs/DIGITAL_TWIN_ALIGNMENT.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../docs/DIGITAL_TWIN_ALIGNMENT.md)
 
-# Gemello digitale
+# Digital twin
 
 `AMPEL360/TWIN`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../docs/DIGITAL_TWIN_ALIGNMENT.md)
+[Open the full document](../../../docs/DIGITAL_TWIN_ALIGNMENT.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → valuta → [Stima di potenza e umidità in ingresso](HUMIDITY.md) · `HUMIDITY`
-- Qui → informa → [Ottimizzazione e sostenibilità](MDO.md) · `MDO`
+- This node → assesses → [Power estimation and inlet humidity](HUMIDITY.md) · `HUMIDITY`
+- This node → informs → [Optimisation and sustainability](MDO.md) · `MDO`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`

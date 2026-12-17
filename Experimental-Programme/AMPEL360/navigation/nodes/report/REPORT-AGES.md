@@ -1,18 +1,18 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../docs/S-ATLAS_21-50_AGES.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../docs/S-ATLAS_21-50_AGES.md)
 
-# Staffa del pack
+# Cooling pack bracket
 
 `AMPEL360/REPORT-AGES`
 
-Ottimizzazione, simulazione QAOA e memoria AGES.
+Optimisation, QAOA simulation and AGES memory.
 
-[Apri il documento integrale](../../../docs/S-ATLAS_21-50_AGES.md)
+[Open the full document](../../../docs/S-ATLAS_21-50_AGES.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → confronta → [QAOA e confronto classico](../doc/QAOA.md) · `QAOA`
+- This node → compares → [QAOA and classical optimisation](../doc/QAOA.md) · `QAOA`
 
-## In ingresso
+## Incoming relationships
 
-- [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) → rimanda a → Qui · `FAMILY-G1`
-- [Rapporti tecnici](../doc/REPORTS.md) → include → Qui · `REPORTS`
+- [G1 · Cooling pack bracket](../family/FAMILY-G1.md) → refers to → This node · `FAMILY-G1`
+- [Technical reports](../doc/REPORTS.md) → includes → This node · `REPORTS`

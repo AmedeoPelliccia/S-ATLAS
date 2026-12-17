@@ -1,17 +1,17 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Sostenibilità
+# Sustainability
 
 `core/SUSTAIN`
 
-Un’informazione recuperata può cambiare una scelta. Il beneficio va dimostrato rispetto a un riferimento comparabile.
+Recovered information can change a decision. Demonstrate any benefit against a comparable baseline.
 
-Confrontare servizio, missione, carico utile, sicurezza e perimetro di ciclo di vita equivalenti. Distinguere massa, energia, emissioni e costo. Includere il costo del calcolo, della produzione, della manutenzione e delle prove.
+Use equivalent service, mission, payload, safety and lifecycle boundaries in each comparison. Report mass, energy, emissions and cost separately. Include the costs of computing, production, maintenance and testing.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → misura gli esiti → [S-ATLAS](S-ATLAS.md) · `S-ATLAS`
+- This node → measures the outcomes of → [S-ATLAS](S-ATLAS.md) · `S-ATLAS`
 
-## In ingresso
+## Incoming relationships
 
-- [Decisione autorizzata](DECISION.md) → richiede confronto → Qui · `DECISION`
+- [Authorised decision](DECISION.md) → requires a comparison of → This node · `DECISION`

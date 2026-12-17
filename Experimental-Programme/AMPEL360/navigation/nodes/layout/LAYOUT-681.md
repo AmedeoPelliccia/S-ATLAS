@@ -1,40 +1,40 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/cldb/reports/assessments.csv)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/cldb/reports/assessments.csv)
 
-# Staffa 681 · G1
+# Bracket 681 · G1
 
 `AMPEL360/LAYOUT-681`
 
-A sul fronte · B sul fronte · C esclusa
+A on the front · B on the front · C rejected
 
-### Geometria G1
+### G1 layout
 
-`1001010101` da R01 a R10. Nervature presenti: R01, R04, R06, R08, R10. Massa **160,744 g**. Indice di costo **157,857**.
+`1001010101` from R01 to R10. Ribs present · R01, R04, R06, R08, R10. Mass **160.744 g**. Cost index **157.857**.
 
-### Risposte e giudizi
+### Responses and assessments
 
-| Caso | Esito | Freccia (mm) | Margine (mm) | Tensione (MPa) | Varchi ostruiti | Vincoli violati |
+| Case | Result | Tip deflection (mm) | Margin (mm) | Nominal stress (MPa) | Blocked openings | Violated constraints |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | Sul fronte | 0,52665913 | 0,02334087 | 88,46503 | 0 | — |
-| B | Sul fronte | 0,52665913 | 0,12334087 | 88,46503 | 0 | — |
-| C | Esclusa | 0,60565800 | -0,05565800 | 101,73478 | 0 | freccia |
+| A | On the front | 0.52665913 | 0.02334087 | 88.46503 | 0 | — |
+| B | On the front | 0.52665913 | 0.12334087 | 88.46503 | 0 | — |
+| C | Rejected | 0.60565800 | -0.05565800 | 101.73478 | 0 | tip deflection |
 
-Il margine è il limite di freccia meno la risposta. B cambia la soglia di A. C aumenta i carichi di A del 15%. Studio statico sintetico, senza approvazione di prodotto.
+The margin is the deflection limit minus the calculated tip deflection. B revises the limit used in A. C increases the loads in A by 15%. This synthetic static study confers no product approval.
 
-### Carichi proporzionali
+### Proportional loading
 
-**Fronte di Pareto** · `[1 ; 1,0443187408170502]`. Dominatori in A: 0. L’intervallo vale per λ da 1 a 1,15, con i vincoli di A. Gli estremi tra parentesi quadre sono inclusi.
+**Pareto interval** · `[1, 1.0443187408170502]`. Number of layouts that dominate this candidate in A · 0. The interval applies to load factors λ from 1 to 1.15 under the constraints of A. Square brackets indicate inclusive bounds.
 
-### Impronte SHA-256 delle risposte
+### SHA-256 hashes of the responses
 
-- A e B · `83ac2f9414a9111f30db873b2658f9e2887c864101d18f4ef88316f8114c1860`
+- A and B · `83ac2f9414a9111f30db873b2658f9e2887c864101d18f4ef88316f8114c1860`
 - C · `a7551877eb1d0a17b6c10b8396d514c2a1e08b3b6ec372cbf94cd72c6079e6fc`
 
-## In uscita
+## Outgoing relationships
 
-- Qui → appartiene a → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → belongs to → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
 
-## In ingresso
+## Incoming relationships
 
-- [Scenario A · Riferimento](../scenario/SCENARIO-A.md) → include nel fronte → Qui · `SCENARIO-A`
-- [Scenario B · Soglia di freccia più alta](../scenario/SCENARIO-B.md) → include nel fronte → Qui · `SCENARIO-B`
-- [Staffa 678 · G1](LAYOUT-678.md) → ha come ultimo dominatore → Qui · `LAYOUT-678`
+- [Scenario A · Reference](../scenario/SCENARIO-A.md) → includes on the front → This node · `SCENARIO-A`
+- [Scenario B · Higher deflection limit](../scenario/SCENARIO-B.md) → includes on the front → This node · `SCENARIO-B`
+- [Bracket 678 · G1](LAYOUT-678.md) → has as its last dominating layout → This node · `LAYOUT-678`
