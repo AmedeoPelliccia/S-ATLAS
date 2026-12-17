@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21-50 · Cooling pack bracket | S-ATLAS WD05</title>
+<style>
+:root{--ink:#172e42;--navy:#11293c;--teal:#086762;--ice:#e6f4f1;--mute:#52687a;--line:#d5dfe3;--paper:#f0f3f5;--amber:#884510}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.48 "Segoe UI",Arial,sans-serif}
+button,input,select{font:inherit;color:inherit;min-width:0}
+button,select{cursor:pointer}
+button{border:0;background:transparent;text-align:left;padding:0}
+:focus-visible{outline:3px solid #d38b39;outline-offset:-3px}
+a,button,input,select{-webkit-tap-highlight-color:transparent}
+header{background:var(--navy);color:white;border-top:4px solid #41bcac}
+.wrap{width:min(1520px,96%);margin:auto}
+.head,.brand,.bar,.spread,.tags,.route{display:flex;align-items:center;gap:12px}
+.head,.spread{justify-content:space-between}
+.head{padding:21px 0}
+.brand svg{flex-shrink:0}
+.eyebrow,.label,.th{font-weight:700;font-size:11px;letter-spacing:1.35px;text-transform:uppercase}
+.eyebrow{color:#8edcd3}
+.label,.th,.small{color:var(--mute)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(21px,2.2vw,29px);letter-spacing:-.7px;line-height:1.28;margin-top:3px}
+h2{font-size:21px;line-height:1.3;letter-spacing:-.38px}
+h3{font-size:17px}
+.small,footer{font-size:13px}
+#counts{text-align:right;font-size:14px;color:#dfebf1}
+#counts b{display:block;color:white}
+.bar{margin:12px auto 16px;flex-wrap:wrap}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:13px;color:var(--mute);padding-top:14px}
+.key b{color:var(--teal)}
+input,select,.clear,.jump{background:white;border:1px solid #c5d2d7;border-radius:6px;padding:10px 13px}
+input{width:100%;flex:1}
+select{max-width:100%}
+.clear,.jump{font-weight:600;color:var(--teal)}
+.jump{display:none}
+.clear:hover,.jump:hover{background:var(--ice)}
+main{display:grid;grid-template-columns:clamp(255px,23vw,333px) minmax(0,1fr);gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 2px 3px #1c344509}
+aside{position:sticky;top:10px;min-width:0}
+aside .spread{padding:14px 15px}
+#rail{max-height:calc(100vh - 128px);overflow-y:scroll;scrollbar-color:#81979f #eef2f4;scrollbar-gutter:stable;border-top:1px solid var(--line);border-radius:0 0 10px 10px}
+#rail::-webkit-scrollbar{width:12px}
+#rail::-webkit-scrollbar-thumb{background:#81979f;border-radius:6px;border:2px solid #eef2f4}
+#rail::-webkit-scrollbar-track{background:#eef2f4}
+.item{display:block;width:100%;padding:13px 15px 15px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.item .spread{padding:0 0 5px}
+.item:last-child{border:0}
+.item:hover,.row:hover{background:#f1f8f8}
+.item[aria-current=true],.row[aria-pressed=true]{background:var(--ice);box-shadow:inset 4px 0 var(--teal)}
+.num,code,.chip,.tag{font-family:Consolas,"Courier New",monospace}
+.num{font-size:12px;color:var(--mute)}
+.tag{color:var(--teal);font-weight:bold;font-size:14px}
+.tag.warn,.status.warn{color:var(--amber);background:#fff0d9}
+.item p{font-size:14px;line-height:1.38}
+.status{background:var(--ice);border-radius:4px;color:var(--teal);padding:4px 9px;font-size:12px;font-weight:700;letter-spacing:1px}
+#stageCard,#asset{padding:21px}
+#stageCard{border-bottom:1px solid var(--line)}
+#stageCard h2{margin:8px 0 5px}
+#stageCard .tag{font-size:16px}
+code,.break{overflow-wrap:anywhere;white-space:normal}
+code{font-size:13px}
+.cep{display:block;color:var(--teal);font-size:15px;font-weight:700}
+.pair{display:grid;grid-template-columns:1fr 1.4fr;gap:20px;margin-top:15px}
+.pair .label,#asset .label{display:block;margin-bottom:4px}
+#stageCard .pair p,#asset p{font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.75fr) 54px 43px;align-items:center;gap:12px;padding:10px 20px}
+.th{background:#f5f8fa;font-size:10px}
+.row{width:100%;border-top:1px solid var(--line);padding-top:13px;padding-bottom:13px}
+.row b{display:block;font-size:14px;margin-bottom:3px}
+.row .cam{display:block;color:var(--mute)}
+.row[aria-pressed=true] .num{color:var(--teal);font-weight:bold}
+.chip{display:inline-block;background:#ebeff3;padding:3px 7px;font-size:13px;font-weight:bold;border-radius:4px;text-align:center;justify-self:start}
+.row[aria-pressed=true] .chip{background:var(--teal);color:white}
+#asset{margin-top:16px;border-top:3px solid var(--teal)}
+#asset h3{margin:5px 0}
+.data{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:17px 0}
+.data>div{background:#f3f6f7;border-radius:5px;padding:11px;font-size:14px}
+.note{border-left:3px solid #d3913f;padding:8px 12px;margin:12px 0;background:#fff6e8}
+.links{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.tags{flex-wrap:wrap;gap:7px;margin-top:6px}
+.follow{display:inline-block;border:1px solid #c1d5d6;padding:6px 10px;color:var(--teal);border-radius:4px;font-size:13px;background:#fff}
+.follow:hover,.follow[aria-current=true]{color:white;background:var(--teal)}
+footer{color:var(--mute);padding:20px 2px 24px}
+footer b{color:var(--ink)}
+.empty{padding:24px;color:var(--mute)}
+[hidden]{display:none!important}
+#detail,#asset,#find{scroll-margin:12px}
+@media(min-width:1250px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,2fr) 65px 50px}.row .num,.row code{font-size:14px}}
+@media(max-width:940px){main{grid-template-columns:230px minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr) 41px 30px;gap:5px 10px}.row>.num{grid-column:1/-1}.th{display:none}.pair{grid-template-columns:1fr;gap:9px}.data{grid-template-columns:1fr 1fr}.data>div:first-child{grid-column:1/-1}}
+@media(max-width:760px){.wrap{width:93%}.head{display:block;padding:16px 0}.brand svg{display:none}#counts{text-align:left;margin-top:8px;font-size:12px}#counts b{display:inline;margin-right:6px}.bar{gap:7px;margin:12px auto}.bar input{flex-basis:100%}select{flex:1}main{display:block}aside{position:static;margin-bottom:14px}#rail{max-height:240px}#stageCard,#asset{padding:16px}.grid{padding:11px 15px}.jump{display:inline;padding:5px 9px;font-size:12px}.route{gap:6px;flex-wrap:wrap}.spread{flex-wrap:wrap}.data{grid-template-columns:1fr}.data>div:first-child{grid-column:auto}.row>b,.row>span{min-width:0}.row .cam{font-size:12px}h2{font-size:19px}}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid #becfd5;margin:12px auto;gap:4px}
+.tabs button{font-weight:600;color:var(--mute);padding:10px 15px;border-bottom:3px solid transparent}
+.tabs button[aria-pressed=true]{color:var(--teal);border-color:var(--teal)}
+.tabs button:hover{background:#e5efee}
+.tabs .small{margin-left:auto;align-self:center}
+#journal,#assurance{scroll-margin:10px}
+#journal{grid-template-columns:clamp(280px,26vw,370px) minmax(0,1fr)}
+#assurance{display:block}
+.digest{background:#f0f5f7;border-radius:6px;padding:12px;margin:9px auto;min-width:0}
+.digest code{display:block;margin-top:3px;letter-spacing:.1px}
+.digest .label{font-size:10px}
+.audit-box{padding:21px;overflow-wrap:anywhere;scroll-margin:12px}
+.audit-box h2,.audit-box h3{margin:4px 0 7px}
+.audit-box p{margin:6px 0}
+.audit-box section{margin-top:16px}
+#events{max-height:calc(100vh - 128px);overflow-y:scroll;scrollbar-color:#81979f #eef2f4;border-top:1px solid var(--line);border-radius:0 0 10px 10px}
+#events .item{padding:10px 15px}
+#events .status{font-size:10px}
+#events .spread{gap:4px}
+#events .num{font-size:13px;font-weight:bold}
+.audit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.audit-grid .panel{min-width:0}
+.counter{color:var(--teal);font-weight:700;font-size:12px}
+.highlight{color:#97e4db}
+#anchor{background:var(--navy);color:white}
+#anchor .label{color:#92dace}
+#anchor code{font-size:14px}
+#anchor p{color:#d8e6e9}
+#anchor .digest{background:#204053}
+@media(max-width:940px){.tabs .small{flex-basis:100%;margin:4px 0 8px}#journal{grid-template-columns:242px minmax(0,1fr)}.audit-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.tabs button{padding:8px 7px;font-size:14px}.audit-box{padding:15px}#events{max-height:210px}#events .item{padding:9px 13px}.digest code{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap head">
+<div class="brand"><svg width="48" height="48" fill="none" stroke="#77d4c8" stroke-width="2" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 10 24 2l19 8v14L24 45 5 35ZM5 10l19 9 19-9M24 19v26M5 23l19 10 12-6M15 6l19 9v14"/></svg><div>
+<div class="eyebrow">S-ATLAS &nbsp; / &nbsp; AMPEL360 &nbsp; / &nbsp; WD05 &nbsp; / &nbsp; SYNTHETIC</div>
+<h1>21-50 &nbsp; Cooling pack bracket</h1></div></div>
+<div id="counts"></div></div></header>
+<nav class="tabs wrap" aria-label="Register views">
+<button id="packagesTab" data-view="packages" aria-pressed="true" aria-controls="packages">Packages</button>
+<button id="journalTab" data-view="journal" aria-pressed="false" aria-controls="journal">Signed receipts</button>
+<button id="assuranceTab" data-view="assurance" aria-pressed="false" aria-controls="assurance">Audit evidence</button>
+<span class="small">Static snapshot · <b>No live signature validation</b></span>
+</nav>
+<div id="packages">
+<div class="wrap key" aria-label="Storage map"><span><b>SSOT</b> · KAM source</span><span><b>CLDB</b> · CEP history</span><span><b>Configuration SSOT</b> · TCI / TCN</span><span><b>CSDB</b> · Publication intake</span></div>
+<div class="wrap bar" id="find">
+<input type="search" id="query" placeholder="Find a TCN, KAMC, CEPC, event, signer or asset" aria-label="Search register">
+<select id="stage" aria-label="Filter by sending or receiving stage"><option value="">All stages</option></select>
+<button class="clear" id="reset">Reset</button>
+</div>
+<details class="wrap" style="padding:0 0 14px"><summary style="cursor:pointer;color:var(--teal);font-weight:600">Storage and code guide</summary><div style="padding:12px 0;max-width:1020px"><p style="margin:5px 0"><b>SSOT</b> · Owns KAM revisions, programme authorisations and the configuration register for TCIs and TCNs. The retained dispatch record fixes what was issued.</p><p style="margin:5px 0"><b>CLDB</b> · Receives CEP snapshots, including held attempts, TCI links, receipts and alternatives. It is never empowered to release a design.</p><p style="margin:5px 0"><b>CSDB</b> · Receives publication source references and restrictions at the FAL boundary. Controls editorial objects and their own identifiers.</p><p><b>KAMC</b> · KAM + product address + information kind and number. <b>CEPC</b> · CEP + address + sender, receiver, purpose and issue serial. <b>TCN</b> · TCN + issuer + ten digits identifying one registered pair.</p><p style="margin-top:8px">Address AMPEL360-00-21-50-0100 identifies the demonstration bracket family. Search TB for detailed geometry, QC for verification or TCN-AMPEL360-0000000009 for the corrected parts list. ICC allocations are proposed under IEC 81355-1:2024. The project codes are separate from S1000D Data Module Codes.</p></div></details><main class="wrap">
+<aside class="panel"><div class="spread"><span class="label">Exchange packages</span><span class="small" id="total" aria-live="polite"></span></div>
+<nav id="rail" aria-label="Exchange packages"></nav></aside>
+<div id="detail" class="break">
+<section class="panel" id="pack"><div id="stageCard"></div><div class="grid th"><span>TCN</span><span>Asset &amp; KAMC</span><span>ICC</span><span>Rev</span></div>
+<div id="rows" aria-label="Select a transfer configuration item"></div></section>
+<section class="panel" id="asset" aria-live="polite"></section>
+</div>
+</main>
+</div>
+<main id="journal" class="wrap" hidden>
+<aside class="panel"><div class="spread"><span class="label">Receiver journal</span><span id="eventCount" class="small"></span></div>
+<nav id="events" aria-label="Receipts in journal order"></nav></aside>
+<div class="panel audit-box" id="receipt" aria-live="polite"></div>
+</main>
+<main id="assurance" class="wrap" hidden>
+<section class="panel audit-box" id="anchor"></section>
+<div class="audit-grid" id="heads"></div>
+<section class="panel audit-box" id="decision" style="margin-top:16px"></section>
+</main>
+<footer class="wrap"><b>Synthetic WD05 exercise</b> · ACCEPTED describes intake for the named task. HELD preserves the attempted transfer. No receipt or example disposition grants manufacturing, airworthiness or publication release. Use the independent Python verifier to check the evidence.</footer>
+<script>
+const DATA = __DATA__;
+const AUDIT = __AUDIT__;
+const $=id=>document.getElementById(id);
+const e=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const assets=new Map(DATA.assets.map(a=>[a.kamc,a]));
+const stages=new Map(DATA.stages.map(s=>[s.id,s.name]));
+const all=DATA.packages;
+const first=all.find(p=>p.serial===2)||all[0];
+let current=first, chosen=first.rows[0];
+const route=p=>e(p.src)+' → '+e(p.dst);
+const num=p=>'#'+String(p.serial).padStart(3,'0');
+const text=obj=>Object.values(obj).filter(x=>typeof x==='string').join(' ').toUpperCase();
+const receipts=[...AUDIT.receipts].sort((a,b)=>a.seq-b.seq);
+const receivedBy=p=>receipts.filter(r=>r.cepc===p.cepc);
+const receivedStatus=p=>receivedBy(p)[0].verdict;
+const packFor=r=>all.find(p=>p.cepc===r.cepc);
+const pill=state=>'<span class="status '+(state==='HELD'?'warn':'')+'">'+e(state)+'</span>';
+const digest=(label,value)=>'<div class="digest"><span class="label">'+e(label)+'</span><code>'+e(value)+'</code></div>';
+const eventButton=(r,label)=>'<button class="follow" data-receipt="'+e(r.seq)+'">'+e(label||r.event)+' ↗</button>';
+let selected=receivedBy(first)[0];
+function view(id){
+ for(const tab of ['packages','journal','assurance']){
+  $(tab).hidden=tab!==id;
+  $(tab+'Tab').setAttribute('aria-pressed',String(tab===id));
+ }
+}
+function journal(r){
+ selected=r;
+ const p=packFor(r),i=receipts.indexOf(r);
+ $('eventCount').textContent=receipts.length+' events';
+ $('events').innerHTML=receipts.map(v=>'<button class="item" data-receipt="'+e(v.seq)+'" aria-current="'+(v===r)+'"><span class="spread"><span class="num">'+String(v.seq).padStart(2,'0')+' · '+e(v.event)+'</span>'+pill(v.verdict)+'</span><p>'+route(packFor(v))+' · '+num(packFor(v))+(v.retry_of?' · retry':'')+'</p></button>').join('');
+ const prior=receipts.find(v=>v.event===r.retry_of);
+ const retries=receipts.filter(v=>v.retry_of===r.event);
+ $('receipt').innerHTML='<div class="spread"><span class="label">Signed receipt · journal position '+(i+1)+' of '+receipts.length+'</span>'+pill(r.verdict)+'</div><h2>'+e(r.event)+' · '+route(p)+'</h2><code class="cep">'+e(r.cepc)+'</code><p class="small">'+e(r.timestamp)+' · Synthetic event time</p>'+
+ '<p>'+e(r.reason)+'</p><div class="tags"><button class="follow" data-open="'+p.serial+'">Open package '+num(p)+' ↗</button>'+
+ (prior?eventButton(prior,'Retry of '+prior.event):'')+retries.map(v=>eventButton(v,'Retry '+v.event)).join('')+'</div>'+
+ '<section><h3>Receiver signature</h3><div class="pair">'+field('Named test signer',r.name+' · '+r.signer)+field('Receiving workspace',p.target)+'</div>'+digest('X.509 certificate · SHA-256',r.fingerprint)+'</section>'+
+ '<section><h3>Evidence bound to the receipt</h3>'+digest('Journal entry · SHA-256',r.entry_hash)+digest('Previous journal entry · SHA-256',r.prev_hash)+digest('Dispatch entry · SHA-256',r.dispatch_hash)+digest('Payload root · SHA-256',r.payload_root)+'</section>'+
+ '<div class="links tags">'+(i>0?eventButton(receipts[i-1],'Previous entry'):'')+(i<receipts.length-1?eventButton(receipts[i+1],'Next entry'):'')+'<button class="follow" data-view="assurance">Audit evidence ↗</button></div>';
+}
+function showEvidence(){
+ const decision=AUDIT.disposition;
+ $('anchor').innerHTML='<span class="label">External reference · SHA-256</span><h2>Check the evidence independently</h2><p>This reader shows a snapshot. Obtain the expected anchor digest from a separately trusted channel. Compare it with the value below before checking the extracted bundle. A value copied from the same package cannot establish trust.</p>'+
+ digest('Snapshot anchor',AUDIT.anchor)+'<p>From the folder containing the verifier, substitute the trusted digest for the placeholder.</p><code class="highlight">python verify05.py --anchor-sha256 &lt;trusted-64-hex-digest&gt;</code>';
+ $('heads').innerHTML=['ssot_dispatch','ssot_journal'].map((key,i)=>{
+  const c=AUDIT.checkpoints[key];
+  return '<article class="panel audit-box"><span class="label">'+e(key)+'</span><h3>'+e(c.size)+(i?' receiver events':' dispatch records')+'</h3><p class="small">'+(i?'Each attempt has its own entry, including a retry of the same package.':'Each issued package has a distinct entry. The fixture contains '+e(AUDIT.files)+' payload files.')+'</p>'+
+   digest('Merkle root · SHA-256',c.root)+digest('Last entry · SHA-256',c.head)+'<button class="follow" data-view="'+(i?'journal':'packages')+'">'+(i?'Browse receipts':'Browse packages')+' ↗</button></article>'
+ }).join('');
+ const uses=all.filter(p=>p.rows.some(v=>v.kamc.endsWith('BH0002')));
+ $('decision').innerHTML='<div class="spread"><span class="label">Signed disposition · BH0002</span><span class="status">'+e(decision.decision)+'</span></div><h2>Configuration authority</h2><p>'+e(decision.scope)+'</p><p><b>'+e(decision.name)+'</b> · '+e(decision.signer)+'</p>'+
+ '<p class="small">This disposition has a separate signer and scope. Its presence in a package does not extend its authority or release a publication.</p>'+
+ '<div class="audit-grid">'+digest('X.509 certificate · SHA-256',decision.fingerprint)+digest('BH0002.json · SHA-256',decision.sha256)+'</div><div class="tags">'+uses.map(p=>'<button class="follow" data-bh="'+p.serial+'">'+num(p)+' · '+route(p)+' ↗</button>').join('')+'</div>';
+}
+function openPane(id){
+ view(id);
+ if(id==='journal'){
+  journal(selected);
+  const item=$('events').querySelector('[aria-current=true]');
+  $('events').scrollTop+=item.getBoundingClientRect().top-$('events').getBoundingClientRect().top;
+ }
+ $('packagesTab').scrollIntoView({block:'start'});
+}
+
+const field=(key,val)=>'<div><span class="label">'+key+'</span>'+e(val)+'</div>';
+$('counts').innerHTML='<b>Engineering transfer register</b>'+assets.size+' assets · '+all.length+' packages · '+all.reduce((s,p)=>s+p.rows.length,0)+' TCIs · '+receipts.length+' signed receipts';
+DATA.stages.forEach(s=>$('stage').add(new Option(s.id+' · '+s.name,s.id)));
+function results(){
+ const q=$('query').value.trim().toUpperCase(), stage=$('stage').value;
+ const found=[];
+ for(const p of all){
+  if(stage && p.src!==stage && p.dst!==stage)continue;
+  if(/^TCN-AMPEL360-[0-9]{10}$/.test(q)&&!p.rows.some(v=>v.tcn===q))continue;
+  if(/^[A-HJ-NP-Z]{2}$/.test(q)&&DATA.assets.some(v=>v.icc===q)&&!p.rows.some(v=>assets.get(v.kamc).icc===q))continue;
+  const hit=p.rows.find(r=>[r.tcn,r.kamc,assets.get(r.kamc).icc].includes(q))
+   ||p.rows.find(r=>(text(assets.get(r.kamc))+' '+text(r)).includes(q));
+  if(!q||hit||text(p).includes(q)||receivedBy(p).some(v=>text(v).includes(q)))found.push({p,r:hit||p.rows[0]});
+ }
+ return found;
+}
+function renderRail(list){
+ $('total').textContent=list.length+' of '+all.length;
+ $('rail').innerHTML=list.map(({p})=>'<button class="item" data-p="'+p.serial+'" aria-current="'+(p===current)+'"><span class="spread"><span class="tag">'+route(p)+'</span><span class="num">'+num(p)+(receivedStatus(p)==='HELD'?' · HELD':'')+'</span></span><p>'+e(p.purpose)+'</p></button>').join('');
+ $('detail').hidden=!list.length;
+ if(!list.length)$('rail').innerHTML='<p class="empty">No packages found. Try a shorter code or reset the filters.</p>';
+}
+function show(p,r){
+ current=p;chosen=r;
+ renderRail(results());
+ $('stageCard').innerHTML='<div class="spread"><div class="route"><span class="tag">'+route(p)+'</span><span class="status '+(receivedStatus(p)==='HELD'?'warn':'')+'">'+e(receivedStatus(p))+'</span><span class="small">'+p.rows.length+' TCIs</span></div><button class="jump" data-up>↑ Packages</button></div><h2>'+e(p.purpose)+'</h2><code class="cep">'+e(p.cepc)+'</code><div class="small">'+e(stages.get(p.src))+' → '+e(stages.get(p.dst))+'</div><div class="pair">'+field('Scope',p.scope)+field('Receiver check',p.check)+'</div>';
+ $('rows').innerHTML=p.rows.map((v,i)=>'<button class="grid row" data-r="'+i+'" aria-pressed="'+(v===r)+'"><span class="num">'+e(v.tcn)+'</span><span><b>'+e(assets.get(v.kamc).title)+'</b><code class="cam">'+e(v.kamc)+'</code></span><span class="chip">'+e(assets.get(v.kamc).icc)+'</span><span class="num">'+e(v.rev)+'</span></button>').join('');
+ const a=assets.get(r.kamc);
+ const uses=all.filter(pack=>pack.rows.some(v=>v.kamc===r.kamc));
+ const prior=r.prior?'<div class="links"><span class="label">Predecessor TCN</span><button class="follow" data-prev>'+e(r.prior)+' ↗</button></div>':'';
+ $('asset').innerHTML='<div class="spread"><span class="label">Selected asset · '+e(r.tcn)+'</span><button class="jump" data-top>↑ Package</button></div><h3>'+e(a.title)+'</h3><code>'+e(a.kamc)+' · Rev '+e(r.rev)+'</code><div class="data">'+field('Origin',a.stage+' · '+stages.get(a.stage))+field('Owner',a.owner)+field('Representation',a.form)+field('ICC designation',a.designation)+field('WD03 asset code',a.legacy||'No earlier alias')+field('WD03 transfer number',r.legacy||'No earlier alias')+'</div><p>'+e(a.detail)+'</p><p style="margin-top:8px"><b>Role</b> · '+e(r.role)+'</p>'+(r.note?'<p class="note">'+e(r.note)+'</p>':'')+prior+'<div class="links"><span class="label">Packages using this KAM · '+uses.length+'</span><div class="tags">'+uses.map(v=>'<button class="follow" aria-current="'+(v===p)+'" data-use="'+v.serial+'" title="'+e(v.cepc)+'">'+num(v)+' · '+route(v)+' · '+e(receivedStatus(v))+'</button>').join('')+'</div></div>';
+ if(p.target)$('stageCard').insertAdjacentHTML('beforeend','<p class="small" style="margin-top:12px"><b>CEP archive</b> · CLDB &nbsp; / &nbsp; <b>Receiving workspace</b> · '+e(p.target)+'</p>');
+ if(a.store)$('asset').querySelector('.data').insertAdjacentHTML('afterend','<p style="margin-bottom:8px"><b>Knowledge SSOT</b> · '+e(a.store)+'</p>');
+ const related=receivedBy(p);
+ selected=related[0];
+ $('stageCard').insertAdjacentHTML('beforeend','<div class="tags"><span class="label">Receipts</span>'+related.map(v=>eventButton(v,v.event+(v.retry_of?' · retry':''))).join('')+(p.rows.some(v=>v.kamc.endsWith('BH0002'))?'<button class="follow" data-decision>Disposition BH0002 ↗</button>':'')+'</div>');
+ const item=$('rail').querySelector('[aria-current=true]');
+ if(item){const box=$('rail').getBoundingClientRect(), pos=item.getBoundingClientRect();if(pos.top<box.top||pos.bottom>box.bottom)$('rail').scrollTop+=pos.top-box.top-10}
+}
+function clearFilters(){$('stage').value='';$('query').value=''}
+function filter(){const list=results();if(list.length)show(list[0].p,list[0].r);else renderRail([])}
+$('query').oninput=filter;
+$('stage').onchange=filter;
+$('query').onkeydown=ev=>{if(ev.key==='Enter'&&!$('detail').hidden)$('detail').scrollIntoView()};
+$('reset').onclick=()=>{clearFilters();show(first,first.rows[0])};
+document.addEventListener('click',ev=>{
+ const el=ev.target.closest('button');
+ if(!el)return;
+ const d=el.dataset;
+ if(d.view)return openPane(d.view);
+ if(d.receipt){
+  selected=receipts.find(r=>r.seq===+d.receipt);
+  openPane('journal');
+  if(innerWidth<761)$('receipt').scrollIntoView();
+  return;
+ }
+ if('decision' in d){openPane('assurance');$('decision').scrollIntoView();return}
+ if(d.open||d.bh){
+  const p=all.find(p=>p.serial===+(d.open||d.bh));
+  clearFilters();openPane('packages');show(p,d.bh?p.rows.find(v=>v.kamc.endsWith('BH0002')):p.rows[0]);
+  if(innerWidth<761)$('detail').scrollIntoView();
+  return;
+ }
+ if('up'in d)return $('find').scrollIntoView();
+ if('top'in d)return $('detail').scrollIntoView();
+ if('r'in d){show(current,current.rows[+d.r]);if(innerWidth<761||$('asset').getBoundingClientRect().top>innerHeight-115)$('asset').scrollIntoView({block:'nearest'});return}
+ let hit;
+ if(d.p)hit=results().find(v=>v.p.serial===+d.p);
+ if(d.use||'prev'in d){
+  const p=d.use?all.find(v=>v.serial===+d.use):all.find(v=>v.rows.some(x=>x.tcn===chosen.prior));
+  if(p){clearFilters();hit={p,r:p.rows.find(x=>d.use?x.kamc===chosen.kamc:x.tcn===chosen.prior)}}
+ }
+ if(hit){show(hit.p,hit.r);if(innerWidth<761||$('detail').getBoundingClientRect().top<0)$('detail').scrollIntoView()}
+});
+showEvidence();
+show(first,chosen);
+</script>
+</body>
+</html>

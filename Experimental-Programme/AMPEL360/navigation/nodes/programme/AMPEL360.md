@@ -26,3 +26,4 @@ Start at **21-50** to trace the handoffs between tools. Choose a **serial number
 - This node → simulates → [MSN 003 · STD](../msn/MSN-003.md) · `MSN-003`
 - This node → simulates → [MSN 004 · CUSTOM](../msn/MSN-004.md) · `MSN-004`
 - This node → simulates → [MSN 005 · CUSTOM](../msn/MSN-005.md) · `MSN-005`
+- This node → demonstrates → [WD05 · Cooling pack bracket](../doc/WD05-CASE.md) · `WD05-CASE`

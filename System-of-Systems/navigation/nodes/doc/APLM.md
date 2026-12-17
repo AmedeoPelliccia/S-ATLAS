@@ -15,3 +15,4 @@ Trace decisions, required evidence and responsible roles from concept through re
 ## Incoming relationships
 
 - [Digital thread](../core/THREAD.md) → connects decisions across stages defined in → This node · `THREAD`
+- [Technical specification · WD05](WD05.md) → uses the lifecycle scope of → This node · `WD05`

@@ -278,6 +278,61 @@
       "uri": "core/PROFILE"
     },
     {
+      "id": "KAM",
+      "title": "Knowledge Asset Module",
+      "summary": "Which source owns the fact, and at which revision?",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/KAM"
+    },
+    {
+      "id": "TCI",
+      "title": "Transference Configuration Item",
+      "summary": "Which asset revision and representation were selected for this transfer?",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/TCI"
+    },
+    {
+      "id": "CEP",
+      "title": "Contract Exchange Package",
+      "summary": "What must this recipient receive for the agreed task?",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/CEP"
+    },
+    {
+      "id": "JOURNAL",
+      "title": "Verifiable journals",
+      "summary": "What did the issuer send, what did the receiver decide and who had authority?",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/JOURNAL"
+    },
+    {
+      "id": "SAT-DP",
+      "title": "Programme decision points",
+      "summary": "Which rules must the adopting programme decide and demonstrate?",
+      "type": "core",
+      "source": "Lifecycle-Data-Base-List/CLDB/BREX-SATLAS-TPL-A-00.csv",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/SAT-DP"
+    },
+    {
       "id": "GUIDE",
       "title": "System of Systems",
       "type": "doc",
@@ -357,6 +412,18 @@
       "summary": "Locate the owner of each fact and follow a transfer from final assembly to publication review.",
       "space": "core",
       "uri": "core/LDBL",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "WD05",
+      "title": "Technical specification · WD05",
+      "type": "doc",
+      "source": "Technical-Specification/S-ATLAS_Technical_Specification_WD05.md",
+      "summary": "Working draft 05 · Trace an engineering asset through an exchange, its signed receipt and the decision that follows.",
+      "space": "core",
+      "uri": "core/WD05",
       "article": true,
       "sns": "",
       "msns": []
@@ -607,6 +674,71 @@
       "source": "core/LDBL",
       "predicate": "defines publication intake into",
       "target": "core/CSDB"
+    },
+    {
+      "source": "core/S-ATLAS",
+      "predicate": "sets out its proposed rules in",
+      "target": "core/WD05"
+    },
+    {
+      "source": "core/WD05",
+      "predicate": "uses the lifecycle scope of",
+      "target": "core/APLM"
+    },
+    {
+      "source": "core/WD05",
+      "predicate": "assigns custody through",
+      "target": "core/LDBL"
+    },
+    {
+      "source": "core/WD05",
+      "predicate": "defines the questions in",
+      "target": "core/SAT-DP"
+    },
+    {
+      "source": "core/WD05",
+      "predicate": "defines",
+      "target": "core/KAM"
+    },
+    {
+      "source": "core/SSOT",
+      "predicate": "controls the revision of",
+      "target": "core/KAM"
+    },
+    {
+      "source": "core/KAM",
+      "predicate": "is selected through",
+      "target": "core/TCI"
+    },
+    {
+      "source": "core/TCI",
+      "predicate": "binds an asset to",
+      "target": "core/CEP"
+    },
+    {
+      "source": "core/CONTRACT",
+      "predicate": "defines the requirements for",
+      "target": "core/CEP"
+    },
+    {
+      "source": "core/CEP",
+      "predicate": "has delivery attempts recorded in",
+      "target": "core/JOURNAL"
+    },
+    {
+      "source": "core/JOURNAL",
+      "predicate": "supplies evidence to",
+      "target": "core/CLDB"
+    },
+    {
+      "source": "core/JOURNAL",
+      "predicate": "preserves the signed record of",
+      "target": "core/DECISION"
+    },
+    {
+      "source": "core/SAT-DP",
+      "predicate": "sets programme controls for",
+      "target": "core/JOURNAL"
     }
   ],
   "routes": [
@@ -656,6 +788,18 @@
         "APLM",
         "LDBL",
         "CSDB"
+      ]
+    },
+    {
+      "space": "core",
+      "title": "WD05 · From an asset to a signed decision",
+      "path": [
+        "WD05",
+        "KAM",
+        "TCI",
+        "CEP",
+        "JOURNAL",
+        "DECISION"
       ]
     }
   ]

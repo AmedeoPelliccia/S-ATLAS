@@ -1,0 +1,1589 @@
+{
+  "profile": "WD04",
+  "scope": "Synthetic development to FAL / publication intake only",
+  "context": "AMPEL360-00-21-50-0100",
+  "classification": "IEC 81355-1:2024, proposed allocations",
+  "stages": [
+    {
+      "id": "CPT",
+      "name": "Concept and operating need",
+      "environment": "Systems engineering · mission scenarios",
+      "knowledge": "Operating envelope, user need and relevant hazards",
+      "gate": "Define which behaviour the system must deliver and how the end user will judge it.",
+      "store": "Concept repository"
+    },
+    {
+      "id": "REQ",
+      "name": "Requirements and validation",
+      "environment": "Requirements management · trace matrix",
+      "knowledge": "Allocated targets, units, boundary conditions and verification method",
+      "gate": "Validate the constraints, scope and acceptance logic with the responsible roles.",
+      "store": "Requirements repository"
+    },
+    {
+      "id": "ARC",
+      "name": "Architecture and interfaces",
+      "environment": "Model-based systems engineering · interface register",
+      "knowledge": "Functions, physical boundary, interfaces and safety assumptions",
+      "gate": "Agree the allocation and name each occurrence, load path or port.",
+      "store": "Architecture and interface register"
+    },
+    {
+      "id": "DES",
+      "name": "Detailed design",
+      "environment": "CAD, product lifecycle management (PLM) and code repository",
+      "knowledge": "Controlled definition, properties, tools, parts and changes",
+      "gate": "Resolve the proposed configuration and export the required views.",
+      "store": "PLM / PDM"
+    },
+    {
+      "id": "ANA",
+      "name": "Analysis and optimisation",
+      "environment": "Simulation environment · controlled run store",
+      "knowledge": "Model, assumptions, predictions and rejected alternatives",
+      "gate": "Demonstrate reproducibility and applicability before comparing results.",
+      "store": "Simulation run store"
+    },
+    {
+      "id": "VER",
+      "name": "Verification and validation",
+      "environment": "Test management · laboratory and evidence store",
+      "knowledge": "Method, article identity, observation and assessment",
+      "gate": "Check comparability. Retain valid failures and unresolved evidence.",
+      "store": "Verification repository"
+    },
+    {
+      "id": "CMP",
+      "name": "Compliance evidence review",
+      "environment": "Compliance matrix · evidence vault",
+      "knowledge": "Applicable basis, claims, limitations and findings",
+      "gate": "Link the claim to its method and evidence. Escalate unresolved findings.",
+      "store": "Compliance evidence register"
+    },
+    {
+      "id": "REL",
+      "name": "Design release decision",
+      "environment": "Configuration management · release register",
+      "knowledge": "Selected definition, change authority and effective scope",
+      "gate": "Record the decision for the intended build. A technical pass cannot grant release.",
+      "store": "Configuration register"
+    },
+    {
+      "id": "MFG",
+      "name": "Industrialisation",
+      "environment": "Manufacturing planning · process and tooling definitions",
+      "knowledge": "Manufacturing views, routing and controls",
+      "gate": "Reconcile the build plan with the applicable design definition.",
+      "store": "Manufacturing planning repository"
+    },
+    {
+      "id": "PRD",
+      "name": "Part production and inspection",
+      "environment": "Manufacturing execution and quality systems",
+      "knowledge": "Serial or lot, build records, inspection and concessions",
+      "gate": "Match the physical output to the applicable build plan and address deviations.",
+      "store": "Manufacturing execution system"
+    },
+    {
+      "id": "FAL",
+      "name": "Final assembly line",
+      "environment": "Station records · as-built configuration",
+      "knowledge": "Installed occurrence, work record and final checks",
+      "gate": "Reconcile actual installation, product effectivity and evidence with the released definition.",
+      "store": "FAL station records"
+    },
+    {
+      "id": "PUB",
+      "name": "Technical publication intake",
+      "environment": "CSDB intake queue",
+      "knowledge": "Source references, scope, restrictions and publication impact",
+      "gate": "Interface only. Verify intake prerequisites and record a receipt.",
+      "store": "CSDB intake queue"
+    }
+  ],
+  "assets": [
+    {
+      "id": "09",
+      "stage": "CPT",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-FA0001",
+      "icc": "FA",
+      "designation": "&FA0001",
+      "rev": "01",
+      "title": "Pack mounting context",
+      "owner": "Systems architect",
+      "form": "Functional diagram",
+      "detail": "Show the cooling pack, its mounting function and cabin boundary. Do not select a support yet.",
+      "store": "SSOT / Concept repository",
+      "legacy": null
+    },
+    {
+      "id": "10",
+      "stage": "CPT",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-TA0001",
+      "icc": "TA",
+      "designation": "&TA0001",
+      "rev": "01",
+      "title": "Candidate bracket envelope",
+      "owner": "Concept team",
+      "form": "Outline sketch",
+      "detail": "Reserve space for the pack bracket and access. Keep the candidate outline separate from the detailed model.",
+      "store": "SSOT / Concept repository",
+      "legacy": null
+    },
+    {
+      "id": "05",
+      "stage": "REQ",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DB0001",
+      "icc": "DB",
+      "designation": "&DB0001",
+      "rev": "01",
+      "title": "Comfort requirement specification",
+      "owner": "Requirements lead",
+      "form": "Technical specification",
+      "detail": "REQ-COMF-21-50-001 sets the synthetic floor response criterion, measurement point, frequency range and allowance.",
+      "store": "SSOT / Requirements repository",
+      "legacy": "KAM-2150-005"
+    },
+    {
+      "id": "11",
+      "stage": "REQ",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DB0002",
+      "icc": "DB",
+      "designation": "&DB0002",
+      "rev": "01",
+      "title": "Structural design basis",
+      "owner": "Structures lead",
+      "form": "Design specification",
+      "detail": "Describe the design load cases, reference axes and acceptance logic. Numerical structural limits remain open.",
+      "store": "SSOT / Requirements repository",
+      "legacy": null
+    },
+    {
+      "id": "12",
+      "stage": "REQ",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-BQ0001",
+      "icc": "BQ",
+      "designation": "&BQ0001",
+      "rev": "01",
+      "title": "Verification plan",
+      "owner": "V&V lead",
+      "form": "Plan",
+      "detail": "Identify analysis and physical test responsibilities, article requirements and coverage. No test article is claimed.",
+      "store": "SSOT / Verification planning register",
+      "legacy": null
+    },
+    {
+      "id": "13",
+      "stage": "ARC",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-LU0001",
+      "icc": "LU",
+      "designation": "&LU0001",
+      "rev": "01",
+      "title": "Support placement",
+      "owner": "Installation lead",
+      "form": "Location model",
+      "detail": "Locate the mounting position in the pack installation. Distinguish the position from the bracket definition.",
+      "store": "SSOT / Architecture and interface register",
+      "legacy": null
+    },
+    {
+      "id": "06",
+      "stage": "ARC",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-MB0001",
+      "icc": "MB",
+      "designation": "&MB0001",
+      "rev": "02",
+      "title": "Mechanical interface and load path",
+      "owner": "Interface authority",
+      "form": "Interface register",
+      "detail": "Identify the pack, support and actual load receiver, including selected restraint and load-case references. The assembly parent is a separate relation.",
+      "store": "SSOT / Architecture and interface register",
+      "legacy": "KAM-2150-006"
+    },
+    {
+      "id": "14",
+      "stage": "ARC",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-RB0001",
+      "icc": "RB",
+      "designation": "&RB0001",
+      "rev": "01",
+      "title": "Equipment protection study",
+      "owner": "System safety lead",
+      "form": "Hazard study",
+      "detail": "Identify the equipment consequences of loss of restraint and record follow-up actions. No safety closure is claimed.",
+      "store": "SSOT / Architecture and interface register",
+      "legacy": null
+    },
+    {
+      "id": "01",
+      "stage": "DES",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-TB0001",
+      "icc": "TB",
+      "designation": "&TB0001",
+      "rev": "03",
+      "title": "Bracket detail geometry",
+      "owner": "Design office",
+      "form": "Native CAD and STEP view",
+      "detail": "Layout 597. Check scale, axes and mounting features. The two forms share a KAMC when they carry the same controlled definition.",
+      "store": "SSOT / PLM / PDM",
+      "legacy": "KAM-2150-001"
+    },
+    {
+      "id": "02",
+      "stage": "DES",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-FT0001",
+      "icc": "FT",
+      "designation": "&FT0001",
+      "rev": "02",
+      "title": "Python STEP exporter",
+      "owner": "Engineering tools lead",
+      "form": "Python source and build metadata",
+      "detail": "Identify export_step.py, environment, settings and dependency versions. The script is governed independently of the shape.",
+      "store": "SSOT / Controlled source repository",
+      "legacy": "KAM-2150-002"
+    },
+    {
+      "id": "03",
+      "stage": "DES",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-PB0001",
+      "icc": "PB",
+      "designation": "&PB0001",
+      "rev": "04",
+      "title": "Engineering parts list",
+      "owner": "Configuration lead",
+      "form": "Versioned BOM view",
+      "detail": "Count bracket and support occurrences. Revision 04 contains both installation variants. Filter by the correct configuration.",
+      "store": "SSOT / PLM / PDM",
+      "legacy": "KAM-2150-003"
+    },
+    {
+      "id": "04",
+      "stage": "DES",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-BH0001",
+      "icc": "BH",
+      "designation": "&BH0001",
+      "rev": "02",
+      "title": "Ordered change stack",
+      "owner": "Change control",
+      "form": "Change register",
+      "detail": "Trace the earlier STD case and the CUSTOM request. Retain the ordered modification references and scope.",
+      "store": "SSOT / Configuration register",
+      "legacy": "KAM-2150-004"
+    },
+    {
+      "id": "15",
+      "stage": "DES",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DA0001",
+      "icc": "DA",
+      "designation": "&DA0001",
+      "rev": "01",
+      "title": "Candidate material properties",
+      "owner": "Materials lead",
+      "form": "Material property card",
+      "detail": "State the property source, units, temperature range and revision. No alloy or process qualification is assumed.",
+      "store": "SSOT / Materials database",
+      "legacy": null
+    },
+    {
+      "id": "07",
+      "stage": "ANA",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DB0003",
+      "icc": "DB",
+      "designation": "&DB0003",
+      "rev": "01",
+      "title": "Structural model definition",
+      "owner": "Analysis lead",
+      "form": "Calculation definition",
+      "detail": "Document assumptions, solver settings, material reference and boundary conditions for the calculation. Keep executable routines separate.",
+      "store": "SSOT / Simulation run store",
+      "legacy": "KAM-2150-007"
+    },
+    {
+      "id": "08",
+      "stage": "ANA",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DD0001",
+      "icc": "DD",
+      "designation": "&DD0001",
+      "rev": "01",
+      "title": "Predicted response study",
+      "owner": "Analysis lead",
+      "form": "Technical study results",
+      "detail": "Bind the numerical observations to the run, inputs and limitations. A prediction remains separate from a physical measurement.",
+      "store": "SSOT / Simulation run store",
+      "legacy": "KAM-2150-008"
+    },
+    {
+      "id": "16",
+      "stage": "ANA",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DD0002",
+      "icc": "DD",
+      "designation": "&DD0002",
+      "rev": "01",
+      "title": "Alternative comparison",
+      "owner": "Optimisation lead",
+      "form": "Engineering study",
+      "detail": "Preserve feasible, rejected and reserve candidates with their objective and comparison population.",
+      "store": "SSOT / Simulation run store",
+      "legacy": null
+    },
+    {
+      "id": "17",
+      "stage": "VER",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DC0001",
+      "icc": "DC",
+      "designation": "&DC0001",
+      "rev": "01",
+      "title": "Verification procedure",
+      "owner": "Test engineering",
+      "form": "Controlled instructions",
+      "detail": "Define how to collect evidence for the approved plan. This example contains no real test instructions.",
+      "store": "SSOT / Verification repository",
+      "legacy": null
+    },
+    {
+      "id": "18",
+      "stage": "VER",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-WT0001",
+      "icc": "WT",
+      "designation": "&WT0001",
+      "rev": "01",
+      "title": "Test execution log",
+      "owner": "Test laboratory",
+      "form": "Event log",
+      "detail": "Identify the proposed article, run, calibration references and conditions. This record is a placeholder for measured evidence.",
+      "store": "SSOT / Verification repository",
+      "legacy": null
+    },
+    {
+      "id": "19",
+      "stage": "VER",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-QC0001",
+      "icc": "QC",
+      "designation": "&QC0001",
+      "rev": "01",
+      "title": "Comfort verification assessment",
+      "owner": "V&V lead",
+      "form": "Verification record",
+      "detail": "Compare the synthetic evidence with the scoped comfort criterion. Identify all outstanding physical evidence separately.",
+      "store": "SSOT / Verification repository",
+      "legacy": null
+    },
+    {
+      "id": "20",
+      "stage": "CMP",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-QC0002",
+      "icc": "QC",
+      "designation": "&QC0002",
+      "rev": "01",
+      "title": "Claim and evidence review",
+      "owner": "Compliance lead",
+      "form": "Review record",
+      "detail": "Trace the requirement, verification method, outcome and open findings. This is a mock review record.",
+      "store": "SSOT / Compliance evidence register",
+      "legacy": null
+    },
+    {
+      "id": "21",
+      "stage": "REL",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-BH0002",
+      "icc": "BH",
+      "designation": "&BH0002",
+      "rev": "01",
+      "title": "Configuration disposition",
+      "owner": "Configuration authority",
+      "form": "Decision record",
+      "detail": "Identify the selected layout and installation scope. Any simulated permission is restricted to this exercise.",
+      "store": "SSOT / Configuration register",
+      "legacy": null
+    },
+    {
+      "id": "22",
+      "stage": "MFG",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-TC0001",
+      "icc": "TC",
+      "designation": "&TC0001",
+      "rev": "01",
+      "title": "Fabrication geometry",
+      "owner": "Manufacturing engineering",
+      "form": "Production drawing",
+      "detail": "Describe the manufacturing view of the bracket and its relationship to the engineering model.",
+      "store": "SSOT / Manufacturing planning repository",
+      "legacy": null
+    },
+    {
+      "id": "23",
+      "stage": "MFG",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-PA0001",
+      "icc": "PA",
+      "designation": "&PA0001",
+      "rev": "01",
+      "title": "Material allocation",
+      "owner": "Production planning",
+      "form": "Material list",
+      "detail": "Identify feedstock and material quantities for planning. Countable assemblies are recorded in a separate parts list.",
+      "store": "SSOT / Manufacturing planning repository",
+      "legacy": null
+    },
+    {
+      "id": "24",
+      "stage": "MFG",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DC0002",
+      "icc": "DC",
+      "designation": "&DC0002",
+      "rev": "01",
+      "title": "Manufacturing instruction",
+      "owner": "Process engineering",
+      "form": "Process instruction",
+      "detail": "Identify the manufacturing operations and required process references without setting unqualified process parameters.",
+      "store": "SSOT / Manufacturing planning repository",
+      "legacy": null
+    },
+    {
+      "id": "25",
+      "stage": "MFG",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-TL0001",
+      "icc": "TL",
+      "designation": "&TL0001",
+      "rev": "01",
+      "title": "Assembly geometry",
+      "owner": "Industrial engineering",
+      "form": "Assembly view",
+      "detail": "Show bracket, support and attachment geometry as a set. Distinguish this view from the individual detail.",
+      "store": "SSOT / Manufacturing planning repository",
+      "legacy": null
+    },
+    {
+      "id": "26",
+      "stage": "MFG",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DC0003",
+      "icc": "DC",
+      "designation": "&DC0003",
+      "rev": "01",
+      "title": "FAL work instruction",
+      "owner": "Assembly planning",
+      "form": "Station instruction",
+      "detail": "Identify the controlled installation task and station prerequisites for the selected installation.",
+      "store": "SSOT / Manufacturing planning repository",
+      "legacy": null
+    },
+    {
+      "id": "27",
+      "stage": "MFG",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-BQ0002",
+      "icc": "BQ",
+      "designation": "&BQ0002",
+      "rev": "01",
+      "title": "Production inspection plan",
+      "owner": "Quality planning",
+      "form": "Inspection plan",
+      "detail": "Identify controlled characteristics and acceptance responsibilities. An inspection result has its own record.",
+      "store": "SSOT / Manufacturing planning repository",
+      "legacy": null
+    },
+    {
+      "id": "28",
+      "stage": "PRD",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-WT0002",
+      "icc": "WT",
+      "designation": "&WT0002",
+      "rev": "01",
+      "title": "Part build history",
+      "owner": "Production lead",
+      "form": "Manufacturing execution log",
+      "detail": "Link the demonstration lot and bracket serial to the routing and used material references.",
+      "store": "SSOT / Manufacturing execution system",
+      "legacy": null
+    },
+    {
+      "id": "29",
+      "stage": "PRD",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-QC0003",
+      "icc": "QC",
+      "designation": "&QC0003",
+      "rev": "01",
+      "title": "Part inspection result",
+      "owner": "Production quality",
+      "form": "Inspection report",
+      "detail": "Bind the inspection result to the item, drawing and plan. No dimensional measurement has been performed.",
+      "store": "SSOT / Quality management system",
+      "legacy": null
+    },
+    {
+      "id": "30",
+      "stage": "PRD",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-QE0001",
+      "icc": "QE",
+      "designation": "&QE0001",
+      "rev": "01",
+      "title": "Part conformity record",
+      "owner": "Production quality",
+      "form": "Conformity status record",
+      "detail": "Capture the simulated part status, limitations and deviation references before assembly intake.",
+      "store": "SSOT / Quality management system",
+      "legacy": null
+    },
+    {
+      "id": "31",
+      "stage": "FAL",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-WT0003",
+      "icc": "WT",
+      "designation": "&WT0003",
+      "rev": "01",
+      "title": "Installation record",
+      "owner": "FAL station lead",
+      "form": "Assembly event log",
+      "detail": "Link mock bracket serial BRK-004 to the actual position for the demonstration aircraft MSN 004.",
+      "store": "SSOT / FAL station records",
+      "legacy": null
+    },
+    {
+      "id": "32",
+      "stage": "FAL",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-PB0002",
+      "icc": "PB",
+      "designation": "&PB0002",
+      "rev": "01",
+      "title": "As-built installed parts",
+      "owner": "Aircraft configuration lead",
+      "form": "Installed parts list",
+      "detail": "Record the counted installed occurrences and selected support on MSN 004. Keep the design parts list distinct.",
+      "store": "SSOT / As-built configuration register",
+      "legacy": null
+    },
+    {
+      "id": "33",
+      "stage": "FAL",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-QC0004",
+      "icc": "QC",
+      "designation": "&QC0004",
+      "rev": "01",
+      "title": "Installation check",
+      "owner": "FAL quality",
+      "form": "Verification record",
+      "detail": "Check actual serial, position and support against the installation plan and scope of the design decision.",
+      "store": "SSOT / Quality management system",
+      "legacy": null
+    },
+    {
+      "id": "34",
+      "stage": "FAL",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-QE0002",
+      "icc": "QE",
+      "designation": "&QE0002",
+      "rev": "01",
+      "title": "Assembly conformity status",
+      "owner": "FAL quality",
+      "form": "Conformity record",
+      "detail": "Record status and outstanding exceptions for this installation only. No aircraft-level approval is implied.",
+      "store": "SSOT / Quality management system",
+      "legacy": null
+    },
+    {
+      "id": "35",
+      "stage": "FAL",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-BH0003",
+      "icc": "BH",
+      "designation": "&BH0003",
+      "rev": "01",
+      "title": "Publication impact notice",
+      "owner": "Technical data liaison",
+      "form": "Change notice",
+      "detail": "Identify the affected installation, selected sources, effectivity and unresolved restrictions for CSDB intake.",
+      "store": "SSOT / Configuration register",
+      "legacy": null
+    }
+  ],
+  "packages": [
+    {
+      "serial": 4,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-CPT-REQ-01-000004",
+      "src": "CPT",
+      "dst": "REQ",
+      "use": "01",
+      "contract": "CTR-CPT-REQ-01",
+      "contract_revision": "01",
+      "purpose": "Validate the mounting need",
+      "check": "Confirm the boundary and access envelope before allocating any targets.",
+      "status": "MATCH",
+      "scope": "Shared family · planning only",
+      "store": "CLDB",
+      "target": "SSOT / Requirements repository",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000017",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-FA0001",
+          "rev": "01",
+          "role": "Pack mounting context",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000018",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-TA0001",
+          "rev": "01",
+          "role": "Candidate bracket envelope",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 5,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-REQ-ARC-01-000005",
+      "src": "REQ",
+      "dst": "ARC",
+      "use": "01",
+      "contract": "CTR-REQ-ARC-01",
+      "contract_revision": "01",
+      "purpose": "Allocate constraints",
+      "check": "Require named quantities, units, conditions and proposed verification methods.",
+      "status": "MATCH",
+      "scope": "Shared family · planning only",
+      "store": "CLDB",
+      "target": "SSOT / Architecture and interface register",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000019",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0001",
+          "rev": "01",
+          "role": "Comfort requirement specification",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000020",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0002",
+          "rev": "01",
+          "role": "Structural design basis",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000021",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BQ0001",
+          "rev": "01",
+          "role": "Verification plan",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 6,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-ARC-DES-01-000006",
+      "src": "ARC",
+      "dst": "DES",
+      "use": "01",
+      "contract": "CTR-ARC-DES-01",
+      "contract_revision": "01",
+      "purpose": "Start bracket design",
+      "check": "Resolve mounting position, receiver, interface and equipment hazards.",
+      "status": "MATCH",
+      "scope": "Shared family · planning only",
+      "store": "CLDB",
+      "target": "SSOT / PLM / PDM",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000022",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0001",
+          "rev": "01",
+          "role": "Comfort requirement specification",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000023",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0002",
+          "rev": "01",
+          "role": "Structural design basis",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000024",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-LU0001",
+          "rev": "01",
+          "role": "Support placement",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000025",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-MB0001",
+          "rev": "02",
+          "role": "Mechanical interface and load path",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000026",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-RB0001",
+          "rev": "01",
+          "role": "Equipment protection study",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 1,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-DES-ANA-01-000001",
+      "src": "DES",
+      "dst": "ANA",
+      "use": "01",
+      "contract": "CTR-DES-ANA-01",
+      "contract_revision": "01",
+      "purpose": "Prepare structural simulation",
+      "check": "Hold on the STD support in a CUSTOM extract. Preserve the attempted delivery.",
+      "status": "HELD",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / Simulation run store",
+      "legacy": "CEP-2150-001",
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000001",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-TB0001",
+          "rev": "03",
+          "role": "Bracket detail geometry",
+          "prior": null,
+          "note": "Native model and derived STEP",
+          "legacy": "TCN-2150-0001"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000002",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-FT0001",
+          "rev": "02",
+          "role": "Python STEP exporter",
+          "prior": null,
+          "note": "",
+          "legacy": "TCN-2150-0002"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000003",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-PB0001",
+          "rev": "04",
+          "role": "Engineering parts list",
+          "prior": null,
+          "note": "CAB-STD",
+          "legacy": "TCN-2150-0003"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000004",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BH0001",
+          "rev": "02",
+          "role": "Ordered change stack",
+          "prior": null,
+          "note": "",
+          "legacy": "TCN-2150-0004"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000005",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0001",
+          "rev": "01",
+          "role": "Comfort requirement specification",
+          "prior": null,
+          "note": "",
+          "legacy": "TCN-2150-0005"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000006",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-MB0001",
+          "rev": "02",
+          "role": "Mechanical interface and load path",
+          "prior": null,
+          "note": "CAB-ISO",
+          "legacy": "TCN-2150-0006"
+        }
+      ]
+    },
+    {
+      "serial": 2,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-DES-ANA-01-000002",
+      "src": "DES",
+      "dst": "ANA",
+      "use": "01",
+      "contract": "CTR-DES-ANA-01",
+      "contract_revision": "01",
+      "purpose": "Prepare structural simulation",
+      "check": "Resolve the CUSTOM support. Check the six required bindings before analysis.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / Simulation run store",
+      "legacy": "CEP-2150-002",
+      "corrects": 1,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000007",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-TB0001",
+          "rev": "03",
+          "role": "Bracket detail geometry",
+          "prior": "TCN-AMPEL360-0000000001",
+          "note": "Native model and derived STEP",
+          "legacy": "TCN-2150-0007"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000008",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-FT0001",
+          "rev": "02",
+          "role": "Python STEP exporter",
+          "prior": "TCN-AMPEL360-0000000002",
+          "note": "",
+          "legacy": "TCN-2150-0008"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000009",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-PB0001",
+          "rev": "04",
+          "role": "Engineering parts list",
+          "prior": "TCN-AMPEL360-0000000003",
+          "note": "CAB-ISO",
+          "legacy": "TCN-2150-0009"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000010",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BH0001",
+          "rev": "02",
+          "role": "Ordered change stack",
+          "prior": "TCN-AMPEL360-0000000004",
+          "note": "",
+          "legacy": "TCN-2150-0010"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000011",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0001",
+          "rev": "01",
+          "role": "Comfort requirement specification",
+          "prior": "TCN-AMPEL360-0000000005",
+          "note": "",
+          "legacy": "TCN-2150-0011"
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000012",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-MB0001",
+          "rev": "02",
+          "role": "Mechanical interface and load path",
+          "prior": "TCN-AMPEL360-0000000006",
+          "note": "CAB-ISO",
+          "legacy": "TCN-2150-0012"
+        }
+      ]
+    },
+    {
+      "serial": 7,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-DES-ANA-02-000007",
+      "src": "DES",
+      "dst": "ANA",
+      "use": "02",
+      "contract": "CTR-DES-ANA-02",
+      "contract_revision": "01",
+      "purpose": "Complete analysis inputs",
+      "check": "Match material and structural basis to this study. Join with the corrected geometry package.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / Simulation run store",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000027",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DA0001",
+          "rev": "01",
+          "role": "Candidate material properties",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000028",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0002",
+          "rev": "01",
+          "role": "Structural design basis",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 3,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003",
+      "src": "ANA",
+      "dst": "VER",
+      "use": "01",
+      "contract": "CTR-ANA-VER-01",
+      "contract_revision": "01",
+      "purpose": "Review predictions",
+      "check": "Check the common excitation, observation point, scope and alternative population.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / Verification repository",
+      "legacy": "CEP-2150-003",
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000013",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0003",
+          "rev": "01",
+          "role": "Structural model definition",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000014",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DD0001",
+          "rev": "01",
+          "role": "Predicted response study",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000015",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0001",
+          "rev": "01",
+          "role": "Comfort requirement specification",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000016",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DD0002",
+          "rev": "01",
+          "role": "Alternative comparison",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 8,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-REQ-VER-01-000008",
+      "src": "REQ",
+      "dst": "VER",
+      "use": "01",
+      "contract": "CTR-REQ-VER-01",
+      "contract_revision": "01",
+      "purpose": "Check verification coverage",
+      "check": "Match the plan and acceptance basis independently of the predictions.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / Verification repository",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000029",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BQ0001",
+          "rev": "01",
+          "role": "Verification plan",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000030",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0002",
+          "rev": "01",
+          "role": "Structural design basis",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000031",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0001",
+          "rev": "01",
+          "role": "Comfort requirement specification",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 9,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-VER-CMP-01-000009",
+      "src": "VER",
+      "dst": "CMP",
+      "use": "01",
+      "contract": "CTR-VER-CMP-01",
+      "contract_revision": "01",
+      "purpose": "Review the evidence set",
+      "check": "Distinguish predicted response from measurement. Keep physical evidence open.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / Compliance evidence register",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000032",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DB0001",
+          "rev": "01",
+          "role": "Comfort requirement specification",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000033",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BQ0001",
+          "rev": "01",
+          "role": "Verification plan",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000034",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DC0001",
+          "rev": "01",
+          "role": "Verification procedure",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000035",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-WT0001",
+          "rev": "01",
+          "role": "Test execution log",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000036",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-QC0001",
+          "rev": "01",
+          "role": "Comfort verification assessment",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 10,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-CMP-REL-01-000010",
+      "src": "CMP",
+      "dst": "REL",
+      "use": "01",
+      "contract": "CTR-CMP-REL-01",
+      "contract_revision": "01",
+      "purpose": "Review selection and limitations",
+      "check": "Trace the decision to evidence. Keep real manufacturing authorisation blocked.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / Configuration register",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000037",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-QC0002",
+          "rev": "01",
+          "role": "Claim and evidence review",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000038",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-QC0001",
+          "rev": "01",
+          "role": "Comfort verification assessment",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000039",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DD0002",
+          "rev": "01",
+          "role": "Alternative comparison",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000040",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BH0001",
+          "rev": "02",
+          "role": "Ordered change stack",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 11,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011",
+      "src": "REL",
+      "dst": "MFG",
+      "use": "01",
+      "contract": "CTR-REL-MFG-01",
+      "contract_revision": "01",
+      "purpose": "Prepare the industrial plan",
+      "check": "Match selected definition, material and installed interface to the simulated scope.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / Manufacturing planning repository",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000041",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BH0002",
+          "rev": "01",
+          "role": "Configuration disposition",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000042",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-TB0001",
+          "rev": "03",
+          "role": "Bracket detail geometry",
+          "prior": null,
+          "note": "Native model and derived STEP",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000043",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-PB0001",
+          "rev": "04",
+          "role": "Engineering parts list",
+          "prior": null,
+          "note": "CAB-ISO",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000044",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DA0001",
+          "rev": "01",
+          "role": "Candidate material properties",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000045",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-MB0001",
+          "rev": "02",
+          "role": "Mechanical interface and load path",
+          "prior": null,
+          "note": "CAB-ISO",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000046",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BH0001",
+          "rev": "02",
+          "role": "Ordered change stack",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 12,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012",
+      "src": "MFG",
+      "dst": "PRD",
+      "use": "01",
+      "contract": "CTR-MFG-PRD-01",
+      "contract_revision": "01",
+      "purpose": "Plan part manufacture",
+      "check": "Reconcile process references, drawing, material and plan with the decision.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / Manufacturing execution system",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000047",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-TC0001",
+          "rev": "01",
+          "role": "Fabrication geometry",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000048",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-PA0001",
+          "rev": "01",
+          "role": "Material allocation",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000049",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DC0002",
+          "rev": "01",
+          "role": "Manufacturing instruction",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000050",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BQ0002",
+          "rev": "01",
+          "role": "Production inspection plan",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000051",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BH0002",
+          "rev": "01",
+          "role": "Configuration disposition",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 13,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013",
+      "src": "MFG",
+      "dst": "FAL",
+      "use": "01",
+      "contract": "CTR-MFG-FAL-01",
+      "contract_revision": "01",
+      "purpose": "Plan station installation",
+      "check": "Verify work instruction and assembly view against the installation and release scope.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSNs 004–005 · study only",
+      "store": "CLDB",
+      "target": "SSOT / FAL station records",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000052",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-TL0001",
+          "rev": "01",
+          "role": "Assembly geometry",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000053",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-DC0003",
+          "rev": "01",
+          "role": "FAL work instruction",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000054",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-PB0001",
+          "rev": "04",
+          "role": "Engineering parts list",
+          "prior": null,
+          "note": "CAB-ISO",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000055",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-MB0001",
+          "rev": "02",
+          "role": "Mechanical interface and load path",
+          "prior": null,
+          "note": "CAB-ISO",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000056",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BH0002",
+          "rev": "01",
+          "role": "Configuration disposition",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 14,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-PRD-FAL-01-000014",
+      "src": "PRD",
+      "dst": "FAL",
+      "use": "01",
+      "contract": "CTR-PRD-FAL-01",
+      "contract_revision": "01",
+      "purpose": "Accept the part at the station",
+      "check": "Check mock serial, build history, inspection and status against station prerequisites.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSN 004 · synthetic",
+      "store": "CLDB",
+      "target": "SSOT / FAL station records",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000057",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-WT0002",
+          "rev": "01",
+          "role": "Part build history",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000058",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-QC0003",
+          "rev": "01",
+          "role": "Part inspection result",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000059",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-QE0001",
+          "rev": "01",
+          "role": "Part conformity record",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000060",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-TC0001",
+          "rev": "01",
+          "role": "Fabrication geometry",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    },
+    {
+      "serial": 15,
+      "cepc": "CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015",
+      "src": "FAL",
+      "dst": "PUB",
+      "use": "01",
+      "contract": "CTR-FAL-PUB-01",
+      "contract_revision": "01",
+      "purpose": "Assess publication impact",
+      "check": "Resolve MSN, installed support, actual load receiver, restrictions and sources. Permit intake review only.",
+      "status": "MATCH",
+      "scope": "CUSTOM · MSN 004 · synthetic",
+      "store": "CLDB",
+      "target": "CSDB / publication intake",
+      "legacy": null,
+      "corrects": null,
+      "rows": [
+        {
+          "tcn": "TCN-AMPEL360-0000000061",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-WT0003",
+          "rev": "01",
+          "role": "Installation record",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000062",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-PB0002",
+          "rev": "01",
+          "role": "As-built installed parts",
+          "prior": null,
+          "note": "MSN 004 / BRK-004 / CAB-ISO",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000063",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-QC0004",
+          "rev": "01",
+          "role": "Installation check",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000064",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-QE0002",
+          "rev": "01",
+          "role": "Assembly conformity status",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000065",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BH0003",
+          "rev": "01",
+          "role": "Publication impact notice",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000066",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-MB0001",
+          "rev": "02",
+          "role": "Mechanical interface and load path",
+          "prior": null,
+          "note": "CAB-ISO",
+          "legacy": null
+        },
+        {
+          "tcn": "TCN-AMPEL360-0000000067",
+          "kamc": "KAM-AMPEL360-00-21-50-0100-BH0002",
+          "rev": "01",
+          "role": "Configuration disposition",
+          "prior": null,
+          "note": "",
+          "legacy": null
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event": "EVT-2150-005",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-CPT-REQ-01-000004",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-006",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-REQ-ARC-01-000005",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-007",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-ARC-DES-01-000006",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-001",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-DES-ANA-01-000001",
+      "verdict": "HELD",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-002",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-DES-ANA-01-000002",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-008",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-DES-ANA-02-000007",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-004",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-ANA-VER-01-000003",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-009",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-REQ-VER-01-000008",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-010",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-VER-CMP-01-000009",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-011",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-CMP-REL-01-000010",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-012",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-REL-MFG-01-000011",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-013",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-MFG-PRD-01-000012",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-014",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-MFG-FAL-01-000013",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-015",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-PRD-FAL-01-000014",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-016",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-FAL-PUB-01-000015",
+      "verdict": "MATCH",
+      "prior": null
+    },
+    {
+      "event": "EVT-2150-003",
+      "cepc": "CEP-AMPEL360-00-21-50-0100-DES-ANA-01-000002",
+      "verdict": "MATCH",
+      "prior": "EVT-2150-002"
+    }
+  ],
+  "repositories": {
+    "SSOT": "Owns KAM revisions, programme authorisations and the configuration register for TCIs and TCNs. The retained dispatch record fixes what was issued.",
+    "CLDB": "Receives CEP snapshots, including held attempts, TCI links, receipts and alternatives. It is never empowered to release a design.",
+    "CSDB": "Receives publication source references and restrictions at the FAL boundary. Controls editorial objects and their own identifiers."
+  }
+}

@@ -1,0 +1,1 @@
+{"kamc":"KAM-AMPEL360-00-21-50-0100-DC0003","prerequisites":["BH0002@01","TL0001@01","QE0001@01"],"rev":"01","scope":{"bracket_serial":"BRK-004","layout":597,"msn":"004","request":"CR-002","series":"CUSTOM","station":"PACK-01","support":"CAB-ISO","support_part":"SUP-L"},"synthetic":true,"task":"SIM-FAL-01","use":"Mock station reconciliation only"}

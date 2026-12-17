@@ -32,6 +32,8 @@
  .paper .diagram-scroll.expanded img{min-width:125%;max-width:none;margin:0}
 }
 @media print{.paper .diagram-toggle{display:none}.paper .diagram-scroll{overflow:visible}}
+.register-view{display:block;width:100%;height:80vh;min-height:480px;border:1px solid var(--hair);border-radius:8px;margin:12px 0;background:white}
+.paper [id]{scroll-margin-top:82px}
 </style></head>
 <body>
 <header class="bar"><button class="menu" id="menu" aria-label="Index"></button><a class="logo" href="#/" aria-label="S-ATLAS · Home"><svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M2 25 18 2l16 23-16-8Z" fill="#80dfc6"/><path d="m3 32 15-10 15 10-15-5Z" fill="#fff"/></svg>S-ATLAS</a><span class="tag">Navigator</span><button class="search" id="search"><span id="glass"></span><span>Search<span class="long"> nodes, documents or codes</span></span><kbd>/</kbd></button><span class="tag status">Offline</span><button class="ico print" id="print" aria-label="Print" title="Print"></button></header>
@@ -44,7 +46,7 @@ const data=/*__DATA__*/;
 
 const $=q=>document.querySelector(q),app=$('#app'),modal=$('#modal');
 const nodes=new Map(data.nodes.map(n=>[n.id,n])),profiles=data.nodes.filter(n=>n.type==='programme'),profile=profiles[0],root=nodes.get('S-ATLAS');
-const paths=new Map(data.nodes.filter(n=>n.article||n.type==='dm').map(n=>[n.path,n.id]));
+const paths=new Map(data.nodes.filter(n=>n.article||n.detailFirst||n.type==='dm').map(n=>[n.path,n.id]));
 const types={core:'Architecture',doc:'Document',programme:'Experimental programme',system:'System',sns:'Subsystem',event:'Event',handoff:'Handoff',reference:'Reference',test:'Test',plan:'Planning',layout:'Layout',review:'Review',scenario:'Scenario',family:'Family',dm:'Data Module',msn:'Serial number',evidence:'Evidence',report:'Report'};
 const plural={core:'Concepts',doc:'Documents',system:'Systems',sns:'SNS entries',event:'Events',handoff:'Handoffs',reference:'References',test:'Tests',plan:'Planning',layout:'Layouts',review:'Reviews',scenario:'Scenarios',family:'Families',dm:'Data Modules',msn:'Serial numbers',evidence:'Evidence',report:'Reports'};
 const index=new Map(),edges=new Map(),ic={menu:'M4 6h16M4 12h16M4 18h16',search:'M20 20l-5-5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0',back:'M19 12H5M12 5l-7 7 7 7',go:'M5 12h14M12 5l7 7-7 7',home:'M3 11l9-8 9 8v10H3z M9 21v-8h6v8',down:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',print:'M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6z',node:'M12 7v4M5 17v-6h14v6 M9 3h6v4H9z M2 17h6v4H2z M16 17h6v4h-6z',trace:'M4 4h16v5H4z M4 15h16v5H4z M12 9v6',folder:'M3 5h7l3 3h8v12H3z'};
@@ -82,11 +84,13 @@ function side(n){
  const listing=(t)=>{let arr=byType(t).filter(k=>k.space===n.space);return arr.length?'<button data-list="'+t+'">'+(plural[t]||t)+'<span class="right">'+arr.length+'</span></button>':''};
  o+=a(isCore?root:profile,icon('node',17)+(isCore?'System of Systems':esc(profile.title)))+'<button data-act="routes">'+icon('trace',17)+' Guided routes<span class="right">'+data.routes.filter(t=>t.space===n.space).length+'</span></button>';
  if(isCore){
- const lifecycle=['APLM','LDBL'];
- o+=group('Lifecycle')+lifecycle.map(i=>a(nodes.get(i))).join('');
+ const lifecycle=['APLM','LDBL','WD05'];
+ o+=group('Working draft 05')+['WD05','KAM','TCI','CEP','JOURNAL','SAT-DP'].map(i=>a(nodes.get(i))).join('');
+ o+=group('Lifecycle')+['APLM','LDBL'].map(i=>a(nodes.get(i))).join('');
  o+=group('Architecture')+['THREAD','PROFILE','CONTRACT','SSOT','IDENTITY'].map(i=>a(nodes.get(i))).join('')+group('Engineering')+['REQ','DESIGN','ANALYSIS','PRODUCTION','VV','EVIDENCE','COMPLIANCE','DECISION','SUSTAIN'].map(i=>a(nodes.get(i))).join('')+group('Memory and publications')+['AGES','CLDB','REVIEW','PUB','S1000D','SNS','DMC','CSDB'].map(i=>a(nodes.get(i))).join('')+group('References')+byType('doc').filter(t=>t.space==='core'&&!lifecycle.includes(t.id)).map(x=>a(x)).join('')
  }else{
- o+=group('Quick access')+['msn','dm','report'].map(listing).join('')+group('SNS classification')+byType('system').map(x=>a(x)).join('')+byType('sns').map(x=>a(x,'<span class="ss">'+x.sns+'</span>'+esc(x.title))).join('')+group('Traceability')+['handoff','test','plan','event','evidence','family','scenario','review','layout','reference','doc'].map(listing).join('')
+ o+=group('Quick access')+data.nodes.filter(t=>t.space===n.space&&t.shortcut).map(t=>a(t,esc(t.shortcut))).join('');
+ o+=['msn','dm','report'].map(listing).join('')+group('SNS classification')+byType('system').map(x=>a(x)).join('')+byType('sns').map(x=>a(x,'<span class="ss">'+x.sns+'</span>'+esc(x.title))).join('')+group('Traceability')+['handoff','test','plan','event','evidence','family','scenario','review','layout','reference','doc'].map(listing).join('')
  }
  if(profile)o+=group('Switch scope')+a(isCore?profile:root,icon('go',16)+(isCore?esc(profile.title):'System of Systems'))
  return o+'</aside>'
@@ -189,6 +193,19 @@ async function preview(p,token){
  if(token===epoch)$('#raw').textContent=s+(b.size>150000?'\n\n… Partial preview. Download the file to view the full contents.':'')
  }catch(e){if(token===epoch)$('#raw').textContent=e.message}
 }
+async function showRegister(n,token){
+ try{
+   const html=await (await file(n.registerPath)).text();
+   if(token!==epoch)return;
+   const policy="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'";
+   const frame=document.createElement('iframe');
+   frame.title=n.title+' · Offline register';
+   frame.className='register-view';
+   frame.setAttribute('sandbox','allow-scripts');
+   frame.srcdoc=html.replace(/<head>/i,'<head><meta http-equiv="Content-Security-Policy" content="'+policy+'">');
+   $('#register-slot').replaceChildren(frame);
+ }catch(e){if(token===epoch)$('#register-slot').textContent=e.message}
+}
 function resolve(ref,n){
  try{let u=new URL(ref,'https://reader.invalid/'+n.path);if(u.origin!=='https://reader.invalid')return null;
  return [decodeURIComponent(u.pathname.slice(1)),decodeURIComponent(u.hash.slice(1))]}catch(e){return null}
@@ -226,6 +243,7 @@ function hydrate(n,token){
  if(/^https?:\/\//i.test(s)){a.target='_blank';a.rel='noopener noreferrer';return}
  a.removeAttribute('href');
  let v=resolve(s,n);if(!v)return;let [path,anchor]=v;
+ if(n.registerPath===path){a.href=href(n,'tab=register');return}
  let key=paths.get(path)||paths.get(path.replace(/\/?$/,'/')+'README.md');
  let fromRef=path.match(/\/navigation\/nodes\/[^/]+\/([^/]+)\.md$/);
  if(fromRef&&nodes.has(fromRef[1]))key=fromRef[1];
@@ -256,19 +274,24 @@ function render(){
  $('#menu').style.display=active?'':'none';
  document.title='S-ATLAS · '+(active?active.title:'Navigator');
  if(!active){app.innerHTML=home();if(hash)modalOpen('Node unavailable','This link does not match the current edition. Use Search to find a node.');return}
- let v=args.get('tab');tab=['map','read','rel','source'].includes(v)?v:n.article?'read':'map';
+ const choices=[['map','Map'],['read','Read']];
+ if(n.registerPath)choices.push(['register','Register']);
+ choices.push(['rel','Relationships · '+neighbours(n).length],['source',n.type==='dm'?'XML':'Source']);
+ let v=args.get('tab');tab=choices.some(([id])=>id===v)?v:(n.article||n.detailFirst?'read':'map');
  mode=['in','out'].includes(args.get('dir'))?args.get('dir'):'both';
  route=parseInt(args.get('route'),10);step=parseInt(args.get('step'),10);
  if(data.routes[route]?.path[step]!==n.id)route=-1;
  let group=macro(n),isRoot=group===n;
  let crumbs='<div class="bread"><a href="#/">Home</a> / '+navLink(group,group===root?'System of Systems':esc(group.title))+(n.sns&&n.type!=='sns'&&nodes.has('SNS-'+n.sns)?' / '+navLink('SNS-'+n.sns,esc(n.sns)):'')+'<span class="grow"></span>'+btn('Routes','routes','trace')+'</div>';
  let head='<div class="idline"><span class="tag">'+esc(types[n.type]||n.type)+'</span><code>'+esc(n.id)+'</code>'+(n.space==='core'?'':'<span class="badge2">'+(n.type==='dm'?'Unverified draft':'Experimental study')+'</span>')+'</div><h1>'+esc(n.title)+'</h1><p class="summary">'+esc(n.summary)+'</p>';
- let tabs='<div class="switches">'+[['map','Map'],['read','Read'],['rel','Relationships · '+neighbours(n).length],['source',n.type==='dm'?'XML':'Source']].map(([id,t])=>'<button data-act="'+id+'" class="'+(tab===id?'active':'')+'" aria-pressed="'+(tab===id)+'">'+t+'</button>').join('')+'</div>';
+ let tabs='<div class="switches">'+choices.map(([id,t])=>'<button data-act="'+id+'" class="'+(tab===id?'active':'')+'" aria-pressed="'+(tab===id)+'">'+t+'</button>').join('')+'</div>';
  let body='';
  if(tab==='map'||tab==='read'){
  let paper='<article class="paper">'+n.html.replace(/<img src=/g,'<img data-local=')+'</article>';
  if(tab==='map')body=(isRoot?guides():'')+graph(n);
  body+=paper;
+ }else if(tab==='register'){
+ body='<div class="tools"><span class="hint">Saved snapshot · Run the separate verifier to check signatures.</span><button class="cmd" data-dl="'+esc(n.registerPath)+'">Download register ↓</button></div><div id="register-slot">Loading…</div>';
  }else if(tab==='rel'){
  body='<article class="paper"><div class="tools"><select class="select" aria-label="Direction" id="direction"><option value="both">Both directions</option><option value="in">Incoming</option><option value="out">Outgoing</option></select><span id="relcount" class="hint"></span></div><input id="relfilter" class="filter" type="search" aria-label="Filter relationships" placeholder="Filter by node, code or relationship"><div id="relout"></div></article>'
  }else{
@@ -276,7 +299,7 @@ function render(){
  }
  app.innerHTML='<div class="frame">'+side(n)+'<main class="view">'+crumbs+itinerary()+head+tabs+body+'</main></div>';
  $('.rail').scrollTop=oldScroll;
- if(tab==='rel')related();else if(tab==='source')preview(n.path,token);else hydrate(n,token);
+ if(tab==='register')showRegister(n,token);else if(tab==='rel')related();else if(tab==='source')preview(n.path,token);else hydrate(n,token);
  requestAnimationFrame(()=>{if(token!==epoch)return;if(tab==='map')wires();let a=args.get('anchor');if(a){let target=Array.from(document.querySelectorAll('.paper [id]')).find(x=>x.id===a);target?.scrollIntoView()}})
 }
 document.addEventListener('click',e=>{
@@ -291,7 +314,7 @@ document.addEventListener('click',e=>{
  if(a==='close')modal.close();
  if(a==='routes'){$('.rail')?.classList.remove('open');routesDialog()}
  if(a==='download')download(active.path);
- if(['map','read','rel','source'].includes(a)){mode='both';switchTab(a)}
+ if(['map','read','register','rel','source'].includes(a)){mode='both';switchTab(a)}
  if(['in','out'].includes(a)){mode=a;switchTab('rel')}
  if(b.matches('a[href^="#/"]')&&b.getAttribute('href')===location.hash){e.preventDefault();render()}
 });

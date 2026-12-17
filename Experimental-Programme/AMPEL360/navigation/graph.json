@@ -13902,6 +13902,262 @@
       "article": true,
       "space": "AMPEL360",
       "uri": "AMPEL360/CLDB-SQL"
+    },
+    {
+      "id": "WD05-CASE",
+      "type": "doc",
+      "title": "WD05 · Cooling pack bracket",
+      "summary": "Replay the signed handoffs in the 21-50 study.",
+      "source": "demonstrators/wd05-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "WD05 · Bracket experiment",
+      "registerPath": "Experimental-Programme/AMPEL360/demonstrators/wd05-21-50/AMPEL360_21-50_Register_WD05.html",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD05-CASE"
+    },
+    {
+      "id": "WD05-NOTE",
+      "type": "doc",
+      "title": "WD05 · Application note",
+      "summary": "Trace the bracket from concept to editorial intake.",
+      "source": "demonstrators/wd05-21-50/AMPEL360_21-50_Application_Note_WD05.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "21-50 · Application note",
+      "registerPath": "Experimental-Programme/AMPEL360/demonstrators/wd05-21-50/AMPEL360_21-50_Register_WD05.html",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD05-NOTE"
+    },
+    {
+      "id": "WD05-PAYLOADS",
+      "type": "doc",
+      "title": "WD05 · Payload guide",
+      "summary": "Compare the geometry, exporter and parts selections.",
+      "source": "demonstrators/wd05-21-50/PAYLOADS.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD05-PAYLOADS"
+    },
+    {
+      "id": "WD05-BH0002",
+      "type": "evidence",
+      "title": "BH0002 · Configuration disposition",
+      "summary": "AMPEL360-00-21-50-0100/BH0002@01/CUSTOM/MSN004/BRK-004",
+      "source": "demonstrators/wd05-21-50/evidence/disposition/BH0002.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD05-BH0002"
+    },
+    {
+      "id": "EVT-2150-005",
+      "type": "event",
+      "title": "WD05 · 01 · CPT → REQ · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-005.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-005"
+    },
+    {
+      "id": "EVT-2150-006",
+      "type": "event",
+      "title": "WD05 · 02 · REQ → ARC · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-006.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-006"
+    },
+    {
+      "id": "EVT-2150-007",
+      "type": "event",
+      "title": "WD05 · 03 · ARC → DES · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-007.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-007"
+    },
+    {
+      "id": "EVT-2150-001",
+      "type": "event",
+      "title": "WD05 · 04 · DES → ANA · HELD",
+      "summary": "CAB-STD supplied for CUSTOM. Correct the parts selection to CAB-ISO in a new issue.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-001.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-001"
+    },
+    {
+      "id": "EVT-2150-002",
+      "type": "event",
+      "title": "WD05 · 05 · DES → ANA · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-002.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-002"
+    },
+    {
+      "id": "EVT-2150-008",
+      "type": "event",
+      "title": "WD05 · 06 · DES → ANA · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-008.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-008"
+    },
+    {
+      "id": "EVT-2150-004",
+      "type": "event",
+      "title": "WD05 · 07 · ANA → VER · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-004.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-004"
+    },
+    {
+      "id": "EVT-2150-009",
+      "type": "event",
+      "title": "WD05 · 08 · REQ → VER · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-009.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-009"
+    },
+    {
+      "id": "EVT-2150-010",
+      "type": "event",
+      "title": "WD05 · 09 · VER → CMP · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-010.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-010"
+    },
+    {
+      "id": "EVT-2150-011",
+      "type": "event",
+      "title": "WD05 · 10 · CMP → REL · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-011.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-011"
+    },
+    {
+      "id": "EVT-2150-012",
+      "type": "event",
+      "title": "WD05 · 11 · REL → MFG · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-012.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-012"
+    },
+    {
+      "id": "EVT-2150-013",
+      "type": "event",
+      "title": "WD05 · 12 · MFG → PRD · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-013.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-013"
+    },
+    {
+      "id": "EVT-2150-014",
+      "type": "event",
+      "title": "WD05 · 13 · MFG → FAL · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-014.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-014"
+    },
+    {
+      "id": "EVT-2150-015",
+      "type": "event",
+      "title": "WD05 · 14 · PRD → FAL · ACCEPTED",
+      "summary": "Fixture intake checks passed for the declared purpose.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-015.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-015"
+    },
+    {
+      "id": "EVT-2150-016",
+      "type": "event",
+      "title": "WD05 · 15 · FAL → PUB · ACCEPTED",
+      "summary": "MSN 004 / BRK-004. Editorial intake only. No publication release.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-016.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-016"
+    },
+    {
+      "id": "EVT-2150-003",
+      "type": "event",
+      "title": "WD05 · 16 · DES → ANA · ACCEPTED",
+      "summary": "Identical CEP retried. Preserve the earlier effect only.",
+      "source": "demonstrators/wd05-21-50/evidence/receipts/EVT-2150-003.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/EVT-2150-003"
+    },
+    {
+      "id": "WD05-CHECKPOINT",
+      "type": "evidence",
+      "title": "WD05 · Journal checkpoint",
+      "summary": "Recorded by Lina Aster (test 01) at 2026-12-17T12:16:30Z.",
+      "source": "demonstrators/wd05-21-50/evidence/checkpoints/latest.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD05-CHECKPOINT"
     }
   ],
   "edges": [
@@ -23964,6 +24220,196 @@
       "source": "AMPEL360/AMPEL360",
       "predicate": "simulates",
       "target": "AMPEL360/MSN-005"
+    },
+    {
+      "source": "AMPEL360/AMPEL360",
+      "predicate": "demonstrates",
+      "target": "AMPEL360/WD05-CASE"
+    },
+    {
+      "source": "AMPEL360/SNS-21-50",
+      "predicate": "includes",
+      "target": "AMPEL360/WD05-CASE"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "applies",
+      "target": "core/WD05"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "is documented in",
+      "target": "AMPEL360/WD05-NOTE"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "delivers files described in",
+      "target": "AMPEL360/WD05-PAYLOADS"
+    },
+    {
+      "source": "AMPEL360/WD05-NOTE",
+      "predicate": "traces bindings through",
+      "target": "core/TCI"
+    },
+    {
+      "source": "AMPEL360/WD05-NOTE",
+      "predicate": "reconstructs the projection in",
+      "target": "core/CLDB"
+    },
+    {
+      "source": "AMPEL360/WD05-PAYLOADS",
+      "predicate": "illustrates representations of",
+      "target": "core/KAM"
+    },
+    {
+      "source": "AMPEL360/WD05-PAYLOADS",
+      "predicate": "describes content of",
+      "target": "core/CEP"
+    },
+    {
+      "source": "AMPEL360/WD05-BH0002",
+      "predicate": "limits the simulation to",
+      "target": "AMPEL360/MSN-004"
+    },
+    {
+      "source": "AMPEL360/WD05-BH0002",
+      "predicate": "illustrates the scope of",
+      "target": "core/DECISION"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-005"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-006"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-007"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-001"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-002"
+    },
+    {
+      "source": "AMPEL360/EVT-2150-002",
+      "predicate": "records the correction to",
+      "target": "AMPEL360/EVT-2150-001"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-008"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-004"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-009"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-010"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-011"
+    },
+    {
+      "source": "AMPEL360/WD05-BH0002",
+      "predicate": "cites the compliance intake",
+      "target": "AMPEL360/EVT-2150-011"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-012"
+    },
+    {
+      "source": "AMPEL360/EVT-2150-012",
+      "predicate": "includes the disposition",
+      "target": "AMPEL360/WD05-BH0002"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-013"
+    },
+    {
+      "source": "AMPEL360/EVT-2150-013",
+      "predicate": "includes the disposition",
+      "target": "AMPEL360/WD05-BH0002"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-014"
+    },
+    {
+      "source": "AMPEL360/EVT-2150-014",
+      "predicate": "includes the disposition",
+      "target": "AMPEL360/WD05-BH0002"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-015"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-016"
+    },
+    {
+      "source": "AMPEL360/EVT-2150-016",
+      "predicate": "includes the disposition",
+      "target": "AMPEL360/WD05-BH0002"
+    },
+    {
+      "source": "AMPEL360/EVT-2150-016",
+      "predicate": "requests editorial review in",
+      "target": "core/CSDB"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records",
+      "target": "AMPEL360/EVT-2150-003"
+    },
+    {
+      "source": "AMPEL360/EVT-2150-003",
+      "predicate": "retries",
+      "target": "AMPEL360/EVT-2150-002"
+    },
+    {
+      "source": "AMPEL360/WD05-CASE",
+      "predicate": "records the final heads in",
+      "target": "AMPEL360/WD05-CHECKPOINT"
+    },
+    {
+      "source": "AMPEL360/WD05-CHECKPOINT",
+      "predicate": "illustrates commitments to",
+      "target": "core/JOURNAL"
+    },
+    {
+      "source": "AMPEL360/WD05-CHECKPOINT",
+      "predicate": "ends its receipt history at",
+      "target": "AMPEL360/EVT-2150-003"
     }
   ],
   "routes": [
@@ -24024,6 +24470,26 @@
         "REVIEW-921",
         "LAYOUT-921",
         "SCENARIO-C"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "WD05 · Hold, correction and retry",
+      "path": [
+        "WD05-CASE",
+        "EVT-2150-001",
+        "EVT-2150-002",
+        "EVT-2150-003"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "WD05 · From disposition to FAL intake",
+      "path": [
+        "EVT-2150-011",
+        "WD05-BH0002",
+        "EVT-2150-016",
+        "CSDB"
       ]
     }
   ]

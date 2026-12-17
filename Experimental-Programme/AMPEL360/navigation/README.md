@@ -26,6 +26,14 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 [LAYOUT-933](nodes/layout/LAYOUT-933.md) → [REVIEW-921](nodes/review/REVIEW-921.md) → [LAYOUT-921](nodes/layout/LAYOUT-921.md) → [SCENARIO-C](nodes/scenario/SCENARIO-C.md)
 
+**WD05 · Hold, correction and retry**
+
+[WD05-CASE](nodes/doc/WD05-CASE.md) → [EVT-2150-001](nodes/event/EVT-2150-001.md) → [EVT-2150-002](nodes/event/EVT-2150-002.md) → [EVT-2150-003](nodes/event/EVT-2150-003.md)
+
+**WD05 · From disposition to FAL intake**
+
+[EVT-2150-011](nodes/event/EVT-2150-011.md) → [WD05-BH0002](nodes/evidence/WD05-BH0002.md) → [EVT-2150-016](nodes/event/EVT-2150-016.md) → [CSDB](../../../System-of-Systems/navigation/nodes/core/CSDB.md)
+
 ## Node index
 
 ### Family · 1
@@ -163,7 +171,7 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [MSN 004 · CUSTOM](nodes/msn/MSN-004.md) · `MSN-004`
 - [MSN 005 · CUSTOM](nodes/msn/MSN-005.md) · `MSN-005`
 
-### Evidence · 28
+### Evidence · 30
 
 - [Initial cooling pack configuration](nodes/evidence/PACK-REF-00.md) · `PACK-REF-00`
 - [CUSTOM · Interface CAB-ISO](nodes/evidence/OPT-CUSTOM.md) · `OPT-CUSTOM`
@@ -193,8 +201,10 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Frequency response · STD · STACK-I](nodes/evidence/VIB-STD-STACK-I.md) · `VIB-STD-STACK-I`
 - [Frequency response · CUSTOM · STACK-L](nodes/evidence/VIB-CUSTOM-STACK-L.md) · `VIB-CUSTOM-STACK-L`
 - [Frequency response · CUSTOM · STACK-I](nodes/evidence/VIB-CUSTOM-STACK-I.md) · `VIB-CUSTOM-STACK-I`
+- [BH0002 · Configuration disposition](nodes/evidence/WD05-BH0002.md) · `WD05-BH0002`
+- [WD05 · Journal checkpoint](nodes/evidence/WD05-CHECKPOINT.md) · `WD05-CHECKPOINT`
 
-### Event · 15
+### Event · 31
 
 - [STD · Change request CR-001](nodes/event/X21-001.md) · `X21-001`
 - [STD · STACK-L · FAIL](nodes/event/X21-002.md) · `X21-002`
@@ -211,12 +221,28 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [CUSTOM · Decision on STACK-L](nodes/event/X21-013.md) · `X21-013`
 - [CUSTOM · Draft request to the CSDB](nodes/event/X21-014.md) · `X21-014`
 - [CUSTOM · CSDB receipt](nodes/event/X21-015.md) · `X21-015`
+- [WD05 · 01 · CPT → REQ · ACCEPTED](nodes/event/EVT-2150-005.md) · `EVT-2150-005`
+- [WD05 · 02 · REQ → ARC · ACCEPTED](nodes/event/EVT-2150-006.md) · `EVT-2150-006`
+- [WD05 · 03 · ARC → DES · ACCEPTED](nodes/event/EVT-2150-007.md) · `EVT-2150-007`
+- [WD05 · 04 · DES → ANA · HELD](nodes/event/EVT-2150-001.md) · `EVT-2150-001`
+- [WD05 · 05 · DES → ANA · ACCEPTED](nodes/event/EVT-2150-002.md) · `EVT-2150-002`
+- [WD05 · 06 · DES → ANA · ACCEPTED](nodes/event/EVT-2150-008.md) · `EVT-2150-008`
+- [WD05 · 07 · ANA → VER · ACCEPTED](nodes/event/EVT-2150-004.md) · `EVT-2150-004`
+- [WD05 · 08 · REQ → VER · ACCEPTED](nodes/event/EVT-2150-009.md) · `EVT-2150-009`
+- [WD05 · 09 · VER → CMP · ACCEPTED](nodes/event/EVT-2150-010.md) · `EVT-2150-010`
+- [WD05 · 10 · CMP → REL · ACCEPTED](nodes/event/EVT-2150-011.md) · `EVT-2150-011`
+- [WD05 · 11 · REL → MFG · ACCEPTED](nodes/event/EVT-2150-012.md) · `EVT-2150-012`
+- [WD05 · 12 · MFG → PRD · ACCEPTED](nodes/event/EVT-2150-013.md) · `EVT-2150-013`
+- [WD05 · 13 · MFG → FAL · ACCEPTED](nodes/event/EVT-2150-014.md) · `EVT-2150-014`
+- [WD05 · 14 · PRD → FAL · ACCEPTED](nodes/event/EVT-2150-015.md) · `EVT-2150-015`
+- [WD05 · 15 · FAL → PUB · ACCEPTED](nodes/event/EVT-2150-016.md) · `EVT-2150-016`
+- [WD05 · 16 · DES → ANA · ACCEPTED](nodes/event/EVT-2150-003.md) · `EVT-2150-003`
 
 ### Programme · 1
 
 - [AMPEL360](nodes/programme/AMPEL360.md) · `AMPEL360`
 
-### Doc · 17
+### Doc · 20
 
 - [Profile and results](nodes/doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
 - [Technical reports](nodes/doc/REPORTS.md) · `REPORTS`
@@ -235,6 +261,9 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Vibration check](nodes/doc/COMFORT.md) · `COMFORT`
 - [Reproduction guide](nodes/doc/REPLAY.md) · `REPLAY`
 - [SQLite model](nodes/doc/CLDB-SQL.md) · `CLDB-SQL`
+- [WD05 · Cooling pack bracket](nodes/doc/WD05-CASE.md) · `WD05-CASE`
+- [WD05 · Application note](nodes/doc/WD05-NOTE.md) · `WD05-NOTE`
+- [WD05 · Payload guide](nodes/doc/WD05-PAYLOADS.md) · `WD05-PAYLOADS`
 
 ### System · 1
 

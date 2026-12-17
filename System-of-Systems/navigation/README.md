@@ -22,9 +22,13 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 [THREAD](nodes/core/THREAD.md) → [APLM](nodes/doc/APLM.md) → [LDBL](nodes/doc/LDBL.md) → [CSDB](nodes/core/CSDB.md)
 
+**WD05 · From an asset to a signed decision**
+
+[WD05](nodes/doc/WD05.md) → [KAM](nodes/core/KAM.md) → [TCI](nodes/core/TCI.md) → [CEP](nodes/core/CEP.md) → [JOURNAL](nodes/core/JOURNAL.md) → [DECISION](nodes/core/DECISION.md)
+
 ## Node index
 
-### Core · 23
+### Core · 28
 
 - [S-ATLAS](nodes/core/S-ATLAS.md) · `S-ATLAS`
 - [Digital thread](nodes/core/THREAD.md) · `THREAD`
@@ -49,8 +53,13 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [CSDB](nodes/core/CSDB.md) · `CSDB`
 - [Sustainability](nodes/core/SUSTAIN.md) · `SUSTAIN`
 - [Programme profile](nodes/core/PROFILE.md) · `PROFILE`
+- [Knowledge Asset Module](nodes/core/KAM.md) · `KAM`
+- [Transference Configuration Item](nodes/core/TCI.md) · `TCI`
+- [Contract Exchange Package](nodes/core/CEP.md) · `CEP`
+- [Verifiable journals](nodes/core/JOURNAL.md) · `JOURNAL`
+- [Programme decision points](nodes/core/SAT-DP.md) · `SAT-DP`
 
-### Doc · 7
+### Doc · 8
 
 - [System of Systems](nodes/doc/GUIDE.md) · `GUIDE`
 - [Glossary](nodes/doc/GLOSSARY.md) · `GLOSSARY`
@@ -59,3 +68,4 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Navigation contract](nodes/doc/INTERFACE.md) · `INTERFACE`
 - [Aircraft Products Lifecycle Model](nodes/doc/APLM.md) · `APLM`
 - [Lifecycle Database List](nodes/doc/LDBL.md) · `LDBL`
+- [Technical specification · WD05](nodes/doc/WD05.md) · `WD05`

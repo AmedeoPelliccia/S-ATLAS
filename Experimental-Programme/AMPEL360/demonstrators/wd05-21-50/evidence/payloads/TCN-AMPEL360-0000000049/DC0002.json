@@ -1,0 +1,1 @@
+{"kamc":"KAM-AMPEL360-00-21-50-0100-DC0002","manufacturing_release":false,"required":["BH0002@01","TC0001@01","PA0001@01"],"rev":"01","route":"SIM-ROUTE-01","steps":["Check scope","Record mock lot","Request inspection"],"synthetic":true}

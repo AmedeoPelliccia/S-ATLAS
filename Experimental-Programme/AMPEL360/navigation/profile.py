@@ -1,7 +1,7 @@
 """Read the personal AMPEL360 implementation. All edges to the shared model originate in this profile."""
 import json
 from pathlib import Path
-import build_cldb,build_x21
+import build_cldb,build_x21,build_wd05
 NAMESPACE="AMPEL360"
 OWNER="Amedeo Pelliccia"
 def build(root):
@@ -10,8 +10,8 @@ def build(root):
         ns.append(dict(id=i,type=t,title=title,summary=summary,body=body,source=src,sns=sns,msns=[],**fields))
     def link(a,b,l):
         es.append({'from':a,'to':b,'label':l})
-    def article(i,title,summary,f,kind='doc',sns=''):
-        add(i,kind,title,summary,(root/f).read_text('utf-8-sig'),f,sns,article=True)
+    def article(i,title,summary,f,kind='doc',sns='',**fields):
+        add(i,kind,title,summary,(root/f).read_text('utf-8-sig'),f,sns,article=True,**fields)
     for module in (build_cldb,build_x21):
         n,e=module.build(root)
         ns.extend(n);es.extend(e)
@@ -103,5 +103,6 @@ def build(root):
         routes.append([series+' · From the DM to the load path','MSN-'+msn,dm,'PATH-'+series,'SIM-STRESS-2150-'+letter])
     routes.extend([['Bracket 597 · From rejection to draft','X21-002','X21-009','X21-010','X21-012','X21-013','X21-014','X21-015',dm],
                    ['Bracket 921 · Why it returns to the Pareto front','LAYOUT-933','REVIEW-921','LAYOUT-921','SCENARIO-C']])
+    build_wd05.integrate(root,add,link,article,routes)
     return ns,es,routes
 

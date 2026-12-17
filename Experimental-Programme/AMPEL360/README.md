@@ -32,6 +32,7 @@ Drawing on the neutrality and modularity of [S1000D](https://s1000d.org/), S-ATL
 | **CSDB** | Common Source Data Base. The controlled repository for technical publication objects, revisions and applicability. |
 | **NHA** | Next Higher Assembly. The immediate parent of an installed item in a specified product structure. |
 | **DM** | Data Module. A unit of technical information identified by a Data Module Code (DMC). |
+| **WD05** | S-ATLAS working draft 05. The [signed 21-50 case](demonstrators/wd05-21-50/README.md) tests delivery integrity and the authority behind a decision. |
 
 <details>
 <summary><strong>Full glossary of engineering, publication and research terms</strong></summary>
@@ -151,7 +152,17 @@ A second test shows what a shortcut can lose. At an intermediate damping of 6,20
 
 [Read the experiment](experiments/21-50-windows/README.md) · [Inspect the SQL](experiments/21-50-windows/windows.sql) · [Read the illustrated report](experiments/21-50-windows/S-ATLAS_AGES_CLDB_21-50.md)
 
+### 4.4 From a signed hold to a corrected delivery
+
+The [WD05 bracket experiment](demonstrators/wd05-21-50/README.md) replays 15 deliveries and 16 receipts for 35 knowledge assets. The earlier comfort assessment and the receipt check answer different questions. A receiver can withhold an input because its parts list selects CAB-STD for a CUSTOM study, even before a simulation starts.
+
+1. Follow [event 001](navigation/nodes/event/EVT-2150-001.md) to the held selection, [002](navigation/nodes/event/EVT-2150-002.md) to the correction and [003](navigation/nodes/event/EVT-2150-003.md) to a later retry of the same corrected package.
+2. Read [BH0002](navigation/nodes/evidence/WD05-BH0002.md) for the scope of the simulation decision on MSN 004. [FAL receipt 016](navigation/nodes/event/EVT-2150-016.md) admits evidence for editorial review only.
+3. Use the **Register** tab of the combined Navigator or download the [standalone register](demonstrators/wd05-21-50/AMPEL360_21-50_Register_WD05.html). Both display a saved snapshot. Follow the [verification instructions](demonstrators/wd05-21-50/README.md#check-the-supplied-snapshot) to check the signed bytes.
+
 ## 5. Local reproduction
+
+The [WD05 verification suite](demonstrators/wd05-21-50/README.md#reproduce-the-checks) runs separately from X21. Use a virtual environment outside the repository so the offline build includes only study material. The [application note](demonstrators/wd05-21-50/AMPEL360_21-50_Application_Note_WD05.md) documents the synthetic identities, evidence and limits.
 
 From the AMPEL360 directory, use Python 3.10 or later with SQLite 3.38 or later and JSON support. The following three commands use the standard library. The reference environment used CPython 3.13.2 on Windows.
 

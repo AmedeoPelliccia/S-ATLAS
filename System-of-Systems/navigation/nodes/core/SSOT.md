@@ -13,6 +13,7 @@ Requirements, product structure, calculations and publications may have differen
 - This node → supplies facts to → [S-ATLAS](S-ATLAS.md) · `S-ATLAS`
 - This node → governs → [Requirement](REQ.md) · `REQ`
 - This node → identifies → [Product definition](DESIGN.md) · `DESIGN`
+- This node → controls the revision of → [Knowledge Asset Module](KAM.md) · `KAM`
 
 ## Incoming relationships
 

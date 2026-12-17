@@ -55,6 +55,8 @@ def verify(profile, viewer):
               [{k:v for k,v in n.items() if k!='body'} for n in nodes.values()], 'HTML metadata mismatch')
         check(all(n['path'] in data['files'] and n['html'] for n in data['nodes']), 'missing node content')
         for n in data['nodes']:
+            if 'registerPath' in n:
+                check(n['registerPath'] in data['files'], 'missing register for '+n['uri'])
             if n['space']=='core' and n.get('article'):
                 check('class="mermaid"' not in n['html'], 'unrendered diagram in '+n['path'])
         for path, compressed in data['files'].items():

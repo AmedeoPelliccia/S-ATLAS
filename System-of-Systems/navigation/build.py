@@ -28,6 +28,11 @@ def build(profile=None):
             check(re.fullmatch(r'[a-z0-9-]+',x['type']),'type '+i)
             p=(roots[key]/x['source']).resolve()
             check(p.is_relative_to(roots[key]) and p.is_file(),'unresolved source '+str(p))
+            if 'registerPath' in x:
+                register_file=(roots[key]/x['registerPath']).resolve()
+                check(register_file.is_relative_to(roots[key]) and register_file.is_file()
+                      and register_file.suffix=='.html','unresolved register for '+i)
+                x['registerPath']=register_file.relative_to(ROOT).as_posix()
             x.update(space=key,uri=key+'/'+i,path=p.relative_to(ROOT).as_posix())
             nodes[i]=x
         for e in links:
@@ -163,7 +168,9 @@ def render(roots,nodes,edges,routes,destination):
             if local.startswith('navigation/') and local not in ('navigation/core.json','navigation/CONTRACT.md','navigation/README.md','navigation/graph.json'):continue
             b=f.read_bytes()
             files[f.relative_to(ROOT).as_posix()]=base64.b64encode(gzip.compress(b,compresslevel=6,mtime=0)).decode()
-    for n in nodes.values():check(n['path'] in files,n['path'])
+    for n in nodes.values():
+        check(n['path'] in files,n['path'])
+        if 'registerPath' in n:check(n['registerPath'] in files,n['registerPath'])
     data=compact(dict(nodes=dataset,edges=edges,routes=routes,files=files)).replace('<','\\u003c')
     ui=(HERE/'reader.html.in').read_text('utf-8')
     check(ui.count('/*__DATA__*/')==1,'UI marker')
