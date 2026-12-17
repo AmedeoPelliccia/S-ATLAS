@@ -1,0 +1,111 @@
+[
+  {
+    "id": "BAND-01",
+    "label": "Lower boundary",
+    "expected": "WITHIN",
+    "inputs": {
+      "quantity_kind": "relative_humidity",
+      "plane": "TEST-INLET",
+      "condition": "BENCH-A",
+      "relative_humidity": {
+        "value": "40.0",
+        "unit": "%RH"
+      }
+    }
+  },
+  {
+    "id": "BAND-02",
+    "label": "Upper boundary",
+    "expected": "WITHIN",
+    "inputs": {
+      "quantity_kind": "relative_humidity",
+      "plane": "TEST-INLET",
+      "condition": "BENCH-A",
+      "relative_humidity": {
+        "value": "60.0",
+        "unit": "%RH"
+      }
+    }
+  },
+  {
+    "id": "BAND-03",
+    "label": "Below the band by one last-place unit",
+    "expected": "OUTSIDE",
+    "inputs": {
+      "quantity_kind": "relative_humidity",
+      "plane": "TEST-INLET",
+      "condition": "BENCH-A",
+      "relative_humidity": {
+        "value": "39.999999999999999999999999",
+        "unit": "%RH"
+      }
+    }
+  },
+  {
+    "id": "BAND-04",
+    "label": "Above the band by one last-place unit",
+    "expected": "OUTSIDE",
+    "inputs": {
+      "quantity_kind": "relative_humidity",
+      "plane": "TEST-INLET",
+      "condition": "BENCH-A",
+      "relative_humidity": {
+        "value": "60.000000000000000000000001",
+        "unit": "%RH"
+      }
+    }
+  },
+  {
+    "id": "BAND-05",
+    "label": "Humidity ratio supplied instead of relative humidity",
+    "expected": "UNASSESSED",
+    "inputs": {
+      "quantity_kind": "humidity_ratio",
+      "plane": "TEST-INLET",
+      "condition": "BENCH-A",
+      "relative_humidity": {
+        "value": "50.0",
+        "unit": "g/kg_dry_air"
+      }
+    }
+  },
+  {
+    "id": "BAND-06",
+    "label": "No humidity evidence",
+    "expected": "UNASSESSED",
+    "inputs": {
+      "quantity_kind": "relative_humidity",
+      "plane": "TEST-INLET",
+      "condition": "BENCH-A",
+      "relative_humidity": null
+    }
+  },
+  {
+    "id": "BAND-07",
+    "label": "Different inlet plane at the same operating point",
+    "expected": "UNASSESSED",
+    "inputs": {
+      "quantity_kind": "relative_humidity",
+      "plane": "TEST-OUTLET",
+      "condition": "BENCH-A",
+      "relative_humidity": {
+        "value": "50.0",
+        "unit": "%RH"
+      }
+    }
+  },
+  {
+    "id": "BAND-08",
+    "label": "Nominal condition",
+    "expected": "WITHIN",
+    "inputs": {
+      "quantity_kind": "relative_humidity",
+      "plane": "TEST-INLET",
+      "condition": "BENCH-A",
+      "relative_humidity": {
+        "value": "50.0",
+        "unit": "%RH"
+      }
+    }
+  }
+]

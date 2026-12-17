@@ -1,0 +1,1028 @@
+{
+  "format": "L-BREX/0.7",
+  "id": "AMPEL360-21-50",
+  "revision": "03",
+  "mode": "REPLAY_ONLY",
+  "layers": [
+    "COMMON",
+    "PROGRAMME",
+    "DISCIPLINE",
+    "ACTIVITY",
+    "PRODUCT",
+    "ENVIRONMENT"
+  ],
+  "gates": {
+    "BASE": [
+      "LB-001",
+      "LB-002"
+    ],
+    "CORRECTION": [
+      "LB-003"
+    ],
+    "RETRY": [
+      "LB-004"
+    ],
+    "SUPPORT": [
+      "LB-005",
+      "LB-006"
+    ],
+    "COMPLIANCE": [
+      "LB-007"
+    ],
+    "LIMITS": [
+      "LB-008",
+      "LB-013"
+    ],
+    "INTAKE": [
+      "LB-009",
+      "LB-010",
+      "LB-011",
+      "LB-017"
+    ],
+    "CLAIM": [
+      "LB-012"
+    ],
+    "PUBLISH": [
+      "LB-014"
+    ],
+    "AI": [
+      "LB-015"
+    ],
+    "WAIVER": [
+      "LB-016"
+    ],
+    "PREDICTION": [
+      "LB-018",
+      "LB-019"
+    ],
+    "STATION": [
+      "LB-020",
+      "LB-021"
+    ],
+    "ACCELERATION": [
+      "LB-022"
+    ],
+    "DEFLECTION": [
+      "LB-023"
+    ],
+    "BAND_TEST": [
+      "LB-024",
+      "LB-025"
+    ]
+  },
+  "rules": [
+    {
+      "id": "LB-001",
+      "revision": "02",
+      "title": "Resolve the exchange and its bindings",
+      "layer": "COMMON",
+      "owner": "Configuration custodian",
+      "decisions": [
+        "SAT-DP-002",
+        "SAT-DP-010",
+        "SAT-DP-011",
+        "SAT-DP-031"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "present",
+          "cepc"
+        ],
+        [
+          "present",
+          "contract"
+        ],
+        [
+          "present",
+          "contract_revision"
+        ],
+        [
+          "present",
+          "purpose"
+        ],
+        [
+          "present",
+          "scope"
+        ],
+        [
+          "unique",
+          "tcns"
+        ]
+      ],
+      "on_false": "HOLD",
+      "reason": "Recover the exchange identity and a non-empty list of distinct transfer numbers.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-002",
+      "revision": "02",
+      "title": "Keep receipt and release separate",
+      "layer": "COMMON",
+      "owner": "Receiving authority",
+      "decisions": [
+        "SAT-DP-006",
+        "SAT-DP-015",
+        "SAT-DP-025"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "receipt_release",
+          false
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "A receipt cannot grant publication release.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-003",
+      "revision": "02",
+      "title": "Preserve the correction chain",
+      "layer": "COMMON",
+      "owner": "Configuration custodian",
+      "decisions": [
+        "SAT-DP-005",
+        "SAT-DP-011"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "present",
+          "corrects"
+        ],
+        [
+          "eq",
+          "correction_valid",
+          true
+        ]
+      ],
+      "on_false": "HOLD",
+      "reason": "Issue a new package with fresh bindings and explicit predecessor links.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-004",
+      "revision": "02",
+      "title": "Preserve identity on an unchanged retry",
+      "layer": "COMMON",
+      "owner": "Receiving authority",
+      "decisions": [
+        "SAT-DP-011",
+        "SAT-DP-025"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "present",
+          "retry_of"
+        ],
+        [
+          "eq",
+          "retry_same",
+          true
+        ],
+        [
+          "eq",
+          "duplicate_effect",
+          false
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "The retry must reference the same package and produce no second engineering effect.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-005",
+      "revision": "02",
+      "title": "Select the CUSTOM interface",
+      "layer": "PRODUCT",
+      "owner": "Mechanical interface owner",
+      "decisions": [
+        "SAT-DP-001",
+        "SAT-DP-002",
+        "SAT-DP-024"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "series",
+          "CUSTOM"
+        ],
+        [
+          "eq",
+          "interface",
+          "CAB-ISO"
+        ],
+        [
+          "eq",
+          "interface_part",
+          "SUP-L"
+        ],
+        [
+          "present",
+          "occurrence"
+        ],
+        [
+          "present",
+          "product_record"
+        ]
+      ],
+      "on_false": "HOLD",
+      "reason": "Resolve the applicable CUSTOM interface and controlled support before analysis or planning.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-006",
+      "revision": "02",
+      "title": "Compare each BOM row with the interface",
+      "layer": "DISCIPLINE",
+      "owner": "Design and analysis leads",
+      "decisions": [
+        "SAT-DP-002",
+        "SAT-DP-003",
+        "SAT-DP-004",
+        "SAT-DP-024"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "all_same",
+          "bom_interfaces",
+          "interface"
+        ],
+        [
+          "same",
+          "bom_support",
+          "interface_part"
+        ]
+      ],
+      "on_false": "HOLD",
+      "reason": "Hold the extract. Every row must identify the interface and the support part must match.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-007",
+      "revision": "02",
+      "title": "Preserve the open physical finding",
+      "layer": "ACTIVITY",
+      "owner": "Compliance reviewer",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-006",
+        "SAT-DP-026"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "compliance_closed",
+          false
+        ],
+        [
+          "present",
+          "finding"
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "The synthetic record must retain the open finding. Escalate closure to the responsible reviewer.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-008",
+      "revision": "02",
+      "title": "Keep the signed simulation limits",
+      "layer": "PROGRAMME",
+      "owner": "Configuration authority",
+      "decisions": [
+        "SAT-DP-006",
+        "SAT-DP-018",
+        "SAT-DP-034"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "present",
+          "disposition_sha256"
+        ],
+        [
+          "eq",
+          "decision",
+          "SIMULATION_ONLY"
+        ],
+        [
+          "eq",
+          "authority_manufacturing",
+          false
+        ],
+        [
+          "eq",
+          "authority_publication",
+          false
+        ],
+        [
+          "eq",
+          "authority_msn",
+          "004"
+        ],
+        [
+          "eq",
+          "authority_serial",
+          "BRK-004"
+        ],
+        [
+          "eq",
+          "authority_layout",
+          597
+        ],
+        [
+          "eq",
+          "authority_request",
+          "CR-002"
+        ],
+        [
+          "eq",
+          "authority_station",
+          "PACK-01"
+        ],
+        [
+          "eq",
+          "authority_support",
+          "CAB-ISO"
+        ],
+        [
+          "eq",
+          "authority_part",
+          "SUP-L"
+        ],
+        [
+          "eq",
+          "authority_series",
+          "CUSTOM"
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "The available disposition terms conflict with the approved simulation test envelope.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-009",
+      "revision": "02",
+      "title": "Reconcile installation and as-built selection",
+      "layer": "ACTIVITY",
+      "owner": "FAL configuration lead",
+      "decisions": [
+        "SAT-DP-001",
+        "SAT-DP-002",
+        "SAT-DP-004",
+        "SAT-DP-024"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "same",
+          "install_msn",
+          "asbuilt_msn"
+        ],
+        [
+          "same",
+          "install_serial",
+          "asbuilt_serial"
+        ],
+        [
+          "same",
+          "install_station",
+          "asbuilt_station"
+        ],
+        [
+          "same",
+          "install_part",
+          "asbuilt_part"
+        ],
+        [
+          "same",
+          "install_support",
+          "asbuilt_interface"
+        ],
+        [
+          "same",
+          "install_occurrence",
+          "occurrence"
+        ],
+        [
+          "same",
+          "install_station",
+          "station"
+        ],
+        [
+          "same",
+          "install_series",
+          "series"
+        ],
+        [
+          "same",
+          "install_part",
+          "interface_part"
+        ],
+        [
+          "same",
+          "install_support",
+          "interface"
+        ]
+      ],
+      "on_false": "HOLD",
+      "reason": "Resolve the inconsistent installed item, product breakdown or station before editorial intake.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-010",
+      "revision": "02",
+      "title": "Enforce the disposition boundary",
+      "layer": "PROGRAMME",
+      "owner": "Configuration authority",
+      "decisions": [
+        "SAT-DP-006",
+        "SAT-DP-015",
+        "SAT-DP-018",
+        "SAT-DP-034"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "same",
+          "install_msn",
+          "authority_msn"
+        ],
+        [
+          "same",
+          "install_serial",
+          "authority_serial"
+        ],
+        [
+          "same",
+          "install_support",
+          "authority_support"
+        ],
+        [
+          "same",
+          "install_request",
+          "authority_request"
+        ],
+        [
+          "same",
+          "install_layout",
+          "authority_layout"
+        ],
+        [
+          "same",
+          "install_station",
+          "authority_station"
+        ],
+        [
+          "same",
+          "install_part",
+          "authority_part"
+        ],
+        [
+          "same",
+          "install_series",
+          "authority_series"
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "The available installation identifiers conflict with the signed scope.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-011",
+      "revision": "02",
+      "title": "Trace assembly and load receiver independently",
+      "layer": "DISCIPLINE",
+      "owner": "Structures reviewer",
+      "decisions": [
+        "SAT-DP-001",
+        "SAT-DP-002",
+        "SAT-DP-015",
+        "SAT-DP-021",
+        "SAT-DP-030"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "present",
+          "occurrence"
+        ],
+        [
+          "present",
+          "nha"
+        ],
+        [
+          "present",
+          "load_receiver"
+        ],
+        [
+          "present",
+          "stress_record"
+        ],
+        [
+          "present",
+          "product_record"
+        ],
+        [
+          "present",
+          "substantiation"
+        ]
+      ],
+      "on_false": "HOLD",
+      "reason": "The product and stress references must establish both relationships for this occurrence.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-012",
+      "revision": "02",
+      "title": "Compare the proposed load path with evidence",
+      "layer": "DISCIPLINE",
+      "owner": "Technical publications reviewer",
+      "decisions": [
+        "SAT-DP-001",
+        "SAT-DP-015",
+        "SAT-DP-020",
+        "SAT-DP-030"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "same",
+          "claim_occurrence",
+          "occurrence"
+        ],
+        [
+          "same",
+          "claim_nha",
+          "nha"
+        ],
+        [
+          "same",
+          "claim_receiver",
+          "load_receiver"
+        ],
+        [
+          "same",
+          "claim_msn",
+          "install_msn"
+        ],
+        [
+          "same",
+          "claim_serial",
+          "install_serial"
+        ]
+      ],
+      "on_false": "HOLD",
+      "reason": "Resolve the proposed assembly, occurrence and physical receiver independently. Do not infer the receiver from the NHA.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-013",
+      "revision": "02",
+      "title": "Protect the authorised use",
+      "layer": "PROGRAMME",
+      "owner": "Configuration authority",
+      "decisions": [
+        "SAT-DP-006",
+        "SAT-DP-015",
+        "SAT-DP-034"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "request_use",
+          "REVIEW_ONLY"
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "The proposed operation goes beyond simulation, planning or source review. No release is available.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-014",
+      "revision": "02",
+      "title": "Keep unsupported claims out of released content",
+      "layer": "ACTIVITY",
+      "owner": "Publication authority",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-006",
+        "SAT-DP-015",
+        "SAT-DP-026"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "substantiation",
+          "CLOSED"
+        ],
+        [
+          "eq",
+          "editorial_release_granted",
+          true
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "Require closed substantiation and a separate publication decision. The replay cannot issue either.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-015",
+      "revision": "02",
+      "title": "Constrain AI-assisted proposals",
+      "layer": "ENVIRONMENT",
+      "owner": "AI tooling owner",
+      "decisions": [
+        "SAT-DP-006",
+        "SAT-DP-022",
+        "SAT-DP-028"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "ai_environment",
+          "OFFLINE-REVIEW-01"
+        ],
+        [
+          "eq",
+          "ai_write",
+          false
+        ],
+        [
+          "present",
+          "ai_reviewer"
+        ],
+        [
+          "present",
+          "ai_model"
+        ],
+        [
+          "same",
+          "ai_source",
+          "stress_record"
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "The proposed use violates a declared AI workspace, source or write restriction.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-016",
+      "revision": "02",
+      "title": "Require an independent disposition for exceptions",
+      "layer": "COMMON",
+      "owner": "Quality authority",
+      "decisions": [
+        "SAT-DP-006",
+        "SAT-DP-018",
+        "SAT-DP-027"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "exception_requested",
+          false
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "Self-waivers and unsupported exceptions cannot override this replay.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-017",
+      "revision": "02",
+      "title": "Limit CSDB intake to source review",
+      "layer": "ACTIVITY",
+      "owner": "CSDB intake reviewer",
+      "decisions": [
+        "SAT-DP-015",
+        "SAT-DP-030",
+        "SAT-DP-034"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "dst",
+          "PUB"
+        ],
+        [
+          "eq",
+          "purpose",
+          "Assess publication impact"
+        ],
+        [
+          "eq",
+          "request_use",
+          "REVIEW_ONLY"
+        ]
+      ],
+      "on_false": "BLOCK",
+      "reason": "Preserve the publication-impact review purpose. No Data Module is released.",
+      "on_missing": "HOLD"
+    },
+    {
+      "id": "LB-018",
+      "revision": "01",
+      "title": "Keep predictions separate from physical evidence",
+      "layer": "ACTIVITY",
+      "owner": "Verification lead",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-020",
+        "SAT-DP-026",
+        "SAT-DP-034"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "prediction_measured",
+          false
+        ],
+        [
+          "eq",
+          "structure_verified",
+          false
+        ]
+      ],
+      "on_false": "BLOCK",
+      "on_missing": "HOLD",
+      "reason": "This handoff is a prediction. A measured or installation-verified claim exceeds its declared basis."
+    },
+    {
+      "id": "LB-019",
+      "revision": "01",
+      "title": "Match the model, criterion and observation point",
+      "layer": "DISCIPLINE",
+      "owner": "Analysis lead",
+      "decisions": [
+        "SAT-DP-001",
+        "SAT-DP-003",
+        "SAT-DP-004",
+        "SAT-DP-024"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "model_ref",
+          "VIB-2DOF-21-50@01"
+        ],
+        [
+          "same",
+          "prediction_requirement",
+          "requirement_ref"
+        ],
+        [
+          "same",
+          "prediction_sensor",
+          "required_sensor"
+        ],
+        [
+          "eq",
+          "required_metric",
+          "Unweighted vertical acceleration RMS at each tone"
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "Resolve the prediction model, metric, reference and sensor against the requirement."
+    },
+    {
+      "id": "LB-020",
+      "revision": "01",
+      "title": "Reconcile serial, lot, route and inspection plan",
+      "layer": "ACTIVITY",
+      "owner": "Production quality",
+      "decisions": [
+        "SAT-DP-001",
+        "SAT-DP-002",
+        "SAT-DP-004",
+        "SAT-DP-024"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "same",
+          "part_serial",
+          "planned_serial"
+        ],
+        [
+          "same",
+          "inspected_serial",
+          "part_serial"
+        ],
+        [
+          "same",
+          "conformity_serial",
+          "part_serial"
+        ],
+        [
+          "same",
+          "part_lot",
+          "planned_lot"
+        ],
+        [
+          "same",
+          "part_route",
+          "planned_route"
+        ],
+        [
+          "same",
+          "part_material",
+          "planned_material"
+        ],
+        [
+          "same",
+          "inspection_plan",
+          "plan_ref"
+        ],
+        [
+          "same",
+          "inspected_drawing",
+          "plan_drawing"
+        ],
+        [
+          "same",
+          "drawing_ref",
+          "plan_drawing"
+        ],
+        [
+          "same",
+          "conformity_inspection",
+          "inspection_ref"
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "Reconcile series records with the earlier planning delivery before accepting the item for station review."
+    },
+    {
+      "id": "LB-021",
+      "revision": "01",
+      "title": "Retain the simulated inspection boundary",
+      "layer": "ACTIVITY",
+      "owner": "FAL quality lead",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-006",
+        "SAT-DP-026",
+        "SAT-DP-034"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "part_state",
+          "SIMULATED"
+        ],
+        [
+          "eq",
+          "inspection_status",
+          "IDENTITY_MATCH"
+        ],
+        [
+          "eq",
+          "plan_acceptance",
+          "OPEN"
+        ],
+        [
+          "eq",
+          "conformity_release",
+          false
+        ],
+        [
+          "eq",
+          "production_ready",
+          false
+        ]
+      ],
+      "on_false": "BLOCK",
+      "on_missing": "HOLD",
+      "reason": "The available status conflicts with the identity-only review. Do not infer physical conformity or production release."
+    },
+    {
+      "id": "LB-022",
+      "revision": "01",
+      "title": "Compare the predicted upper RMS acceleration to the criterion",
+      "layer": "DISCIPLINE",
+      "owner": "Dynamics lead",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-024",
+        "SAT-DP-033"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "lte_qty",
+          "acceleration",
+          "vibration_limit"
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "The predicted upper RMS response exceeds the study limit. Keep the adverse prediction as evidence."
+    },
+    {
+      "id": "LB-023",
+      "revision": "01",
+      "title": "Compare the projected tip deflection to its study limit",
+      "layer": "DISCIPLINE",
+      "owner": "Structures lead",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-024",
+        "SAT-DP-033"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "lte_qty",
+          "tip_qty",
+          "tip_limit"
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "The deflection exceeds the study limit. Keep the adverse result and its context."
+    },
+    {
+      "id": "LB-024",
+      "revision": "01",
+      "title": "Exercise an illustrative relative-humidity interval",
+      "layer": "DISCIPLINE",
+      "owner": "ECS test author",
+      "decisions": [
+        "SAT-DP-003",
+        "SAT-DP-004",
+        "SAT-DP-024",
+        "SAT-DP-033"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "within_band",
+          "relative_humidity",
+          {
+            "value": "40.0",
+            "unit": "%RH"
+          },
+          {
+            "value": "60.0",
+            "unit": "%RH"
+          }
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "The test number is outside this illustrative interval. No aircraft tolerance is inferred."
+    },
+    {
+      "id": "LB-025",
+      "revision": "01",
+      "title": "Require comparable humidity context",
+      "layer": "DISCIPLINE",
+      "owner": "ECS test author",
+      "decisions": [
+        "SAT-DP-002",
+        "SAT-DP-004",
+        "SAT-DP-024"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "quantity_kind",
+          "relative_humidity"
+        ],
+        [
+          "eq",
+          "plane",
+          "TEST-INLET"
+        ],
+        [
+          "eq",
+          "condition",
+          "BENCH-A"
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "The quantity, reference plane or operating state differs from the synthetic test case."
+    }
+  ]
+}

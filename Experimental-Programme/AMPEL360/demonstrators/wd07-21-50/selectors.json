@@ -1,0 +1,621 @@
+{
+  "format": "S-ATLAS-Selectors/0.7",
+  "revision": "01",
+  "namespace": "KAM-AMPEL360-00-21-50-0100-",
+  "on_error": "STOP",
+  "contracts": {
+    "CTR-CPT-REQ-01@01": {
+      "current": []
+    },
+    "CTR-REQ-ARC-01@01": {
+      "current": []
+    },
+    "CTR-ARC-DES-01@01": {
+      "current": [
+        "MB0001"
+      ]
+    },
+    "CTR-DES-ANA-01@01": {
+      "current": [
+        "PB0001",
+        "MB0001"
+      ]
+    },
+    "CTR-DES-ANA-02@01": {
+      "current": []
+    },
+    "CTR-ANA-VER-01@01": {
+      "current": [
+        "DB0003",
+        "DD0001",
+        "DB0001"
+      ],
+      "membership": {
+        "table": "predictions",
+        "column": "tone_hz",
+        "allowed": "allowed_tones_hz"
+      }
+    },
+    "CTR-REQ-VER-01@01": {
+      "current": []
+    },
+    "CTR-VER-CMP-01@01": {
+      "current": []
+    },
+    "CTR-CMP-REL-01@01": {
+      "current": [
+        "QC0002"
+      ]
+    },
+    "CTR-REL-MFG-01@01": {
+      "current": [
+        "BH0002",
+        "PB0001",
+        "MB0001"
+      ]
+    },
+    "CTR-MFG-PRD-01@01": {
+      "current": [
+        "BH0002"
+      ]
+    },
+    "CTR-MFG-FAL-01@01": {
+      "current": [
+        "PB0001",
+        "MB0001",
+        "BH0002"
+      ]
+    },
+    "CTR-PRD-FAL-01@01": {
+      "current": [
+        "WT0002",
+        "QC0003",
+        "QE0001",
+        "TC0001"
+      ],
+      "prior": {
+        "event": "EVT-2150-013",
+        "contract": "CTR-MFG-PRD-01@01",
+        "same_payload": "TC0001.json",
+        "selectors": [
+          "PLAN_BH0002",
+          "PLAN_PA0001",
+          "PLAN_DC0002",
+          "PLAN_BQ0002",
+          "PLAN_TC0001"
+        ]
+      }
+    },
+    "CTR-FAL-PUB-01@01": {
+      "current": [
+        "WT0003",
+        "PB0002",
+        "MB0001",
+        "BH0002"
+      ]
+    }
+  },
+  "selectors": {
+    "MB0001": {
+      "source": "MB0001",
+      "revision": "02",
+      "role": "Mechanical interface and load path",
+      "file": "MB0001.json",
+      "fields": {
+        "interface": {
+          "path": "/interface",
+          "type": "text"
+        },
+        "interface_part": {
+          "path": "/subject",
+          "type": "text"
+        },
+        "occurrence": {
+          "path": "/occurrence",
+          "type": "text"
+        },
+        "load_receiver": {
+          "path": "/load_receiver",
+          "type": "text"
+        },
+        "nha": {
+          "path": "/next_higher_assembly",
+          "type": "text"
+        },
+        "substantiation": {
+          "path": "/installation_substantiation",
+          "type": "text"
+        },
+        "stress_record": {
+          "path": "/stress_record",
+          "type": "text"
+        },
+        "product_record": {
+          "path": "/product_record",
+          "type": "text"
+        },
+        "station": {
+          "path": "/station",
+          "type": "text"
+        },
+        "series": {
+          "path": "/series",
+          "type": "text"
+        }
+      }
+    },
+    "WT0003": {
+      "source": "WT0003",
+      "revision": "01",
+      "role": "Installation record",
+      "file": "WT0003.json",
+      "fields": {
+        "install_msn": {
+          "path": "/msn",
+          "type": "text"
+        },
+        "install_serial": {
+          "path": "/bracket_serial",
+          "type": "text"
+        },
+        "install_support": {
+          "path": "/support",
+          "type": "text"
+        },
+        "install_part": {
+          "path": "/support_part",
+          "type": "text"
+        },
+        "install_layout": {
+          "path": "/layout",
+          "type": "integer"
+        },
+        "install_request": {
+          "path": "/request",
+          "type": "text"
+        },
+        "install_occurrence": {
+          "path": "/occurrence",
+          "type": "text"
+        },
+        "install_station": {
+          "path": "/station",
+          "type": "text"
+        },
+        "install_series": {
+          "path": "/series",
+          "type": "text"
+        }
+      }
+    },
+    "BH0002": {
+      "source": "BH0002",
+      "revision": "01",
+      "role": "Configuration disposition",
+      "file": "BH0002.json",
+      "envelope": "disposition/BH0002.json",
+      "fields": {
+        "decision": {
+          "path": "/decision",
+          "type": "text"
+        },
+        "authority_msn": {
+          "path": "/msn",
+          "type": "text"
+        },
+        "authority_serial": {
+          "path": "/bracket_serial",
+          "type": "text"
+        },
+        "authority_support": {
+          "path": "/support",
+          "type": "text"
+        },
+        "authority_request": {
+          "path": "/request",
+          "type": "text"
+        },
+        "authority_layout": {
+          "path": "/layout",
+          "type": "integer"
+        },
+        "authority_station": {
+          "path": "/station",
+          "type": "text"
+        },
+        "authority_part": {
+          "path": "/support_part",
+          "type": "text"
+        },
+        "authority_series": {
+          "path": "/series",
+          "type": "text"
+        },
+        "authority_manufacturing": {
+          "path": "/manufacturing_release",
+          "type": "boolean"
+        },
+        "authority_publication": {
+          "path": "/publication_release",
+          "type": "boolean"
+        }
+      }
+    },
+    "QC0002": {
+      "source": "QC0002",
+      "revision": "01",
+      "role": "Claim and evidence review",
+      "file": "QC0002.json",
+      "fields": {
+        "compliance_closed": {
+          "path": "/compliance_closed",
+          "type": "boolean"
+        },
+        "finding": {
+          "path": "/finding",
+          "type": "text"
+        }
+      }
+    },
+    "PB0001": {
+      "source": "PB0001",
+      "revision": "04",
+      "role": "Engineering parts list",
+      "file": "PB0001.csv",
+      "csv": {
+        "header": [
+          "kamc",
+          "rev",
+          "kind",
+          "part",
+          "quantity",
+          "interface",
+          "synthetic"
+        ],
+        "rows": 2
+      },
+      "fields": {
+        "bom_interfaces": {
+          "path": "/interface",
+          "type": "text",
+          "select": "column"
+        },
+        "bom_support": {
+          "path": "/part",
+          "type": "text",
+          "select": "one",
+          "where": {
+            "kind": "support"
+          }
+        }
+      }
+    },
+    "PB0002": {
+      "source": "PB0002",
+      "revision": "01",
+      "role": "As-built installed parts",
+      "file": "PB0002.csv",
+      "csv": {
+        "header": [
+          "kamc",
+          "rev",
+          "msn",
+          "station",
+          "part",
+          "serial",
+          "quantity",
+          "interface",
+          "synthetic"
+        ],
+        "rows": 2
+      },
+      "fields": {
+        "asbuilt_msn": {
+          "path": "/msn",
+          "type": "text",
+          "select": "uniform"
+        },
+        "asbuilt_station": {
+          "path": "/station",
+          "type": "text",
+          "select": "uniform"
+        },
+        "asbuilt_interface": {
+          "path": "/interface",
+          "type": "text",
+          "select": "uniform"
+        },
+        "asbuilt_serial": {
+          "path": "/serial",
+          "type": "text",
+          "select": "one",
+          "where": {
+            "serial": "$nonempty"
+          }
+        },
+        "asbuilt_part": {
+          "path": "/part",
+          "type": "text",
+          "select": "one",
+          "where": {
+            "serial": ""
+          }
+        }
+      }
+    },
+    "DB0003": {
+      "source": "DB0003",
+      "revision": "01",
+      "role": "Structural model definition",
+      "file": "DB0003.json",
+      "fields": {
+        "structure_verified": {
+          "path": "/installed_structure_verified",
+          "type": "boolean"
+        }
+      }
+    },
+    "DB0001": {
+      "source": "DB0001",
+      "revision": "01",
+      "role": "Comfort requirement specification",
+      "file": "DB0001.json",
+      "fields": {
+        "requirement_ref": {
+          "path": "/kamc",
+          "type": "binding_ref"
+        },
+        "required_sensor": {
+          "path": "/sensor",
+          "type": "text"
+        },
+        "vibration_limit": {
+          "path": "/upper_limit_m_s2",
+          "type": "quantity",
+          "unit": "m/s2",
+          "dimension": "acceleration"
+        },
+        "required_metric": {
+          "path": "/metric",
+          "type": "text"
+        },
+        "allowed_tones_hz": {
+          "path": "/tones_Hz",
+          "type": "integers",
+          "count": 31,
+          "unit": "Hz",
+          "dimension": "frequency"
+        }
+      }
+    },
+    "DD0001": {
+      "source": "DD0001",
+      "revision": "01",
+      "role": "Predicted response study",
+      "file": "DD0001.json",
+      "fields": {
+        "prediction_measured": {
+          "path": "/measured",
+          "type": "boolean"
+        },
+        "model_ref": {
+          "path": "/model",
+          "type": "text"
+        },
+        "prediction_sensor": {
+          "path": "/sensor",
+          "type": "text"
+        },
+        "prediction_requirement": {
+          "path": "/requirement",
+          "type": "text"
+        },
+        "predictions": {
+          "path": "/observations",
+          "type": "records",
+          "header_path": "/fields",
+          "header": [
+            "interface",
+            "layout",
+            "governing_Hz",
+            "upper_m_s2",
+            "screen",
+            "rank"
+          ],
+          "rows": 4,
+          "key": [
+            "interface",
+            "layout"
+          ],
+          "columns": {
+            "interface": {
+              "path": "/interface",
+              "type": "text"
+            },
+            "layout": {
+              "path": "/layout",
+              "type": "integer"
+            },
+            "tone_hz": {
+              "path": "/governing_Hz",
+              "type": "integer",
+              "unit": "Hz",
+              "dimension": "frequency"
+            },
+            "acceleration": {
+              "path": "/upper_m_s2",
+              "type": "quantity",
+              "unit": "m/s2",
+              "dimension": "acceleration"
+            },
+            "screen": {
+              "path": "/screen",
+              "type": "text"
+            }
+          }
+        }
+      }
+    },
+    "WT0002": {
+      "source": "WT0002",
+      "revision": "01",
+      "role": "Part build history",
+      "file": "WT0002.json",
+      "fields": {
+        "part_serial": {
+          "path": "/serial",
+          "type": "text"
+        },
+        "part_lot": {
+          "path": "/lot",
+          "type": "text"
+        },
+        "part_route": {
+          "path": "/route",
+          "type": "text"
+        },
+        "part_material": {
+          "path": "/material",
+          "type": "text"
+        },
+        "part_state": {
+          "path": "/state",
+          "type": "text"
+        }
+      }
+    },
+    "QC0003": {
+      "source": "QC0003",
+      "revision": "01",
+      "role": "Part inspection result",
+      "file": "QC0003.json",
+      "fields": {
+        "inspected_serial": {
+          "path": "/serial",
+          "type": "text"
+        },
+        "inspection_plan": {
+          "path": "/plan",
+          "type": "text"
+        },
+        "inspected_drawing": {
+          "path": "/drawing",
+          "type": "text"
+        },
+        "inspection_ref": {
+          "path": "/kamc",
+          "type": "binding_ref"
+        },
+        "inspection_status": {
+          "path": "/status",
+          "type": "text"
+        }
+      }
+    },
+    "QE0001": {
+      "source": "QE0001",
+      "revision": "01",
+      "role": "Part conformity record",
+      "file": "QE0001.json",
+      "fields": {
+        "conformity_serial": {
+          "path": "/serial",
+          "type": "text"
+        },
+        "conformity_inspection": {
+          "path": "/inspection",
+          "type": "text"
+        },
+        "conformity_release": {
+          "path": "/conformity_release",
+          "type": "boolean"
+        }
+      }
+    },
+    "TC0001": {
+      "source": "TC0001",
+      "revision": "01",
+      "role": "Fabrication geometry",
+      "file": "TC0001.json",
+      "fields": {
+        "production_ready": {
+          "path": "/production_ready",
+          "type": "boolean"
+        }
+      }
+    },
+    "PLAN_BH0002": {
+      "source": "BH0002",
+      "revision": "01",
+      "role": "Configuration disposition",
+      "file": "BH0002.json",
+      "fields": {
+        "planned_serial": {
+          "path": "/bracket_serial",
+          "type": "text"
+        }
+      }
+    },
+    "PLAN_PA0001": {
+      "source": "PA0001",
+      "revision": "01",
+      "role": "Material allocation",
+      "file": "PA0001.json",
+      "fields": {
+        "planned_material": {
+          "path": "/kamc",
+          "type": "binding_ref"
+        },
+        "planned_lot": {
+          "path": "/allocation",
+          "type": "text",
+          "remove_prefix": "Synthetic lot "
+        }
+      }
+    },
+    "PLAN_DC0002": {
+      "source": "DC0002",
+      "revision": "01",
+      "role": "Manufacturing instruction",
+      "file": "DC0002.json",
+      "fields": {
+        "planned_route": {
+          "path": "/route",
+          "type": "text"
+        }
+      }
+    },
+    "PLAN_BQ0002": {
+      "source": "BQ0002",
+      "revision": "01",
+      "role": "Production inspection plan",
+      "file": "BQ0002.json",
+      "fields": {
+        "plan_ref": {
+          "path": "/kamc",
+          "type": "binding_ref"
+        },
+        "plan_acceptance": {
+          "path": "/acceptance",
+          "type": "text"
+        },
+        "plan_drawing": {
+          "path": "/drawing",
+          "type": "text"
+        }
+      }
+    },
+    "PLAN_TC0001": {
+      "source": "TC0001",
+      "revision": "01",
+      "role": "Fabrication geometry",
+      "file": "TC0001.json",
+      "fields": {
+        "drawing_ref": {
+          "path": "/kamc",
+          "type": "binding_ref"
+        }
+      }
+    }
+  }
+}
