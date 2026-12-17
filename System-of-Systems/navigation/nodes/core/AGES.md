@@ -19,4 +19,5 @@ The configuration history records what was authorised at each point in time. The
 - [S-ATLAS](S-ATLAS.md) → preserves experience through → This node · `S-ATLAS`
 - [Identity and configuration](IDENTITY.md) → preserves the history for → This node · `IDENTITY`
 - [Evolution ontology](../doc/ONTOLOGY.md) → describes → This node · `ONTOLOGY`
+- [Part 6 · Engineering intelligence and executable skills](../doc/WD08-SKILLS.md) → can draw on experience retained through → This node · `WD08-SKILLS`
 - [AGES · OWL ontology](../doc/AGES-OWL.md) → formalises selected concepts of → This node · `AGES-OWL`

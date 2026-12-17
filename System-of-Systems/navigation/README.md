@@ -30,6 +30,10 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 [WD08](nodes/doc/WD08.md) → [WD08-API](nodes/doc/WD08-API.md) → [WD08-CHECKER](nodes/doc/WD08-CHECKER.md) → [ENGINE07](nodes/core/ENGINE07.md) → [WD07](nodes/doc/WD07.md) → [L-BREX](nodes/doc/L-BREX.md) → [SAT-DP-07](nodes/core/SAT-DP-07.md)
 
+**From a permitted task to independent checks**
+
+[WD08-API](nodes/doc/WD08-API.md) → [WD08-SKILLS](nodes/doc/WD08-SKILLS.md) → [WD08-CHECKER](nodes/doc/WD08-CHECKER.md) → [CLDB](nodes/core/CLDB.md)
+
 **From reusable evidence to proposed mappings**
 
 [CLDB](nodes/core/CLDB.md) → [AGES](nodes/core/AGES.md) → [AGES-OWL](nodes/doc/AGES-OWL.md) → [AGES-PLCS](nodes/doc/AGES-PLCS.md)
@@ -69,7 +73,7 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [WD07 · Decision points](nodes/core/SAT-DP-07.md) · `SAT-DP-07`
 - [L-BREX 0.7 · Interpreter](nodes/core/ENGINE07.md) · `ENGINE07`
 
-### Doc · 17
+### Doc · 18
 
 - [System of Systems](nodes/doc/GUIDE.md) · `GUIDE`
 - [Glossary](nodes/doc/GLOSSARY.md) · `GLOSSARY`
@@ -86,5 +90,6 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [WD08 · Design proposals](nodes/doc/WD08.md) · `WD08`
 - [Lifecycle modules and APIs](nodes/doc/WD08-API.md) · `WD08-API`
 - [Lifecycle rules checker](nodes/doc/WD08-CHECKER.md) · `WD08-CHECKER`
+- [Part 6 · Engineering intelligence and executable skills](nodes/doc/WD08-SKILLS.md) · `WD08-SKILLS`
 - [AGES · OWL ontology](nodes/doc/AGES-OWL.md) · `AGES-OWL`
 - [AGES · PLCS mappings](nodes/doc/AGES-PLCS.md) · `AGES-PLCS`

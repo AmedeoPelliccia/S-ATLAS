@@ -129,13 +129,17 @@ def review_studies(article, link, routes):
          "demonstrators/wd07-21-50/legacy/README.md", {}),
         ("WD08-CASE", "WD08 · Two receiving tasks", "Compare the criteria in events 004 and 009 and reproduce selective policy replay.",
          "demonstrators/wd08-21-50/README.md", {"shortcut": "WD08 · Receiving tasks"}),
+        ("FREECAD-CASE", "FreeCAD · Which rib changed?", "Compare two recorded previews with equal volume changes. Check the selected rib and both mounting interfaces.",
+         "demonstrators/freecad-21-50/README.md",
+         {"shortcut": "FreeCAD · Rib previews", "registerLabel": "Explorer",
+          "registerPath": "demonstrators/freecad-21-50/S-ATLAS_FreeCAD_21-50.html"}),
         ("AGES-CASE", "AGES · Reassessing the support", "Follow a rejected candidate from the CLDB to a proposal for human review.",
          "demonstrators/ages-21-50/README.md", {"shortcut": "AGES · 21-50 ontology"}),
     ]:
         article(key, title, summary, path, sns="21-50", **options)
     link("AMPEL360", "STUDIES", "provides instructions in")
     link("SNS-21-50", "STUDIES", "is explored in")
-    for case in ["WD05-CASE", "WD06-CASE", "WD07-CASE", "WD08-CASE", "AGES-CASE"]:
+    for case in ["WD05-CASE", "WD06-CASE", "WD07-CASE", "WD08-CASE", "FREECAD-CASE", "AGES-CASE"]:
         link("STUDIES", case, "explains how to reproduce")
     for source, target, label in [
         ("WD06-CASE", "WD06", "applies"),
@@ -152,6 +156,8 @@ def review_studies(article, link, routes):
         ("WD08-CASE", "WD08-CHECKER", "tests selective replay from"),
         ("WD08-CASE", "EVT-2150-004", "reads the prediction criterion from"),
         ("WD08-CASE", "EVT-2150-009", "reads the coverage criterion from"),
+        ("FREECAD-CASE", "WD08-SKILLS", "tests a preview skill proposed in"),
+        ("FREECAD-CASE", "DESIGN", "illustrates controlled edits in"),
         ("AGES-CASE", "AGES-OWL", "instantiates"),
         ("AGES-CASE", "REPORT-CLDB", "uses the study described in"),
         ("AGES-CASE", "LAYOUT-341", "illustrates reassessment of"),
@@ -160,6 +166,7 @@ def review_studies(article, link, routes):
     routes.extend([
         ["21-50 · From signed records to policy replay", "WD05-CASE", "WD06-CASE", "WD07-CASE", "WD08-CASE"],
         ["21-50 · Do the two criteria agree?", "EVT-2150-004", "WD08-CASE", "EVT-2150-009"],
+        ["21-50 · Did the assistant edit the intended rib?", "STUDIES", "FREECAD-CASE", "WD08-SKILLS"],
         ["21-50 · From a candidate to a review proposal", "LAYOUT-341", "AGES-CASE", "REPORT-CLDB"],
     ])
 

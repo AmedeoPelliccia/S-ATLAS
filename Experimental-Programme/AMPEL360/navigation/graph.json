@@ -14252,6 +14252,21 @@
       "uri": "AMPEL360/WD08-CASE"
     },
     {
+      "id": "FREECAD-CASE",
+      "type": "doc",
+      "title": "FreeCAD · Which rib changed?",
+      "summary": "Compare two recorded previews with equal volume changes. Check the selected rib and both mounting interfaces.",
+      "source": "demonstrators/freecad-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "FreeCAD · Rib previews",
+      "registerLabel": "Explorer",
+      "registerPath": "Experimental-Programme/AMPEL360/demonstrators/freecad-21-50/S-ATLAS_FreeCAD_21-50.html",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/FREECAD-CASE"
+    },
+    {
       "id": "AGES-CASE",
       "type": "doc",
       "title": "AGES · Reassessing the support",
@@ -24549,6 +24564,11 @@
     {
       "source": "AMPEL360/STUDIES",
       "predicate": "explains how to reproduce",
+      "target": "AMPEL360/FREECAD-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
       "target": "AMPEL360/AGES-CASE"
     },
     {
@@ -24620,6 +24640,16 @@
       "source": "AMPEL360/WD08-CASE",
       "predicate": "reads the coverage criterion from",
       "target": "AMPEL360/EVT-2150-009"
+    },
+    {
+      "source": "AMPEL360/FREECAD-CASE",
+      "predicate": "tests a preview skill proposed in",
+      "target": "core/WD08-SKILLS"
+    },
+    {
+      "source": "AMPEL360/FREECAD-CASE",
+      "predicate": "illustrates controlled edits in",
+      "target": "core/DESIGN"
     },
     {
       "source": "AMPEL360/AGES-CASE",
@@ -24734,6 +24764,15 @@
         "EVT-2150-004",
         "WD08-CASE",
         "EVT-2150-009"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · Did the assistant edit the intended rib?",
+      "path": [
+        "STUDIES",
+        "FREECAD-CASE",
+        "WD08-SKILLS"
       ]
     },
     {

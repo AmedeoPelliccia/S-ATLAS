@@ -414,7 +414,7 @@
       "title": "WD08 · Design proposals",
       "type": "doc",
       "source": "Lifecycle-Architecture/README.md",
-      "summary": "Review two proposals for the next working draft. Both concern the evidence a receiving team needs before it can act."
+      "summary": "Explore proposed interfaces, rule checks and engineering skills for the receiving task."
     },
     {
       "id": "WD08-API",
@@ -429,6 +429,13 @@
       "type": "doc",
       "source": "Lifecycle-Architecture/S-ATLAS_WD08_Lifecycle_Checker_Proposal.md",
       "summary": "WD08 proposal · Decide which checks need to run again after a policy change."
+    },
+    {
+      "id": "WD08-SKILLS",
+      "title": "Part 6 · Engineering intelligence and executable skills",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/S-ATLAS_WD08_Part_6_Engineering_Intelligence.md",
+      "summary": "WD08 proposal · Specify what an assistant may propose, which tool performs the work and how to check the result before reuse."
     },
     {
       "id": "AGES-OWL",
@@ -817,6 +824,26 @@
       "label": "outlines evaluation in"
     },
     {
+      "from": "WD08",
+      "to": "WD08-SKILLS",
+      "label": "proposes task assistance in"
+    },
+    {
+      "from": "WD08-SKILLS",
+      "to": "WD08-API",
+      "label": "scopes permitted actions through"
+    },
+    {
+      "from": "WD08-SKILLS",
+      "to": "WD08-CHECKER",
+      "label": "separates proposed actions from checks in"
+    },
+    {
+      "from": "WD08-SKILLS",
+      "to": "AGES",
+      "label": "can draw on experience retained through"
+    },
+    {
       "from": "WD08-API",
       "to": "CONTRACT",
       "label": "scopes each operation through"
@@ -912,6 +939,13 @@
       "WD07",
       "L-BREX",
       "SAT-DP-07"
+    ],
+    [
+      "From a permitted task to independent checks",
+      "WD08-API",
+      "WD08-SKILLS",
+      "WD08-CHECKER",
+      "CLDB"
     ],
     [
       "From reusable evidence to proposed mappings",

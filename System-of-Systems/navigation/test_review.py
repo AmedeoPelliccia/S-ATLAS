@@ -6,6 +6,30 @@ from build import BASE, ROOT, build
 
 
 class ReviewRoutes(unittest.TestCase):
+    def test_skill_proposal_with_and_without_programme(self):
+        _, core, _, tours = build()
+        skill = core["WD08-SKILLS"]
+        self.assertEqual(skill["uri"], "core/WD08-SKILLS")
+        self.assertNotIn("registerPath", skill)
+        self.assertNotIn("FREECAD-CASE", core)
+        self.assertIn(["WD08-API", "WD08-SKILLS", "WD08-CHECKER", "CLDB"],
+                      [t["path"] for t in tours])
+
+        profile = ROOT / "Experimental-Programme" / "AMPEL360"
+        if not profile.exists():
+            return
+        _, combined, edges, routes = build(profile)
+        self.assertEqual(combined["WD08-SKILLS"], skill)
+        case = combined["FREECAD-CASE"]
+        self.assertEqual(case["space"], "AMPEL360")
+        self.assertEqual(case["registerLabel"], "Explorer")
+        self.assertEqual(ROOT / case["registerPath"],
+                         profile / "demonstrators/freecad-21-50/S-ATLAS_FreeCAD_21-50.html")
+        self.assertIn(["STUDIES", "FREECAD-CASE", "WD08-SKILLS"],
+                      [r["path"] for r in routes if r["space"] == case["space"]])
+        self.assertIn(("FREECAD-CASE", "WD08-SKILLS"),
+                      {(e["from"], e["to"]) for e in edges})
+
     def test_core_review(self):
         _, nodes, _, routes = build()
         paths = [r["path"] for r in routes]

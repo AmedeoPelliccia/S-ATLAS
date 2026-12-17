@@ -42,6 +42,10 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 [EVT-2150-004](nodes/event/EVT-2150-004.md) → [WD08-CASE](nodes/doc/WD08-CASE.md) → [EVT-2150-009](nodes/event/EVT-2150-009.md)
 
+**21-50 · Did the assistant edit the intended rib?**
+
+[STUDIES](nodes/doc/STUDIES.md) → [FREECAD-CASE](nodes/doc/FREECAD-CASE.md) → [WD08-SKILLS](../../../System-of-Systems/navigation/nodes/doc/WD08-SKILLS.md)
+
 **21-50 · From a candidate to a review proposal**
 
 [LAYOUT-341](nodes/layout/LAYOUT-341.md) → [AGES-CASE](nodes/doc/AGES-CASE.md) → [REPORT-CLDB](nodes/report/REPORT-CLDB.md)
@@ -254,7 +258,7 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 - [AMPEL360](nodes/programme/AMPEL360.md) · `AMPEL360`
 
-### Doc · 28
+### Doc · 29
 
 - [Profile and results](nodes/doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
 - [Technical reports](nodes/doc/REPORTS.md) · `REPORTS`
@@ -283,6 +287,7 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [WD07 · Evidence selectors](nodes/doc/WD07-SELECTORS.md) · `WD07-SELECTORS`
 - [WD07 · Deflection study](nodes/doc/WD07-STATIC.md) · `WD07-STATIC`
 - [WD08 · Two receiving tasks](nodes/doc/WD08-CASE.md) · `WD08-CASE`
+- [FreeCAD · Which rib changed?](nodes/doc/FREECAD-CASE.md) · `FREECAD-CASE`
 - [AGES · Reassessing the support](nodes/doc/AGES-CASE.md) · `AGES-CASE`
 
 ### System · 1

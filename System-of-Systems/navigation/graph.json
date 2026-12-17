@@ -505,7 +505,7 @@
       "title": "WD08 · Design proposals",
       "type": "doc",
       "source": "Lifecycle-Architecture/README.md",
-      "summary": "Review two proposals for the next working draft. Both concern the evidence a receiving team needs before it can act.",
+      "summary": "Explore proposed interfaces, rule checks and engineering skills for the receiving task.",
       "space": "core",
       "uri": "core/WD08",
       "article": true,
@@ -532,6 +532,18 @@
       "summary": "WD08 proposal · Decide which checks need to run again after a policy change.",
       "space": "core",
       "uri": "core/WD08-CHECKER",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "WD08-SKILLS",
+      "title": "Part 6 · Engineering intelligence and executable skills",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/S-ATLAS_WD08_Part_6_Engineering_Intelligence.md",
+      "summary": "WD08 proposal · Specify what an assistant may propose, which tool performs the work and how to check the result before reuse.",
+      "space": "core",
+      "uri": "core/WD08-SKILLS",
       "article": true,
       "sns": "",
       "msns": []
@@ -933,6 +945,26 @@
       "target": "core/WD08-CHECKER"
     },
     {
+      "source": "core/WD08",
+      "predicate": "proposes task assistance in",
+      "target": "core/WD08-SKILLS"
+    },
+    {
+      "source": "core/WD08-SKILLS",
+      "predicate": "scopes permitted actions through",
+      "target": "core/WD08-API"
+    },
+    {
+      "source": "core/WD08-SKILLS",
+      "predicate": "separates proposed actions from checks in",
+      "target": "core/WD08-CHECKER"
+    },
+    {
+      "source": "core/WD08-SKILLS",
+      "predicate": "can draw on experience retained through",
+      "target": "core/AGES"
+    },
+    {
       "source": "core/WD08-API",
       "predicate": "scopes each operation through",
       "target": "core/CONTRACT"
@@ -1045,6 +1077,16 @@
         "WD07",
         "L-BREX",
         "SAT-DP-07"
+      ]
+    },
+    {
+      "space": "core",
+      "title": "From a permitted task to independent checks",
+      "path": [
+        "WD08-API",
+        "WD08-SKILLS",
+        "WD08-CHECKER",
+        "CLDB"
       ]
     },
     {

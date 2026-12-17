@@ -16,3 +16,4 @@ WD08 proposal · Compose reusable information modules into stage profiles and tr
 ## Incoming relationships
 
 - [WD08 · Design proposals](WD08.md) → outlines interfaces in → This node · `WD08`
+- [Part 6 · Engineering intelligence and executable skills](WD08-SKILLS.md) → scopes permitted actions through → This node · `WD08-SKILLS`

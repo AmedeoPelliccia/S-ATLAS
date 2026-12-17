@@ -16,4 +16,5 @@ WD08 proposal · Decide which checks need to run again after a policy change.
 ## Incoming relationships
 
 - [WD08 · Design proposals](WD08.md) → outlines evaluation in → This node · `WD08`
+- [Part 6 · Engineering intelligence and executable skills](WD08-SKILLS.md) → separates proposed actions from checks in → This node · `WD08-SKILLS`
 - [Lifecycle modules and APIs](WD08-API.md) → defines the receiving tasks examined by → This node · `WD08-API`
