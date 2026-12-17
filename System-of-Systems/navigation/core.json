@@ -254,6 +254,56 @@
       "msns": []
     },
     {
+      "id": "KAM",
+      "title": "Knowledge Asset Module",
+      "summary": "Which source owns the fact, and at which revision?",
+      "body": "A KAM is the smallest unit of knowledge that a programme can identify, revise and govern independently. Its KAMC stays stable across revisions. Record the source owner, revision and authorised scope. A CAD model and a STEP export of it can represent the same KAM. A separately governed exporter can have its own KAM.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "TCI",
+      "title": "Transference Configuration Item",
+      "summary": "Which asset revision and representation were selected for this transfer?",
+      "body": "A TCI binds one KAMC to one CEPC. The configuration register assigns its Transference Configuration Number (TCN). Keep the revision, selected extract, permitted use and predecessor alongside the binding. A corrected selection requires a new package and linked bindings.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "CEP",
+      "title": "Contract Exchange Package",
+      "summary": "What must this recipient receive for the agreed task?",
+      "body": "The CEPC identifies a frozen delivery under one contract revision. Each TCI links an asset revision and its representations to that issue. A retry of the same bytes and bindings keeps the CEPC and TCNs and creates a new event. Preserve both the original hold and any later correction.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "JOURNAL",
+      "title": "Verifiable journals",
+      "summary": "What did the issuer send, what did the receiver decide and who had authority?",
+      "body": "The issuer records each dispatch. The receiving journal records each attempt, including holds and retries. Check the SHA-256 of every delivered representation and the links to prior entries. Compare Merkle roots with an independently retained signed checkpoint.\n\nA receiver can sign a hold. A separate authority signs the disposition within a defined scope. Verify identity, role, time and applicability before relying on either decision.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "SAT-DP",
+      "title": "Programme decision points",
+      "summary": "Which rules must the adopting programme decide and demonstrate?",
+      "body": "The reference template mirrors the questions and evidence in Section 6 of WD05. Review SAT-DP-016 through SAT-DP-019 for byte boundaries, checkpoint custody, signing authority and long-term evidence. Each programme owns its decisions. The Source tab exposes the CSV template.",
+      "type": "core",
+      "source": "Lifecycle-Data-Base-List/CLDB/BREX-SATLAS-TPL-A-00.csv",
+      "sns": "",
+      "msns": []
+    },
+    {
       "id": "GUIDE",
       "title": "System of Systems",
       "type": "doc",
@@ -301,6 +351,13 @@
       "type": "doc",
       "source": "Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md",
       "summary": "Locate the owner of each fact and follow a transfer from final assembly to publication review."
+    },
+    {
+      "id": "WD05",
+      "title": "Technical specification · WD05",
+      "type": "doc",
+      "source": "Technical-Specification/S-ATLAS_Technical_Specification_WD05.md",
+      "summary": "Working draft 05 · Trace an engineering asset through an exchange, its signed receipt and the decision that follows."
     }
   ],
   "edges": [
@@ -548,6 +605,71 @@
       "from": "LDBL",
       "to": "CSDB",
       "label": "defines publication intake into"
+    },
+    {
+      "from": "S-ATLAS",
+      "to": "WD05",
+      "label": "sets out its proposed rules in"
+    },
+    {
+      "from": "WD05",
+      "to": "APLM",
+      "label": "uses the lifecycle scope of"
+    },
+    {
+      "from": "WD05",
+      "to": "LDBL",
+      "label": "assigns custody through"
+    },
+    {
+      "from": "WD05",
+      "to": "SAT-DP",
+      "label": "defines the questions in"
+    },
+    {
+      "from": "WD05",
+      "to": "KAM",
+      "label": "defines"
+    },
+    {
+      "from": "SSOT",
+      "to": "KAM",
+      "label": "controls the revision of"
+    },
+    {
+      "from": "KAM",
+      "to": "TCI",
+      "label": "is selected through"
+    },
+    {
+      "from": "TCI",
+      "to": "CEP",
+      "label": "binds an asset to"
+    },
+    {
+      "from": "CONTRACT",
+      "to": "CEP",
+      "label": "defines the requirements for"
+    },
+    {
+      "from": "CEP",
+      "to": "JOURNAL",
+      "label": "has delivery attempts recorded in"
+    },
+    {
+      "from": "JOURNAL",
+      "to": "CLDB",
+      "label": "supplies evidence to"
+    },
+    {
+      "from": "JOURNAL",
+      "to": "DECISION",
+      "label": "preserves the signed record of"
+    },
+    {
+      "from": "SAT-DP",
+      "to": "JOURNAL",
+      "label": "sets programme controls for"
     }
   ],
   "routes": [
@@ -586,6 +708,15 @@
       "APLM",
       "LDBL",
       "CSDB"
+    ],
+    [
+      "WD05 · From an asset to a signed decision",
+      "WD05",
+      "KAM",
+      "TCI",
+      "CEP",
+      "JOURNAL",
+      "DECISION"
     ]
   ]
 }

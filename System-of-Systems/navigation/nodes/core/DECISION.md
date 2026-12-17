@@ -18,3 +18,4 @@ The authority may accept, reject or defer a proposal. The disposition must ident
 
 - [Compliance](COMPLIANCE.md) → submits findings for → This node · `COMPLIANCE`
 - [Reactivation](REVIEW.md) → proposes → This node · `REVIEW`
+- [Verifiable journals](JOURNAL.md) → preserves the signed record of → This node · `JOURNAL`

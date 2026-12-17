@@ -4,17 +4,26 @@
 
 S-ATLAS is a proposed, programme-agnostic reference architecture for the aircraft lifecycle. Its goal is to preserve engineering meaning as information moves between teams and tools. An engineer should be able to trace a design change forward to every affected deliverable. A technical author should be able to trace a published claim back to the configuration, decision and evidence that support it.
 
-[Browse the technical graph](navigation/README.md) · [Interface contract](navigation/CONTRACT.md) · [Reference architecture](docs/ARCHITECTURE.md) · [Full glossary](docs/GLOSSARY.md)
+[Technical specification · WD05](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md) · [Browse the technical graph](navigation/README.md) · [Interface contract](navigation/CONTRACT.md) · [Reference architecture](docs/ARCHITECTURE.md) · [Full glossary](docs/GLOSSARY.md)
 
 ## Glossary
 
 | Term | Meaning |
 | --- | --- |
 | **Digital thread** | Versioned links between requirements, designs, analyses, decisions and publications. |
+| **KAM** | Knowledge Asset Module. The domain owner controls the asset and its revisions under a stable KAMC. |
+| **CEP** | Contract Exchange Package. The CEPC identifies a frozen delivery for a specific use. |
+| **TCI** | Transference Configuration Item. Its TCN identifies the binding between a KAMC and a CEPC, including the selected revision and scope. |
 | **SSOT** | Single Source of Truth. The source authorised to define a specific fact at a given revision. |
 | **AGES** | Artificial General Evolutive System. A proposed framework for preserving system identity and reconsidering earlier decisions as conditions change. |
 | **CLDB** | Common Latent Database. A rebuildable index of alternatives, prior assessments and supporting evidence. |
 | **CSDB** | Common Source Data Base. The controlled repository for S1000D publication objects, revisions and applicability. |
+
+## Working draft 05
+
+Start with the [repository roles](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#21-common-databases-and-authority) and the [code structure](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#46-code-structure). Follow the [journals](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#71-verifiable-journals-and-payloads) to check which bytes were delivered. The [signature rules](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#72-signed-receipts-and-dispositions) explain how to distinguish the receiving role from the person authorised to change a configuration.
+
+The [programme decision template](Lifecycle-Data-Base-List/CLDB/BREX-SATLAS-TPL-A-00.csv) carries the 19 questions in [Section 6](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#6-business-rule-decision-points). Each adopting programme records its own decisions and evidence. Keep these questions separate from the [S1000D publication template](Lifecycle-Data-Base-List/CSDB/BREX-S1000D-TPL-A-00.csv).
 
 ## Founding principles
 

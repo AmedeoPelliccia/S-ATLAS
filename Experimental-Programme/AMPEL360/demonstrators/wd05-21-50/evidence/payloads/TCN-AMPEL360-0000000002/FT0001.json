@@ -1,0 +1,1 @@
+{"dependencies":[],"encoding":"ASCII","input":"TB0001.json","kamc":"KAM-AMPEL360-00-21-50-0100-FT0001","output":"TB0001.step","output_scope":"Centreline polylines only","rev":"02","runtime":"Python 3.9+ standard library","source":"export_step.py","synthetic":true,"units":"mm"}

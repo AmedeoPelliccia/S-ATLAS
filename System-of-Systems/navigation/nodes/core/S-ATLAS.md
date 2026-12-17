@@ -19,6 +19,7 @@ You can use the core without selecting an aircraft, supplier or platform. Each p
 - This node → connects through → [Digital thread](THREAD.md) · `THREAD`
 - This node → preserves experience through → [AGES](AGES.md) · `AGES`
 - This node → defines handoffs through → [Exchange contract](CONTRACT.md) · `CONTRACT`
+- This node → sets out its proposed rules in → [Technical specification · WD05](../doc/WD05.md) · `WD05`
 
 ## Incoming relationships
 

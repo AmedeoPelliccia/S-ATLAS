@@ -17,3 +17,4 @@ Locate the owner of each fact and follow a transfer from final assembly to publi
 ## Incoming relationships
 
 - [Aircraft Products Lifecycle Model](APLM.md) → uses evidence from sources listed in → This node · `APLM`
+- [Technical specification · WD05](WD05.md) → assigns custody through → This node · `WD05`

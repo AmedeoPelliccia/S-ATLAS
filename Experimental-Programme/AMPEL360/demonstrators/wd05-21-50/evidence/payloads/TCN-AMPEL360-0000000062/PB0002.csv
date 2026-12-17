@@ -1,0 +1,3 @@
+kamc,rev,msn,station,part,serial,quantity,interface,synthetic
+KAM-AMPEL360-00-21-50-0100-PB0002,01,004,PACK-01,SIM-2150-597,BRK-004,1,CAB-ISO,true
+KAM-AMPEL360-00-21-50-0100-PB0002,01,004,PACK-01,SUP-L,,1,CAB-ISO,true

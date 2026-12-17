@@ -14,6 +14,7 @@ Use a valid reference case, a deliberate error and an independent control that m
 
 - This node → requires → [Evidence](EVIDENCE.md) · `EVIDENCE`
 - This node → checks → [Digital thread](THREAD.md) · `THREAD`
+- This node → defines the requirements for → [Contract Exchange Package](CEP.md) · `CEP`
 
 ## Incoming relationships
 

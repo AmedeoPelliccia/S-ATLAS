@@ -15,6 +15,14 @@ S-ATLAS is a programme-agnostic proposal for connecting engineering decisions to
 
 The reference architecture stands on its own. Each [programme profile](Experimental-Programme/README.md) owns its configurations, software choices, assumptions, tests and results. Any programme can adopt the reference model without adopting this example.
 
+## Working draft 05
+
+The [technical specification](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD05.md) follows an engineering asset through an exchange, a signed receipt and an authorised decision. The [19 decision points](System-of-Systems/Lifecycle-Data-Base-List/CLDB/BREX-SATLAS-TPL-A-00.csv) identify the choices each programme must resolve.
+
+In the [AMPEL360 21-50 experiment](Experimental-Programme/AMPEL360/demonstrators/wd05-21-50/README.md), a receiver holds a delivery because the parts list selects the wrong support. Follow the [signed hold](Experimental-Programme/AMPEL360/navigation/nodes/event/EVT-2150-001.md), the [correction](Experimental-Programme/AMPEL360/navigation/nodes/event/EVT-2150-002.md) and the [retry](Experimental-Programme/AMPEL360/navigation/nodes/event/EVT-2150-003.md). The configuration authority's [disposition](Experimental-Programme/AMPEL360/navigation/nodes/evidence/WD05-BH0002.md) allows simulation only.
+
+In either offline reader, choose **System of Systems → Technical specification · WD05**. The combined reader also offers **AMPEL360 → WD05 · Bracket experiment → Register**. The [application note](Experimental-Programme/AMPEL360/demonstrators/wd05-21-50/AMPEL360_21-50_Application_Note_WD05.md) explains how to verify the evidence independently.
+
 ## Try a round trip
 
 Start with the [Aircraft Products Lifecycle Model](System-of-Systems/Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md) to see when a decision is needed. Follow the [Lifecycle Database List](System-of-Systems/Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md) to identify the source owner and the evidence required for publication review.
@@ -44,10 +52,13 @@ python -B System-of-Systems/navigation/build.py --profile Experimental-Programme
 python -B System-of-Systems/navigation/verify.py --html System-of-Systems.html
 python -B System-of-Systems/navigation/verify.py --profile Experimental-Programme/AMPEL360 --html S-ATLAS_Navigator.html
 python -B System-of-Systems/navigation/test_lifecycle.py
+python -B System-of-Systems/navigation/test_wd05.py
 ```
 
 The first command works with only the System-of-Systems directory present. The second includes the experimental profile. The builder checks source paths, node identities, reachability and consecutive steps in each route. Each build regenerates the Markdown index, node cards and graph in each selected namespace.
 
 The two verification commands check article coverage, the graph, routes, cards, embedded source bytes and invariance of the reference graph. The lifecycle tests compare the diagrams with the stage register, decision matrix and data catalogue. They also check that the verifier rejects an unregistered article. See the [reproduction notes](Experimental-Programme/README.md#reproduction-notes) for the separate engineering checks.
+
+The WD05 navigation tests check the common draft and the decision template, then exercise the signed case when the profile is present. The [evidence verifier](Experimental-Programme/AMPEL360/demonstrators/wd05-21-50/README.md#check-the-supplied-snapshot) is a separate step that requires Python 3.11 or later and the cryptography package.
 
 **Research status** · S-ATLAS is a proposal by Amedeo Pelliccia. The experimental outputs are synthetic. All XML examples are unverified drafts. Nothing here authorises maintenance, publication release or an airworthiness decision.

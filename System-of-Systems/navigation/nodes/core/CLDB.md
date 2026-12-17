@@ -27,3 +27,4 @@ The complete evidence must remain available at its sources. The CLDB has no auth
 - [Evidence](EVIDENCE.md) → is indexed in → This node · `EVIDENCE`
 - [Engineering analysis](ANALYSIS.md) → is traceable through → This node · `ANALYSIS`
 - [Lifecycle Database List](../doc/LDBL.md) → defines the records indexed by → This node · `LDBL`
+- [Verifiable journals](JOURNAL.md) → supplies evidence to → This node · `JOURNAL`
