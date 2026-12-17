@@ -50,6 +50,13 @@ Engineering teams own requirements, models and verification evidence. Configurat
 
 A decision about a lighter component can affect installation mass, production waste, maintenance effort and mission energy. S-ATLAS calls for a traceable comparison of the alternatives under equivalent service requirements. Record the system boundary, assumptions and uncertainty, then connect the decision to measured or validated outcomes. Report environmental effects and costs separately.
 
+## Follow a lifecycle decision
+
+1. Use the [Aircraft Products Lifecycle Model (APLM)](Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md) to identify the stage, the decision and the evidence needed to proceed.
+2. Use the [Lifecycle Database List (LDBL)](Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md) to locate the source owner and check what the recipient may do with that evidence.
+
+For example, at final assembly (LC-J), compare the installed configuration with the proposed publication scope. If the serial numbers disagree, hold the affected claim for review. Keep the receipt and reason for later reassessment. Publication release remains a separate decision.
+
 ## Contribute an exchange
 
 Choose a handoff from your own programme. Share the contract, a reproducible test and the evidence needed to evaluate it. Identify which rules are specific to your programme and which another team could reuse. Use only material you are authorised to share.
