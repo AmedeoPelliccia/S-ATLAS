@@ -1,20 +1,20 @@
 Local reference,Question for the programme,Minimum evidence for closure,project decisiom, project rule,
-SAT-DP-001,Which source owns each required claim at each maturity level?,Authority map with one unambiguous owner for each scoped claim
-SAT-DP-002,What identity and applicability must survive this handoff?,Mapping and an example that rejects the wrong occurrence
-SAT-DP-003,"What may be transformed, rounded or omitted?","Source-to-target mapping, equivalence rule and boundary tests"
-SAT-DP-004,What evidence is sufficient to let the next activity proceed?,Receiver criteria and handling of missing or conflicting evidence
-SAT-DP-005,"Which changes require reuse, recalculation, suspension or review?",Dependency rules and an unaffected control
-SAT-DP-006,"Which roles may select a candidate, ratify a change or release a deliverable?",Responsibility matrix and refused unauthorised action
-SAT-DP-007,"What is retained, for how long and under which access policy?",Retention plan and successful reconstruction from controlled records
-SAT-DP-008,Which assets are revised independently and which files are representations of an existing KAM?,Source mapping and a test in which only the export tool changes
-SAT-DP-009,Which CEP entries must travel with the package and which may be resolved by reference?,"Dependency list, access conditions and a test with an unavailable mandatory revision"
-SAT-DP-010,"Which native codes map to CEPC and KAMC and how are their namespaces, revisions and roles preserved?","Reversible mapping and tests for a duplicate pair, a revised package and reuse of one asset in another delivery"
-SAT-DP-011,"Who issues TCNs and how are collisions, retries and corrections handled when organisations exchange packages?","Namespace and allocation rules, a two-way lookup test and preserved links between original and corrected TCIs"
-SAT-DP-012,"Which product addresses, stage routes, issuer namespaces and number ranges are allowed?","Versioned catalogues, allocation authority and boundary tests"
-SAT-DP-013,Which ICC applies to each information kind and how is a disputed allocation handled?,"Classifier rationale, edition, mixed-content rule and one rejected mapping"
-SAT-DP-014,What may the CLDB copy and what must it store by reference?,"Domain authority map, restricted-location test and recovery evidence"
-SAT-DP-015,Which source package can reach CSDB intake at FAL?,"Scope, unresolved limits, source permissions and a receipt distinct from publication release"
-SAT-DP-016,"Which byte boundary, encoding, identifier ordering and hash suite apply to every representation?","Known inputs and expected digests, including one changed byte and one unchanged control"
-SAT-DP-017,"Who serialises each log, closes a checkpoint and independently preserves it, and how frequently?","Log IDs, atomic append rule, checkpoint schedule, custody record and detected rollback"
-SAT-DP-018,"Which identity and delegation permit each recipient, disposition or checkpoint signature?","Approved trust policy, scope matrix, key custody controls and an otherwise valid wrong-role signature refused"
-SAT-DP-019,"How will historical validity be evidenced after expiry, revocation, migration or compromise?","Retention and renewal policy, proof of time, archived status evidence, escalation and tested recovery"
+SAT-DP-001,Which source owns each required claim at each maturity level?,Authority map with one unambiguous owner for each scoped claim,open,
+SAT-DP-002,What identity and applicability must survive this handoff?,Mapping and an example that rejects the wrong occurrence,open,
+SAT-DP-003,"What may be transformed, rounded or omitted?","Source-to-target mapping, equivalence rule and boundary tests",open,
+SAT-DP-004,What evidence is sufficient to let the next activity proceed?,Receiver criteria and handling of missing or conflicting evidence,open,
+SAT-DP-005,"Which changes require reuse, recalculation, suspension or review?",Dependency rules and an unaffected control,open,
+SAT-DP-006,"Which roles may select a candidate, ratify a change or release a deliverable?",Responsibility matrix and refused unauthorised action,open,
+SAT-DP-007,"What is retained, for how long and under which access policy?",Retention plan and successful reconstruction from controlled records,open,
+SAT-DP-008,Which assets are revised independently and which files are representations of an existing KAM?,Source mapping and a test in which only the export tool changes,open,
+SAT-DP-009,Which CEP entries must travel with the package and which may be resolved by reference?,"Dependency list, access conditions and a test with an unavailable mandatory revision",open,
+SAT-DP-010,"Which native codes map to CEPC and KAMC and how are their namespaces, revisions and roles preserved?","Reversible mapping and tests for a duplicate pair, a revised package and reuse of one asset in another delivery",open,
+SAT-DP-011,"Who issues TCNs and how are collisions, retries and corrections handled when organisations exchange packages?","Namespace and allocation rules, a two-way lookup test and preserved links between original and corrected TCIs",open,
+SAT-DP-012,"Which product addresses, stage routes, issuer namespaces and number ranges are allowed?","Versioned catalogues, allocation authority and boundary tests",open,
+SAT-DP-013,Which ICC applies to each information kind and how is a disputed allocation handled?,"Classifier rationale, edition, mixed-content rule and one rejected mapping",open,
+SAT-DP-014,What may the CLDB copy and what must it store by reference?,"Domain authority map, restricted-location test and recovery evidence",open,
+SAT-DP-015,Which source package can reach CSDB intake at FAL?,"Scope, unresolved limits, source permissions and a receipt distinct from publication release",open,
+SAT-DP-016,"Which byte boundary, encoding, identifier ordering and hash suite apply to every representation?","Known inputs and expected digests, including one changed byte and one unchanged control",open,
+SAT-DP-017,"Who serialises each log, closes a checkpoint and independently preserves it, and how frequently?","Log IDs, atomic append rule, checkpoint schedule, custody record and detected rollback",open,
+SAT-DP-018,"Which identity and delegation permit each recipient, disposition or checkpoint signature?","Approved trust policy, scope matrix, key custody controls and an otherwise valid wrong-role signature refused",open,
+SAT-DP-019,"How will historical validity be evidenced after expiry, revocation, migration or compromise?","Retention and renewal policy, proof of time, archived status evidence, escalation and tested recovery",open,
