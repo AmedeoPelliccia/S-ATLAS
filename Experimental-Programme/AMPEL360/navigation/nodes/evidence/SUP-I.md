@@ -1,4 +1,4 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/sources/catalog_STD.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/sources/catalog_STD.json)
 
 # SUP-I · STD
 
@@ -6,16 +6,16 @@
 
 cooling pack support
 
-Occorrenza `PACK-01-SUPPORT-A`, revisione `01`. Configurazione `STACK-I` all’interfaccia `CAB-STD`.
+Occurrence `PACK-01-SUPPORT-A`, revision `01`. Configuration `STACK-I` at interface `CAB-STD`.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → appartiene a → [FRM-2150-01 · STD](FRM-2150-01.md) · `FRM-2150-01`
-- Qui → trasferisce carichi a → [FRM-2150-01 · STD](FRM-2150-01.md) · `FRM-2150-01`
+- This node → is part of → [FRM-2150-01 · STD](FRM-2150-01.md) · `FRM-2150-01`
+- This node → transfers loads to → [FRM-2150-01 · STD](FRM-2150-01.md) · `FRM-2150-01`
 
-## In ingresso
+## Incoming relationships
 
-- [Catalogo delle occorrenze · STD](SIM-CAT-A.md) → identifica → Qui · `SIM-CAT-A`
-- [Assieme superiore · STD](SIM-PLM-2150-A.md) → riguarda → Qui · `SIM-PLM-2150-A`
-- [STACK-I · Staffa 682](STACK-I.md) → include → Qui · `STACK-I`
-- [Destinatario dei carichi · STD](SIM-STRESS-2150-A.md) → riguarda → Qui · `SIM-STRESS-2150-A`
+- [Occurrence catalogue · STD](SIM-CAT-A.md) → identifies → This node · `SIM-CAT-A`
+- [Next higher assembly · STD](SIM-PLM-2150-A.md) → concerns → This node · `SIM-PLM-2150-A`
+- [STACK-I · Bracket 682](STACK-I.md) → includes → This node · `STACK-I`
+- [Load receiver · STD](SIM-STRESS-2150-A.md) → concerns → This node · `SIM-STRESS-2150-A`

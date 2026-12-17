@@ -1,22 +1,22 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
 # Data Module Code
 
 `core/DMC`
 
-Il DMC identifica un modulo informativo S1000D. La revisione e la lingua selezionano una sua istanza.
+The DMC identifies an S1000D Data Module. The revision and language select a particular instance.
 
-### Leggere un indirizzo
+### Reading a Data Module address
 
-Il codice comprende l’identificazione del modello, la differenziazione, il segmento di sistema, assieme e disassemblaggio, il tipo di informazione con la sua variante e il codice di ubicazione.
+The code includes the model identification code, system difference code, system breakdown, assembly code, disassembly code and variant, information code and variant, and item location code.
 
-L’identificatore della versione conserva separatamente numero di edizione, in-work e lingua con paese. L’applicabilità si verifica sui record pertinenti. Requisiti, analisi, alternative e decisioni mantengono gli identificativi delle proprie fonti.
+The version identifier records the issue number, in-work number, language and country separately. Check applicability against the relevant records. Requirements, analyses, alternatives and decisions retain their source identifiers.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → identifica nella → [CSDB](CSDB.md) · `CSDB`
+- This node → identifies a module in → [CSDB](CSDB.md) · `CSDB`
 
-## In ingresso
+## Incoming relationships
 
-- [S1000D](S1000D.md) → identifica i moduli → Qui · `S1000D`
-- [SNS](SNS.md) → contribuisce al codice → Qui · `SNS`
+- [S1000D](S1000D.md) → identifies modules using → This node · `S1000D`
+- [SNS](SNS.md) → forms part of → This node · `SNS`

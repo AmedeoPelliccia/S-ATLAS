@@ -1,20 +1,20 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Decisione autorizzata
+# Authorised decision
 
 `core/DECISION`
 
-Soltanto l’autorità competente può ratificare una configurazione o autorizzare il rilascio.
+Only the competent authority can ratify a configuration or authorise a release.
 
-Una proposta può essere accolta, respinta o rinviata. La disposizione deve identificare le prove accettate, le condizioni e la responsabilità. Le autorizzazioni per il prodotto e per l’editoria sono distinte.
+The authority may accept, reject or defer a proposal. The disposition must identify the accepted evidence, conditions and accountable parties. Product release and publication release require separate authorisations.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → attiva il riesame → [Pubblicazioni e formazione](PUB.md) · `PUB`
-- Qui → registra la transizione → [Identità e configurazione](IDENTITY.md) · `IDENTITY`
-- Qui → richiede confronto → [Sostenibilità](SUSTAIN.md) · `SUSTAIN`
+- This node → triggers a review of → [Publications and training](PUB.md) · `PUB`
+- This node → records a transition in → [Identity and configuration](IDENTITY.md) · `IDENTITY`
+- This node → requires a comparison of → [Sustainability](SUSTAIN.md) · `SUSTAIN`
 
-## In ingresso
+## Incoming relationships
 
-- [Conformità](COMPLIANCE.md) → sottopone a revisione → Qui · `COMPLIANCE`
-- [Riattivazione](REVIEW.md) → propone → Qui · `REVIEW`
+- [Compliance](COMPLIANCE.md) → submits findings for → This node · `COMPLIANCE`
+- [Reactivation](REVIEW.md) → proposes → This node · `REVIEW`

@@ -12,7 +12,7 @@ In our five-aircraft example, that sentence correctly identifies the next higher
 
 Drawing on the neutrality and modularity of [S1000D](https://s1000d.org/), S-ATLAS aims to publish **an exchange contract and a repeatable test for every handoff**. AGES extends that traceability to decisions made earlier in the programme. When assumptions change, it can bring a discarded alternative back for review.
 
-[Navigate the implementation](navigation/README.md) · [Technical reports · IT](docs/REPORTS.md) · [Glossary](#glossary) · [Results and maturity](#results-and-maturity) · [Architecture](#1-reference-architecture) · [AGES and CLDB](#2-ages-and-the-cldb) · [Exchange contracts](#3-exchange-contracts) · [Demonstrators](#4-demonstrators) · [Reproduce](#5-local-reproduction) · [Roadmap](#6-roadmap-and-contributions)
+[Navigate the implementation](navigation/README.md) · [Technical reports](docs/REPORTS.md) · [Glossary](#glossary) · [Results and maturity](#results-and-maturity) · [Architecture](#1-reference-architecture) · [AGES and CLDB](#2-ages-and-the-cldb) · [Exchange contracts](#3-exchange-contracts) · [Demonstrators](#4-demonstrators) · [Reproduce](#5-local-reproduction) · [Roadmap](#6-roadmap-and-contributions)
 
 ## Glossary
 
@@ -94,7 +94,7 @@ AGES and the CLDB are S-ATLAS proposals outside the S1000D specification. The CL
 
 Once a user supplies an event, AGES checks its scope and evidence, reuses or recalculates responses, compares eligible alternatives and records a proposal if front membership changes. An unchanged count can conceal a replacement. A missing dependency stops the assessment. The pilot has no background monitor or live approval service.
 
-[CLDB validation report · IT](docs/S-ATLAS_CLDB_v0.1.0.md) · [Data model and five rules](docs/CLDB.md) · [SQLite schema](demonstrators/cldb/CLDB_schema_v0.1.0.sql) · [Review queue](demonstrators/cldb/reports/review_queue.csv)
+[CLDB validation report](docs/S-ATLAS_CLDB_v0.1.0.md) · [Data model and five rules](docs/CLDB.md) · [SQLite schema](demonstrators/cldb/CLDB_schema_v0.1.0.sql) · [Review queue](demonstrators/cldb/reports/review_queue.csv)
 
 ## 3. Exchange contracts
 
@@ -116,7 +116,7 @@ The mounting bracket has ten optional ribs, giving **1,024 layouts**. The study 
 
 In **B**, the same 0.55579 mm displacement becomes acceptable for layout 341. In **C**, all 19 original front members fail. Previously dominated layouts 869, 918, 921, 922 and 937 form the new front. Layout 869 has just **0.00060 mm** of analytical margin. A pass at that precision calls for uncertainty analysis before an engineering decision.
 
-Of 75 changes in verdict, 25 affected front membership. AGES grouped them into two review proposals. Both remain `PROPOSED` with `write_back = 0`. [Inspect the assessments and boundary tests](docs/CLDB.md#validation-and-boundary-cases) or [read the original bracket study in Italian](docs/S-ATLAS_21-50_AGES.md).
+Of 75 changes in verdict, 25 affected front membership. AGES grouped them into two review proposals. Both remain `PROPOSED` with `write_back = 0`. [Inspect the assessments and boundary tests](docs/CLDB.md#validation-and-boundary-cases) or [read the bracket study](docs/S-ATLAS_21-50_AGES.md).
 
 ### 4.2 When the installation changes
 
@@ -139,7 +139,7 @@ The vibration test explains **which support was selected**. Separate installatio
 
 A deliberately incorrect CUSTOM draft named the NHA. It passed the S1000D Issue 6 XML schema and the 228 structural checks from the default Business Rules Exchange (BREX) module applied to it. The engineering comparison rejected the claim. Seven current and three historical XML files passed schema validation. Thirteen advisory rules per file remain for manual review. The project BREX and editorial review remain open. All modules are unverified drafts.
 
-[X21 case study · IT](demonstrators/x21/S-ATLAS_X21_v0.1.0.md) · [Inspect the exchange](demonstrators/x21/README.md) · [Follow the evidence](demonstrators/x21/output/load_path_trace.json) · [Open the offline viewer in Italian](demonstrators/x21/X21_NHA.html)
+[X21 case study](demonstrators/x21/S-ATLAS_X21_v0.1.0.md) · [Inspect the exchange](demonstrators/x21/README.md) · [Follow the evidence](demonstrators/x21/output/load_path_trace.json) · [Open the offline viewer](demonstrators/x21/X21_NHA.html)
 
 ### 4.3 What the two endpoints miss
 
@@ -149,7 +149,7 @@ We tested a read-only projection of scenario A against 226,304 fresh model respo
 
 A second test shows what a shortcut can lose. At an intermediate damping of 6,200 N·s/m, the two historical peak frequencies, 45 and 54 Hz, both pass, yet four other tones fail. Retaining only those two frequencies would falsely accept **26 of 881** sampled damping values. Keep the complete evidence accessible and record the conditions under which a derived shortcut is valid.
 
-[Read the experiment](experiments/21-50-windows/README.md) · [Inspect the SQL](experiments/21-50-windows/windows.sql) · [Read the illustrated report in Italian](experiments/21-50-windows/S-ATLAS_AGES_CLDB_21-50.md)
+[Read the experiment](experiments/21-50-windows/README.md) · [Inspect the SQL](experiments/21-50-windows/windows.sql) · [Read the illustrated report](experiments/21-50-windows/S-ATLAS_AGES_CLDB_21-50.md)
 
 ## 5. Local reproduction
 

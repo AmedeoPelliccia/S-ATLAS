@@ -1,18 +1,18 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/sources/stress_CUSTOM.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/sources/stress_CUSTOM.json)
 
-# Destinatario dei carichi · CUSTOM
+# Load receiver · CUSTOM
 
 `AMPEL360/SIM-STRESS-2150-B`
 
 SUP-L → XBM-5300-02 · TRANSFERS_LOAD_TO
 
-Fonte `STRESS`, stazione `PACK-01`. Relazione diretta tra `PACK-01-SUPPORT-B` e `FLOOR-01-XBEAM-B`.
+Source `STRESS`, station `PACK-01`. Direct relationship between `PACK-01-SUPPORT-B` and `FLOOR-01-XBEAM-B`.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → riguarda → [SUP-L · CUSTOM](SUP-L.md) · `SUP-L`
-- Qui → individua → [XBM-5300-02 · CUSTOM](XBM-5300-02.md) · `XBM-5300-02`
+- This node → concerns → [SUP-L · CUSTOM](SUP-L.md) · `SUP-L`
+- This node → identifies → [XBM-5300-02 · CUSTOM](XBM-5300-02.md) · `XBM-5300-02`
 
-## In ingresso
+## Incoming relationships
 
-- [Percorso dei carichi · CUSTOM](PATH-CUSTOM.md) → si basa su → Qui · `PATH-CUSTOM`
+- [Load path · CUSTOM](PATH-CUSTOM.md) → relies on → This node · `PATH-CUSTOM`

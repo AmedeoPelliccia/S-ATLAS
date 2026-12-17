@@ -1,35 +1,35 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/cldb/reports/assessments.csv)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/cldb/reports/assessments.csv)
 
-# Staffa 875 · G1
+# Bracket 875 · G1
 
 `AMPEL360/LAYOUT-875`
 
-A dominata · B dominata · C dominata
+A dominated · B dominated · C dominated
 
-### Geometria G1
+### G1 layout
 
-`1101011011` da R01 a R10. Nervature presenti: R01, R02, R04, R06, R07, R09, R10. Massa **166,744 g**. Indice di costo **204,756**.
+`1101011011` from R01 to R10. Ribs present · R01, R02, R04, R06, R07, R09, R10. Mass **166.744 g**. Cost index **204.756**.
 
-### Risposte e giudizi
+### Responses and assessments
 
-| Caso | Esito | Freccia (mm) | Margine (mm) | Tensione (MPa) | Varchi ostruiti | Vincoli violati |
+| Case | Result | Tip deflection (mm) | Margin (mm) | Nominal stress (MPa) | Blocked openings | Violated constraints |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | Dominata | 0,46101197 | 0,08898803 | 85,04847 | 0 | — |
-| B | Dominata | 0,46101197 | 0,18898803 | 85,04847 | 0 | — |
-| C | Dominata | 0,53016376 | 0,01983624 | 97,80574 | 0 | — |
+| A | Dominated | 0.46101197 | 0.08898803 | 85.04847 | 0 | — |
+| B | Dominated | 0.46101197 | 0.18898803 | 85.04847 | 0 | — |
+| C | Dominated | 0.53016376 | 0.01983624 | 97.80574 | 0 | — |
 
-Il margine è il limite di freccia meno la risposta. B cambia la soglia di A. C aumenta i carichi di A del 15%. Studio statico sintetico, senza approvazione di prodotto.
+The margin is the deflection limit minus the calculated tip deflection. B revises the limit used in A. C increases the loads in A by 15%. This synthetic static study confers no product approval.
 
-### Carichi proporzionali
+### Proportional loading
 
-**Fronte di Pareto** · Nessun intervallo. Dominatori in A: 71. La 950 resta dominante finché la candidata è ammissibile nel dominio. L’intervallo vale per λ da 1 a 1,15, con i vincoli di A. Gli estremi tra parentesi quadre sono inclusi.
+**Pareto interval** · No interval. Number of layouts that dominate this candidate in A · 71. Layout 950 dominates this candidate wherever the candidate is feasible in the study range. The interval applies to load factors λ from 1 to 1.15 under the constraints of A. Square brackets indicate inclusive bounds.
 
-### Impronte SHA-256 delle risposte
+### SHA-256 hashes of the responses
 
-- A e B · `aecd92eb1f6767200e97b434fb617702d0346fbad42ce3e76224d0c5996f754f`
+- A and B · `aecd92eb1f6767200e97b434fb617702d0346fbad42ce3e76224d0c5996f754f`
 - C · `991478c055644d278ef8fe58a5442f06bdc0312591d214f9d067b8db65b4576c`
 
-## In uscita
+## Outgoing relationships
 
-- Qui → appartiene a → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
-- Qui → ha come ultimo dominatore → [Staffa 950 · G1](LAYOUT-950.md) · `LAYOUT-950`
+- This node → belongs to → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → has as its last dominating layout → [Bracket 950 · G1](LAYOUT-950.md) · `LAYOUT-950`

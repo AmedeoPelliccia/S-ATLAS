@@ -1,28 +1,28 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
 # CLDB
 
 `core/CLDB`
 
-Un indice ricostruibile collega alternative, risposte, criteri, confronti e motivi dello scarto.
+A rebuildable index links alternatives, responses, criteria, comparisons and reasons for rejection.
 
-### Quattro identità distinte
+### Four distinct identities
 
-| Elemento | Domanda |
+| Element | Question |
 | --- | --- |
-| Candidato | Quale alternativa? |
-| Contesto | In quali condizioni fisiche? |
-| Regola | Con quali vincoli e obiettivi? |
-| Popolazione | Rispetto a quali altre alternative? |
+| Candidate | Which alternative? |
+| Context | Under which physical conditions? |
+| Rule | Which constraints and objectives apply? |
+| Population | Which other alternatives form the basis for comparison? |
 
-Le prove complete devono restare disponibili nelle fonti. La CLDB non ha autorità di scrittura sulle configurazioni o le pubblicazioni.
+The complete evidence must remain available at its sources. The CLDB has no authority to modify configurations or publications.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → riapre il confronto → [Riattivazione](REVIEW.md) · `REVIEW`
+- This node → reopens the comparison for → [Reactivation](REVIEW.md) · `REVIEW`
 
-## In ingresso
+## Incoming relationships
 
-- [AGES](AGES.md) → consulta → Qui · `AGES`
-- [Evidenze](EVIDENCE.md) → è indicizzata in → Qui · `EVIDENCE`
-- [Calcolo](ANALYSIS.md) → rende tracciabile → Qui · `ANALYSIS`
+- [AGES](AGES.md) → consults → This node · `AGES`
+- [Evidence](EVIDENCE.md) → is indexed in → This node · `EVIDENCE`
+- [Engineering analysis](ANALYSIS.md) → is traceable through → This node · `ANALYSIS`

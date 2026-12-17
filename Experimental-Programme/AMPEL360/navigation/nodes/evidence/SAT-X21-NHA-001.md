@@ -1,21 +1,21 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/checks/verification.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/checks/verification.json)
 
-# Quando il DM può indicare la NHA
+# When the DM can name the NHA as the load receiver
 
 `AMPEL360/SAT-X21-NHA-001`
 
-L’assieme superiore e il destinatario dei carichi devono coincidere nella stessa configurazione.
+The next higher assembly and the load receiver must be the same occurrence in the applicable configuration.
 
-Si confrontano identificatore, revisione e occorrenza delle due destinazioni. Se divergono, il DM nomina il destinatario documentato dall’analisi dei carichi.
+Compare the identifier, revision and occurrence of both targets. If the targets differ, the DM names the receiver documented in the load analysis.
 
-### Controllo negativo CUSTOM
+### CUSTOM negative control
 
 **REJECT** · The support transfers the cooling pack loads to the next higher assembly (NHA).
 
-**Testo atteso** · The support transfers the cooling pack loads to the cabin floor crossbeam.
+**Expected wording** · The support transfers the cooling pack loads to the cabin floor crossbeam.
 
-## In ingresso
+## Incoming relationships
 
-- [Contratto X21 · 0.2.0](../doc/X21.md) → applica → Qui · `X21`
-- [Percorso dei carichi · STD](PATH-STD.md) → applica → Qui · `PATH-STD`
-- [Percorso dei carichi · CUSTOM](PATH-CUSTOM.md) → applica → Qui · `PATH-CUSTOM`
+- [X21 contract · 0.2.0](../doc/X21.md) → applies → This node · `X21`
+- [Load path · STD](PATH-STD.md) → applies → This node · `PATH-STD`
+- [Load path · CUSTOM](PATH-CUSTOM.md) → applies → This node · `PATH-CUSTOM`

@@ -6,7 +6,7 @@
 
 A sentence in a cooling pack description passed the S1000D Issue 6 XML schema and the structural business rules we tested. It still named the wrong assembly. This example follows the sentence back to the product structure and the load path to show how the error was caught.
 
-[Explore the Italian viewer offline](X21_NHA.html) · [Read the exchange contract](CONTRACT.md) · [Inspect the evidence](output/load_path_trace.json) · [Check the results](checks/verification.json)
+[Explore the offline viewer](X21_NHA.html) · [Read the exchange contract](CONTRACT.md) · [Inspect the evidence](output/load_path_trace.json) · [Check the results](checks/verification.json)
 
 ## Two aircraft configurations, two descriptions
 
@@ -36,7 +36,7 @@ Each candidate changes the bracket first, then its dependent support. The [comfo
 
 The custom aircraft already have a different cabin damping treatment by assumption. Only the equivalent floor damping changes in the physical model. The same proposal remains rejected on STD and selected on CUSTOM. The 6.942 g difference covers the bracket alone. Installed mass, support hardware, treatment costs and energy savings remain unassessed.
 
-The [Italian dossier for X21 0.1.0](S-ATLAS_X21_v0.1.0.md) describes the original comparison and its eight XML instances. Version 0.2.0 adds two revised descriptions and preserves all eight earlier files. Use the current reports below for the NHA rule and its validation.
+The [X21 0.1.0 report](S-ATLAS_X21_v0.1.0.md) describes the original comparison and its eight XML instances. Version 0.2.0 adds two revised descriptions and preserves all eight earlier files. Use the current reports below for the NHA rule and its validation.
 
 ## Follow one statement through the exchange
 
@@ -71,7 +71,7 @@ python exchange.py build trial
 python verify.py trial
 ~~~
 
-Run `python viewer.py` to regenerate the Italian viewer from the supplied `output/` directory and its associated checks.
+Run `python viewer.py` to regenerate the offline viewer from the supplied `output/` directory and its associated checks.
 
 ### Optional offline validation against S1000D Issue 6
 

@@ -1,29 +1,29 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
 # S-ATLAS
 
 `core/S-ATLAS`
 
-Un’architettura indipendente dal programma per seguire le decisioni di ingegneria dalle fonti alle pubblicazioni e risalire da ogni affermazione alle sue prove.
+A programme-independent architecture for tracing engineering decisions from source records to publications and technical statements back to the evidence that supports them.
 
-### Un contratto e una prova per ogni passaggio
+### One contract and one test for every handoff
 
-Una modifica a un requisito può riaprire un calcolo, mettere in discussione una prova o richiedere la revisione di una descrizione. Il filo digitale deve spiegare quale relazione giustifica ciascun passaggio.
+A change to a requirement may call for a new calculation, cast doubt on a test result or require a revised description. The digital thread must show which relationship justifies each step.
 
-**Per iniziare**, segui il percorso da un requisito all’evidenza. Oppure risali da un Data Module alla decisione che giustifica una frase. Le frecce indicano la direzione della relazione, ma puoi percorrerle in entrambi i sensi.
+**To get started**, follow a requirement to its supporting evidence, or trace a sentence in a Data Module back to the decision that justifies it. Arrows show the direction of each relationship. You can follow them in either direction.
 
-Il nucleo è riutilizzabile senza scegliere un velivolo, un fornitore o una piattaforma. Ogni programma definisce il proprio profilo di scambio. La proposta è di Amedeo Pelliccia.
+You can use the core without selecting an aircraft, supplier or platform. Each programme defines its own exchange profile. Amedeo Pelliccia proposed this architecture.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → collega → [Filo digitale](THREAD.md) · `THREAD`
-- Qui → conserva esperienza → [AGES](AGES.md) · `AGES`
-- Qui → definisce scambi → [Contratto di scambio](CONTRACT.md) · `CONTRACT`
+- This node → connects through → [Digital thread](THREAD.md) · `THREAD`
+- This node → preserves experience through → [AGES](AGES.md) · `AGES`
+- This node → defines handoffs through → [Exchange contract](CONTRACT.md) · `CONTRACT`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo di programma](PROFILE.md) → applica → Qui · `PROFILE`
-- [Fonti autorevoli](SSOT.md) → fornisce i fatti → Qui · `SSOT`
-- [Sostenibilità](SUSTAIN.md) → misura gli esiti → Qui · `SUSTAIN`
-- [System of Systems](../doc/GUIDE.md) → descrive → Qui · `GUIDE`
-- [Glossario](../doc/GLOSSARY.md) → descrive → Qui · `GLOSSARY`
+- [Programme profile](PROFILE.md) → applies → This node · `PROFILE`
+- [Authoritative sources](SSOT.md) → supplies facts to → This node · `SSOT`
+- [Sustainability](SUSTAIN.md) → measures the outcomes of → This node · `SUSTAIN`
+- [System of Systems](../doc/GUIDE.md) → describes → This node · `GUIDE`
+- [Glossary](../doc/GLOSSARY.md) → describes → This node · `GLOSSARY`

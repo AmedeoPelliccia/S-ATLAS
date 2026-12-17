@@ -1,18 +1,18 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Identità e configurazione
+# Identity and configuration
 
 `core/IDENTITY`
 
-La storia del sistema collega le configurazioni ratificate. La storia delle valutazioni conserva anche le alternative scartate.
+The system history links ratified configurations. The assessment history also retains rejected alternatives.
 
-Una transizione ricostruibile identifica predecessore, successore, motivo, prove, autorità, data e perimetro di applicazione. Una nuova analisi può cambiare ciò che sappiamo senza modificare la configurazione del prodotto.
+To reconstruct a transition, record the previous and new configurations, the reason for the change, the evidence, the authorising body, the date and the scope of applicability. A new analysis can change our understanding of the product without changing its configuration.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → preserva la storia → [AGES](AGES.md) · `AGES`
+- This node → preserves the history for → [AGES](AGES.md) · `AGES`
 
-## In ingresso
+## Incoming relationships
 
-- [Filo digitale](THREAD.md) → mantiene → Qui · `THREAD`
-- [Decisione autorizzata](DECISION.md) → registra la transizione → Qui · `DECISION`
+- [Digital thread](THREAD.md) → preserves → This node · `THREAD`
+- [Authorised decision](DECISION.md) → records a transition in → This node · `DECISION`

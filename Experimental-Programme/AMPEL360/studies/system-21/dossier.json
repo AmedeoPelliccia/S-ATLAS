@@ -2,16 +2,16 @@
   "doc": "S-ATLAS-ECS-021",
   "version": "0.1.0",
   "date": "2026-12-16",
-  "status": "Proposta LC-A",
+  "status": "LC-A proposal",
   "basis": [
-    "Table 4 System 21 fornita dal committente",
-    "LC-A_Configurazione-di-base_SSOT-PUB.md, proposta 14 dicembre 2026"
+    "Table 4 for System 21, supplied by the client",
+    "LC-A_Configurazione-di-base_SSOT-PUB.md, proposal dated 14 December 2026"
   ],
   "stages": {
     "R": {
-      "name": "Requisiti",
+      "name": "Requirements",
       "path": "RM → MBSE",
-      "contract": "Requisito, funzione, scenario, unità, criterio e responsabile. Confrontare gli attributi prima e dopo l’importazione.",
+      "contract": "Requirement, function, scenario, unit, criterion and owner. Compare the attributes before and after import.",
       "standards": "ReqIF • SysML v2",
       "sources": [
         "B01",
@@ -20,20 +20,20 @@
       ]
     },
     "D": {
-      "name": "Disegno",
+      "name": "Design",
       "path": "MBSE → CAD / PDM",
-      "contract": "Legare la funzione a occorrenza, porte e revisione. Confrontare struttura, posizione e attributi nel derivato.",
-      "standards": "AP242 • ICD locale",
+      "contract": "Link the function to the occurrence, ports and revision. Compare the structure, position and attributes in the derived model with the source.",
+      "standards": "AP242 • Local ICD",
       "sources": [
         "B05",
         "B06"
       ]
     },
     "C": {
-      "name": "Calcolo",
-      "path": "Modello → risultati",
-      "contract": "Archiviare input, solver, dipendenze, codice e condizioni. Ripetere l’esecuzione, confrontare entro tolleranza motivata.",
-      "standards": "AP243 • FMI se utile",
+      "name": "Analysis",
+      "path": "Model → results",
+      "contract": "Archive the inputs, solver, dependencies, code and conditions. Repeat the run and compare the results against a justified tolerance.",
+      "standards": "AP243 • FMI where useful",
       "sources": [
         "B07",
         "B08",
@@ -41,9 +41,9 @@
       ]
     },
     "P": {
-      "name": "Produzione",
-      "path": "PDM → MES / qualità",
-      "contract": "Derivare l’operazione dalla definizione rilasciata. Legare posizione, seriale o lotto, esito ed eventuale deviazione.",
+      "name": "Production",
+      "path": "PDM → MES / quality",
+      "contract": "Derive the operation from the released design definition. Link the position, serial or batch number, outcome and any deviation.",
       "standards": "AP242 • QIF • AP239",
       "sources": [
         "A09",
@@ -54,8 +54,8 @@
     },
     "V": {
       "name": "V&V",
-      "path": "Requisito → prova",
-      "contract": "Validare il requisito con l’utilizzatore. Per la verifica legare caso, articolo, strumenti, dati ed esito al criterio.",
+      "path": "Requirement → test",
+      "contract": "Validate the requirement with the user. For verification, link the test case, article, instruments, data and result to the criterion.",
       "standards": "ARP217D • DO-160¹",
       "sources": [
         "A11",
@@ -64,9 +64,9 @@
       ]
     },
     "Q": {
-      "name": "Conformità",
-      "path": "Prova → dossier",
-      "contract": "Registrare disposizione, metodo, evidenza, configurazione, scostamenti e stato del riesame di conformità.",
+      "name": "Compliance",
+      "path": "Test → dossier",
+      "contract": "Record the applicable provision, method, evidence, configuration, deviations and status of the compliance review.",
       "standards": "CS-25 • Part 21",
       "sources": [
         "A01",
@@ -76,9 +76,9 @@
       ]
     },
     "L": {
-      "name": "Supporto",
-      "path": "LSA → pubblicazioni",
-      "contract": "Collegare funzione, task, risorse, applicabilità, riga DMRL e figura. Prevedere anche la risalita a ritroso.",
+      "name": "Support",
+      "path": "LSA → publications",
+      "contract": "Link the function, task, resources, applicability, DMRL entry and illustration. Make these links traceable in both directions.",
       "standards": "S-Series • S1000D",
       "sources": [
         "A07",
@@ -92,10 +92,10 @@
     {
       "sns": "21-00",
       "title": "General",
-      "focus": "Governo della configurazione",
+      "focus": "Configuration management",
       "owner": "Configuration manager",
-      "scope": "Raccoglie i requisiti comuni, l’architettura e le interfacce ECS. La vista generale rimanda alle parti nei rispettivi sottosistemi. Non possiede un secondo albero fisico.",
-      "standards": "CS 25.1301, .1309, .1529 e App. H • ARP85G, ARP4754B, ARP4761A • AP242 per struttura e revisioni, AP243 per le decisioni.",
+      "scope": "Consolidates common requirements, architecture and ECS interfaces. The overview refers to parts in their respective subsystems without creating a second physical product tree.",
+      "standards": "CS 25.1301, .1309, .1529 and App. H • ARP85G, ARP4754B, ARP4761A • AP242 for structure and revisions, AP243 for decisions.",
       "sources": [
         "A05",
         "A07",
@@ -109,69 +109,69 @@
           "id": "G00-R",
           "stage": "R",
           "environment": "RM / SysML",
-          "flow": "Profilo operativo, occupanti e modi → requisiti assegnati ai singoli servizi ECS.",
-          "hypothesis_and_check": "Un cambio profilo lascia vincoli orfani. Cercare requisiti senza funzione o responsabile.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Operating profile, occupants and modes → requirements allocated to individual ECS services.",
+          "hypothesis_and_check": "A profile change leaves constraints unassigned. Look for requirements with no associated function or owner.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G00-D",
           "stage": "D",
           "environment": "PBS / CAD",
-          "flow": "Interfacce di installazione → occorrenze, zone, porte e distinta derivata.",
-          "hypothesis_and_check": "Un P/N conta più posizioni. Confrontare ID di occorrenza e percorsi oltre alle quantità.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Installation interfaces → occurrences, zones, ports and derived bill of materials.",
+          "hypothesis_and_check": "One P/N appears in multiple positions. Compare occurrence IDs and paths as well as quantities.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G00-C",
           "stage": "C",
           "environment": "Git / Python",
-          "flow": "Bilanci di massa, energia e portata → risultati per lo stesso punto di missione.",
-          "hypothesis_and_check": "Sommare picchi non simultanei falsa il bilancio. Allineare modo, tempo e revisione.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Mass, energy and flow balances → results at the same mission point.",
+          "hypothesis_and_check": "Adding peaks that occur at different times distorts the balance. Align mode, time and revision.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G00-P",
           "stage": "P",
           "environment": "PDM / MES",
-          "flow": "Revisione del progetto → ordine simulato, distinta derivata e installato.",
-          "hypothesis_and_check": "Una deviazione resta fuori indice. Esigere collegamento dell’eccezione alla posizione.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Design revision → simulated work order, derived bill of materials and as-installed configuration.",
+          "hypothesis_and_check": "The index omits a deviation. Require a link from the exception to the affected position.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G00-V",
           "stage": "V",
-          "environment": "V&V / registro",
-          "flow": "Matrice requisito–prova → copertura delle interfacce e configurazione provata.",
-          "hypothesis_and_check": "Il rapporto è di una revisione precedente. Riaprire le verifiche dipendenti.",
-          "status": "Da verificare su scambio reale"
+          "environment": "V&V / register",
+          "flow": "Requirements-to-test matrix → interface coverage and as-tested configuration.",
+          "hypothesis_and_check": "The report covers an earlier revision. Reopen the verification activities that depend on it.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G00-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Elenco delle evidenze → dossier di configurazione e indice preliminare ICA.",
-          "hypothesis_and_check": "Riferimenti circolari simulano copertura. Risalire al dato originale e alla sua firma.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Evidence list → configuration dossier and preliminary ICA index.",
+          "hypothesis_and_check": "Circular references give a false impression of coverage. Trace the evidence to the original data and signature.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G00-L",
           "stage": "L",
           "environment": "LSA / DMRL",
-          "flow": "Architettura → descrizione generale, indice e tavola funzionale ECS.",
-          "hypothesis_and_check": "Un cambio locale invalida tutto il capitolo. Calcolare dipendenze e verificare un DM estraneo.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Architecture → ECS overview, index and functional diagram.",
+          "hypothesis_and_check": "A local change invalidates the entire chapter. Identify dependencies and check an unrelated DM as a control.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-00",
-        "dm": "Descrizione generale ECS",
-        "illustration": "Schema delle funzioni e dei confini",
-        "condition": "Architettura e interfacce riesaminate"
+        "dm": "ECS overview",
+        "illustration": "Diagram of functions and boundaries",
+        "condition": "Architecture and interfaces reviewed"
       },
       "test": {
         "id": "T00",
         "gap": "G00-P",
-        "scenario": "Sostituire la revisione del pack in un solo record di installazione. Segnalare la divergenza e mantenere validi i legami non interessati.",
+        "scenario": "Change the pack revision in a single installation record. Flag the discrepancy and retain the validity of unaffected links.",
         "field": "design_rev",
         "required": {
           "sns": "21-00",
@@ -180,23 +180,23 @@
           "design_rev": "R2"
         },
         "invalid": "R1",
-        "evidence": "Elenco delle occorrenze e differenze rispetto alla baseline."
+        "evidence": "List of occurrences and differences from the baseline."
       },
       "exchange_keys": [
-        "funzione",
-        "occorrenza PBS",
-        "revisione",
-        "deviazione",
-        "contenuto dipendente"
+        "function",
+        "PBS occurrence",
+        "revision",
+        "deviation",
+        "dependent content"
       ]
     },
     {
       "sns": "21-10",
       "title": "Compression",
-      "focus": "Dal compressore alla mappa di prova",
-      "owner": "Responsabile compressione",
-      "scope": "Comprende compressore, controlli locali, indicazioni e cablaggi associati. Il comando della pressione di cabina appartiene a 21-30. Nell’ipotesi bleedless si considera la sorgente di aria compressa elettrica.",
-      "standards": "CS 25.831(a), contributo a .841 e .843 • valutare .1436 e .1438 per sorgente e tratto • ARP85G e ARP217D • AP243 per mappa e condizioni di calcolo.",
+      "focus": "From compressor to test map",
+      "owner": "Compression lead",
+      "scope": "Covers the compressor, local controls, indications and associated wiring. Cabin pressure control falls under 21-30. The bleedless case assumes an electrically powered source of compressed air.",
+      "standards": "CS 25.831(a), contribution to .841 and .843 • Assess .1436 and .1438 for the source and each section • ARP85G and ARP217D • AP243 for the map and analysis conditions.",
       "sources": [
         "A02",
         "A03",
@@ -210,69 +210,69 @@
           "id": "G10-R",
           "stage": "R",
           "environment": "RM / SysML",
-          "flow": "Fabbisogno di aria esterna → portata e pressione alla stazione dichiarata.",
-          "hypothesis_and_check": "La richiesta di cabina diventa portata di macchina senza perdite. Verificare il bilancio con 21-20.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Outside air demand → flow rate and pressure at the specified station.",
+          "hypothesis_and_check": "The flow rate assigned to the compressor equals cabin demand and ignores losses. Check the balance against 21-20.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G10-D",
           "stage": "D",
           "environment": "CAD / ICD",
-          "flow": "Bocche, attacchi, azionamento e sensori → porte e punti di misura numerati.",
-          "hypothesis_and_check": "Una stazione si sposta nel CAD. Controllare corrispondenza tra porte, sensori e schema.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Inlets, outlets, mountings, drive and sensors → numbered ports and measurement points.",
+          "hypothesis_and_check": "A station moves in the CAD model. Check that the ports and sensors still match the schematic.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G10-C",
           "stage": "C",
-          "environment": "Python / mappe",
-          "flow": "Mappa e condizioni totali di riferimento → portata, rapporto di pressione e potenza.",
-          "hypothesis_and_check": "Portata reale e corretta condividono kg/s. Conservare definizione, formula e riferimenti.",
-          "status": "Da verificare su scambio reale"
+          "environment": "Python / maps",
+          "flow": "Map and reference total conditions → flow rate, pressure ratio and power.",
+          "hypothesis_and_check": "Actual and corrected mass flow rates both use kg/s. Retain the definition, formula and reference conditions.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G10-P",
           "stage": "P",
-          "environment": "MES / banco",
-          "flow": "P/N compressore, seriale e elettronica → configurazione montata e verbale di accettazione.",
-          "hypothesis_and_check": "La curva appartiene a un altro allestimento. Verificare revisione mappa e abbinamento motore.",
-          "status": "Da verificare su scambio reale"
+          "environment": "MES / test rig",
+          "flow": "Compressor P/N, serial number and electronics → installed configuration and acceptance record.",
+          "hypothesis_and_check": "The curve applies to a different build standard. Check the map revision and motor pairing.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G10-V",
           "stage": "V",
-          "environment": "V&V / banco",
-          "flow": "Dati grezzi, strumenti e incertezza → confronto con la mappa al punto prescritto.",
-          "hypothesis_and_check": "Interpolazione oltre dominio. Segnalare i punti esterni e motivare ogni estrapolazione.",
-          "status": "Da verificare su scambio reale"
+          "environment": "V&V / test rig",
+          "flow": "Raw data, instruments and uncertainty → comparison with the map at the specified point.",
+          "hypothesis_and_check": "Interpolation extends beyond the map domain. Flag points outside the domain and justify any extrapolation.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G10-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Rapporto sorgente → contributo a ventilazione e pressurizzazione installate.",
-          "hypothesis_and_check": "Il collaudo unitario viene esteso alla cabina. Richiedere dimostrazione di sistema separata.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Air supply test report → contribution to installed ventilation and pressurisation performance.",
+          "hypothesis_and_check": "Component acceptance results are applied to the entire cabin. Require a separate system-level demonstration.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G10-L",
           "stage": "L",
           "environment": "LSA / DMRL",
-          "flow": "Gruppo e anomalie → descrizione, ricerca guasti e prova funzionale candidata.",
-          "hypothesis_and_check": "Un limite di banco appare in servizio. Richiedere fonte manutentiva e stazione applicabile.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Assembly and anomalies → proposed description, troubleshooting and functional test.",
+          "hypothesis_and_check": "A rig limit appears as an in-service limit. Require a maintenance source and the applicable station.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-10",
-        "dm": "Compressore e controlli locali",
-        "illustration": "Stazioni e connessioni del gruppo",
-        "condition": "Mappa identificata e confine con 21-30"
+        "dm": "Compressor and local controls",
+        "illustration": "Assembly stations and connections",
+        "condition": "Map identified and boundary with 21-30 defined"
       },
       "test": {
         "id": "T10",
         "gap": "G10-C",
-        "scenario": "Scambiare portata corretta e reale senza cambiare l’unità. Respingere il confronto finché manca una conversione documentata.",
+        "scenario": "Swap corrected and actual mass flow rates without changing the unit. Reject the comparison until a documented conversion is available.",
         "field": "flow_basis",
         "required": {
           "sns": "21-10",
@@ -281,24 +281,24 @@
           "flow_basis": "corrected"
         },
         "invalid": "actual",
-        "evidence": "Mappa identificata, definizione della portata e rapporto di confronto."
+        "evidence": "Identified map, flow rate definition and comparison report."
       },
       "exchange_keys": [
-        "stazione",
-        "tipo portata",
-        "unità",
-        "condizioni totali",
-        "versione mappa",
-        "seriale"
+        "station",
+        "flow rate basis",
+        "unit",
+        "total conditions",
+        "map version",
+        "serial number"
       ]
     },
     {
       "sns": "21-20",
       "title": "Distribution",
-      "focus": "Identità di rami e installazioni",
-      "owner": "Responsabile distribuzione aria",
-      "scope": "Induzione, condotte, prese, soffianti, valvole di distribuzione e raffreddamento locale dei rack ad aria. Include le funzioni accessorie della Table 4 se presenti. Valvole di regolazione pressione e temperatura vanno in 21-30 e 21-60.",
-      "standards": "CS 25.831(a), .1301 e .1309 • ARP85G, ARP217D e ARP987B se pertinente ai rack • AP242 per occorrenze, QIF per controlli dimensionali.",
+      "focus": "Branch and installation identity",
+      "owner": "Air distribution lead",
+      "scope": "Covers air induction, ducts, intakes, blowers, distribution valves and local air cooling for equipment racks. Includes the ancillary functions in Table 4 where fitted. Pressure and temperature control valves fall under 21-30 and 21-60 respectively.",
+      "standards": "CS 25.831(a), .1301 and .1309 • ARP85G, ARP217D and ARP987B where applicable to racks • AP242 for occurrences, QIF for dimensional checks.",
       "sources": [
         "A02",
         "A05",
@@ -312,70 +312,70 @@
         {
           "id": "G20-R",
           "stage": "R",
-          "environment": "RM / modello rete",
-          "flow": "Occupazione per zona → quota di aria fresca per occupante e flusso ai rack.",
-          "hypothesis_and_check": "Il ricircolo viene sommato all’aria fresca. Conservare origine e frazione di ogni flusso.",
-          "status": "Da verificare su scambio reale"
+          "environment": "RM / network model",
+          "flow": "Zone occupancy → fresh air allocation per occupant and airflow to the racks.",
+          "hypothesis_and_check": "Recirculated air is counted as fresh air. Retain the source and fraction of each flow.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G20-D",
           "stage": "D",
           "environment": "FreeCAD / ICD",
-          "flow": "Rami, porte, giunti e posizioni → distinta per occorrenza e vista instradamento.",
-          "hypothesis_and_check": "Due rami con uguale P/N vengono fusi. Confrontare porte e lato dell’installazione.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Branches, ports, joints and positions → bill of materials by occurrence and routing view.",
+          "hypothesis_and_check": "Two branches with the same P/N are merged. Compare the ports and the side of the installation.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G20-C",
           "stage": "C",
-          "environment": "Rete 1D / CFD",
-          "flow": "Geometria, resistenze e perdite → portate per uscita e condizioni ai rack.",
-          "hypothesis_and_check": "La mesh usa un condotto superato. Registrare impronta della geometria e ID dei bordi.",
-          "status": "Da verificare su scambio reale"
+          "environment": "1D network / CFD",
+          "flow": "Geometry, resistance and losses → flow rates at each outlet and conditions at the racks.",
+          "hypothesis_and_check": "The mesh uses an obsolete duct. Record the geometry fingerprint and boundary IDs.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G20-P",
           "stage": "P",
-          "environment": "MES / metrologia",
-          "flow": "Montaggio per posizione → rilievo dimensionale, orientamento e tenuta del ramo.",
-          "hypothesis_and_check": "La distinta è corretta ma i lati sono invertiti. Confrontare porte attese e rilevate.",
-          "status": "Da verificare su scambio reale"
+          "environment": "MES / metrology",
+          "flow": "Assembly by position → dimensional inspection, orientation and leak check for each branch.",
+          "hypothesis_and_check": "The bill of materials is correct but the sides are reversed. Compare expected and observed ports.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G20-V",
           "stage": "V",
-          "environment": "V&V / portate",
-          "flow": "Misure di zona → bilancio locale e totale, inclusi modi degradati applicabili.",
-          "hypothesis_and_check": "Il totale nasconde una zona insufficiente. Verificare ogni zona al profilo assegnato.",
-          "status": "Da verificare su scambio reale"
+          "environment": "V&V / flow rates",
+          "flow": "Zone measurements → local and overall balances, including applicable degraded modes.",
+          "hypothesis_and_check": "The total masks a shortfall in one zone. Check each zone against its assigned profile.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G20-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Rapporto di ventilazione → evidenza per le condizioni di occupazione dichiarate.",
-          "hypothesis_and_check": "Si omette l’equipaggio. Riconciliare occupanti, condizioni e campioni con il piano.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Ventilation report → evidence for the stated occupancy conditions.",
+          "hypothesis_and_check": "The crew is omitted. Reconcile occupants, conditions and samples with the plan.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G20-L",
           "stage": "L",
           "environment": "LSA / DMRL",
-          "flow": "Ramo installato → accesso, rimozione e rimontaggio, figura ricambi proposta.",
-          "hypothesis_and_check": "Il richiamo grafico punta alla parte gemella. Risolvere figura e posizione fino alla stessa porta.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Installed branch → access, removal and refitting, proposed spare parts illustration.",
+          "hypothesis_and_check": "The illustration callout points to the matching part on the opposite side. Trace the illustration and position to the same port.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-20",
-        "dm": "Distribuzione aria per zona",
-        "illustration": "Condotte, porte e richiami per posizione",
-        "condition": "Occorrenze distinte e geometria univoca"
+        "dm": "Air distribution by zone",
+        "illustration": "Ducts, ports and callouts by position",
+        "condition": "Distinct occurrences and unambiguous geometry"
       },
       "test": {
         "id": "T20",
         "gap": "G20-P",
-        "scenario": "Invertire destra e sinistra per due occorrenze dello stesso P/N. Rilevare la porta errata anche se il conteggio parti resta invariato.",
+        "scenario": "Swap left and right for two occurrences of the same P/N. Detect the incorrect port even though the part count is unchanged.",
         "field": "outlet_id",
         "required": {
           "sns": "21-20",
@@ -384,25 +384,25 @@
           "outlet_id": "ZONE-L"
         },
         "invalid": "ZONE-R",
-        "evidence": "Confronto fra rete, distinta per posizione e indice dei richiami grafici."
+        "evidence": "Comparison of the network, bill of materials by position and illustration callout index."
       },
       "exchange_keys": [
-        "ramo",
-        "lato",
-        "porta",
-        "posizione",
+        "branch",
+        "side",
+        "port",
+        "position",
         "P/N",
-        "richiamo grafico",
-        "zona servita"
+        "illustration callout",
+        "zone served"
       ]
     },
     {
       "sns": "21-30",
       "title": "Pressurization control",
-      "focus": "Pressione cabina e versione del controllo",
-      "owner": "Responsabile pressurizzazione",
-      "scope": "Regolazione della pressione in fusoliera, valvole di controllo e sovrapressione, rilevazione, indicazione e cablaggi. Interfacce verso sorgente 21-10, involucro della fusoliera e funzioni di allerta.",
-      "standards": "CS 25.841 e .843, interfaccia strutturale .365, .1309 • ARP1270C e ARP217D • DO-178C e DO-254 da valutare sugli elementi di bordo interessati.",
+      "focus": "Cabin pressure and control system version",
+      "owner": "Pressurisation lead",
+      "scope": "Covers fuselage pressure regulation, control and relief valves, sensing, indication and wiring. Interfaces with the 21-10 air supply, the fuselage pressure shell and alerting functions.",
+      "standards": "CS 25.841 and .843, structural interface .365, .1309 • ARP1270C and ARP217D • Assess DO-178C and DO-254 for the relevant airborne items.",
       "sources": [
         "A03",
         "A05",
@@ -416,69 +416,69 @@
           "id": "G30-R",
           "stage": "R",
           "environment": "RM / SysML",
-          "flow": "Profili di volo e condizioni di guasto → requisiti di pressione, differenziale e transitori.",
-          "hypothesis_and_check": "Il profilo nominale copre anche il guasto per errore. Tracciare scenari e criteri separati.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Flight profiles and failure conditions → requirements for pressure, differential pressure and transients.",
+          "hypothesis_and_check": "The nominal profile is incorrectly applied to a failure case. Trace scenarios and criteria separately.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G30-D",
           "stage": "D",
           "environment": "CAD / software",
-          "flow": "Porte di riferimento, valvole, sensori e legge di controllo → schema e parametri.",
-          "hypothesis_and_check": "Il modello usa una presa diversa. Vincolare indirizzo logico, porta fisica e riferimento.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Reference ports, valves, sensors and control law → schematic and parameters.",
+          "hypothesis_and_check": "The model uses a different pressure tapping. Link the logical address, physical port and reference.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G30-C",
           "stage": "C",
           "environment": "Modelica / Git",
-          "flow": "Volume, perdite e legge → storia temporale delle pressioni e degli stati discreti.",
-          "hypothesis_and_check": "Una pressione assoluta viene letta come differenziale. Dichiarare tipo, segno e riferimento.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Volume, leakage and control law → time histories of pressures and discrete states.",
+          "hypothesis_and_check": "An absolute pressure is interpreted as a differential pressure. Specify the pressure type, sign convention and reference.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G30-P",
           "stage": "P",
-          "environment": "MES / carico SW",
-          "flow": "Seriali delle unità → versione eseguibile, parametri caricati e tarature.",
-          "hypothesis_and_check": "L’hash del sorgente viene usato come prova del carico. Confrontare immagine e configurazione.",
-          "status": "Da verificare su scambio reale"
+          "environment": "MES / software loading",
+          "flow": "Unit serial numbers → executable version, loaded parameters and calibrations.",
+          "hypothesis_and_check": "The source code hash is used as proof of the loaded software. Compare the loaded image and configuration with the intended versions.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G30-V",
           "stage": "V",
           "environment": "HIL / V&V",
-          "flow": "Configurazione di prova e trasduttori → risultati per scenario e confronto installato.",
-          "hypothesis_and_check": "Il banco usa una taratura superata. Verificare strumenti, validità e sincronizzazione.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Test configuration and transducers → results by scenario and comparison with the installed system.",
+          "hypothesis_and_check": "The rig uses an outdated calibration. Check the instruments, calibration validity and synchronisation.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G30-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Prove di cabina e analisi di supporto → matrice .841/.843 con articoli e limitazioni.",
-          "hypothesis_and_check": "Un test del controllore sostituisce le prove di cabina. Distinguere oggetto e livello di verifica.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Cabin tests and supporting analyses → .841/.843 matrix with test articles and limitations.",
+          "hypothesis_and_check": "A controller test replaces cabin testing. Identify the item under test and the verification level separately.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G30-L",
           "stage": "L",
           "environment": "LSA / DMRL",
-          "flow": "Funzioni e segnalazioni → descrizione, verifica e isolamento guasti candidati.",
-          "hypothesis_and_check": "Un messaggio si riferisce ad altra release. Legare la tabella guasti alla versione caricata.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Functions and alerts → proposed description, checks and fault isolation.",
+          "hypothesis_and_check": "A message refers to another release. Link the fault table to the loaded version.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-30",
-        "dm": "Controllo della pressione cabina",
-        "illustration": "Circuito delle prese e delle valvole",
-        "condition": "Riferimenti di pressione e configurazione SW"
+        "dm": "Cabin pressure control",
+        "illustration": "Pressure tappings and valve circuit",
+        "condition": "Pressure references and software configuration"
       },
       "test": {
         "id": "T30",
         "gap": "G30-V",
-        "scenario": "Etichettare una misura differenziale come assoluta nella stessa unità. Bloccare la correlazione con il risultato atteso.",
+        "scenario": "Label a differential measurement as absolute without changing the unit. Block correlation with the expected result.",
         "field": "pressure_kind",
         "required": {
           "sns": "21-30",
@@ -487,23 +487,23 @@
           "pressure_kind": "differential"
         },
         "invalid": "absolute",
-        "evidence": "Tracciato del canale, configurazione HW/SW e scheda del trasduttore."
+        "evidence": "Channel trace, HW/SW configuration and transducer data sheet."
       },
       "exchange_keys": [
-        "sensore",
-        "pressione di riferimento",
-        "segno",
-        "taratura",
-        "SW e parametri"
+        "sensor",
+        "reference pressure",
+        "sign convention",
+        "calibration",
+        "software and parameters"
       ]
     },
     {
       "sns": "21-40",
       "title": "Heating",
-      "focus": "Calore utile e sorgente energetica",
-      "owner": "Responsabile riscaldamento",
-      "scope": "Generazione e fornitura di aria riscaldata, comandi e indicazioni propri del riscaldatore. L’anello di temperatura aria è in 21-60. Una funzione condivisa con il pack può essere assegnata senza introdurre un riscaldatore dedicato.",
-      "standards": "CS 25.831 e .1309 • .833 e .859 solo nell’ipotesi a combustione • ARP85G e ARP217D • AP243 per bilanci e ipotesi, DO-160 per eventuali apparati.",
+      "focus": "Useful heat and energy source",
+      "owner": "Heating lead",
+      "scope": "Covers the generation and supply of heated air and the heater’s own controls and indications. The air temperature control loop falls under 21-60. The pack may share this function without a dedicated heater.",
+      "standards": "CS 25.831 and .1309 • .833 and .859 only for the combustion option • ARP85G and ARP217D • AP243 for balances and assumptions, DO-160 for equipment where applicable.",
       "sources": [
         "A02",
         "A04",
@@ -517,69 +517,69 @@
           "id": "G40-R",
           "stage": "R",
           "environment": "RM / SysML",
-          "flow": "Condizioni fredde, dispersioni e tempi richiesti → fabbisogno termico per modo.",
-          "hypothesis_and_check": "La sorgente viene scelta nel requisito. Registrare la prestazione separatamente dalla soluzione.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Cold conditions, heat losses and required response times → heating demand by mode.",
+          "hypothesis_and_check": "The requirement prescribes the energy source. Record performance separately from the design solution.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G40-D",
           "stage": "D",
           "environment": "CAD / ICD",
-          "flow": "Sorgente, superfici e connessioni → occorrenza esistente o gruppo dedicato.",
-          "hypothesis_and_check": "Una funzione integrata genera un P/N fittizio. Verificare l’allocazione fisica con 21-50.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Source, surfaces and connections → existing occurrence or dedicated assembly.",
+          "hypothesis_and_check": "An integrated function generates a fictitious P/N. Check the physical allocation with 21-50.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G40-C",
           "stage": "C",
-          "environment": "Python / termica",
-          "flow": "Potenza disponibile, rendimenti e perdite → calore utile trasferito all’aria.",
-          "hypothesis_and_check": "kW elettrici e kW termici sono confusi. Verificare il tipo di potenza e il confine del bilancio.",
-          "status": "Da verificare su scambio reale"
+          "environment": "Python / thermal analysis",
+          "flow": "Available power, efficiencies and losses → useful heat transferred to the air.",
+          "hypothesis_and_check": "Electrical and thermal kW are confused. Check the type of power and the energy balance boundary.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G40-P",
           "stage": "P",
-          "environment": "MES / collaudo",
-          "flow": "Configurazione scelta → installazione, identificazione delle protezioni e accettazione.",
-          "hypothesis_and_check": "Il piano di controllo presuppone un’altra sorgente. Applicarlo solo alla tecnologia scelta.",
-          "status": "Da verificare su scambio reale"
+          "environment": "MES / acceptance test",
+          "flow": "Selected configuration → installation, identification of protective devices and acceptance.",
+          "hypothesis_and_check": "The inspection plan assumes a different source. Apply it only to the selected technology.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G40-V",
           "stage": "V",
-          "environment": "V&V / banco",
-          "flow": "Misure di energia, portata e temperatura → prestazione del riscaldatore e transitori.",
-          "hypothesis_and_check": "Il confronto usa una portata diversa. Allineare condizioni iniziali, durata e punti di misura.",
-          "status": "Da verificare su scambio reale"
+          "environment": "V&V / test rig",
+          "flow": "Energy, flow rate and temperature measurements → heater performance and transient response.",
+          "hypothesis_and_check": "The comparison uses a different flow rate. Align initial conditions, duration and measurement points.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G40-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Analisi dei modi di guasto → evidenza su surriscaldamento e condizioni applicabili.",
-          "hypothesis_and_check": "Una esclusione resta priva di motivazione. Documentare la scelta e riaprirla se cambia sorgente.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Failure mode analysis → evidence on overheating and applicable conditions.",
+          "hypothesis_and_check": "An exclusion lacks justification. Document the decision and review it if the source changes.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G40-L",
           "stage": "L",
           "environment": "LSA / DMRL",
-          "flow": "Sorgente e accessibilità → descrizione e ispezioni candidate del gruppo reale.",
-          "hypothesis_and_check": "Una procedura per combustione entra nella vista elettrica. Filtrare i contenuti per tecnologia.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Source and accessibility → proposed description and inspections for the actual assembly.",
+          "hypothesis_and_check": "A combustion heater procedure appears in the electrical configuration. Filter content by technology.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-40",
-        "dm": "Fornitura di calore",
-        "illustration": "Percorso dell’energia verso l’aria",
-        "condition": "Sorgente allocata o funzione integrata motivata"
+        "dm": "Heat supply",
+        "illustration": "Energy transfer to the air",
+        "condition": "Source allocated or integrated function justified"
       },
       "test": {
         "id": "T40",
         "gap": "G40-C",
-        "scenario": "In un caso elettrico, sostituire il calore utile con l’assorbimento in kW. Rilevare la grandezza errata a parità di numero e unità.",
+        "scenario": "In an electrical case, substitute input power in kW for useful heat output. Detect the wrong quantity even when the value and unit are identical.",
         "field": "power_role",
         "required": {
           "sns": "21-40",
@@ -588,23 +588,23 @@
           "power_role": "heat_to_air"
         },
         "invalid": "electric_input",
-        "evidence": "Bilancio con confini dichiarati e decisione sulla sorgente."
+        "evidence": "Balance with stated boundaries and a record of the source selection."
       },
       "exchange_keys": [
-        "sorgente",
-        "energia in ingresso",
-        "calore utile",
-        "periodo",
-        "modo operativo"
+        "source",
+        "energy input",
+        "useful heat",
+        "period",
+        "operating mode"
       ]
     },
     {
       "sns": "21-50",
       "title": "Cooling",
-      "focus": "Prestazione del pack al punto di progetto",
-      "owner": "Responsabile pack ECS",
-      "scope": "Gruppo di condizionamento, raffreddamento, comandi locali e indicazioni di apparato. Il controllo della temperatura di zona resta in 21-60. L’alias di lavoro 021-510 identifica il pack nel contesto eWTW e non estende l’SNS.",
-      "standards": "CS 25.831 e .1309, .863 solo per rischi da fluidi infiammabili • ARP85G e ARP217D • AP243 per studi alternativi, FMI per modelli scambiabili.",
+      "focus": "Pack performance at the design point",
+      "owner": "ECS pack lead",
+      "scope": "Covers the air conditioning pack, cooling, local controls and equipment indications. Zone temperature control remains under 21-60. The working alias 021-510 identifies the pack within eWTW and leaves the SNS unchanged.",
+      "standards": "CS 25.831 and .1309, .863 only for flammable fluid hazards • ARP85G and ARP217D • AP243 for trade studies, FMI for model exchange.",
       "sources": [
         "A02",
         "A04",
@@ -619,69 +619,69 @@
           "id": "G50-R",
           "stage": "R",
           "environment": "RM / SysML",
-          "flow": "Carichi sensibili e latenti, profilo e aria esterna → capacità richiesta al punto CP.",
-          "hypothesis_and_check": "Una potenza totale sostituisce la sensibile. Specificare tipo, lato del bilancio e unità.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Sensible and latent loads, operating profile and outside air → required capacity at the specified condition point (CP).",
+          "hypothesis_and_check": "Total capacity replaces sensible capacity. Specify the type, side of the balance and unit.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G50-D",
           "stage": "D",
           "environment": "FreeCAD / ICD",
-          "flow": "Interfacce di aria, energia e scarico termico → ingombri, porte e stazioni del pack.",
-          "hypothesis_and_check": "Una soluzione preliminare diventa parte definitiva. Separare interfacce comuni da opzioni.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Air, power and heat rejection interfaces → pack installation envelope, ports and stations.",
+          "hypothesis_and_check": "A preliminary solution becomes a definitive part. Separate common interfaces from design options.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G50-C",
           "stage": "C",
           "environment": "Python / Modelica",
-          "flow": "Stato termoigrometrico, portata e modello → capacità, consumi e calore da smaltire.",
-          "hypothesis_and_check": "Il punto perde la base di umidità. Congelare condizioni, dominio e versione delle proprietà.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Air temperature and humidity, flow rate and model → capacity, energy use and heat to be rejected.",
+          "hypothesis_and_check": "The condition point loses its humidity basis. Freeze the conditions, domain and version of the property data.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G50-P",
           "stage": "P",
-          "environment": "MES / banco",
-          "flow": "Configurazione pack → seriale simulato, allestimento, deviazioni e punto di accettazione.",
-          "hypothesis_and_check": "Il rapporto è di altro allestimento. Collegare configurazione effettiva e codice della prova.",
-          "status": "Da verificare su scambio reale"
+          "environment": "MES / test rig",
+          "flow": "Pack configuration → simulated serial number, build standard, deviations and acceptance test point.",
+          "hypothesis_and_check": "The report covers a different build standard. Link the actual configuration to the test ID.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G50-V",
           "stage": "V",
-          "environment": "V&V / dati prova",
-          "flow": "Misure alle stazioni e incertezza → confronto con la previsione per lo stesso punto.",
-          "hypothesis_and_check": "Un valore plausibile chiude il caso sbagliato. Verificare CP e condizioni prima del margine.",
-          "status": "Da verificare su scambio reale"
+          "environment": "V&V / test data",
+          "flow": "Station measurements and uncertainty → comparison with the prediction at the same point.",
+          "hypothesis_and_check": "A plausible value closes the wrong case. Check the CP and conditions before assessing the margin.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G50-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Confronto modello–banco e prova integrata → evidenza di contributo al controllo termico.",
-          "hypothesis_and_check": "Un risultato locale chiude l’intera ventilazione. Mantenere aperta la verifica di installazione.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Model-to-rig comparison and integrated test → evidence of the contribution to thermal control.",
+          "hypothesis_and_check": "A local result closes verification of the entire ventilation system. Keep installation verification open.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G50-L",
           "stage": "L",
           "environment": "LSA / DMRL",
-          "flow": "Confine del pack e accessi → descrizione, illustrazione e verifica funzionale pianificate.",
-          "hypothesis_and_check": "Una task di ciclo viene anticipata. Vincolarla alla decisione tecnica e alla fonte manutentiva.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Pack boundary and access points → planned description, illustration and functional check.",
+          "hypothesis_and_check": "A cycle-specific task is introduced prematurely. Link it to the engineering decision and maintenance source.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-50",
-        "dm": "Pack di condizionamento",
-        "illustration": "Stazioni e scambi energetici del pack",
-        "condition": "Confini comuni ora, dettagli dopo KNOT-EWTW-ECS-001"
+        "dm": "Air conditioning pack",
+        "illustration": "Pack stations and energy transfers",
+        "condition": "Common boundaries now, details after KNOT-EWTW-ECS-001"
       },
       "test": {
         "id": "T50",
         "gap": "G50-V",
-        "scenario": "Spostare il rapporto da CP-A a CP-B mantenendo lo stesso valore di capacità. Il requisito al punto A deve restare aperto.",
+        "scenario": "Reassign the report from CP-A to CP-B without changing the capacity value. The requirement at point A must remain open.",
         "field": "condition_id",
         "required": {
           "sns": "21-50",
@@ -690,23 +690,23 @@
           "condition_id": "CP-A"
         },
         "invalid": "CP-B",
-        "evidence": "Scheda del punto, esecuzione ripetibile e matrice delle dipendenze P0."
+        "evidence": "Condition point data sheet, repeatable run and P0 dependency matrix."
       },
       "exchange_keys": [
-        "stazioni",
-        "punto CP",
-        "umidità",
-        "capacità totale o sensibile",
-        "allestimento"
+        "stations",
+        "condition point (CP)",
+        "humidity",
+        "total or sensible capacity",
+        "build standard"
       ]
     },
     {
       "sns": "21-60",
       "title": "Temperature control",
-      "focus": "Dalla zona al canale di misura",
-      "owner": "Responsabile regolazione",
-      "scope": "Anello di controllo della temperatura aria con sensori, valvole di regolazione, selettori, indicazioni e cablaggi. I controlli interni che assicurano il funzionamento del riscaldatore o del cooler rimangono in 21-40 o 21-50.",
-      "standards": "CS 25.831(e) e (f) secondo compartimenti ed eccezioni, .1309 • ARP85G, ARP217D • DO-178C, DO-254 e DO-160 ove pertinenti.",
+      "focus": "From zone to measurement channel",
+      "owner": "Temperature control lead",
+      "scope": "Covers the air temperature control loop with sensors, regulating valves, selectors, indications and wiring. Internal controls that ensure heater or cooler operation remain under 21-40 or 21-50 respectively.",
+      "standards": "CS 25.831(e) and (f) according to compartments and exceptions, .1309 • ARP85G, ARP217D • DO-178C, DO-254 and DO-160 where applicable.",
       "sources": [
         "A02",
         "A05",
@@ -720,69 +720,69 @@
           "id": "G60-R",
           "stage": "R",
           "environment": "RM / MBSE",
-          "flow": "Zone occupate, modi e condizioni → requisiti di regolazione e disponibilità dei comandi.",
-          "hypothesis_and_check": "Un valore medio nasconde più zone. Allocare un criterio a ogni compartimento pertinente.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Occupied zones, modes and conditions → requirements for regulation and availability of controls.",
+          "hypothesis_and_check": "An average masks differences between zones. Assign a criterion to each relevant compartment.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G60-D",
           "stage": "D",
           "environment": "ECAD / ICD",
-          "flow": "Sensore e valvola per zona → connettore, pin, canale logico e attuatore.",
-          "hypothesis_and_check": "Il nome del segnale cambia in esportazione. Verificare la catena zona–pin–canale.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Sensor and valve by zone → connector, pin, logical channel and actuator.",
+          "hypothesis_and_check": "The signal name changes on export. Check the zone–pin–channel chain.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G60-C",
           "stage": "C",
-          "environment": "Git / simulatore",
-          "flow": "Legge, ritardi e parametri → risposta prevista, errore e stabilità nelle condizioni definite.",
-          "hypothesis_and_check": "Una tabella di taratura resta fuori versione. Congelare codice, valori e unità nell’esecuzione.",
-          "status": "Da verificare su scambio reale"
+          "environment": "Git / simulator",
+          "flow": "Control law, delays and parameters → predicted response, error and stability under specified conditions.",
+          "hypothesis_and_check": "A calibration table is left outside version control. Freeze the code, values and units for the run.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G60-P",
           "stage": "P",
-          "environment": "MES / cablaggi",
-          "flow": "Sensori montati e carico → seriali, tarature, prova di continuità e configurazione.",
-          "hypothesis_and_check": "Due sensori uguali sono scambiati. Riconciliare la posizione con il canale acquisito.",
-          "status": "Da verificare su scambio reale"
+          "environment": "MES / wiring",
+          "flow": "Installed sensors and software load → serial numbers, calibrations, continuity test and configuration.",
+          "hypothesis_and_check": "Two identical sensors are swapped. Reconcile each position with the recorded channel.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G60-V",
           "stage": "V",
           "environment": "HIL / V&V",
-          "flow": "Stimolo di zona → lettura, comando, risposta e indicazione correlate nel tempo.",
-          "hypothesis_and_check": "Il loop è stabile sulla zona errata. Confrontare anche il canale che deve restare inattivo.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Zone stimulus → time-correlated reading, command, response and indication.",
+          "hypothesis_and_check": "The loop is stable in the wrong zone. Also check the channel that should remain inactive.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G60-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Evidenze di regolazione e guasti → copertura delle zone e dei modi applicabili.",
-          "hypothesis_and_check": "Un solo caso viene esteso a tutte le zone. Motivare equivalenze e conservare le eccezioni.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Evidence for regulation and failure cases → coverage of applicable zones and modes.",
+          "hypothesis_and_check": "One case is applied to all zones. Justify equivalences and retain exceptions.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G60-L",
           "stage": "L",
           "environment": "LSA / DMRL",
-          "flow": "Codice anomalia e posizione → ricerca guasti, identificazione e prova di zona.",
-          "hypothesis_and_check": "I riferimenti di cablaggio sono obsoleti. Risolvere segnale, schema e posizione insieme.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Fault code and position → troubleshooting, identification and zone test.",
+          "hypothesis_and_check": "The wiring references are obsolete. Trace the signal, diagram and position together.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-60",
-        "dm": "Regolazione per zona",
-        "illustration": "Mappa sensori, segnali e valvole",
-        "condition": "Tabella zona–canale validata sul modello"
+        "dm": "Zone temperature control",
+        "illustration": "Map of sensors, signals and valves",
+        "condition": "Zone-to-channel table validated against the model"
       },
       "test": {
         "id": "T60",
         "gap": "G60-D",
-        "scenario": "Scambiare due canali di sensori con lo stesso P/N. Rilevare il disallineamento anche con temperature plausibili.",
+        "scenario": "Swap the channels of two sensors with the same P/N. Detect the mismatch even when the temperatures are plausible.",
         "field": "channel_id",
         "required": {
           "sns": "21-60",
@@ -791,25 +791,25 @@
           "channel_id": "TEMP-Z1"
         },
         "invalid": "TEMP-Z2",
-        "evidence": "Mappa di connessione e tracciato dello stimolo per zona."
+        "evidence": "Connection map and stimulus trace by zone."
       },
       "exchange_keys": [
-        "zona",
-        "canale",
+        "zone",
+        "channel",
         "pin",
-        "posizione",
-        "seriale",
-        "calibrazione",
-        "versione della logica"
+        "position",
+        "serial number",
+        "calibration",
+        "control logic version"
       ]
     },
     {
       "sns": "21-70",
       "title": "Moisture/air contaminant control",
-      "focus": "Qualità dell’aria e manutenzione",
-      "owner": "Responsabile qualità aria",
-      "scope": "Controllo di umidità, ozono e contaminanti e trattamento dell’aria. Nel pilota civile si mappano le funzioni pertinenti. La presenza di filtrazioni speciali nella Table 4 non implica la loro installazione sul velivolo.",
-      "standards": "CS 25.831(b,c) e .832 rispetto al profilo operativo • ARP85G, ARP217D, AIR4766 e ARP987B per condensa avionica • S4000P per la manutenzione preventiva.",
+      "focus": "Air quality and maintenance",
+      "owner": "Air quality lead",
+      "scope": "Covers the control of humidity, ozone and contaminants, and the treatment of air. The civil aviation pilot study maps the relevant functions. The inclusion of special filtration functions in Table 4 does not imply that they are fitted to the aircraft.",
+      "standards": "CS 25.831(b,c) and .832 in relation to the operating profile • ARP85G, ARP217D, AIR4766 and ARP987B for condensation in avionics • S4000P for preventive maintenance.",
       "sources": [
         "A02",
         "A10",
@@ -822,70 +822,70 @@
         {
           "id": "G70-R",
           "stage": "R",
-          "environment": "RM / condizioni",
-          "flow": "Specie o proprietà, zona, quota e tempo → criterio con base di misura esplicita.",
-          "hypothesis_and_check": "Media e valore istantaneo sono scambiati. Distinguere finestra, riferimento e metodo.",
-          "status": "Da verificare su scambio reale"
+          "environment": "RM / conditions",
+          "flow": "Species or property, zone, altitude and time → criterion with an explicit measurement basis.",
+          "hypothesis_and_check": "An average is confused with an instantaneous value. Distinguish the time window, reference and method.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G70-D",
           "stage": "D",
           "environment": "CAD / PDM",
-          "flow": "Filtro o separatore, direzione e drenaggio → posizioni e accessibilità.",
-          "hypothesis_and_check": "Un separatore già nel pack viene duplicato. Riusare l’occorrenza e collegare le due funzioni.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Filter or separator, flow direction and drainage → positions and accessibility.",
+          "hypothesis_and_check": "A separator already in the pack is duplicated. Reuse its occurrence and link both functions.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G70-C",
           "stage": "C",
-          "environment": "Python / curve",
-          "flow": "Portata, umidità e stato filtro → perdita di carico e impatto sul ramo 21-20.",
-          "hypothesis_and_check": "La curva del filtro nuovo vale per ogni stato. Conservare condizione, prova e dominio.",
-          "status": "Da verificare su scambio reale"
+          "environment": "Python / curves",
+          "flow": "Flow rate, humidity and filter condition → pressure drop and effect on the 21-20 branch.",
+          "hypothesis_and_check": "The new filter curve is used for every condition. Retain the filter condition, test and validity domain.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G70-P",
           "stage": "P",
-          "environment": "MES / qualità",
-          "flow": "P/N, lotto, posizione e orientamento → registrazione dell’installazione.",
-          "hypothesis_and_check": "Un ricambio compatibile per forma è dato per equivalente. Verificare specifica e funzione.",
-          "status": "Da verificare su scambio reale"
+          "environment": "MES / quality",
+          "flow": "P/N, batch, position and orientation → installation record.",
+          "hypothesis_and_check": "A replacement part that fits physically is assumed to be equivalent. Check its specification and function.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G70-V",
           "stage": "V",
-          "environment": "V&V / laboratorio",
-          "flow": "Campioni, tarature e condizioni → rapporto per proprietà e finestra temporale.",
-          "hypothesis_and_check": "Campioni non confrontabili vengono aggregati. Bloccare riferimenti o periodi incompatibili.",
-          "status": "Da verificare su scambio reale"
+          "environment": "V&V / laboratory",
+          "flow": "Samples, calibrations and conditions → report by property and time window.",
+          "hypothesis_and_check": "Dissimilar samples are aggregated. Block combinations with incompatible references or time periods.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G70-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Profilo e risultati → giustificazione su aria e ozono con limitazioni dichiarate.",
-          "hypothesis_and_check": "Si deduce l’obbligo di un dispositivo dalla voce SNS. Documentare verifica e soluzione scelta.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Profile and results → substantiation of air quality and ozone levels with stated limitations.",
+          "hypothesis_and_check": "An SNS entry is taken to mandate a device. Document the verification and the solution selected.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G70-L",
           "stage": "L",
           "environment": "LSA / S4000P",
-          "flow": "Dati di degrado e analisi preventive → task, motivazione, ricambi e intervallo se approvato.",
-          "hypothesis_and_check": "Il collaudo iniziale diventa scadenza. Esigere una fonte di manutenzione autorizzata.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Degradation data and preventive maintenance analyses → task, rationale, spares and interval if approved.",
+          "hypothesis_and_check": "An initial acceptance test becomes the basis for a maintenance due date. Require an authorised maintenance source.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-70",
-        "dm": "Trattamento dell’aria",
-        "illustration": "Posizione e orientamento dell’elemento",
-        "condition": "Funzione selezionata e fonte dei criteri in servizio"
+        "dm": "Air treatment",
+        "illustration": "Element position and orientation",
+        "condition": "Function selected and source of in-service criteria identified"
       },
       "test": {
         "id": "T70",
         "gap": "G70-L",
-        "scenario": "Sostituire la fonte dell’intervallo con il solo collaudo di produzione. Sospendere la proposta di scadenza e conservare la descrizione.",
+        "scenario": "Replace the source for the interval with the production acceptance test alone. Put the proposed due date on hold and retain the description.",
         "field": "interval_basis",
         "required": {
           "sns": "21-70",
@@ -894,23 +894,23 @@
           "interval_basis": "approved_maintenance"
         },
         "invalid": "factory_test",
-        "evidence": "Rinvio alla decisione manutentiva e registro delle voci sospese."
+        "evidence": "Link to the maintenance decision and register of items on hold."
       },
       "exchange_keys": [
-        "proprietà misurata",
-        "finestra",
-        "stato filtro",
-        "lotto",
-        "fonte dell’intervallo"
+        "measured property",
+        "time window",
+        "filter condition",
+        "batch",
+        "source of the interval"
       ]
     },
     {
       "sns": "21-80",
       "title": "Liquid/gas coolant",
-      "focus": "Circuito di servizio per apparati",
-      "owner": "Responsabile reti di raffreddamento",
-      "scope": "Fornitura di refrigerante liquido o gassoso all’impianto di raffreddamento apparati, se allocata. Distinguere il servizio all’utenza dalla distribuzione aria dei rack e dal fluido interno al pack. Nessuna estensione automatica alla propulsione.",
-      "standards": "CS 25.1301 e .1309, .863 se il rischio è pertinente • AIR1811A solo per liquidi • AP242 per circuiti e connessioni, AP243 per bilanci e condizioni.",
+      "focus": "Equipment coolant circuit",
+      "owner": "Cooling network lead",
+      "scope": "Covers the supply of liquid or gaseous coolant to the equipment cooling system, where allocated. Distinguish the supply to the equipment from rack air distribution and the fluid inside the pack. Propulsion is outside the scope unless explicitly included.",
+      "standards": "CS 25.1301 and .1309, .863 where the hazard applies • AIR1811A for liquids only • AP242 for circuits and connections, AP243 for balances and conditions.",
       "sources": [
         "A04",
         "A05",
@@ -923,69 +923,69 @@
           "id": "G80-R",
           "stage": "R",
           "environment": "RM / ICD",
-          "flow": "Carico e limiti all’interfaccia dell’utenza → richiesta per circuito e modo.",
-          "hypothesis_and_check": "Si attribuisce a 21-80 ogni rete termica. Identificare utilizzatore e titolarità del servizio.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Load and limits at the equipment interface → demand by circuit and mode.",
+          "hypothesis_and_check": "All thermal networks are assigned to 21-80. Identify the equipment served and the service owner.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G80-D",
           "stage": "D",
-          "environment": "CAD / materiali",
-          "flow": "Specifica fluido, connessioni, compatibilità e percorso → distinta di circuito.",
-          "hypothesis_and_check": "Un fluido omonimo è dato per equivalente. Richiedere specifica, revisione e campo d’uso.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CAD / materials",
+          "flow": "Fluid specification, connections, compatibility and routing → circuit bill of materials.",
+          "hypothesis_and_check": "A fluid with the same name is assumed to be equivalent. Require the specification, revision and range of application.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G80-C",
           "stage": "C",
-          "environment": "Rete / Python",
-          "flow": "Proprietà del fluido e carichi → portata, scambio termico e perdite di pressione.",
-          "hypothesis_and_check": "Il modello usa proprietà di altra miscela. Vincolare libreria e stato fisico alla specifica.",
-          "status": "Da verificare su scambio reale"
+          "environment": "Network / Python",
+          "flow": "Fluid properties and loads → flow rate, heat transfer and pressure losses.",
+          "hypothesis_and_check": "The model uses properties for a different mixture. Link the property library and physical state to the specification.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G80-P",
           "stage": "P",
-          "environment": "MES / tracciatura",
-          "flow": "Circuito identificato → lotto, carica se prevista, configurazione e verbale di tenuta.",
-          "hypothesis_and_check": "Un lotto valido è attribuito alla linea sbagliata. Confrontare ID circuito e punto di servizio.",
-          "status": "Da verificare su scambio reale"
+          "environment": "MES / traceability",
+          "flow": "Identified circuit → batch, fluid charge where applicable, configuration and leak test record.",
+          "hypothesis_and_check": "A valid batch is assigned to the wrong line. Compare the circuit ID and servicing point.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G80-V",
           "stage": "V",
-          "environment": "V&V / banco",
-          "flow": "Misure di tenuta e prestazione → risultati all’interfaccia del carico.",
-          "hypothesis_and_check": "La sola tenuta chiude anche la prestazione. Tenere separati i criteri e i rapporti.",
-          "status": "Da verificare su scambio reale"
+          "environment": "V&V / test rig",
+          "flow": "Leakage and performance measurements → results at the load interface.",
+          "hypothesis_and_check": "A leak check alone closes performance verification. Keep the criteria and reports separate.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G80-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Perdite e dipendenze comuni → analisi degli effetti sulle utenze interessate.",
-          "hypothesis_and_check": "Un’analisi locale ignora utenze condivise. Ricostruire il grafo dei carichi e le esclusioni.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Leakage and shared dependencies → analysis of the effects on the equipment served.",
+          "hypothesis_and_check": "A local analysis overlooks shared loads. Reconstruct the load dependency graph and identify exclusions.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G80-L",
           "stage": "L",
           "environment": "LSA / DMRL",
-          "flow": "Specifica applicabile e punti accessibili → identificazione e servizio candidato.",
-          "hypothesis_and_check": "Una sostituzione di fluido si propaga ad altri circuiti. Limitare l’impatto ai legami espliciti.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Applicable specification and accessible points → identification and proposed servicing task.",
+          "hypothesis_and_check": "A fluid change propagates to other circuits. Limit the impact to explicit links.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-80",
-        "dm": "Servizio refrigerante agli apparati",
-        "illustration": "Confini di rete e utenze",
-        "condition": "Solo se allocato, altrimenti motivare l’esclusione"
+        "dm": "Coolant supply to equipment",
+        "illustration": "Network boundaries and equipment served",
+        "condition": "Include only if allocated. Otherwise justify the exclusion"
       },
       "test": {
         "id": "T80",
         "gap": "G80-P",
-        "scenario": "Nel caso liquido, associare un lotto corretto al circuito sbagliato. Rifiutare l’associazione e circoscrivere il riesame al ramo interessato.",
+        "scenario": "For liquid coolant, assign a valid batch to the wrong circuit. Reject the association and limit the review to the affected branch.",
         "field": "circuit_id",
         "required": {
           "sns": "21-80",
@@ -994,23 +994,23 @@
           "circuit_id": "EQ-A"
         },
         "invalid": "EQ-B",
-        "evidence": "Registro circuito–utenza–lotto e confronto tra progetto e installato."
+        "evidence": "Register linking circuits, equipment and batches, with a comparison of the as-designed and as-installed configurations."
       },
       "exchange_keys": [
-        "circuito",
-        "utenza",
-        "fluido",
-        "revisione della specifica",
-        "lotto e porta di servizio"
+        "circuit",
+        "equipment served",
+        "fluid",
+        "specification revision",
+        "batch and servicing port"
       ]
     },
     {
       "sns": "21-90",
       "title": "Integrated Environmental Control System (ECS)",
-      "focus": "Evidenza della funzione integrata",
-      "owner": "Responsabile integrazione ECS",
-      "scope": "Funzioni coordinate di condizionamento, raffreddamento degli apparati, riscaldamento, pressurizzazione e ventilazione di emergenza se allocate. Richiama le occorrenze esistenti. La voce 21-00 descrive la vista generale.",
-      "standards": "CS 25.831, .841 e .843 per funzioni pertinenti, .1309 • ARP85G, ARP217D, ARP4754B e ARP4761A • FMI per co-simulazione, S3000L per scenari di supporto.",
+      "focus": "Evidence for the integrated function",
+      "owner": "ECS integration lead",
+      "scope": "Covers coordinated air conditioning, equipment cooling, heating, pressurisation and emergency ventilation functions where allocated. References existing occurrences. The general overview is in 21-00.",
+      "standards": "CS 25.831, .841 and .843 for relevant functions, .1309 • ARP85G, ARP217D, ARP4754B and ARP4761A • FMI for co-simulation, S3000L for support scenarios.",
       "sources": [
         "A02",
         "A03",
@@ -1026,69 +1026,69 @@
           "id": "G90-R",
           "stage": "R",
           "environment": "RM / SysML",
-          "flow": "Stati e transizioni → matrice dei servizi richiesti con pack indisponibile e alimentazione definita.",
-          "hypothesis_and_check": "I requisiti locali non assegnano l’esito combinato. Definire un criterio per scenario.",
-          "status": "Da verificare su scambio reale"
+          "flow": "States and transitions → matrix of required services with the pack unavailable and a specified power supply.",
+          "hypothesis_and_check": "Local requirements leave the combined outcome unallocated. Define a criterion for each scenario.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G90-D",
           "stage": "D",
           "environment": "MBSE / ICD",
-          "flow": "Controllori, utenze, rete elettrica e rack → dipendenze e responsabilità d’interfaccia.",
-          "hypothesis_and_check": "Un rack compare in tre viste. Verificare che ogni ruolo rimandi allo stesso oggetto fisico.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Controllers, loads, electrical network and racks → dependencies and interface responsibilities.",
+          "hypothesis_and_check": "One rack appears in three views. Check that each role refers to the same physical item.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G90-C",
           "stage": "C",
-          "environment": "FMI / simulatore",
-          "flow": "Modelli accoppiati e condizioni iniziali → traiettorie e sequenza degli eventi.",
-          "hypothesis_and_check": "I modelli disallineano gli orologi. Registrare passo, eventi e regole di sincronizzazione.",
-          "status": "Da verificare su scambio reale"
+          "environment": "FMI / simulator",
+          "flow": "Coupled models and initial conditions → trajectories and event sequence.",
+          "hypothesis_and_check": "Model clocks drift out of step. Record the time step, events and synchronisation rules.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G90-P",
           "stage": "P",
-          "environment": "MES / integrazione",
-          "flow": "Configurazione delle unità → indice di compatibilità con versioni HW, SW e parametri.",
-          "hypothesis_and_check": "L’insieme di unità accettate è incompatibile. Confrontare la combinazione con la definizione.",
-          "status": "Da verificare su scambio reale"
+          "environment": "MES / integration",
+          "flow": "Unit configuration → compatibility index for hardware versions, software versions and parameters.",
+          "hypothesis_and_check": "Individually accepted units are incompatible as a set. Compare the combination with the design definition.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G90-V",
           "stage": "V",
           "environment": "HIL / V&V",
-          "flow": "Scenario degradato → prova integrata con tempi, servizi residui, allarmi e recupero.",
-          "hypothesis_and_check": "Il rapporto è relativo a un altro carico SW. Rifiutare l’equivalenza non giustificata.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Degraded scenario → integrated test covering timing, remaining services, alerts and recovery.",
+          "hypothesis_and_check": "The report covers a different software load. Reject any unsubstantiated claim of equivalence.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G90-Q",
           "stage": "Q",
-          "environment": "CM / conformità",
-          "flow": "Analisi di sicurezza, prove ed eccezioni → dimostrazione per scenario e rischio residuo.",
-          "hypothesis_and_check": "Prove isolate sostituiscono quella integrata. Richiedere il legame al caso di sistema.",
-          "status": "Da verificare su scambio reale"
+          "environment": "CM / compliance",
+          "flow": "Safety analyses, tests and exceptions → demonstration by scenario and assessment of residual risk.",
+          "hypothesis_and_check": "Separate tests replace the integrated test. Require traceability to the system-level case.",
+          "status": "To be verified in an actual exchange"
         },
         {
           "id": "G90-L",
           "stage": "L",
           "environment": "LSA / DMRL",
-          "flow": "Eventi e dipendenze → descrizione integrata e isolamento guasti tra sottosistemi.",
-          "hypothesis_and_check": "Una singola anomalia produce istruzioni contraddittorie. Designare un contenuto primario e rinvii.",
-          "status": "Da verificare su scambio reale"
+          "flow": "Events and dependencies → integrated description and fault isolation across subsystems.",
+          "hypothesis_and_check": "A single anomaly generates conflicting instructions. Designate one primary source of instructions and provide cross-references.",
+          "status": "To be verified in an actual exchange"
         }
       ],
       "p0": {
         "id": "P0-90",
-        "dm": "Funzionamento coordinato ECS",
-        "illustration": "Modi, scambi e dipendenze comuni",
-        "condition": "Architettura integrata allocata e scenari identificati"
+        "dm": "Coordinated ECS operation",
+        "illustration": "Modes, exchanges and shared dependencies",
+        "condition": "Integrated architecture allocated and scenarios identified"
       },
       "test": {
         "id": "T90",
         "gap": "G90-V",
-        "scenario": "Usare un rapporto integrato relativo a un’altra immagine SW. Lasciare aperto lo scenario anche se i collaudi unitari sono positivi.",
+        "scenario": "Use an integrated test report for a different software image. Keep the scenario open even if the individual units passed their acceptance tests.",
         "field": "software_image",
         "required": {
           "sns": "21-90",
@@ -1097,15 +1097,15 @@
           "software_image": "BUILD-2"
         },
         "invalid": "BUILD-1",
-        "evidence": "Indice della configurazione provata e rapporto di integrazione per modo."
+        "evidence": "Index of the as-tested configuration and integration report by mode."
       },
       "exchange_keys": [
         "scenario",
-        "modo",
-        "servizi richiesti",
-        "orologio",
-        "configurazione HW/SW",
-        "esito"
+        "mode",
+        "required services",
+        "clock",
+        "HW/SW configuration",
+        "outcome"
       ]
     }
   ],
@@ -1113,7 +1113,7 @@
     {
       "id": "A01",
       "title": "EASA • CS-25 Amendment 28",
-      "use": "Riferimento di confronto. Identificare emendamento applicabile, eventuali condizioni speciali e mezzi di rispondenza.",
+      "use": "Comparison baseline. Identify the applicable amendment, any special conditions and the means of compliance.",
       "urls": [
         "https://www.easa.europa.eu/en/document-library/certification-specifications/cs-25-amendment-28"
       ]
@@ -1121,15 +1121,15 @@
     {
       "id": "A02",
       "title": "EASA • CS 25.831, .832, .833",
-      "use": "Testo di lavoro Easy Access, gennaio 2023. Ventilazione, qualità dell’aria, ozono e riscaldatori a combustione.",
+      "use": "Easy Access working text, January 2023. Ventilation, air quality, ozone and combustion heaters.",
       "urls": [
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=28"
       ]
     },
     {
       "id": "A03",
-      "title": "EASA • CS 25.841 e .843",
-      "use": "Cabina pressurizzata e prove. Per i carichi sull’involucro vedere anche 25.365, pagina web 16.",
+      "title": "EASA • CS 25.841 and .843",
+      "use": "Pressurised cabin and testing. For loads on the pressure shell, see also 25.365, web page 16.",
       "urls": [
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=29",
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=16"
@@ -1137,32 +1137,32 @@
     },
     {
       "id": "A04",
-      "title": "EASA • CS 25.859 e .863",
-      "use": "Protezione antincendio dei riscaldatori a combustione e rischi da fluidi infiammabili, secondo installazione.",
+      "title": "EASA • CS 25.859 and .863",
+      "use": "Combustion heater fire protection and flammable fluid hazards, as applicable to the installation.",
       "urls": [
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=30"
       ]
     },
     {
       "id": "A05",
-      "title": "EASA • CS 25.1301 e .1309",
-      "use": "Funzione, installazione e sicurezza dei sistemi. Le revisioni dei metodi accettabili vanno concordate.",
+      "title": "EASA • CS 25.1301 and .1309",
+      "use": "System function, installation and safety. Agree on the applicable revisions of acceptable means of compliance.",
       "urls": [
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=41"
       ]
     },
     {
       "id": "A06",
-      "title": "EASA • CS 25.1436 e .1438",
-      "use": "Esaminare sorgente e regime pneumatico per singolo tratto. Rileggere la materia sulla base di certificazione scelta.",
+      "title": "EASA • CS 25.1436 and .1438",
+      "use": "Examine the source and pneumatic operating conditions for each section. Reassess the provisions against the selected certification basis.",
       "urls": [
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=46"
       ]
     },
     {
       "id": "A07",
-      "title": "EASA • CS 25.1529 e Appendix H",
-      "use": "Istruzioni per il mantenimento dell’aeronavigabilità (ICA). Verificare anche la pertinenza dei requisiti sul cablaggio.",
+      "title": "EASA • CS 25.1529 and Appendix H",
+      "use": "Instructions for Continued Airworthiness (ICA). Also check which wiring requirements apply.",
       "urls": [
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=68"
       ]
@@ -1170,7 +1170,7 @@
     {
       "id": "A08",
       "title": "EASA • Part 21, 21.A.20, .31, .33",
-      "use": "Dimostrazione, definizione di tipo e articolo di prova. Easy Access, luglio 2024. Vedere anche 21.A.7 per le ICA.",
+      "use": "Demonstration of compliance, type design and test article. Easy Access, July 2024. See also 21.A.7 for ICA.",
       "urls": [
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-initial-airworthiness-and?page=9",
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-initial-airworthiness-and?page=8"
@@ -1179,47 +1179,47 @@
     {
       "id": "A09",
       "title": "EASA • Part 21, 21.A.165",
-      "use": "Obblighi del titolare dell’approvazione di produzione, se pertinente. Distinguere la conformità di produzione dal test di sviluppo.",
+      "use": "Obligations of the production organisation approval holder, where applicable. Distinguish production conformity from development testing.",
       "urls": [
         "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-initial-airworthiness-and?page=13"
       ]
     },
     {
       "id": "A10",
-      "title": "SAE ARP85G • ECS per velivoli subsonici",
-      "use": "Criteri di progetto e condizioni ambientali. Comprende più cicli di raffreddamento e il trattamento dell’aria.",
+      "title": "SAE ARP85G • ECS for subsonic aircraft",
+      "use": "Design criteria and environmental conditions. Covers several cooling cycles and air treatment.",
       "urls": [
         "https://doi.org/10.4271/ARP85G"
       ]
     },
     {
       "id": "A11",
-      "title": "SAE ARP217D • Prove ECS installato",
-      "use": "Criteri di prova a terra e in volo. Usare per pianificare la verifica di sistema oltre al collaudo di unità.",
+      "title": "SAE ARP217D • Installed ECS tests",
+      "use": "Ground and flight test criteria. Use to plan system verification in addition to unit acceptance testing.",
       "urls": [
         "https://doi.org/10.4271/ARP217D"
       ]
     },
     {
       "id": "A12",
-      "title": "SAE ARP1270C • Pressurizzazione",
-      "use": "Prestazione e verifica del controllo di pressione cabina. Riferimento specialistico per 21-30.",
+      "title": "SAE ARP1270C • Pressurisation",
+      "use": "Performance and verification of cabin pressure control. Specialist reference for 21-30.",
       "urls": [
         "https://doi.org/10.4271/ARP1270C"
       ]
     },
     {
       "id": "A13",
-      "title": "SAE ARP987B • Umidità e avionica",
-      "use": "Condensa e umidità nel raffreddamento avionico. Rinvio tra 21-20, 21-70 e funzione integrata.",
+      "title": "SAE ARP987B • Humidity and avionics",
+      "use": "Condensation and humidity in avionics cooling. Cross-reference 21-20, 21-70 and the integrated function.",
       "urls": [
         "https://doi.org/10.4271/ARP987B"
       ]
     },
     {
       "id": "A14",
-      "title": "SAE AIR1811A / AIR4766 • Rapporti informativi",
-      "use": "Rispettivamente raffreddamento a liquido e qualità percepita dell’aria. Nessun criterio di accettazione importato.",
+      "title": "SAE AIR1811A / AIR4766 • Information reports",
+      "use": "Liquid cooling and perceived air quality respectively. No acceptance criteria have been imported.",
       "urls": [
         "https://doi.org/10.4271/AIR1811A",
         "https://doi.org/10.4271/AIR4766"
@@ -1228,7 +1228,7 @@
     {
       "id": "B01",
       "title": "SAE ARP4754B / ARP4761A",
-      "use": "Sviluppo di velivoli e sistemi, analisi di sicurezza. Edizioni proposte per lo studio. Accettabilità da verificare.",
+      "use": "Aircraft and system development, safety assessment. The editions proposed for this study remain subject to acceptance.",
       "urls": [
         "https://doi.org/10.4271/ARP4754B",
         "https://doi.org/10.4271/ARP4761A"
@@ -1237,7 +1237,7 @@
     {
       "id": "B02",
       "title": "RTCA DO-160 / DO-178C",
-      "use": "Condizioni ambientali degli apparati e assurance software di bordo. Definire categorie e perimetro per installazione.",
+      "use": "Equipment environmental conditions and airborne software assurance. Define categories and scope for each installation.",
       "urls": [
         "https://www.rtca.org/do-160/",
         "https://www.rtca.org/do-178/"
@@ -1246,7 +1246,7 @@
     {
       "id": "B03",
       "title": "RTCA SC-243 • DO-254 / ED-80",
-      "use": "Contesto per l’hardware elettronico di bordo. Il documento del comitato serve a orientarsi, non sostituisce la norma.",
+      "use": "Context for airborne electronic hardware. The committee document provides background only. Consult the standard for the applicable provisions.",
       "urls": [
         "https://www.rtca.org/wp-content/uploads/2026/03/SC-243-TOR-Rev-3-Approved-2026-03-10.pdf"
       ]
@@ -1254,7 +1254,7 @@
     {
       "id": "B04",
       "title": "OMG ReqIF 1.2",
-      "use": "Scambio strutturato di requisiti, relazioni e attributi. Il profilo di scambio è da definire per progetto.",
+      "use": "Structured exchange of requirements, relationships and attributes. Define the exchange profile for each project.",
       "urls": [
         "https://www.omg.org/spec/ReqIF/1.2"
       ]
@@ -1262,7 +1262,7 @@
     {
       "id": "B05",
       "title": "OMG SysML 2.0 / Systems Modeling API 1.0",
-      "use": "Funzioni, interfacce e casi di analisi. Interrogazione e scambio dei modelli dove i connettori li supportano.",
+      "use": "Functions, interfaces and analysis cases. Model queries and exchange where the connectors support them.",
       "urls": [
         "https://www.omg.org/spec/SysML/2.0",
         "https://www.omg.org/spec/SystemsModelingAPI/1.0"
@@ -1271,7 +1271,7 @@
     {
       "id": "B06",
       "title": "ISO 10303-242:2025 • STEP AP242",
-      "use": "Struttura di prodotto, geometria e informazioni di fabbricazione. Verificare il sottoinsieme conservato dal traduttore.",
+      "use": "Product structure, geometry and manufacturing information. Check which subset the converter preserves.",
       "urls": [
         "https://www.iso.org/standard/84300.html"
       ]
@@ -1279,7 +1279,7 @@
     {
       "id": "B07",
       "title": "ISO 10303-243:2021 • MoSSEC",
-      "use": "Contesto degli studi, decisioni e simulazioni. Conservare separatamente dati numerici e formati di esecuzione.",
+      "use": "Context for studies, decisions and simulations. Retain numerical data and executable formats separately.",
       "urls": [
         "https://www.iso.org/standard/72491.html"
       ]
@@ -1287,7 +1287,7 @@
     {
       "id": "B08",
       "title": "Modelica Association • FMI 3.0.2",
-      "use": "Scambio e co-simulazione di modelli dinamici. Profilo candidato da provare fra gli strumenti selezionati.",
+      "use": "Exchange and co-simulation of dynamic models. Test the proposed profile between the selected tools.",
       "urls": [
         "https://fmi-standard.org/news/2024-11-27-fmi-2.0.5-and-3.0.2/"
       ]
@@ -1295,7 +1295,7 @@
     {
       "id": "B09",
       "title": "ISO 23952:2020 • QIF",
-      "use": "Qualità di fabbricazione e metrologia dimensionale. Per le misure funzionali occorre un contratto dedicato.",
+      "use": "Manufacturing quality and dimensional metrology. Functional measurements require a dedicated contract.",
       "urls": [
         "https://www.iso.org/standard/77461.html"
       ]
@@ -1303,23 +1303,23 @@
     {
       "id": "B10",
       "title": "ISO 10303-239:2024 • PLCS",
-      "use": "Supporto lungo il ciclo di vita, struttura e configurazione. Valutare il profilo per gli oggetti installati.",
+      "use": "Lifecycle support, structure and configuration. Assess the profile for installed items.",
       "urls": [
         "https://www.iso.org/standard/78832.html"
       ]
     },
     {
       "id": "B11",
-      "title": "AIA • S-Series e supporto al model-based engineering",
-      "use": "Quadro delle relazioni tra S3000L, S4000P, S2000M e S1000D. Per lo scambio servono le specifiche adottate.",
+      "title": "AIA • S-Series and support for model-based engineering",
+      "use": "Overview of relationships between S3000L, S4000P, S2000M and S1000D. Use the adopted specifications for the exchange.",
       "urls": [
         "https://www.aia-aerospace.org/wp-content/uploads/AIA-S-Series-Support-for-MBE-White-Paper-1.pdf"
       ]
     },
     {
       "id": "B12",
-      "title": "S1000D • Issue 6, pacchetto ufficiale",
-      "use": "Riferimento candidato per schemi, BREX di base ed esempi SNS. Fissare issue, patch e regole applicabili prima dei DM.",
+      "title": "S1000D • Issue 6, official package",
+      "use": "Candidate reference for schemas, Default BREX and SNS examples. Set the applicable issue, patch and rules before creating DMs.",
       "urls": [
         "https://users.s1000d.org/ProductDescription.aspx?ProductID=35"
       ]
@@ -1327,7 +1327,7 @@
     {
       "id": "B13",
       "title": "IEC 81355-1:2024 • ICC",
-      "use": "Classificazione dei contenitori per genere di informazione. Nessuna assegnazione ICC senza riesame delle tabelle.",
+      "use": "Classification of information containers by information kind. Review the tables before assigning an ICC.",
       "urls": [
         "https://webstore.iec.ch/en/publication/68281"
       ]
@@ -1335,7 +1335,7 @@
     {
       "id": "B14",
       "title": "ISO/IEC 18670:2025 • SWHID",
-      "use": "Identità intrinseca di artefatti software. Da integrare con registrazioni di build, caricamento e verifica.",
+      "use": "Intrinsic identity of software artefacts. Supplement with build, loading and verification records.",
       "urls": [
         "https://www.iso.org/standard/89985.html"
       ]

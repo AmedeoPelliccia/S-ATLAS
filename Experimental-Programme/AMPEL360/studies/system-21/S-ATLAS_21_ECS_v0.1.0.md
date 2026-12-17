@@ -1,433 +1,460 @@
 # S-ATLAS · System 21 — Environmental control
 
-**S-ATLAS-ECS-021 / v0.1.0 / 16 dicembre 2026 / Proposta LC-A**
+**S-ATLAS-ECS-021 / v0.1.0 / 16 December 2026 / LC-A proposal**
 
-[Indice dei rapporti](../../docs/REPORTS.md) · [PDF originale](S-ATLAS_21_ECS_v0.1.0.pdf)
+[Report index](../../docs/REPORTS.md) · [PDF](S-ATLAS_21_ECS_v0.1.0.pdf)
 
 ## 21   Environmental control
 
-**Dai requisiti alla pianificazione delle pubblicazioni tecniche**
+**From requirements to technical publication planning**
 
-Il primo caso da provare è il raffreddamento del pack. Se il punto di prova cambia, chi esamina la capacità dichiarata deve poter risalire al modello, all’allestimento provato e alle voci editoriali da riesaminare. Un valore in kW, da solo, non basta.
+Start with pack cooling. When the test point changes, the reviewer must be able to trace the declared cooling capacity to the model, the configuration tested and the publication entries that need review. A value in kW alone cannot establish that link.
 
-**Decisione proposta  /  iniziare dal 21-50**  
-Usare il punto di funzionamento come identificatore comune. Mantenere aperta la scelta del ciclo e verificare la propagazione verso 21-90. Usare 21-20 come controllo indipendente solo finché portata e interfacce di distribuzione restano invariate.
+**Proposed decision  /  start with 21-50**
 
-### Indice delle dieci schede SNS
+Use the operating point as the shared identifier. Keep the cycle selection open and check how changes propagate to 21-90. Use 21-20 as an independent control only while flow and distribution interfaces remain unchanged.
 
-| SNS | Perimetro della Table 4 | Oggetto della prova | Pagina PDF |
+### Index of the ten SNS data sheets
+
+| SNS | Scope in Table 4 | Test focus | Page |
 | --- | --- | --- | --- |
-| [21-00](#21-00--general) | General | Governo della configurazione | 05 |
-| [21-10](#21-10--compression) | Compression | Dal compressore alla mappa di prova | 06 |
-| [21-20](#21-20--distribution) | Distribution | Identità di rami e installazioni | 07 |
-| [21-30](#21-30--pressurization-control) | Pressurization control | Pressione cabina e versione del controllo | 08 |
-| [21-40](#21-40--heating) | Heating | Calore utile e sorgente energetica | 09 |
-| [21-50](#21-50--cooling) | Cooling | Prestazione del pack al punto di progetto | 10 |
-| [21-60](#21-60--temperature-control) | Temperature control | Dalla zona al canale di misura | 11 |
-| [21-70](#21-70--moistureair-contaminant-control) | Moisture/air contaminant control | Qualità dell’aria e manutenzione | 12 |
-| [21-80](#21-80--liquidgas-coolant) | Liquid/gas coolant | Circuito di servizio per apparati | 13 |
-| [21-90](#21-90--integrated-environmental-control-system-ecs) | Integrated Environmental Control System (ECS) | Evidenza della funzione integrata | 14 |
+| [21-00](#21-00--general) | General | Configuration management | 05 |
+| [21-10](#21-10--compression) | Compression | From compressor to test map | 06 |
+| [21-20](#21-20--distribution) | Distribution | Branch and installation identity | 07 |
+| [21-30](#21-30--pressurization-control) | Pressurization control | Cabin pressure and control system version | 08 |
+| [21-40](#21-40--heating) | Heating | Useful heat and energy source | 09 |
+| [21-50](#21-50--cooling) | Cooling | Pack performance at the design point | 10 |
+| [21-60](#21-60--temperature-control) | Temperature control | From zone to measurement channel | 11 |
+| [21-70](#21-70--moistureair-contaminant-control) | Moisture/air contaminant control | Air quality and maintenance | 12 |
+| [21-80](#21-80--liquidgas-coolant) | Liquid/gas coolant | Equipment coolant circuit | 13 |
+| [21-90](#21-90--integrated-environmental-control-system-ecs) | Integrated Environmental Control System (ECS) | Evidence for the integrated function | 14 |
 
-Le righe dell’indice aprono le schede nel PDF. Metodo e confini alle pp. 2–4. Caso integrato, indice P0 e risultati alle pp. 15–17. Fonti e limiti alle pp. 18–19.
+Select a row in the PDF index to open a data sheet. See pages 2–4 for methods and boundaries, pages 15–17 for the integrated case, P0 index and results, and pages 18–19 for sources and limitations.
 
-**Stato dell’analisi  /  70 passaggi da verificare**  
-Ogni scheda espone sette rischi di perdita del significato e una prova prioritaria. I controlli già eseguiti usano dati sintetici. Nessuna anomalia è attribuita a un prodotto, a uno standard o a un fornitore senza evidenza di scambio.
+**Study status  /  70 handoffs to verify**
 
-## Un albero di prodotto, più viste
+Each sheet identifies seven ways an exchange could lose meaning and one priority test. The checks run so far use synthetic data. Attributing a fault to a product, standard or supplier requires evidence from an actual exchange.
 
-**Che cosa conservare ora e quali collegamenti predisporre per le fasi successive**
+## One product tree, multiple views
 
-L’SNS classifica la funzione. La PBS identifica la parte e la sua posizione. La stessa unità può contribuire a più funzioni. L’associazione tra SNS e oggetti di programma va quindi gestita come relazione molti-a-molti, con un responsabile per ogni dato autorevole.
+**What to retain now and which links to prepare for later phases**
 
-### Ambienti proposti per la configurazione di base
+The SNS classifies a function. The PBS identifies a part and its position. A single unit can support several functions. Manage the links between SNS entries and programme objects as a many-to-many relationship, with an owner for each authoritative data item.
 
-| Dominio | LC-A  /  sorgente da governare | Interfaccia futura da provare |
+### Proposed work environments for the baseline configuration
+
+| Domain | LC-A  /  controlled source | Future interface to test |
 | --- | --- | --- |
-| Requisiti | Record versionati in Git, ID stabili di requisito, funzione e caso. KNOT per la decisione, KNU per studi ed evidenze. | RM e MBSE. Scambio ReqIF, elementi SysML v2 e accesso API se supportato. |
-| Definizione | PBS esistente e CAD sorgente. FreeCAD o generatore CadQuery con parametri, dichiarando quale si modifica. | PDM/PLM. Esportazione STEP, confronto di occorrenze, attributi e viste dopo reimportazione. |
-| Calcolo | Python o Modelica, manifest degli input e dipendenze. Separare script di analisi e codice installato a bordo. | CAE, gestione delle simulazioni e co-simulazione. Qualificare i collegamenti per versione. |
-| Produzione | Esempi sintetici di posizione, operazione, seriale, lotto e deviazione. Nessuna MBOM autonoma in LC-A. | Distinta produttiva derivata, MES e gestione qualità. Collegare l’as-built alla definizione. |
-| V&V e conformità | Registro dei criteri, casi, esecuzioni ed evidenze. Stato aperto quando manca un input o una giustificazione. | Banco o HIL, gestione prove e dossier di conformità. Identificare l’articolo as-tested. |
-| Supporto | Vista TPuBS riferita alla PBS, indice DMRL preliminare e piano figure. Una voce editoriale può servire più task. | LSA e CSDB. Applicabilità, dati XML, controlli XSD e BREX, validazione tecnica e IETP. |
+| Requirements | Versioned records in Git. Stable IDs for requirements, functions and cases. A KNOT records the decision. KNUs hold studies and evidence. | RM and MBSE. Exchange ReqIF data and SysML v2 elements. Use API access where supported. |
+| Product definition | Existing PBS and source CAD. Use FreeCAD or a parametric CadQuery generator and identify the editable source. | PDM/PLM. Export to STEP. Compare occurrences, attributes and views after reimport. |
+| Analysis | Python or Modelica with a manifest of inputs and dependencies. Keep analysis scripts separate from airborne code. | CAE, simulation management and co-simulation. Qualify each interface for the tool versions in use. |
+| Production | Synthetic examples of positions, operations, serial numbers, batches and deviations. No separate MBOM in LC-A. | Derived manufacturing bill of materials, MES and quality management. Link the as-built configuration to the design. |
+| V&V and compliance | Register criteria, cases, runs and evidence. Keep the item open if any input or justification is missing. | Test bench or HIL, test management and compliance dossier. Identify the as-tested article. |
+| Support | TPuBS view linked to the PBS, preliminary DMRL index and illustration plan. One entry may support several tasks. | LSA and CSDB. Applicability, XML data, XSD and BREX checks, technical validation and IETP. |
 
-### Perimetro eWTW
+### eWTW scope
 
-Si adotta come ipotesi la proposta LC-A del 14 dicembre 2026. Una configurazione attiva e una versione di riferimento per programma. Git conserva la storia. Gli ID sintetici del dossier non creano parti, varianti cliente o baseline aggiuntive.
+The study assumes the LC-A proposal of 14 December 2026. Each programme has one active configuration and one reference version. Git preserves the history. The synthetic IDs in this dossier create no additional parts, customer variants or baselines.
 
-**Criterio di applicabilità**  
-Registrare per ciascuna funzione lo stato proposta, allocata, condivisa, esclusa con motivazione o da decidere. Per una funzione esclusa conservare decisione e criterio di riapertura. Le tecnologie e gli ambienti elencati sono candidati.
+**Applicability criterion**
 
-## Sette passaggi da controllare
+Record each function as proposed, allocated, shared, excluded with justification or pending decision. For an excluded function, retain the decision and the criterion for reopening it. The listed technologies and work environments are candidates.
 
-**Come leggere i codici R, D, C, P, V, Q e L nelle dieci schede**
+## Seven handoffs to check
 
-Le righe sono punti di controllo. V&V e conformità si pianificano già con il requisito. Produzione e certificazione usano evidenze distinte e possono avanzare in parallelo. Ogni scheda aggiunge ai riferimenti comuni quelli propri della funzione.
+**How to read codes R, D, C, P, V, Q and L across the ten data sheets**
 
-| ID | Percorso | Contratto minimo di scambio | Riferimenti |
+Each row is a checkpoint. Plan V&V and compliance when defining the requirement. Production and certification use distinct evidence and can proceed in parallel. Each sheet supplements the common references with those specific to its function.
+
+| ID | Path | Minimum exchange contract | References |
 | --- | --- | --- | --- |
-| R | RM → MBSE | Requisito, funzione, scenario, unità, criterio e responsabile. Confrontare gli attributi prima e dopo l’importazione. | ReqIF • SysML v2 · B01 · B04 · B05 |
-| D | MBSE → CAD / PDM | Legare la funzione a occorrenza, porte e revisione. Confrontare struttura, posizione e attributi nel derivato. | AP242 • ICD locale · B05 · B06 |
-| C | Modello → risultati | Archiviare input, solver, dipendenze, codice e condizioni. Ripetere l’esecuzione, confrontare entro tolleranza motivata. | AP243 • FMI se utile · B07 · B08 · B14 |
-| P | PDM → MES / qualità | Derivare l’operazione dalla definizione rilasciata. Legare posizione, seriale o lotto, esito ed eventuale deviazione. | AP242 • QIF • AP239 · A09 · B06 · B09 · B10 |
-| V | Requisito → prova | Validare il requisito con l’utilizzatore. Per la verifica legare caso, articolo, strumenti, dati ed esito al criterio. | ARP217D • DO-160¹ · A11 · B01 · B02 |
-| Q | Prova → dossier | Registrare disposizione, metodo, evidenza, configurazione, scostamenti e stato del riesame di conformità. | CS-25 • Part 21 · A01 · A05 · A07 · A08 |
-| L | LSA → pubblicazioni | Collegare funzione, task, risorse, applicabilità, riga DMRL e figura. Prevedere anche la risalita a ritroso. | S-Series • S1000D · A07 · A08 · B11 · B12 |
+| R | RM → MBSE | Requirement, function, scenario, unit, criterion and owner. Compare the attributes before and after import. | ReqIF • SysML v2 · B01 · B04 · B05 |
+| D | MBSE → CAD / PDM | Link the function to the occurrence, ports and revision. Compare the structure, position and attributes in the derived model with the source. | AP242 • Local ICD · B05 · B06 |
+| C | Model → results | Archive the inputs, solver, dependencies, code and conditions. Repeat the run and compare the results against a justified tolerance. | AP243 • FMI where useful · B07 · B08 · B14 |
+| P | PDM → MES / quality | Derive the operation from the released design definition. Link the position, serial or batch number, outcome and any deviation. | AP242 • QIF • AP239 · A09 · B06 · B09 · B10 |
+| V | Requirement → test | Validate the requirement with the user. For verification, link the test case, article, instruments, data and result to the criterion. | ARP217D • DO-160¹ · A11 · B01 · B02 |
+| Q | Test → dossier | Record the applicable provision, method, evidence, configuration, deviations and status of the compliance review. | CS-25 • Part 21 · A01 · A05 · A07 · A08 |
+| L | LSA → publications | Link the function, task, resources, applicability, DMRL entry and illustration. Make these links traceable in both directions. | S-Series • S1000D · A07 · A08 · B11 · B12 |
 
-¹ DO-160 riguarda prove ambientali di apparati. Le prove del sistema ECS installato hanno obiettivi propri. Per il software e l’hardware elettronico di bordo, valutare DO-178C e DO-254 in funzione del perimetro di assurance. Nessun livello è assegnato qui.
+¹ DO-160 covers environmental testing of equipment. Tests of the installed ECS have their own objectives. Assess the relevance of DO-178C and DO-254 to airborne software and electronic hardware within the assurance scope. This study assigns no assurance levels.
 
-### Identità da far viaggiare insieme al dato
+### Information that must travel with the data
 
-Il record di scambio conserva ID e revisione della sorgente, tipo di relazione, ID di destinazione, configurazione, condizione operativa, significato fisico, unità, tolleranza, origine del criterio, responsabile e stato. Per un risultato si aggiungono esecuzione e impronte degli input.
+The exchange record includes the source ID and revision, relationship type, target ID, configuration, operating condition, physical meaning, unit, tolerance, source of the criterion, owner and status. For a result, also record the run and input hashes.
 
-**Regola di modifica**  
-Confrontare i record prima e dopo l’importazione. Se manca un campo essenziale, sospendere l’uso a valle. Se cambia una sorgente, aprire il riesame delle sole dipendenze dimostrate. La decisione di rilascio resta al ruolo competente.
+**Change rule**
 
-## Confini tra funzioni condivise
+Compare records before and after import. Suspend downstream use if an essential field is missing. When a source changes, review only the dependencies supported by evidence. The designated authority decides on release.
 
-**Una relazione funzionale aggiuntiva non richiede una nuova parte**
+## Boundaries between shared functions
 
-| Interfaccia | Criterio di allocazione proposto | Controllo sulla PBS |
+**An additional functional relationship need not create another part**
+
+| Interface | Proposed allocation criterion | PBS check |
 | --- | --- | --- |
-| 21-00 / 90 | La vista generale possiede l’indice comune. L’integrazione possiede requisiti emergenti, modi e prove di più sottosistemi. | Nessun duplicato di parti o manuali per la sola presenza di viste diverse. |
-| 21-10 / 30 | La sorgente fornisce aria. Il controllo cabina governa pressione, valvole e indicazioni pertinenti. | Separare la mappa compressore dal profilo cabina e collegarli mediante stazione e scenario. |
-| 21-20 / 30 / 60 | Classificare le valvole secondo la funzione controllata. Per attuazione condivisa, conservare più legami alla stessa occorrenza. | Verificare funzione primaria, autorità di comando e rinvii incrociati. |
-| 21-20 / 80 / 90 | Aria distribuita ai rack, servizio di refrigerante e capacità integrata sono tre viste possibili della stessa utenza. | Un solo ID per il rack. Porte e servizi distinti. Esplicitare l’interfaccia col proprietario dell’apparato. |
-| 21-40 / 50 / 60 | Riscaldamento e raffreddamento comprendono i comandi locali. La regolazione di zona coordina gli attuatori. | Un pack condiviso ha una definizione fisica. Collegare anche le funzioni che non generano una parte. |
-| 21-50 / 70 | La condensazione può contribuire al trattamento dell’aria. Identificare separatamente il requisito di rimozione dell’umidità. | Separatore e scarico si contano una volta. Riconciliare bilancio energetico e di acqua. |
-| 21-80 / altre reti | Attribuire il servizio secondo utenza e confine contrattuale, compresi eventuali scambi con sistemi esterni all’ECS. | Non estendere il circuito alle reti di propulsione senza un’interfaccia approvata. |
+| 21-00 / 90 | The general view owns the common index. Integration owns emergent requirements, modes and tests involving multiple subsystems. | Avoid duplicating parts or manuals solely because the views differ. |
+| 21-10 / 30 | The source supplies air. Cabin pressure control governs pressure and its associated valves and indications. | Keep the compressor map and cabin profile separate. Link them by station and scenario. |
+| 21-20 / 30 / 60 | Classify valves by the function they control. Where functions share an actuator, retain multiple links to the same occurrence. | Check the primary function, command authority and cross-references. |
+| 21-20 / 80 / 90 | Air distribution to racks, coolant supply and integrated capacity can describe the same load from three perspectives. | Use one rack ID. Distinguish ports and services. Specify the interface with the equipment owner. |
+| 21-40 / 50 / 60 | Heating and cooling include local controls. Zone temperature control coordinates the actuators. | A shared pack has one physical definition. Link functions even if they require no separate part. |
+| 21-50 / 70 | Condensation may contribute to air treatment. Identify the moisture removal requirement separately. | Count the separator and drain once each. Reconcile energy and water balances. |
+| 21-80 / other networks | Allocate the service by load and contractual boundary. Include exchanges with systems outside the ECS where applicable. | Extending the circuit to propulsion networks requires an approved interface. |
 
-### Cosa resta da decidere
+### Open decisions
 
-L’estratto fornito della Table 4 governa titoli e perimetro. Guarnizioni, disappannamento, anti-g, guide d’onda e trattamenti speciali restano nel catalogo SNS. Per il dimostratore civile la loro presenza va motivata caso per caso. Il solo codice di sistema non stabilisce l’installazione.
+The supplied extract of Table 4 defines the titles and scope. Seals, demisting, anti-g systems, waveguides and special treatments remain in the SNS catalogue. Justify their inclusion in the civil demonstrator individually. A system code alone cannot establish what is installed.
 
-**Regola di tracciabilità**  
-Registrare l’alias del programma separatamente dal codice SNS. Il riferimento locale 021-510 serve per trovare l’e-pack. DMC, InfoCode, ICC e identificativi delle illustrazioni richiedono una decisione distinta sulle regole applicabili.
+**Traceability rule**
+
+Record the programme alias separately from the SNS code. Local reference 021-510 locates the e-pack. The project must decide separately which rules govern the DMC, InfoCode, ICC and illustration identifiers.
 
 ## 21-00 · General
 
-**Governo della configurazione**
+**Configuration management**
 
-Raccoglie i requisiti comuni, l’architettura e le interfacce ECS. La vista generale rimanda alle parti nei rispettivi sottosistemi. Non possiede un secondo albero fisico.
+Consolidates common requirements, architecture and ECS interfaces. The overview refers to parts in their respective subsystems without creating a second physical product tree.
 
-**Riferimenti specifici   /   A05  A07  A10  B01  B06  B07**  
-CS 25.1301, .1309, .1529 e App. H • ARP85G, ARP4754B, ARP4761A • AP242 per struttura e revisioni, AP243 per le decisioni.
+**Specific references   /   A05  A07  A10  B01  B06  B07**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.1301, .1309, .1529 and App. H • ARP85G, ARP4754B, ARP4761A • AP242 for structure and revisions, AP243 for decisions.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G00-R · Requisiti | RM / SysML · Profilo operativo, occupanti e modi → requisiti assegnati ai singoli servizi ECS. | Un cambio profilo lascia vincoli orfani. Cercare requisiti senza funzione o responsabile. |
-| G00-D · Disegno | PBS / CAD · Interfacce di installazione → occorrenze, zone, porte e distinta derivata. | Un P/N conta più posizioni. Confrontare ID di occorrenza e percorsi oltre alle quantità. |
-| G00-C · Calcolo | Git / Python · Bilanci di massa, energia e portata → risultati per lo stesso punto di missione. | Sommare picchi non simultanei falsa il bilancio. Allineare modo, tempo e revisione. |
-| G00-P · Produzione | PDM / MES · Revisione del progetto → ordine simulato, distinta derivata e installato. | Una deviazione resta fuori indice. Esigere collegamento dell’eccezione alla posizione. |
-| G00-V · V&V | V&V / registro · Matrice requisito–prova → copertura delle interfacce e configurazione provata. | Il rapporto è di una revisione precedente. Riaprire le verifiche dipendenti. |
-| G00-Q · Conformità | CM / conformità · Elenco delle evidenze → dossier di configurazione e indice preliminare ICA. | Riferimenti circolari simulano copertura. Risalire al dato originale e alla sua firma. |
-| G00-L · Supporto | LSA / DMRL · Architettura → descrizione generale, indice e tavola funzionale ECS. | Un cambio locale invalida tutto il capitolo. Calcolare dipendenze e verificare un DM estraneo. |
+| G00-R · Requirements | RM / SysML · Operating profile, occupants and modes → requirements allocated to individual ECS services. | A profile change leaves constraints unassigned. Look for requirements with no associated function or owner. |
+| G00-D · Design | PBS / CAD · Installation interfaces → occurrences, zones, ports and derived bill of materials. | One P/N appears in multiple positions. Compare occurrence IDs and paths as well as quantities. |
+| G00-C · Analysis | Git / Python · Mass, energy and flow balances → results at the same mission point. | Adding peaks that occur at different times distorts the balance. Align mode, time and revision. |
+| G00-P · Production | PDM / MES · Design revision → simulated work order, derived bill of materials and as-installed configuration. | The index omits a deviation. Require a link from the exception to the affected position. |
+| G00-V · V&V | V&V / register · Requirements-to-test matrix → interface coverage and as-tested configuration. | The report covers an earlier revision. Reopen the verification activities that depend on it. |
+| G00-Q · Compliance | CM / compliance · Evidence list → configuration dossier and preliminary ICA index. | Circular references give a false impression of coverage. Trace the evidence to the original data and signature. |
+| G00-L · Support | LSA / DMRL · Architecture → ECS overview, index and functional diagram. | A local change invalidates the entire chapter. Identify dependencies and check an unrelated DM as a control. |
 
-**T00   /   G00-P    •    Configuration manager**  
-Sostituire la revisione del pack in un solo record di installazione. Segnalare la divergenza e mantenere validi i legami non interessati.  Evidenza attesa — Elenco delle occorrenze e differenze rispetto alla baseline.
+**T00   /   G00-P    •    Configuration manager**
 
-Attributi da conservare  /  funzione, occorrenza PBS, revisione, deviazione, contenuto dipendente.
+Change the pack revision in a single installation record. Flag the discrepancy and retain the validity of unaffected links.  Expected evidence — List of occurrences and differences from the baseline.
 
-P0-00   /   Descrizione generale ECS   •   Schema delle funzioni e dei confini. Architettura e interfacce riesaminate.
+Attributes to retain  /  function, PBS occurrence, revision, deviation, dependent content.
+
+P0-00   /   ECS overview   •   Diagram of functions and boundaries. Architecture and interfaces reviewed.
 
 ## 21-10 · Compression
 
-**Dal compressore alla mappa di prova**
+**From compressor to test map**
 
-Comprende compressore, controlli locali, indicazioni e cablaggi associati. Il comando della pressione di cabina appartiene a 21-30. Nell’ipotesi bleedless si considera la sorgente di aria compressa elettrica.
+Covers the compressor, local controls, indications and associated wiring. Cabin pressure control falls under 21-30. The bleedless case assumes an electrically powered source of compressed air.
 
-**Riferimenti specifici   /   A02  A03  A06  A10  A11  B07**  
-CS 25.831(a), contributo a .841 e .843 • valutare .1436 e .1438 per sorgente e tratto • ARP85G e ARP217D • AP243 per mappa e condizioni di calcolo.
+**Specific references   /   A02  A03  A06  A10  A11  B07**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.831(a), contribution to .841 and .843 • Assess .1436 and .1438 for the source and each section • ARP85G and ARP217D • AP243 for the map and analysis conditions.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G10-R · Requisiti | RM / SysML · Fabbisogno di aria esterna → portata e pressione alla stazione dichiarata. | La richiesta di cabina diventa portata di macchina senza perdite. Verificare il bilancio con 21-20. |
-| G10-D · Disegno | CAD / ICD · Bocche, attacchi, azionamento e sensori → porte e punti di misura numerati. | Una stazione si sposta nel CAD. Controllare corrispondenza tra porte, sensori e schema. |
-| G10-C · Calcolo | Python / mappe · Mappa e condizioni totali di riferimento → portata, rapporto di pressione e potenza. | Portata reale e corretta condividono kg/s. Conservare definizione, formula e riferimenti. |
-| G10-P · Produzione | MES / banco · P/N compressore, seriale e elettronica → configurazione montata e verbale di accettazione. | La curva appartiene a un altro allestimento. Verificare revisione mappa e abbinamento motore. |
-| G10-V · V&V | V&V / banco · Dati grezzi, strumenti e incertezza → confronto con la mappa al punto prescritto. | Interpolazione oltre dominio. Segnalare i punti esterni e motivare ogni estrapolazione. |
-| G10-Q · Conformità | CM / conformità · Rapporto sorgente → contributo a ventilazione e pressurizzazione installate. | Il collaudo unitario viene esteso alla cabina. Richiedere dimostrazione di sistema separata. |
-| G10-L · Supporto | LSA / DMRL · Gruppo e anomalie → descrizione, ricerca guasti e prova funzionale candidata. | Un limite di banco appare in servizio. Richiedere fonte manutentiva e stazione applicabile. |
+| G10-R · Requirements | RM / SysML · Outside air demand → flow rate and pressure at the specified station. | The flow rate assigned to the compressor equals cabin demand and ignores losses. Check the balance against 21-20. |
+| G10-D · Design | CAD / ICD · Inlets, outlets, mountings, drive and sensors → numbered ports and measurement points. | A station moves in the CAD model. Check that the ports and sensors still match the schematic. |
+| G10-C · Analysis | Python / maps · Map and reference total conditions → flow rate, pressure ratio and power. | Actual and corrected mass flow rates both use kg/s. Retain the definition, formula and reference conditions. |
+| G10-P · Production | MES / test rig · Compressor P/N, serial number and electronics → installed configuration and acceptance record. | The curve applies to a different build standard. Check the map revision and motor pairing. |
+| G10-V · V&V | V&V / test rig · Raw data, instruments and uncertainty → comparison with the map at the specified point. | Interpolation extends beyond the map domain. Flag points outside the domain and justify any extrapolation. |
+| G10-Q · Compliance | CM / compliance · Air supply test report → contribution to installed ventilation and pressurisation performance. | Component acceptance results are applied to the entire cabin. Require a separate system-level demonstration. |
+| G10-L · Support | LSA / DMRL · Assembly and anomalies → proposed description, troubleshooting and functional test. | A rig limit appears as an in-service limit. Require a maintenance source and the applicable station. |
 
-**T10   /   G10-C    •    Responsabile compressione**  
-Scambiare portata corretta e reale senza cambiare l’unità. Respingere il confronto finché manca una conversione documentata.  Evidenza attesa — Mappa identificata, definizione della portata e rapporto di confronto.
+**T10   /   G10-C    •    Compression lead**
 
-Attributi da conservare  /  stazione, tipo portata, unità, condizioni totali, versione mappa, seriale.
+Swap corrected and actual mass flow rates without changing the unit. Reject the comparison until a documented conversion is available.  Expected evidence — Identified map, flow rate definition and comparison report.
 
-P0-10   /   Compressore e controlli locali   •   Stazioni e connessioni del gruppo. Mappa identificata e confine con 21-30.
+Attributes to retain  /  station, flow rate basis, unit, total conditions, map version, serial number.
+
+P0-10   /   Compressor and local controls   •   Assembly stations and connections. Map identified and boundary with 21-30 defined.
 
 ## 21-20 · Distribution
 
-**Identità di rami e installazioni**
+**Branch and installation identity**
 
-Induzione, condotte, prese, soffianti, valvole di distribuzione e raffreddamento locale dei rack ad aria. Include le funzioni accessorie della Table 4 se presenti. Valvole di regolazione pressione e temperatura vanno in 21-30 e 21-60.
+Covers air induction, ducts, intakes, blowers, distribution valves and local air cooling for equipment racks. Includes the ancillary functions in Table 4 where fitted. Pressure and temperature control valves fall under 21-30 and 21-60 respectively.
 
-**Riferimenti specifici   /   A02  A05  A10  A11  A13  B06  B09**  
-CS 25.831(a), .1301 e .1309 • ARP85G, ARP217D e ARP987B se pertinente ai rack • AP242 per occorrenze, QIF per controlli dimensionali.
+**Specific references   /   A02  A05  A10  A11  A13  B06  B09**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.831(a), .1301 and .1309 • ARP85G, ARP217D and ARP987B where applicable to racks • AP242 for occurrences, QIF for dimensional checks.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G20-R · Requisiti | RM / modello rete · Occupazione per zona → quota di aria fresca per occupante e flusso ai rack. | Il ricircolo viene sommato all’aria fresca. Conservare origine e frazione di ogni flusso. |
-| G20-D · Disegno | FreeCAD / ICD · Rami, porte, giunti e posizioni → distinta per occorrenza e vista instradamento. | Due rami con uguale P/N vengono fusi. Confrontare porte e lato dell’installazione. |
-| G20-C · Calcolo | Rete 1D / CFD · Geometria, resistenze e perdite → portate per uscita e condizioni ai rack. | La mesh usa un condotto superato. Registrare impronta della geometria e ID dei bordi. |
-| G20-P · Produzione | MES / metrologia · Montaggio per posizione → rilievo dimensionale, orientamento e tenuta del ramo. | La distinta è corretta ma i lati sono invertiti. Confrontare porte attese e rilevate. |
-| G20-V · V&V | V&V / portate · Misure di zona → bilancio locale e totale, inclusi modi degradati applicabili. | Il totale nasconde una zona insufficiente. Verificare ogni zona al profilo assegnato. |
-| G20-Q · Conformità | CM / conformità · Rapporto di ventilazione → evidenza per le condizioni di occupazione dichiarate. | Si omette l’equipaggio. Riconciliare occupanti, condizioni e campioni con il piano. |
-| G20-L · Supporto | LSA / DMRL · Ramo installato → accesso, rimozione e rimontaggio, figura ricambi proposta. | Il richiamo grafico punta alla parte gemella. Risolvere figura e posizione fino alla stessa porta. |
+| G20-R · Requirements | RM / network model · Zone occupancy → fresh air allocation per occupant and airflow to the racks. | Recirculated air is counted as fresh air. Retain the source and fraction of each flow. |
+| G20-D · Design | FreeCAD / ICD · Branches, ports, joints and positions → bill of materials by occurrence and routing view. | Two branches with the same P/N are merged. Compare the ports and the side of the installation. |
+| G20-C · Analysis | 1D network / CFD · Geometry, resistance and losses → flow rates at each outlet and conditions at the racks. | The mesh uses an obsolete duct. Record the geometry fingerprint and boundary IDs. |
+| G20-P · Production | MES / metrology · Assembly by position → dimensional inspection, orientation and leak check for each branch. | The bill of materials is correct but the sides are reversed. Compare expected and observed ports. |
+| G20-V · V&V | V&V / flow rates · Zone measurements → local and overall balances, including applicable degraded modes. | The total masks a shortfall in one zone. Check each zone against its assigned profile. |
+| G20-Q · Compliance | CM / compliance · Ventilation report → evidence for the stated occupancy conditions. | The crew is omitted. Reconcile occupants, conditions and samples with the plan. |
+| G20-L · Support | LSA / DMRL · Installed branch → access, removal and refitting, proposed spare parts illustration. | The illustration callout points to the matching part on the opposite side. Trace the illustration and position to the same port. |
 
-**T20   /   G20-P    •    Responsabile distribuzione aria**  
-Invertire destra e sinistra per due occorrenze dello stesso P/N. Rilevare la porta errata anche se il conteggio parti resta invariato.  Evidenza attesa — Confronto fra rete, distinta per posizione e indice dei richiami grafici.
+**T20   /   G20-P    •    Air distribution lead**
 
-Attributi da conservare  /  ramo, lato, porta, posizione, P/N, richiamo grafico, zona servita.
+Swap left and right for two occurrences of the same P/N. Detect the incorrect port even though the part count is unchanged.  Expected evidence — Comparison of the network, bill of materials by position and illustration callout index.
 
-P0-20   /   Distribuzione aria per zona   •   Condotte, porte e richiami per posizione. Occorrenze distinte e geometria univoca.
+Attributes to retain  /  branch, side, port, position, P/N, illustration callout, zone served.
+
+P0-20   /   Air distribution by zone   •   Ducts, ports and callouts by position. Distinct occurrences and unambiguous geometry.
 
 ## 21-30 · Pressurization control
 
-**Pressione cabina e versione del controllo**
+**Cabin pressure and control system version**
 
-Regolazione della pressione in fusoliera, valvole di controllo e sovrapressione, rilevazione, indicazione e cablaggi. Interfacce verso sorgente 21-10, involucro della fusoliera e funzioni di allerta.
+Covers fuselage pressure regulation, control and relief valves, sensing, indication and wiring. Interfaces with the 21-10 air supply, the fuselage pressure shell and alerting functions.
 
-**Riferimenti specifici   /   A03  A05  A11  A12  B02  B03**  
-CS 25.841 e .843, interfaccia strutturale .365, .1309 • ARP1270C e ARP217D • DO-178C e DO-254 da valutare sugli elementi di bordo interessati.
+**Specific references   /   A03  A05  A11  A12  B02  B03**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.841 and .843, structural interface .365, .1309 • ARP1270C and ARP217D • Assess DO-178C and DO-254 for the relevant airborne items.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G30-R · Requisiti | RM / SysML · Profili di volo e condizioni di guasto → requisiti di pressione, differenziale e transitori. | Il profilo nominale copre anche il guasto per errore. Tracciare scenari e criteri separati. |
-| G30-D · Disegno | CAD / software · Porte di riferimento, valvole, sensori e legge di controllo → schema e parametri. | Il modello usa una presa diversa. Vincolare indirizzo logico, porta fisica e riferimento. |
-| G30-C · Calcolo | Modelica / Git · Volume, perdite e legge → storia temporale delle pressioni e degli stati discreti. | Una pressione assoluta viene letta come differenziale. Dichiarare tipo, segno e riferimento. |
-| G30-P · Produzione | MES / carico SW · Seriali delle unità → versione eseguibile, parametri caricati e tarature. | L’hash del sorgente viene usato come prova del carico. Confrontare immagine e configurazione. |
-| G30-V · V&V | HIL / V&V · Configurazione di prova e trasduttori → risultati per scenario e confronto installato. | Il banco usa una taratura superata. Verificare strumenti, validità e sincronizzazione. |
-| G30-Q · Conformità | CM / conformità · Prove di cabina e analisi di supporto → matrice .841/.843 con articoli e limitazioni. | Un test del controllore sostituisce le prove di cabina. Distinguere oggetto e livello di verifica. |
-| G30-L · Supporto | LSA / DMRL · Funzioni e segnalazioni → descrizione, verifica e isolamento guasti candidati. | Un messaggio si riferisce ad altra release. Legare la tabella guasti alla versione caricata. |
+| G30-R · Requirements | RM / SysML · Flight profiles and failure conditions → requirements for pressure, differential pressure and transients. | The nominal profile is incorrectly applied to a failure case. Trace scenarios and criteria separately. |
+| G30-D · Design | CAD / software · Reference ports, valves, sensors and control law → schematic and parameters. | The model uses a different pressure tapping. Link the logical address, physical port and reference. |
+| G30-C · Analysis | Modelica / Git · Volume, leakage and control law → time histories of pressures and discrete states. | An absolute pressure is interpreted as a differential pressure. Specify the pressure type, sign convention and reference. |
+| G30-P · Production | MES / software loading · Unit serial numbers → executable version, loaded parameters and calibrations. | The source code hash is used as proof of the loaded software. Compare the loaded image and configuration with the intended versions. |
+| G30-V · V&V | HIL / V&V · Test configuration and transducers → results by scenario and comparison with the installed system. | The rig uses an outdated calibration. Check the instruments, calibration validity and synchronisation. |
+| G30-Q · Compliance | CM / compliance · Cabin tests and supporting analyses → .841/.843 matrix with test articles and limitations. | A controller test replaces cabin testing. Identify the item under test and the verification level separately. |
+| G30-L · Support | LSA / DMRL · Functions and alerts → proposed description, checks and fault isolation. | A message refers to another release. Link the fault table to the loaded version. |
 
-**T30   /   G30-V    •    Responsabile pressurizzazione**  
-Etichettare una misura differenziale come assoluta nella stessa unità. Bloccare la correlazione con il risultato atteso.  Evidenza attesa — Tracciato del canale, configurazione HW/SW e scheda del trasduttore.
+**T30   /   G30-V    •    Pressurisation lead**
 
-Attributi da conservare  /  sensore, pressione di riferimento, segno, taratura, SW e parametri.
+Label a differential measurement as absolute without changing the unit. Block correlation with the expected result.  Expected evidence — Channel trace, HW/SW configuration and transducer data sheet.
 
-P0-30   /   Controllo della pressione cabina   •   Circuito delle prese e delle valvole. Riferimenti di pressione e configurazione SW.
+Attributes to retain  /  sensor, reference pressure, sign convention, calibration, software and parameters.
+
+P0-30   /   Cabin pressure control   •   Pressure tappings and valve circuit. Pressure references and software configuration.
 
 ## 21-40 · Heating
 
-**Calore utile e sorgente energetica**
+**Useful heat and energy source**
 
-Generazione e fornitura di aria riscaldata, comandi e indicazioni propri del riscaldatore. L’anello di temperatura aria è in 21-60. Una funzione condivisa con il pack può essere assegnata senza introdurre un riscaldatore dedicato.
+Covers the generation and supply of heated air and the heater’s own controls and indications. The air temperature control loop falls under 21-60. The pack may share this function without a dedicated heater.
 
-**Riferimenti specifici   /   A02  A04  A05  A10  A11  B02**  
-CS 25.831 e .1309 • .833 e .859 solo nell’ipotesi a combustione • ARP85G e ARP217D • AP243 per bilanci e ipotesi, DO-160 per eventuali apparati.
+**Specific references   /   A02  A04  A05  A10  A11  B02**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.831 and .1309 • .833 and .859 only for the combustion option • ARP85G and ARP217D • AP243 for balances and assumptions, DO-160 for equipment where applicable.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G40-R · Requisiti | RM / SysML · Condizioni fredde, dispersioni e tempi richiesti → fabbisogno termico per modo. | La sorgente viene scelta nel requisito. Registrare la prestazione separatamente dalla soluzione. |
-| G40-D · Disegno | CAD / ICD · Sorgente, superfici e connessioni → occorrenza esistente o gruppo dedicato. | Una funzione integrata genera un P/N fittizio. Verificare l’allocazione fisica con 21-50. |
-| G40-C · Calcolo | Python / termica · Potenza disponibile, rendimenti e perdite → calore utile trasferito all’aria. | kW elettrici e kW termici sono confusi. Verificare il tipo di potenza e il confine del bilancio. |
-| G40-P · Produzione | MES / collaudo · Configurazione scelta → installazione, identificazione delle protezioni e accettazione. | Il piano di controllo presuppone un’altra sorgente. Applicarlo solo alla tecnologia scelta. |
-| G40-V · V&V | V&V / banco · Misure di energia, portata e temperatura → prestazione del riscaldatore e transitori. | Il confronto usa una portata diversa. Allineare condizioni iniziali, durata e punti di misura. |
-| G40-Q · Conformità | CM / conformità · Analisi dei modi di guasto → evidenza su surriscaldamento e condizioni applicabili. | Una esclusione resta priva di motivazione. Documentare la scelta e riaprirla se cambia sorgente. |
-| G40-L · Supporto | LSA / DMRL · Sorgente e accessibilità → descrizione e ispezioni candidate del gruppo reale. | Una procedura per combustione entra nella vista elettrica. Filtrare i contenuti per tecnologia. |
+| G40-R · Requirements | RM / SysML · Cold conditions, heat losses and required response times → heating demand by mode. | The requirement prescribes the energy source. Record performance separately from the design solution. |
+| G40-D · Design | CAD / ICD · Source, surfaces and connections → existing occurrence or dedicated assembly. | An integrated function generates a fictitious P/N. Check the physical allocation with 21-50. |
+| G40-C · Analysis | Python / thermal analysis · Available power, efficiencies and losses → useful heat transferred to the air. | Electrical and thermal kW are confused. Check the type of power and the energy balance boundary. |
+| G40-P · Production | MES / acceptance test · Selected configuration → installation, identification of protective devices and acceptance. | The inspection plan assumes a different source. Apply it only to the selected technology. |
+| G40-V · V&V | V&V / test rig · Energy, flow rate and temperature measurements → heater performance and transient response. | The comparison uses a different flow rate. Align initial conditions, duration and measurement points. |
+| G40-Q · Compliance | CM / compliance · Failure mode analysis → evidence on overheating and applicable conditions. | An exclusion lacks justification. Document the decision and review it if the source changes. |
+| G40-L · Support | LSA / DMRL · Source and accessibility → proposed description and inspections for the actual assembly. | A combustion heater procedure appears in the electrical configuration. Filter content by technology. |
 
-**T40   /   G40-C    •    Responsabile riscaldamento**  
-In un caso elettrico, sostituire il calore utile con l’assorbimento in kW. Rilevare la grandezza errata a parità di numero e unità.  Evidenza attesa — Bilancio con confini dichiarati e decisione sulla sorgente.
+**T40   /   G40-C    •    Heating lead**
 
-Attributi da conservare  /  sorgente, energia in ingresso, calore utile, periodo, modo operativo.
+In an electrical case, substitute input power in kW for useful heat output. Detect the wrong quantity even when the value and unit are identical.  Expected evidence — Balance with stated boundaries and a record of the source selection.
 
-P0-40   /   Fornitura di calore   •   Percorso dell’energia verso l’aria. Sorgente allocata o funzione integrata motivata.
+Attributes to retain  /  source, energy input, useful heat, period, operating mode.
+
+P0-40   /   Heat supply   •   Energy transfer to the air. Source allocated or integrated function justified.
 
 ## 21-50 · Cooling
 
-**Prestazione del pack al punto di progetto**
+**Pack performance at the design point**
 
-Gruppo di condizionamento, raffreddamento, comandi locali e indicazioni di apparato. Il controllo della temperatura di zona resta in 21-60. L’alias di lavoro 021-510 identifica il pack nel contesto eWTW e non estende l’SNS.
+Covers the air conditioning pack, cooling, local controls and equipment indications. Zone temperature control remains under 21-60. The working alias 021-510 identifies the pack within eWTW and leaves the SNS unchanged.
 
-**Riferimenti specifici   /   A02  A04  A05  A10  A11  B07  B08**  
-CS 25.831 e .1309, .863 solo per rischi da fluidi infiammabili • ARP85G e ARP217D • AP243 per studi alternativi, FMI per modelli scambiabili.
+**Specific references   /   A02  A04  A05  A10  A11  B07  B08**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.831 and .1309, .863 only for flammable fluid hazards • ARP85G and ARP217D • AP243 for trade studies, FMI for model exchange.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G50-R · Requisiti | RM / SysML · Carichi sensibili e latenti, profilo e aria esterna → capacità richiesta al punto CP. | Una potenza totale sostituisce la sensibile. Specificare tipo, lato del bilancio e unità. |
-| G50-D · Disegno | FreeCAD / ICD · Interfacce di aria, energia e scarico termico → ingombri, porte e stazioni del pack. | Una soluzione preliminare diventa parte definitiva. Separare interfacce comuni da opzioni. |
-| G50-C · Calcolo | Python / Modelica · Stato termoigrometrico, portata e modello → capacità, consumi e calore da smaltire. | Il punto perde la base di umidità. Congelare condizioni, dominio e versione delle proprietà. |
-| G50-P · Produzione | MES / banco · Configurazione pack → seriale simulato, allestimento, deviazioni e punto di accettazione. | Il rapporto è di altro allestimento. Collegare configurazione effettiva e codice della prova. |
-| G50-V · V&V | V&V / dati prova · Misure alle stazioni e incertezza → confronto con la previsione per lo stesso punto. | Un valore plausibile chiude il caso sbagliato. Verificare CP e condizioni prima del margine. |
-| G50-Q · Conformità | CM / conformità · Confronto modello–banco e prova integrata → evidenza di contributo al controllo termico. | Un risultato locale chiude l’intera ventilazione. Mantenere aperta la verifica di installazione. |
-| G50-L · Supporto | LSA / DMRL · Confine del pack e accessi → descrizione, illustrazione e verifica funzionale pianificate. | Una task di ciclo viene anticipata. Vincolarla alla decisione tecnica e alla fonte manutentiva. |
+| G50-R · Requirements | RM / SysML · Sensible and latent loads, operating profile and outside air → required capacity at the specified condition point (CP). | Total capacity replaces sensible capacity. Specify the type, side of the balance and unit. |
+| G50-D · Design | FreeCAD / ICD · Air, power and heat rejection interfaces → pack installation envelope, ports and stations. | A preliminary solution becomes a definitive part. Separate common interfaces from design options. |
+| G50-C · Analysis | Python / Modelica · Air temperature and humidity, flow rate and model → capacity, energy use and heat to be rejected. | The condition point loses its humidity basis. Freeze the conditions, domain and version of the property data. |
+| G50-P · Production | MES / test rig · Pack configuration → simulated serial number, build standard, deviations and acceptance test point. | The report covers a different build standard. Link the actual configuration to the test ID. |
+| G50-V · V&V | V&V / test data · Station measurements and uncertainty → comparison with the prediction at the same point. | A plausible value closes the wrong case. Check the CP and conditions before assessing the margin. |
+| G50-Q · Compliance | CM / compliance · Model-to-rig comparison and integrated test → evidence of the contribution to thermal control. | A local result closes verification of the entire ventilation system. Keep installation verification open. |
+| G50-L · Support | LSA / DMRL · Pack boundary and access points → planned description, illustration and functional check. | A cycle-specific task is introduced prematurely. Link it to the engineering decision and maintenance source. |
 
-**T50   /   G50-V    •    Responsabile pack ECS**  
-Spostare il rapporto da CP-A a CP-B mantenendo lo stesso valore di capacità. Il requisito al punto A deve restare aperto.  Evidenza attesa — Scheda del punto, esecuzione ripetibile e matrice delle dipendenze P0.
+**T50   /   G50-V    •    ECS pack lead**
 
-Attributi da conservare  /  stazioni, punto CP, umidità, capacità totale o sensibile, allestimento.
+Reassign the report from CP-A to CP-B without changing the capacity value. The requirement at point A must remain open.  Expected evidence — Condition point data sheet, repeatable run and P0 dependency matrix.
 
-P0-50   /   Pack di condizionamento   •   Stazioni e scambi energetici del pack. Confini comuni ora, dettagli dopo KNOT-EWTW-ECS-001.
+Attributes to retain  /  stations, condition point (CP), humidity, total or sensible capacity, build standard.
+
+P0-50   /   Air conditioning pack   •   Pack stations and energy transfers. Common boundaries now, details after KNOT-EWTW-ECS-001.
 
 ## 21-60 · Temperature control
 
-**Dalla zona al canale di misura**
+**From zone to measurement channel**
 
-Anello di controllo della temperatura aria con sensori, valvole di regolazione, selettori, indicazioni e cablaggi. I controlli interni che assicurano il funzionamento del riscaldatore o del cooler rimangono in 21-40 o 21-50.
+Covers the air temperature control loop with sensors, regulating valves, selectors, indications and wiring. Internal controls that ensure heater or cooler operation remain under 21-40 or 21-50 respectively.
 
-**Riferimenti specifici   /   A02  A05  A10  A11  B02  B03**  
-CS 25.831(e) e (f) secondo compartimenti ed eccezioni, .1309 • ARP85G, ARP217D • DO-178C, DO-254 e DO-160 ove pertinenti.
+**Specific references   /   A02  A05  A10  A11  B02  B03**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.831(e) and (f) according to compartments and exceptions, .1309 • ARP85G, ARP217D • DO-178C, DO-254 and DO-160 where applicable.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G60-R · Requisiti | RM / MBSE · Zone occupate, modi e condizioni → requisiti di regolazione e disponibilità dei comandi. | Un valore medio nasconde più zone. Allocare un criterio a ogni compartimento pertinente. |
-| G60-D · Disegno | ECAD / ICD · Sensore e valvola per zona → connettore, pin, canale logico e attuatore. | Il nome del segnale cambia in esportazione. Verificare la catena zona–pin–canale. |
-| G60-C · Calcolo | Git / simulatore · Legge, ritardi e parametri → risposta prevista, errore e stabilità nelle condizioni definite. | Una tabella di taratura resta fuori versione. Congelare codice, valori e unità nell’esecuzione. |
-| G60-P · Produzione | MES / cablaggi · Sensori montati e carico → seriali, tarature, prova di continuità e configurazione. | Due sensori uguali sono scambiati. Riconciliare la posizione con il canale acquisito. |
-| G60-V · V&V | HIL / V&V · Stimolo di zona → lettura, comando, risposta e indicazione correlate nel tempo. | Il loop è stabile sulla zona errata. Confrontare anche il canale che deve restare inattivo. |
-| G60-Q · Conformità | CM / conformità · Evidenze di regolazione e guasti → copertura delle zone e dei modi applicabili. | Un solo caso viene esteso a tutte le zone. Motivare equivalenze e conservare le eccezioni. |
-| G60-L · Supporto | LSA / DMRL · Codice anomalia e posizione → ricerca guasti, identificazione e prova di zona. | I riferimenti di cablaggio sono obsoleti. Risolvere segnale, schema e posizione insieme. |
+| G60-R · Requirements | RM / MBSE · Occupied zones, modes and conditions → requirements for regulation and availability of controls. | An average masks differences between zones. Assign a criterion to each relevant compartment. |
+| G60-D · Design | ECAD / ICD · Sensor and valve by zone → connector, pin, logical channel and actuator. | The signal name changes on export. Check the zone–pin–channel chain. |
+| G60-C · Analysis | Git / simulator · Control law, delays and parameters → predicted response, error and stability under specified conditions. | A calibration table is left outside version control. Freeze the code, values and units for the run. |
+| G60-P · Production | MES / wiring · Installed sensors and software load → serial numbers, calibrations, continuity test and configuration. | Two identical sensors are swapped. Reconcile each position with the recorded channel. |
+| G60-V · V&V | HIL / V&V · Zone stimulus → time-correlated reading, command, response and indication. | The loop is stable in the wrong zone. Also check the channel that should remain inactive. |
+| G60-Q · Compliance | CM / compliance · Evidence for regulation and failure cases → coverage of applicable zones and modes. | One case is applied to all zones. Justify equivalences and retain exceptions. |
+| G60-L · Support | LSA / DMRL · Fault code and position → troubleshooting, identification and zone test. | The wiring references are obsolete. Trace the signal, diagram and position together. |
 
-**T60   /   G60-D    •    Responsabile regolazione**  
-Scambiare due canali di sensori con lo stesso P/N. Rilevare il disallineamento anche con temperature plausibili.  Evidenza attesa — Mappa di connessione e tracciato dello stimolo per zona.
+**T60   /   G60-D    •    Temperature control lead**
 
-Attributi da conservare  /  zona, canale, pin, posizione, seriale, calibrazione, versione della logica.
+Swap the channels of two sensors with the same P/N. Detect the mismatch even when the temperatures are plausible.  Expected evidence — Connection map and stimulus trace by zone.
 
-P0-60   /   Regolazione per zona   •   Mappa sensori, segnali e valvole. Tabella zona–canale validata sul modello.
+Attributes to retain  /  zone, channel, pin, position, serial number, calibration, control logic version.
+
+P0-60   /   Zone temperature control   •   Map of sensors, signals and valves. Zone-to-channel table validated against the model.
 
 ## 21-70 · Moisture/air contaminant control
 
-**Qualità dell’aria e manutenzione**
+**Air quality and maintenance**
 
-Controllo di umidità, ozono e contaminanti e trattamento dell’aria. Nel pilota civile si mappano le funzioni pertinenti. La presenza di filtrazioni speciali nella Table 4 non implica la loro installazione sul velivolo.
+Covers the control of humidity, ozone and contaminants, and the treatment of air. The civil aviation pilot study maps the relevant functions. The inclusion of special filtration functions in Table 4 does not imply that they are fitted to the aircraft.
 
-**Riferimenti specifici   /   A02  A10  A11  A13  A14  B11**  
-CS 25.831(b,c) e .832 rispetto al profilo operativo • ARP85G, ARP217D, AIR4766 e ARP987B per condensa avionica • S4000P per la manutenzione preventiva.
+**Specific references   /   A02  A10  A11  A13  A14  B11**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.831(b,c) and .832 in relation to the operating profile • ARP85G, ARP217D, AIR4766 and ARP987B for condensation in avionics • S4000P for preventive maintenance.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G70-R · Requisiti | RM / condizioni · Specie o proprietà, zona, quota e tempo → criterio con base di misura esplicita. | Media e valore istantaneo sono scambiati. Distinguere finestra, riferimento e metodo. |
-| G70-D · Disegno | CAD / PDM · Filtro o separatore, direzione e drenaggio → posizioni e accessibilità. | Un separatore già nel pack viene duplicato. Riusare l’occorrenza e collegare le due funzioni. |
-| G70-C · Calcolo | Python / curve · Portata, umidità e stato filtro → perdita di carico e impatto sul ramo 21-20. | La curva del filtro nuovo vale per ogni stato. Conservare condizione, prova e dominio. |
-| G70-P · Produzione | MES / qualità · P/N, lotto, posizione e orientamento → registrazione dell’installazione. | Un ricambio compatibile per forma è dato per equivalente. Verificare specifica e funzione. |
-| G70-V · V&V | V&V / laboratorio · Campioni, tarature e condizioni → rapporto per proprietà e finestra temporale. | Campioni non confrontabili vengono aggregati. Bloccare riferimenti o periodi incompatibili. |
-| G70-Q · Conformità | CM / conformità · Profilo e risultati → giustificazione su aria e ozono con limitazioni dichiarate. | Si deduce l’obbligo di un dispositivo dalla voce SNS. Documentare verifica e soluzione scelta. |
-| G70-L · Supporto | LSA / S4000P · Dati di degrado e analisi preventive → task, motivazione, ricambi e intervallo se approvato. | Il collaudo iniziale diventa scadenza. Esigere una fonte di manutenzione autorizzata. |
+| G70-R · Requirements | RM / conditions · Species or property, zone, altitude and time → criterion with an explicit measurement basis. | An average is confused with an instantaneous value. Distinguish the time window, reference and method. |
+| G70-D · Design | CAD / PDM · Filter or separator, flow direction and drainage → positions and accessibility. | A separator already in the pack is duplicated. Reuse its occurrence and link both functions. |
+| G70-C · Analysis | Python / curves · Flow rate, humidity and filter condition → pressure drop and effect on the 21-20 branch. | The new filter curve is used for every condition. Retain the filter condition, test and validity domain. |
+| G70-P · Production | MES / quality · P/N, batch, position and orientation → installation record. | A replacement part that fits physically is assumed to be equivalent. Check its specification and function. |
+| G70-V · V&V | V&V / laboratory · Samples, calibrations and conditions → report by property and time window. | Dissimilar samples are aggregated. Block combinations with incompatible references or time periods. |
+| G70-Q · Compliance | CM / compliance · Profile and results → substantiation of air quality and ozone levels with stated limitations. | An SNS entry is taken to mandate a device. Document the verification and the solution selected. |
+| G70-L · Support | LSA / S4000P · Degradation data and preventive maintenance analyses → task, rationale, spares and interval if approved. | An initial acceptance test becomes the basis for a maintenance due date. Require an authorised maintenance source. |
 
-**T70   /   G70-L    •    Responsabile qualità aria**  
-Sostituire la fonte dell’intervallo con il solo collaudo di produzione. Sospendere la proposta di scadenza e conservare la descrizione.  Evidenza attesa — Rinvio alla decisione manutentiva e registro delle voci sospese.
+**T70   /   G70-L    •    Air quality lead**
 
-Attributi da conservare  /  proprietà misurata, finestra, stato filtro, lotto, fonte dell’intervallo.
+Replace the source for the interval with the production acceptance test alone. Put the proposed due date on hold and retain the description.  Expected evidence — Link to the maintenance decision and register of items on hold.
 
-P0-70   /   Trattamento dell’aria   •   Posizione e orientamento dell’elemento. Funzione selezionata e fonte dei criteri in servizio.
+Attributes to retain  /  measured property, time window, filter condition, batch, source of the interval.
+
+P0-70   /   Air treatment   •   Element position and orientation. Function selected and source of in-service criteria identified.
 
 ## 21-80 · Liquid/gas coolant
 
-**Circuito di servizio per apparati**
+**Equipment coolant circuit**
 
-Fornitura di refrigerante liquido o gassoso all’impianto di raffreddamento apparati, se allocata. Distinguere il servizio all’utenza dalla distribuzione aria dei rack e dal fluido interno al pack. Nessuna estensione automatica alla propulsione.
+Covers the supply of liquid or gaseous coolant to the equipment cooling system, where allocated. Distinguish the supply to the equipment from rack air distribution and the fluid inside the pack. Propulsion is outside the scope unless explicitly included.
 
-**Riferimenti specifici   /   A04  A05  A14  B06  B07**  
-CS 25.1301 e .1309, .863 se il rischio è pertinente • AIR1811A solo per liquidi • AP242 per circuiti e connessioni, AP243 per bilanci e condizioni.
+**Specific references   /   A04  A05  A14  B06  B07**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.1301 and .1309, .863 where the hazard applies • AIR1811A for liquids only • AP242 for circuits and connections, AP243 for balances and conditions.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G80-R · Requisiti | RM / ICD · Carico e limiti all’interfaccia dell’utenza → richiesta per circuito e modo. | Si attribuisce a 21-80 ogni rete termica. Identificare utilizzatore e titolarità del servizio. |
-| G80-D · Disegno | CAD / materiali · Specifica fluido, connessioni, compatibilità e percorso → distinta di circuito. | Un fluido omonimo è dato per equivalente. Richiedere specifica, revisione e campo d’uso. |
-| G80-C · Calcolo | Rete / Python · Proprietà del fluido e carichi → portata, scambio termico e perdite di pressione. | Il modello usa proprietà di altra miscela. Vincolare libreria e stato fisico alla specifica. |
-| G80-P · Produzione | MES / tracciatura · Circuito identificato → lotto, carica se prevista, configurazione e verbale di tenuta. | Un lotto valido è attribuito alla linea sbagliata. Confrontare ID circuito e punto di servizio. |
-| G80-V · V&V | V&V / banco · Misure di tenuta e prestazione → risultati all’interfaccia del carico. | La sola tenuta chiude anche la prestazione. Tenere separati i criteri e i rapporti. |
-| G80-Q · Conformità | CM / conformità · Perdite e dipendenze comuni → analisi degli effetti sulle utenze interessate. | Un’analisi locale ignora utenze condivise. Ricostruire il grafo dei carichi e le esclusioni. |
-| G80-L · Supporto | LSA / DMRL · Specifica applicabile e punti accessibili → identificazione e servizio candidato. | Una sostituzione di fluido si propaga ad altri circuiti. Limitare l’impatto ai legami espliciti. |
+| G80-R · Requirements | RM / ICD · Load and limits at the equipment interface → demand by circuit and mode. | All thermal networks are assigned to 21-80. Identify the equipment served and the service owner. |
+| G80-D · Design | CAD / materials · Fluid specification, connections, compatibility and routing → circuit bill of materials. | A fluid with the same name is assumed to be equivalent. Require the specification, revision and range of application. |
+| G80-C · Analysis | Network / Python · Fluid properties and loads → flow rate, heat transfer and pressure losses. | The model uses properties for a different mixture. Link the property library and physical state to the specification. |
+| G80-P · Production | MES / traceability · Identified circuit → batch, fluid charge where applicable, configuration and leak test record. | A valid batch is assigned to the wrong line. Compare the circuit ID and servicing point. |
+| G80-V · V&V | V&V / test rig · Leakage and performance measurements → results at the load interface. | A leak check alone closes performance verification. Keep the criteria and reports separate. |
+| G80-Q · Compliance | CM / compliance · Leakage and shared dependencies → analysis of the effects on the equipment served. | A local analysis overlooks shared loads. Reconstruct the load dependency graph and identify exclusions. |
+| G80-L · Support | LSA / DMRL · Applicable specification and accessible points → identification and proposed servicing task. | A fluid change propagates to other circuits. Limit the impact to explicit links. |
 
-**T80   /   G80-P    •    Responsabile reti di raffreddamento**  
-Nel caso liquido, associare un lotto corretto al circuito sbagliato. Rifiutare l’associazione e circoscrivere il riesame al ramo interessato.  Evidenza attesa — Registro circuito–utenza–lotto e confronto tra progetto e installato.
+**T80   /   G80-P    •    Cooling network lead**
 
-Attributi da conservare  /  circuito, utenza, fluido, revisione della specifica, lotto e porta di servizio.
+For liquid coolant, assign a valid batch to the wrong circuit. Reject the association and limit the review to the affected branch.  Expected evidence — Register linking circuits, equipment and batches, with a comparison of the as-designed and as-installed configurations.
 
-P0-80   /   Servizio refrigerante agli apparati   •   Confini di rete e utenze. Solo se allocato, altrimenti motivare l’esclusione.
+Attributes to retain  /  circuit, equipment served, fluid, specification revision, batch and servicing port.
+
+P0-80   /   Coolant supply to equipment   •   Network boundaries and equipment served. Include only if allocated. Otherwise justify the exclusion.
 
 ## 21-90 · Integrated Environmental Control System (ECS)
 
-**Evidenza della funzione integrata**
+**Evidence for the integrated function**
 
-Funzioni coordinate di condizionamento, raffreddamento degli apparati, riscaldamento, pressurizzazione e ventilazione di emergenza se allocate. Richiama le occorrenze esistenti. La voce 21-00 descrive la vista generale.
+Covers coordinated air conditioning, equipment cooling, heating, pressurisation and emergency ventilation functions where allocated. References existing occurrences. The general overview is in 21-00.
 
-**Riferimenti specifici   /   A02  A03  A05  A10  A11  B01  B08  B11**  
-CS 25.831, .841 e .843 per funzioni pertinenti, .1309 • ARP85G, ARP217D, ARP4754B e ARP4761A • FMI per co-simulazione, S3000L per scenari di supporto.
+**Specific references   /   A02  A03  A05  A10  A11  B01  B08  B11**
 
-| ID e fase | Ambiente e informazione trasferita | Gap ipotizzato e controllo proposto |
+CS 25.831, .841 and .843 for relevant functions, .1309 • ARP85G, ARP217D, ARP4754B and ARP4761A • FMI for co-simulation, S3000L for support scenarios.
+
+| ID and stage | Work environment and data exchanged | Potential gap and proposed check |
 | --- | --- | --- |
-| G90-R · Requisiti | RM / SysML · Stati e transizioni → matrice dei servizi richiesti con pack indisponibile e alimentazione definita. | I requisiti locali non assegnano l’esito combinato. Definire un criterio per scenario. |
-| G90-D · Disegno | MBSE / ICD · Controllori, utenze, rete elettrica e rack → dipendenze e responsabilità d’interfaccia. | Un rack compare in tre viste. Verificare che ogni ruolo rimandi allo stesso oggetto fisico. |
-| G90-C · Calcolo | FMI / simulatore · Modelli accoppiati e condizioni iniziali → traiettorie e sequenza degli eventi. | I modelli disallineano gli orologi. Registrare passo, eventi e regole di sincronizzazione. |
-| G90-P · Produzione | MES / integrazione · Configurazione delle unità → indice di compatibilità con versioni HW, SW e parametri. | L’insieme di unità accettate è incompatibile. Confrontare la combinazione con la definizione. |
-| G90-V · V&V | HIL / V&V · Scenario degradato → prova integrata con tempi, servizi residui, allarmi e recupero. | Il rapporto è relativo a un altro carico SW. Rifiutare l’equivalenza non giustificata. |
-| G90-Q · Conformità | CM / conformità · Analisi di sicurezza, prove ed eccezioni → dimostrazione per scenario e rischio residuo. | Prove isolate sostituiscono quella integrata. Richiedere il legame al caso di sistema. |
-| G90-L · Supporto | LSA / DMRL · Eventi e dipendenze → descrizione integrata e isolamento guasti tra sottosistemi. | Una singola anomalia produce istruzioni contraddittorie. Designare un contenuto primario e rinvii. |
+| G90-R · Requirements | RM / SysML · States and transitions → matrix of required services with the pack unavailable and a specified power supply. | Local requirements leave the combined outcome unallocated. Define a criterion for each scenario. |
+| G90-D · Design | MBSE / ICD · Controllers, loads, electrical network and racks → dependencies and interface responsibilities. | One rack appears in three views. Check that each role refers to the same physical item. |
+| G90-C · Analysis | FMI / simulator · Coupled models and initial conditions → trajectories and event sequence. | Model clocks drift out of step. Record the time step, events and synchronisation rules. |
+| G90-P · Production | MES / integration · Unit configuration → compatibility index for hardware versions, software versions and parameters. | Individually accepted units are incompatible as a set. Compare the combination with the design definition. |
+| G90-V · V&V | HIL / V&V · Degraded scenario → integrated test covering timing, remaining services, alerts and recovery. | The report covers a different software load. Reject any unsubstantiated claim of equivalence. |
+| G90-Q · Compliance | CM / compliance · Safety analyses, tests and exceptions → demonstration by scenario and assessment of residual risk. | Separate tests replace the integrated test. Require traceability to the system-level case. |
+| G90-L · Support | LSA / DMRL · Events and dependencies → integrated description and fault isolation across subsystems. | A single anomaly generates conflicting instructions. Designate one primary source of instructions and provide cross-references. |
 
-**T90   /   G90-V    •    Responsabile integrazione ECS**  
-Usare un rapporto integrato relativo a un’altra immagine SW. Lasciare aperto lo scenario anche se i collaudi unitari sono positivi.  Evidenza attesa — Indice della configurazione provata e rapporto di integrazione per modo.
+**T90   /   G90-V    •    ECS integration lead**
 
-Attributi da conservare  /  scenario, modo, servizi richiesti, orologio, configurazione HW/SW, esito.
+Use an integrated test report for a different software image. Keep the scenario open even if the individual units passed their acceptance tests.  Expected evidence — Index of the as-tested configuration and integration report by mode.
 
-P0-90   /   Funzionamento coordinato ECS   •   Modi, scambi e dipendenze comuni. Architettura integrata allocata e scenari identificati.
+Attributes to retain  /  scenario, mode, required services, clock, HW/SW configuration, outcome.
 
-## 21-50   Dal requisito alla voce P0
+P0-90   /   Coordinated ECS operation   •   Modes, exchanges and shared dependencies. Integrated architecture allocated and scenarios identified.
 
-**Esempio sintetico di riesame per un cambio del punto di prova**
+## 21-50   From requirement to P0 entry
 
-Si supponga di voler dimostrare la capacità frigorifera totale alle stazioni dichiarate del pack. Il requisito rimane aperto fino alla definizione del valore, delle condizioni, delle tolleranze e della regola di accettazione. Qui si prova soltanto l’identità del punto.
+**Synthetic review triggered by a change in the test point**
 
-### Scheda minima del punto CP-A
+Consider a demonstration of total cooling capacity at the specified pack stations. The requirement remains open until the value, conditions, tolerances and acceptance rule are defined. This example tests only the identity of the operating point.
 
-| Gruppo di dati | Dati da vincolare nella futura prova fisica |
+### Minimum data for operating point CP-A
+
+| Data group | Data to fix for a future physical test |
 | --- | --- |
-| Requisito e criterio | ID e revisione, modo, regime, capacità totale o sensibile, unità, tolleranza, incertezza ammissibile e fonte del criterio. |
-| Stazioni e aria | Identità di ingresso e uscita, pressione e temperatura con rispettiva definizione, umidità e base di portata. Dichiarare se riferita ad aria secca o umida. |
-| Scambio energetico | Bilancio adottato, trattamento della condensa, condizioni del dissipatore e potenza assorbita. Esplicitare confini e ipotesi prima di confrontare i risultati. |
-| Configurazione | Modello, revisione, solver, proprietà, dati di ingresso, allestimento provato, strumenti e tarature. Identificare la tecnologia solo se selezionata. |
+| Requirement and criterion | ID and revision, mode, operating regime, total or sensible cooling capacity, unit, tolerance, allowable uncertainty and source of the criterion. |
+| Stations and air | Inlet and outlet IDs, pressure and temperature with their definitions, humidity and flow basis. Specify whether the flow refers to dry or moist air. |
+| Energy transfer | Energy balance, treatment of condensate, heat sink conditions and power input. State the boundaries and assumptions before comparing results. |
+| Configuration | Model, revision, solver, properties, inputs, test configuration, instruments and calibration. Identify the technology only after selection. |
 
-### Se cambia CP-A, quali oggetti tornano in riesame?
+### Which objects need review if CP-A changes?
 
-| Nodo | Dipende da | Azione prevista nel caso dimostrativo |
+| Node | Depends on | Action in the demonstration |
 | --- | --- | --- |
-| RUN-50 | CP-A | Ripetere il calcolo e registrare input, versione ed esito. |
-| EV-50 | RUN-50 | Rivalutare se il rapporto copre il nuovo punto e il criterio. |
-| INT-90 | EV-50 | Riesaminare lo scenario che utilizza la prestazione del pack. |
-| P0-50 / P0-90 | EV-50 / INT-90 | Riesaminare descrizioni e figure dipendenti, senza rilascio. |
-| P0-20 | Indipendente¹ | Mantenere invariata la voce solo nel grafo di prova. |
+| RUN-50 | CP-A | Repeat the calculation. Record the inputs, version and result. |
+| EV-50 | RUN-50 | Check whether the report covers the new point and criterion. |
+| INT-90 | EV-50 | Review the scenario that uses pack performance. |
+| P0-50 / P0-90 | EV-50 / INT-90 | Review dependent descriptions and figures without releasing them. |
+| P0-20 | Independent¹ | Keep the entry unchanged in this test graph only. |
 
-Nel campione, CP-A indica soltanto l’identità del punto. Il controllo fisico richiederà anche il confronto degli attributi e delle unità della scheda, persino quando l’identificativo rimane invariato.
+In the sample, CP-A identifies the point only. Physical verification will also require comparison of the attributes and units above, even if the ID stays the same.
 
-¹ Se cambiano anche portata, condizioni alle porte o geometria della rete, aggiungere il legame con 21-20 e ripetere l’analisi. Un grafo incompleto produce falsi negativi.
+¹ If the flow, port conditions or network geometry also change, add the link to 21-20 and repeat the analysis. An incomplete graph can produce false negatives.
 
-**Decisione aperta   /   KNOT-EWTW-ECS-001**  
-Usare lo stesso contratto esterno per confrontare ciclo ad aria, a vapore o combinato. Conservare gli studi come evidenze distinte. Il dossier non seleziona il ciclo e non crea una configurazione fisica per ogni alternativa.
+**Open decision   /   KNOT-EWTW-ECS-001**
 
-## Indice editoriale preliminare P0
+Use the same external contract to compare air, vapour and combined cycles. Keep the studies as separate evidence. The dossier leaves the cycle open and creates no separate physical configuration for each alternative.
 
-**Dieci proposte DMRL con illustrazioni e condizioni di apertura**
+## Preliminary publication index P0
 
-Ogni voce rappresenta un bisogno informativo. Una singola voce potrà generare più Data Module, oppure convergere con un’altra. I codici P0 sono chiavi locali. La numerazione DMC e ICN resta da definire con le business rules di progetto.
+**Ten proposed DMRL entries with illustrations and prerequisites**
 
-| ID | Contenuto candidato | Figura da pianificare | Prerequisito o vincolo |
+Each entry represents an information need. One entry may lead to several Data Modules or merge with another entry. P0 codes are local keys. The project business rules must still define DMC and ICN numbering.
+
+| ID | Proposed content | Planned illustration | Prerequisite or constraint |
 | --- | --- | --- | --- |
-| P0-00 | Descrizione generale ECS | Schema delle funzioni e dei confini | Architettura e interfacce riesaminate |
-| P0-10 | Compressore e controlli locali | Stazioni e connessioni del gruppo | Mappa identificata e confine con 21-30 |
-| P0-20 | Distribuzione aria per zona | Condotte, porte e richiami per posizione | Occorrenze distinte e geometria univoca |
-| P0-30 | Controllo della pressione cabina | Circuito delle prese e delle valvole | Riferimenti di pressione e configurazione SW |
-| P0-40 | Fornitura di calore | Percorso dell’energia verso l’aria | Sorgente allocata o funzione integrata motivata |
-| P0-50 | Pack di condizionamento | Stazioni e scambi energetici del pack | Confini comuni ora, dettagli dopo KNOT-EWTW-ECS-001 |
-| P0-60 | Regolazione per zona | Mappa sensori, segnali e valvole | Tabella zona–canale validata sul modello |
-| P0-70 | Trattamento dell’aria | Posizione e orientamento dell’elemento | Funzione selezionata e fonte dei criteri in servizio |
-| P0-80 | Servizio refrigerante agli apparati | Confini di rete e utenze | Solo se allocato, altrimenti motivare l’esclusione |
-| P0-90 | Funzionamento coordinato ECS | Modi, scambi e dipendenze comuni | Architettura integrata allocata e scenari identificati |
+| P0-00 | ECS overview | Diagram of functions and boundaries | Architecture and interfaces reviewed |
+| P0-10 | Compressor and local controls | Assembly stations and connections | Map identified and boundary with 21-30 defined |
+| P0-20 | Air distribution by zone | Ducts, ports and callouts by position | Distinct occurrences and unambiguous geometry |
+| P0-30 | Cabin pressure control | Pressure tappings and valve circuit | Pressure references and software configuration |
+| P0-40 | Heat supply | Energy transfer to the air | Source allocated or integrated function justified |
+| P0-50 | Air conditioning pack | Pack stations and energy transfers | Common boundaries now, details after KNOT-EWTW-ECS-001 |
+| P0-60 | Zone temperature control | Map of sensors, signals and valves | Zone-to-channel table validated against the model |
+| P0-70 | Air treatment | Element position and orientation | Function selected and source of in-service criteria identified |
+| P0-80 | Coolant supply to equipment | Network boundaries and equipment served | Include only if allocated. Otherwise justify the exclusion |
+| P0-90 | Coordinated ECS operation | Modes, exchanges and shared dependencies | Integrated architecture allocated and scenarios identified |
 
-### Dalla funzione al contenuto pubblicabile
+### From function to publishable content
 
-Per la descrizione, legare funzione e interfaccia alla fonte di progetto. Per una procedura aggiungere il task analizzato, le risorse e i criteri autorizzati. Per i ricambi associare posizione, P/N ed eventuali sostituzioni approvate. Una figura deve identificare le occorrenze corrette.
+For a description, link the function and interface to the design source. For a procedure, add the analysed task, resources and authorised criteria. For spares, link the position, P/N and any approved replacements. Each illustration must identify the correct occurrences.
 
-**Controllo prima della redazione**  
-Verificare origine e stato di ogni valore. I limiti di progetto, i limiti di collaudo di produzione e le soglie in servizio hanno finalità diverse. Una modifica avvia il riesame delle voci interessate. L’eventuale rilascio richiede le approvazioni previste.
+**Check before authoring**
 
-## Esito dei controlli sintetici
+Check the origin and status of every value. Design limits, production acceptance limits and in-service thresholds serve different purposes. A change triggers review of the affected entries. Release requires the specified approvals.
 
-**Eseguiti con validate.py sui record di esempio inclusi nel pacchetto**
+## Synthetic check results
 
-Il validatore confronta SNS, baseline, oggetto e un campo discriminante per scheda. Per ogni caso verifica un record coerente, uno con campo alterato e uno con campo assente. I valori sono simboli di prova locali e non identificano hardware o dati di volo reali.
+**Results from validate.py using the sample records in the package**
 
-| ID | Campo confrontato | Valore atteso | Valore respinto | Esito¹ |
+The validator compares the SNS code, baseline, subject and one distinguishing field per sheet. For each case it checks a valid record, one with the field changed and one with the field missing. The values are local test symbols unrelated to actual hardware or flight data.
+
+| ID | Field compared | Expected value | Rejected value | Result¹ |
 | --- | --- | --- | --- | --- |
 | T00 | design_rev | R2 | R1 | 3 / 3 |
 | T10 | flow_basis | corrected | actual | 3 / 3 |
@@ -440,87 +467,88 @@ Il validatore confronta SNS, baseline, oggetto e un campo discriminante per sche
 | T80 | circuit_id | EQ-A | EQ-B | 3 / 3 |
 | T90 | software_image | BUILD-2 | BUILD-1 | 3 / 3 |
 
-¹ Tutti e 30 i confronti hanno dato l’esito previsto. Il caso aggiuntivo di propagazione raggiunge cinque nodi dipendenti e lascia invariato il controllo P0-20. I controlli non verificano la completezza del grafo reale, la fisica dell’ECS o la validità dei criteri.
+¹ All 30 comparisons produced the expected result. The additional propagation case reached five dependent nodes and left control P0-20 unchanged. These checks do not establish the completeness of the real graph, the physics of the ECS or the validity of the criteria.
 
-### Primo esperimento con strumenti reali
+### First experiment with actual tools
 
-1. Il responsabile del pack identifica una KNU con il punto documentato e il requisito sorgente. Il responsabile V&V registra il criterio e prepara un rapporto di prova simulato, distinto dalla previsione.
+1. The pack lead identifies a KNU with the documented point and source requirement. The V&V lead records the criterion and prepares a simulated test report separate from the prediction.
 
-2. Esportare dal modello e reimportare nell’ambiente ricevente. Variare solo il riferimento CP. Conservare file iniziali e finali, versioni degli strumenti, log e differenze. Ripetere lo scambio con una condizione fisica diversa a ID invariato.
+2. Export from the model and reimport into the receiving environment. Change only the CP reference. Keep the original and final files, tool versions, logs and differences. Repeat the exchange with a different physical condition under the same ID.
 
-3. Il responsabile pubblicazioni confronta le voci P0 attese con quelle segnalate. Chiudere il gap solo se il caso valido passa, i casi alterati sono rilevati e ogni impatto o esclusione è spiegabile. Registrare eventuali falsi positivi e negativi.
+3. The publications lead compares the expected P0 entries with those flagged. Close the gap only if the valid case passes, the changes are detected and each impact or exclusion can be explained. Record false positives and false negatives.
 
-**Stato dei 70 passaggi**  
-Tutti da verificare su scambio reale. Classificare ogni esito come preservato, perdita riprodotta, non conclusivo o non applicabile con motivazione. Separare limiti della norma, del profilo, dello strumento, dei dati e del processo.
+**Status of the 70 handoffs**
 
-## Requisiti e riferimenti ECS
+All require testing in an actual exchange. Classify each result as preserved, loss reproduced, inconclusive or not applicable with justification. Distinguish limitations of the standard, profile, tool, data and process.
 
-**A  /  Aeronavigabilità e criteri tecnici**
+## ECS requirements and references
 
-I paragrafi EASA sono una selezione per lo studio civile CS-25. I testi Easy Access di lavoro e la pagina dell’emendamento 28 non costituiscono una base concordata. Controllare edizioni, applicabilità e mezzi di rispondenza prima di ogni uso formale.
+**A  /  Airworthiness and technical criteria**
 
-**A01 · EASA • CS-25 Amendment 28** — Riferimento di confronto. Identificare emendamento applicabile, eventuali condizioni speciali e mezzi di rispondenza. [Fonte 1](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-25-amendment-28)
+The selected EASA paragraphs support the civil CS-25 study. The Easy Access working texts and the Amendment 28 page do not establish an agreed certification basis. Verify editions, applicability and means of compliance before formal use.
 
-**A02 · EASA • CS 25.831, .832, .833** — Testo di lavoro Easy Access, gennaio 2023. Ventilazione, qualità dell’aria, ozono e riscaldatori a combustione. [Fonte 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=28)
+**A01 · EASA • CS-25 Amendment 28** — Comparison baseline. Identify the applicable amendment, any special conditions and the means of compliance. [Source 1](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-25-amendment-28)
 
-**A03 · EASA • CS 25.841 e .843** — Cabina pressurizzata e prove. Per i carichi sull’involucro vedere anche 25.365, pagina web 16. [Fonte 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=29) · [Fonte 2](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=16)
+**A02 · EASA • CS 25.831, .832, .833** — Easy Access working text, January 2023. Ventilation, air quality, ozone and combustion heaters. [Source 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=28)
 
-**A04 · EASA • CS 25.859 e .863** — Protezione antincendio dei riscaldatori a combustione e rischi da fluidi infiammabili, secondo installazione. [Fonte 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=30)
+**A03 · EASA • CS 25.841 and .843** — Pressurised cabin and testing. For loads on the pressure shell, see also 25.365, web page 16. [Source 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=29) · [Source 2](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=16)
 
-**A05 · EASA • CS 25.1301 e .1309** — Funzione, installazione e sicurezza dei sistemi. Le revisioni dei metodi accettabili vanno concordate. [Fonte 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=41)
+**A04 · EASA • CS 25.859 and .863** — Combustion heater fire protection and flammable fluid hazards, as applicable to the installation. [Source 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=30)
 
-**A06 · EASA • CS 25.1436 e .1438** — Esaminare sorgente e regime pneumatico per singolo tratto. Rileggere la materia sulla base di certificazione scelta. [Fonte 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=46)
+**A05 · EASA • CS 25.1301 and .1309** — System function, installation and safety. Agree on the applicable revisions of acceptable means of compliance. [Source 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=41)
 
-**A07 · EASA • CS 25.1529 e Appendix H** — Istruzioni per il mantenimento dell’aeronavigabilità (ICA). Verificare anche la pertinenza dei requisiti sul cablaggio. [Fonte 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=68)
+**A06 · EASA • CS 25.1436 and .1438** — Examine the source and pneumatic operating conditions for each section. Reassess the provisions against the selected certification basis. [Source 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=46)
 
-**A08 · EASA • Part 21, 21.A.20, .31, .33** — Dimostrazione, definizione di tipo e articolo di prova. Easy Access, luglio 2024. Vedere anche 21.A.7 per le ICA. [Fonte 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-initial-airworthiness-and?page=9) · [Fonte 2](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-initial-airworthiness-and?page=8)
+**A07 · EASA • CS 25.1529 and Appendix H** — Instructions for Continued Airworthiness (ICA). Also check which wiring requirements apply. [Source 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=68)
 
-**A09 · EASA • Part 21, 21.A.165** — Obblighi del titolare dell’approvazione di produzione, se pertinente. Distinguere la conformità di produzione dal test di sviluppo. [Fonte 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-initial-airworthiness-and?page=13)
+**A08 · EASA • Part 21, 21.A.20, .31, .33** — Demonstration of compliance, type design and test article. Easy Access, July 2024. See also 21.A.7 for ICA. [Source 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-initial-airworthiness-and?page=9) · [Source 2](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-initial-airworthiness-and?page=8)
 
-**A10 · SAE ARP85G • ECS per velivoli subsonici** — Criteri di progetto e condizioni ambientali. Comprende più cicli di raffreddamento e il trattamento dell’aria. [Fonte 1](https://doi.org/10.4271/ARP85G)
+**A09 · EASA • Part 21, 21.A.165** — Obligations of the production organisation approval holder, where applicable. Distinguish production conformity from development testing. [Source 1](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-initial-airworthiness-and?page=13)
 
-**A11 · SAE ARP217D • Prove ECS installato** — Criteri di prova a terra e in volo. Usare per pianificare la verifica di sistema oltre al collaudo di unità. [Fonte 1](https://doi.org/10.4271/ARP217D)
+**A10 · SAE ARP85G • ECS for subsonic aircraft** — Design criteria and environmental conditions. Covers several cooling cycles and air treatment. [Source 1](https://doi.org/10.4271/ARP85G)
 
-**A12 · SAE ARP1270C • Pressurizzazione** — Prestazione e verifica del controllo di pressione cabina. Riferimento specialistico per 21-30. [Fonte 1](https://doi.org/10.4271/ARP1270C)
+**A11 · SAE ARP217D • Installed ECS tests** — Ground and flight test criteria. Use to plan system verification in addition to unit acceptance testing. [Source 1](https://doi.org/10.4271/ARP217D)
 
-**A13 · SAE ARP987B • Umidità e avionica** — Condensa e umidità nel raffreddamento avionico. Rinvio tra 21-20, 21-70 e funzione integrata. [Fonte 1](https://doi.org/10.4271/ARP987B)
+**A12 · SAE ARP1270C • Pressurisation** — Performance and verification of cabin pressure control. Specialist reference for 21-30. [Source 1](https://doi.org/10.4271/ARP1270C)
 
-**A14 · SAE AIR1811A / AIR4766 • Rapporti informativi** — Rispettivamente raffreddamento a liquido e qualità percepita dell’aria. Nessun criterio di accettazione importato. [Fonte 1](https://doi.org/10.4271/AIR1811A) · [Fonte 2](https://doi.org/10.4271/AIR4766)
+**A13 · SAE ARP987B • Humidity and avionics** — Condensation and humidity in avionics cooling. Cross-reference 21-20, 21-70 and the integrated function. [Source 1](https://doi.org/10.4271/ARP987B)
 
-Le SAE ARP sono raccomandazioni tecniche. Gli AIR forniscono informazioni di contesto. La selezione delle prove e i criteri di accettazione restano di competenza del programma.
+**A14 · SAE AIR1811A / AIR4766 • Information reports** — Liquid cooling and perceived air quality respectively. No acceptance criteria have been imported. [Source 1](https://doi.org/10.4271/AIR1811A) · [Source 2](https://doi.org/10.4271/AIR4766)
 
-## Standard e dati di scambio
+SAE ARPs provide recommended engineering practices. AIRs provide background information. The programme remains responsible for test selection and acceptance criteria.
 
-**B  /  Sviluppo, modelli, produzione e supporto**
+## Standards and exchange data
 
-Le schede pubbliche confermano lo scopo dei riferimenti. La mappa dei campi, le edizioni di programma e le regole di scambio sono ancora da concordare. Il registro non attesta un audit integrale delle norme a pagamento.
+**B  /  Development, models, production and support**
 
-**B01 · SAE ARP4754B / ARP4761A** — Sviluppo di velivoli e sistemi, analisi di sicurezza. Edizioni proposte per lo studio. Accettabilità da verificare. [Fonte 1](https://doi.org/10.4271/ARP4754B) · [Fonte 2](https://doi.org/10.4271/ARP4761A)
+The public summaries confirm the scope of each reference. Field mappings, programme editions and exchange rules still require agreement. This register does not claim a full audit of standards available for purchase.
 
-**B02 · RTCA DO-160 / DO-178C** — Condizioni ambientali degli apparati e assurance software di bordo. Definire categorie e perimetro per installazione. [Fonte 1](https://www.rtca.org/do-160/) · [Fonte 2](https://www.rtca.org/do-178/)
+**B01 · SAE ARP4754B / ARP4761A** — Aircraft and system development, safety assessment. The editions proposed for this study remain subject to acceptance. [Source 1](https://doi.org/10.4271/ARP4754B) · [Source 2](https://doi.org/10.4271/ARP4761A)
 
-**B03 · RTCA SC-243 • DO-254 / ED-80** — Contesto per l’hardware elettronico di bordo. Il documento del comitato serve a orientarsi, non sostituisce la norma. [Fonte 1](https://www.rtca.org/wp-content/uploads/2026/03/SC-243-TOR-Rev-3-Approved-2026-03-10.pdf)
+**B02 · RTCA DO-160 / DO-178C** — Equipment environmental conditions and airborne software assurance. Define categories and scope for each installation. [Source 1](https://www.rtca.org/do-160/) · [Source 2](https://www.rtca.org/do-178/)
 
-**B04 · OMG ReqIF 1.2** — Scambio strutturato di requisiti, relazioni e attributi. Il profilo di scambio è da definire per progetto. [Fonte 1](https://www.omg.org/spec/ReqIF/1.2)
+**B03 · RTCA SC-243 • DO-254 / ED-80** — Context for airborne electronic hardware. The committee document provides background only. Consult the standard for the applicable provisions. [Source 1](https://www.rtca.org/wp-content/uploads/2026/03/SC-243-TOR-Rev-3-Approved-2026-03-10.pdf)
 
-**B05 · OMG SysML 2.0 / Systems Modeling API 1.0** — Funzioni, interfacce e casi di analisi. Interrogazione e scambio dei modelli dove i connettori li supportano. [Fonte 1](https://www.omg.org/spec/SysML/2.0) · [Fonte 2](https://www.omg.org/spec/SystemsModelingAPI/1.0)
+**B04 · OMG ReqIF 1.2** — Structured exchange of requirements, relationships and attributes. Define the exchange profile for each project. [Source 1](https://www.omg.org/spec/ReqIF/1.2)
 
-**B06 · ISO 10303-242:2025 • STEP AP242** — Struttura di prodotto, geometria e informazioni di fabbricazione. Verificare il sottoinsieme conservato dal traduttore. [Fonte 1](https://www.iso.org/standard/84300.html)
+**B05 · OMG SysML 2.0 / Systems Modeling API 1.0** — Functions, interfaces and analysis cases. Model queries and exchange where the connectors support them. [Source 1](https://www.omg.org/spec/SysML/2.0) · [Source 2](https://www.omg.org/spec/SystemsModelingAPI/1.0)
 
-**B07 · ISO 10303-243:2021 • MoSSEC** — Contesto degli studi, decisioni e simulazioni. Conservare separatamente dati numerici e formati di esecuzione. [Fonte 1](https://www.iso.org/standard/72491.html)
+**B06 · ISO 10303-242:2025 • STEP AP242** — Product structure, geometry and manufacturing information. Check which subset the converter preserves. [Source 1](https://www.iso.org/standard/84300.html)
 
-**B08 · Modelica Association • FMI 3.0.2** — Scambio e co-simulazione di modelli dinamici. Profilo candidato da provare fra gli strumenti selezionati. [Fonte 1](https://fmi-standard.org/news/2024-11-27-fmi-2.0.5-and-3.0.2/)
+**B07 · ISO 10303-243:2021 • MoSSEC** — Context for studies, decisions and simulations. Retain numerical data and executable formats separately. [Source 1](https://www.iso.org/standard/72491.html)
 
-**B09 · ISO 23952:2020 • QIF** — Qualità di fabbricazione e metrologia dimensionale. Per le misure funzionali occorre un contratto dedicato. [Fonte 1](https://www.iso.org/standard/77461.html)
+**B08 · Modelica Association • FMI 3.0.2** — Exchange and co-simulation of dynamic models. Test the proposed profile between the selected tools. [Source 1](https://fmi-standard.org/news/2024-11-27-fmi-2.0.5-and-3.0.2/)
 
-**B10 · ISO 10303-239:2024 • PLCS** — Supporto lungo il ciclo di vita, struttura e configurazione. Valutare il profilo per gli oggetti installati. [Fonte 1](https://www.iso.org/standard/78832.html)
+**B09 · ISO 23952:2020 • QIF** — Manufacturing quality and dimensional metrology. Functional measurements require a dedicated contract. [Source 1](https://www.iso.org/standard/77461.html)
 
-**B11 · AIA • S-Series e supporto al model-based engineering** — Quadro delle relazioni tra S3000L, S4000P, S2000M e S1000D. Per lo scambio servono le specifiche adottate. [Fonte 1](https://www.aia-aerospace.org/wp-content/uploads/AIA-S-Series-Support-for-MBE-White-Paper-1.pdf)
+**B10 · ISO 10303-239:2024 • PLCS** — Lifecycle support, structure and configuration. Assess the profile for installed items. [Source 1](https://www.iso.org/standard/78832.html)
 
-**B12 · S1000D • Issue 6, pacchetto ufficiale** — Riferimento candidato per schemi, BREX di base ed esempi SNS. Fissare issue, patch e regole applicabili prima dei DM. [Fonte 1](https://users.s1000d.org/ProductDescription.aspx?ProductID=35)
+**B11 · AIA • S-Series and support for model-based engineering** — Overview of relationships between S3000L, S4000P, S2000M and S1000D. Use the adopted specifications for the exchange. [Source 1](https://www.aia-aerospace.org/wp-content/uploads/AIA-S-Series-Support-for-MBE-White-Paper-1.pdf)
 
-**B13 · IEC 81355-1:2024 • ICC** — Classificazione dei contenitori per genere di informazione. Nessuna assegnazione ICC senza riesame delle tabelle. [Fonte 1](https://webstore.iec.ch/en/publication/68281)
+**B12 · S1000D • Issue 6, official package** — Candidate reference for schemas, Default BREX and SNS examples. Set the applicable issue, patch and rules before creating DMs. [Source 1](https://users.s1000d.org/ProductDescription.aspx?ProductID=35)
 
-**B14 · ISO/IEC 18670:2025 • SWHID** — Identità intrinseca di artefatti software. Da integrare con registrazioni di build, caricamento e verifica. [Fonte 1](https://www.iso.org/standard/89985.html)
+**B13 · IEC 81355-1:2024 • ICC** — Classification of information containers by information kind. Review the tables before assigning an ICC. [Source 1](https://webstore.iec.ch/en/publication/68281)
 
-Fonti di perimetro • Table 4, System 21 – Environmental control, estratto fornito per questo dossier. LC-A_Configurazione-di-base_SSOT-PUB.md, proposta Q+ATLANTIDE del 14 dicembre 2026. Data di compilazione 16 dicembre 2026.
+**B14 · ISO/IEC 18670:2025 • SWHID** — Intrinsic identity of software artefacts. Supplement with build, loading and verification records. [Source 1](https://www.iso.org/standard/89985.html)
+
+Scope sources • Table 4, System 21 — Environmental control, extract supplied for this dossier. LC-A_Configurazione-di-base_SSOT-PUB.md, Q+ATLANTIDE proposal of 14 December 2026. Compiled on 16 December 2026.

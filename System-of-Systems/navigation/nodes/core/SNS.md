@@ -1,17 +1,17 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
 # SNS
 
 `core/SNS`
 
-L’SNS offre una classificazione di sistemi e funzioni. L’installazione richiede un’identità separata.
+The SNS classifies systems and functions. Each installation requires a separate identity.
 
-La stessa funzione può coinvolgere più componenti. Un componente può contribuire a più funzioni. Ogni programma dichiara lo schema di classificazione, le edizioni adottate e le sue estensioni locali.
+A function may involve several components, and a component may perform several functions. Each programme specifies the classification scheme, the editions it adopts and any local extensions.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → contribuisce al codice → [Data Module Code](DMC.md) · `DMC`
+- This node → forms part of → [Data Module Code](DMC.md) · `DMC`
 
-## In ingresso
+## Incoming relationships
 
-- [S1000D](S1000D.md) → classifica → Qui · `S1000D`
+- [S1000D](S1000D.md) → classifies systems using → This node · `S1000D`

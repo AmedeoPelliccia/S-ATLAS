@@ -1,13 +1,13 @@
-[System of Systems](../../README.md) · [Fonte](../../../readme.md)
+[System of Systems](../../README.md) · [Source](../../../readme.md)
 
 # System of Systems
 
 `core/GUIDE`
 
-Documento di riferimento · Inglese
+Reference document · English
 
-[Apri il documento integrale](../../../readme.md)
+[Open the full document](../../../readme.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → descrive → [S-ATLAS](../core/S-ATLAS.md) · `S-ATLAS`
+- This node → describes → [S-ATLAS](../core/S-ATLAS.md) · `S-ATLAS`

@@ -1,18 +1,18 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../specs/ALM_BUILD_ORIENTATION.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../specs/ALM_BUILD_ORIENTATION.md)
 
-# Orientamento di costruzione
+# Build orientation
 
 `AMPEL360/ALM`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../specs/ALM_BUILD_ORIENTATION.md)
+[Open the full document](../../../specs/ALM_BUILD_ORIENTATION.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → riguarda → [Produzione](../../../../../System-of-Systems/navigation/nodes/core/PRODUCTION.md) · `PRODUCTION`
+- This node → relates to → [Production](../../../../../System-of-Systems/navigation/nodes/core/PRODUCTION.md) · `PRODUCTION`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
-- [Ottimizzazione e sostenibilità](MDO.md) → esplora → Qui · `MDO`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`
+- [Optimisation and sustainability](MDO.md) → explores → This node · `MDO`

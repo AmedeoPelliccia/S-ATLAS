@@ -1,14 +1,14 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/output/engineering/CUSTOM_STACK-L.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/output/engineering/CUSTOM_STACK-L.json)
 
-# Risposta in frequenza · CUSTOM · STACK-L
+# Frequency response · CUSTOM · STACK-L
 
 `AMPEL360/VIB-CUSTOM-STACK-L`
 
-Picco maggiorato 0.201951 m/s² a 45 Hz. Margine +0.048049 m/s².
+Adjusted peak 0.201951 m/s² at 45 Hz. Margin +0.048049 m/s².
 
-0 superamenti su 31 frequenze al punto `FLOOR-P01-Z`. Accelerazioni e margini in m/s².
+0 exceedances across 31 frequencies at `FLOOR-P01-Z`. Accelerations and margins are in m/s².
 
-| Hz | RMS | Maggiorata | Margine | Esito |
+| Hz | RMS | Adjusted | Margin | Result |
 | --- | --- | --- | --- | --- |
 | 45 | 0.183592 | 0.201951 | +0.048049 | PASS |
 | 46 | 0.182556 | 0.200812 | +0.049188 | PASS |
@@ -42,12 +42,12 @@ Picco maggiorato 0.201951 m/s² a 45 Hz. Margine +0.048049 m/s².
 | 74 | 0.057236 | 0.062960 | +0.187040 | PASS |
 | 75 | 0.054670 | 0.060137 | +0.189863 | PASS |
 
-## In uscita
+## Outgoing relationships
 
-- Qui → verifica → [Requisito di comfort al pavimento](REQ-COMF-21-50-001.md) · `REQ-COMF-21-50-001`
-- Qui → usa → [Modello dinamico a due gradi di libertà](VIB-2DOF-21-50.md) · `VIB-2DOF-21-50`
-- Qui → simula → [CUSTOM · Interfaccia CAB-ISO](OPT-CUSTOM.md) · `OPT-CUSTOM`
+- This node → checks → [Floor vibration comfort requirement](REQ-COMF-21-50-001.md) · `REQ-COMF-21-50-001`
+- This node → uses → [Dynamic model with two degrees of freedom](VIB-2DOF-21-50.md) · `VIB-2DOF-21-50`
+- This node → simulates → [CUSTOM · Interface CAB-ISO](OPT-CUSTOM.md) · `OPT-CUSTOM`
 
-## In ingresso
+## Incoming relationships
 
-- [CUSTOM · STACK-L · PASS](../event/X21-010.md) → registra → Qui · `X21-010`
+- [CUSTOM · STACK-L · PASS](../event/X21-010.md) → records → This node · `X21-010`

@@ -1,18 +1,18 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Calcolo
+# Engineering analysis
 
 `core/ANALYSIS`
 
-La risposta dipende dalla definizione del candidato e dal contesto fisico.
+The response depends on the candidate design and its physical context.
 
-Conservare il modello, le ipotesi, i carichi, i dati dei materiali, la versione del solutore, i risultati e le unità. Prima del riuso occorre verificare la compatibilità con il nuovo scopo.
+Retain the model, assumptions, loads, material data, solver version, results and units. Before reusing the analysis, check that it is suitable for the new purpose.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → fornisce risposte → [Verifica e validazione](VV.md) · `VV`
-- Qui → rende tracciabile → [CLDB](CLDB.md) · `CLDB`
+- This node → provides responses for → [Verification and validation](VV.md) · `VV`
+- This node → is traceable through → [CLDB](CLDB.md) · `CLDB`
 
-## In ingresso
+## Incoming relationships
 
-- [Definizione del prodotto](DESIGN.md) → alimenta → Qui · `DESIGN`
+- [Product definition](DESIGN.md) → provides inputs to → This node · `DESIGN`

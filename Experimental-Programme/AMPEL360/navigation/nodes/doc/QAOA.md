@@ -1,18 +1,18 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../experiments/21-50-qaoa/README.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../experiments/21-50-qaoa/README.md)
 
-# QAOA e confronto classico
+# QAOA and classical optimisation
 
 `AMPEL360/QAOA`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../experiments/21-50-qaoa/README.md)
+[Open the full document](../../../experiments/21-50-qaoa/README.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → esplora → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → explores → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
-- [Staffa del pack](../report/REPORT-AGES.md) → confronta → Qui · `REPORT-AGES`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`
+- [Cooling pack bracket](../report/REPORT-AGES.md) → compares → This node · `REPORT-AGES`

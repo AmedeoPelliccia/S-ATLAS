@@ -1,21 +1,21 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../docs/REPORTS.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../docs/REPORTS.md)
 
-# Rapporti tecnici
+# Technical reports
 
 `AMPEL360/REPORTS`
 
-Cinque studi sintetici, con grafici, prove e riferimenti.
+Five studies using synthetic data, with charts, tests and references.
 
-[Apri il documento integrale](../../../docs/REPORTS.md)
+[Open the full document](../../../docs/REPORTS.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → include → [Environmental Control](../report/REPORT-ECS.md) · `REPORT-ECS`
-- Qui → include → [Staffa del pack](../report/REPORT-AGES.md) · `REPORT-AGES`
-- Qui → include → [Schema e validazione CLDB](../report/REPORT-CLDB.md) · `REPORT-CLDB`
-- Qui → include → [Una staffa scartata torna in valutazione](../report/REPORT-X21.md) · `REPORT-X21`
-- Qui → include → [Quando una staffa torna in gioco](../report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`
+- This node → includes → [Environmental Control](../report/REPORT-ECS.md) · `REPORT-ECS`
+- This node → includes → [Cooling pack bracket](../report/REPORT-AGES.md) · `REPORT-AGES`
+- This node → includes → [CLDB schema and validation](../report/REPORT-CLDB.md) · `REPORT-CLDB`
+- This node → includes → [Reassessing a rejected bracket](../report/REPORT-X21.md) · `REPORT-X21`
+- This node → includes → [When to reconsider a bracket](../report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`
 
-## In ingresso
+## Incoming relationships
 
-- [AMPEL360](../programme/AMPEL360.md) → raccoglie → Qui · `AMPEL360`
+- [AMPEL360](../programme/AMPEL360.md) → collects → This node · `AMPEL360`

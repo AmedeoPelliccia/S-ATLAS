@@ -1,13 +1,13 @@
-[System of Systems](../../README.md) · [Fonte](../../../docs/ARCHITECTURE.md)
+[System of Systems](../../README.md) · [Source](../../../docs/ARCHITECTURE.md)
 
-# Architettura di riferimento
+# Reference architecture
 
 `core/ARCHITECTURE`
 
-Documento di riferimento · Inglese
+Reference document · English
 
-[Apri il documento integrale](../../../docs/ARCHITECTURE.md)
+[Open the full document](../../../docs/ARCHITECTURE.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → descrive → [Filo digitale](../core/THREAD.md) · `THREAD`
+- This node → describes → [Digital thread](../core/THREAD.md) · `THREAD`

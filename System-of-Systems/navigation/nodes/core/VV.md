@@ -1,19 +1,19 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Verifica e validazione
+# Verification and validation
 
 `core/VV`
 
-Per ripetere una verifica occorrono il requisito, il modello o l’articolo, le condizioni, le misure e l’esito.
+To repeat a verification, record the requirement, model or test article, conditions, measurements and outcome.
 
-Verificare il rispetto dei criteri e accertare con chi utilizza il sistema che il risultato sia adeguato allo scopo. Condizioni mancanti o non confrontabili lasciano aperta la conclusione.
+Check that the criteria are met and confirm with system users that the result serves the intended purpose. Leave the conclusion open if the conditions are missing or cannot be compared.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → documenta → [Evidenze](EVIDENCE.md) · `EVIDENCE`
+- This node → documents → [Evidence](EVIDENCE.md) · `EVIDENCE`
 
-## In ingresso
+## Incoming relationships
 
-- [Produzione](PRODUCTION.md) → fornisce l’articolo → Qui · `PRODUCTION`
-- [Requisito](REQ.md) → definisce il criterio → Qui · `REQ`
-- [Calcolo](ANALYSIS.md) → fornisce risposte → Qui · `ANALYSIS`
+- [Production](PRODUCTION.md) → supplies the test article for → This node · `PRODUCTION`
+- [Requirement](REQ.md) → defines the criterion for → This node · `REQ`
+- [Engineering analysis](ANALYSIS.md) → provides responses for → This node · `ANALYSIS`

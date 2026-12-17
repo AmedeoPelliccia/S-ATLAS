@@ -1,50 +1,50 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/cldb/reports/assessments.csv)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/cldb/reports/assessments.csv)
 
-# Staffa 953 · G1
+# Bracket 953 · G1
 
 `AMPEL360/LAYOUT-953`
 
-A dominata · B dominata · C dominata
+A dominated · B dominated · C dominated
 
-### Geometria G1
+### G1 layout
 
-`1001110111` da R01 a R10. Nervature presenti: R01, R04, R05, R06, R08, R09, R10. Massa **165,479 g**. Indice di costo **206,434**.
+`1001110111` from R01 to R10. Ribs present · R01, R04, R05, R06, R08, R09, R10. Mass **165.479 g**. Cost index **206.434**.
 
-### Risposte e giudizi
+### Responses and assessments
 
-| Caso | Esito | Freccia (mm) | Margine (mm) | Tensione (MPa) | Varchi ostruiti | Vincoli violati |
+| Case | Result | Tip deflection (mm) | Margin (mm) | Nominal stress (MPa) | Blocked openings | Violated constraints |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | Dominata | 0,43634899 | 0,11365101 | 88,83696 | 0 | — |
-| B | Dominata | 0,43634899 | 0,21365101 | 88,83696 | 0 | — |
-| C | Dominata | 0,50180134 | 0,04819866 | 102,16251 | 0 | — |
+| A | Dominated | 0.43634899 | 0.11365101 | 88.83696 | 0 | — |
+| B | Dominated | 0.43634899 | 0.21365101 | 88.83696 | 0 | — |
+| C | Dominated | 0.50180134 | 0.04819866 | 102.16251 | 0 | — |
 
-Il margine è il limite di freccia meno la risposta. B cambia la soglia di A. C aumenta i carichi di A del 15%. Studio statico sintetico, senza approvazione di prodotto.
+The margin is the deflection limit minus the calculated tip deflection. B revises the limit used in A. C increases the loads in A by 15%. This synthetic static study confers no product approval.
 
-### Carichi proporzionali
+### Proportional loading
 
-**Fronte di Pareto** · Nessun intervallo. Dominatori in A: 70. La 921 resta dominante finché la candidata è ammissibile nel dominio. L’intervallo vale per λ da 1 a 1,15, con i vincoli di A. Gli estremi tra parentesi quadre sono inclusi.
+**Pareto interval** · No interval. Number of layouts that dominate this candidate in A · 70. Layout 921 dominates this candidate wherever the candidate is feasible in the study range. The interval applies to load factors λ from 1 to 1.15 under the constraints of A. Square brackets indicate inclusive bounds.
 
-### Impronte SHA-256 delle risposte
+### SHA-256 hashes of the responses
 
-- A e B · `38dddb5023b3844596f68e4661b3bbc574681535114d622f318b142abc5aba26`
+- A and B · `38dddb5023b3844596f68e4661b3bbc574681535114d622f318b142abc5aba26`
 - C · `01ee1cd351b2ec57f6e6fe15059e59c9dbbd2e3b867243df8e85fed54e040b6c`
 
-## In uscita
+## Outgoing relationships
 
-- Qui → appartiene a → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
-- Qui → ha come ultimo dominatore → [Staffa 921 · G1](LAYOUT-921.md) · `LAYOUT-921`
+- This node → belongs to → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → has as its last dominating layout → [Bracket 921 · G1](LAYOUT-921.md) · `LAYOUT-921`
 
-## In ingresso
+## Incoming relationships
 
-- [Staffa 379 · G1](LAYOUT-379.md) → ha come ultimo dominatore → Qui · `LAYOUT-379`
-- [Staffa 439 · G1](LAYOUT-439.md) → ha come ultimo dominatore → Qui · `LAYOUT-439`
-- [Staffa 443 · G1](LAYOUT-443.md) → ha come ultimo dominatore → Qui · `LAYOUT-443`
-- [Staffa 631 · G1](LAYOUT-631.md) → ha come ultimo dominatore → Qui · `LAYOUT-631`
-- [Staffa 635 · G1](LAYOUT-635.md) → ha come ultimo dominatore → Qui · `LAYOUT-635`
-- [Staffa 695 · G1](LAYOUT-695.md) → ha come ultimo dominatore → Qui · `LAYOUT-695`
-- [Staffa 887 · G1](LAYOUT-887.md) → ha come ultimo dominatore → Qui · `LAYOUT-887`
-- [Staffa 891 · G1](LAYOUT-891.md) → ha come ultimo dominatore → Qui · `LAYOUT-891`
-- [Staffa 923 · G1](LAYOUT-923.md) → ha come ultimo dominatore → Qui · `LAYOUT-923`
-- [Staffa 935 · G1](LAYOUT-935.md) → ha come ultimo dominatore → Qui · `LAYOUT-935`
-- [Staffa 951 · G1](LAYOUT-951.md) → ha come ultimo dominatore → Qui · `LAYOUT-951`
-- [Staffa 955 · G1](LAYOUT-955.md) → ha come ultimo dominatore → Qui · `LAYOUT-955`
+- [Bracket 379 · G1](LAYOUT-379.md) → has as its last dominating layout → This node · `LAYOUT-379`
+- [Bracket 439 · G1](LAYOUT-439.md) → has as its last dominating layout → This node · `LAYOUT-439`
+- [Bracket 443 · G1](LAYOUT-443.md) → has as its last dominating layout → This node · `LAYOUT-443`
+- [Bracket 631 · G1](LAYOUT-631.md) → has as its last dominating layout → This node · `LAYOUT-631`
+- [Bracket 635 · G1](LAYOUT-635.md) → has as its last dominating layout → This node · `LAYOUT-635`
+- [Bracket 695 · G1](LAYOUT-695.md) → has as its last dominating layout → This node · `LAYOUT-695`
+- [Bracket 887 · G1](LAYOUT-887.md) → has as its last dominating layout → This node · `LAYOUT-887`
+- [Bracket 891 · G1](LAYOUT-891.md) → has as its last dominating layout → This node · `LAYOUT-891`
+- [Bracket 923 · G1](LAYOUT-923.md) → has as its last dominating layout → This node · `LAYOUT-923`
+- [Bracket 935 · G1](LAYOUT-935.md) → has as its last dominating layout → This node · `LAYOUT-935`
+- [Bracket 951 · G1](LAYOUT-951.md) → has as its last dominating layout → This node · `LAYOUT-951`
+- [Bracket 955 · G1](LAYOUT-955.md) → has as its last dominating layout → This node · `LAYOUT-955`

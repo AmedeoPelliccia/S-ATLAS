@@ -1,6 +1,6 @@
 # 21-50 · Cooling pack bracket search
 
-[Back to the implementation](../../README.md) · [Full study in Italian](../../docs/S-ATLAS_21-50_AGES.md) · [Download the experiment and evidence](../../S-ATLAS_21-50_AGES.zip)
+[Back to the implementation](../../README.md) · [Full study](../../docs/S-ATLAS_21-50_AGES.md) · [Download the experiment and evidence](../../S-ATLAS_21-50_AGES.zip)
 
 **AGES-21-50-001 · Synthetic design study.** With 320 proposals per run, simulated annealing recovered all 19 reference trade-offs in 20 of 20 runs. A CPU simulation of the Quantum Approximate Optimization Algorithm (QAOA) did so in 18 of 20 runs. The [humidity experiment](../21-50-neural-humidity/README.md) separately studies electrical demand.
 

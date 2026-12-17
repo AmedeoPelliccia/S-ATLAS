@@ -1,18 +1,18 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/sources/stress_STD.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/sources/stress_STD.json)
 
-# Destinatario dei carichi · STD
+# Load receiver · STD
 
 `AMPEL360/SIM-STRESS-2150-A`
 
 SUP-I → FRM-2150-01 · TRANSFERS_LOAD_TO
 
-Fonte `STRESS`, stazione `PACK-01`. Relazione diretta tra `PACK-01-SUPPORT-A` e `PACK-01-FRAME-A`.
+Source `STRESS`, station `PACK-01`. Direct relationship between `PACK-01-SUPPORT-A` and `PACK-01-FRAME-A`.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → riguarda → [SUP-I · STD](SUP-I.md) · `SUP-I`
-- Qui → individua → [FRM-2150-01 · STD](FRM-2150-01.md) · `FRM-2150-01`
+- This node → concerns → [SUP-I · STD](SUP-I.md) · `SUP-I`
+- This node → identifies → [FRM-2150-01 · STD](FRM-2150-01.md) · `FRM-2150-01`
 
-## In ingresso
+## Incoming relationships
 
-- [Percorso dei carichi · STD](PATH-STD.md) → si basa su → Qui · `PATH-STD`
+- [Load path · STD](PATH-STD.md) → relies on → This node · `PATH-STD`

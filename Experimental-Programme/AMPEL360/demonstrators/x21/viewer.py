@@ -1,4 +1,4 @@
-"""Build the offline Italian X21 NHA viewer from retained project evidence."""
+"""Build the offline English X21 NHA viewer from retained project evidence."""
 from hashlib import sha256
 from html import escape as h
 from html.parser import HTMLParser
@@ -51,7 +51,7 @@ for series in ("STD","CUSTOM"):
     check(all(index["applicable_descriptive_dms"][sn]==index["applicable_descriptive_dms"][msns[0]] for sn in msns), "applicability split")
 
 def fmt(n,d=3,sign=False):
-    return format(n, ("+" if sign else "")+"."+str(d)+"f").replace(".",",").replace("-","−")
+    return format(n, ("+" if sign else "")+"."+str(d)+"f").replace("-","−")
 
 def ref(key):
     return f'<a class="ref" href="#{key}">{key}</a>'
@@ -204,21 +204,21 @@ def path_panel(series):
     def relation(pred,question,obj):
         return f"""<div class="relation"><dt><code>{pred}</code><small>{question}</small><small class="provenance">{h(path[pred.lower()])}</small></dt>
         <dd><b lang="en">{h(obj['name'])}</b>
-        <small>{h(obj['id'])} · rev. {h(str(obj['revision']))}<br>Posizione {h(str(obj['occurrence']))}</small></dd></div>"""
-    title="La NHA riceve i carichi" if same else "I carichi passano alla traversa"
-    decision="NHA ammessa" if same else "Indicare il ricevente"
+        <small>{h(obj['id'])} · rev. {h(str(obj['revision']))}<br>Occurrence {h(str(obj['occurrence']))}</small></dd></div>"""
+    title="The NHA receives the loads" if same else "The crossbeam receives the loads"
+    decision="Use NHA" if same else "Name the load receiver"
     return f"""<article class="case path{'' if same else ' different'}">
-    <div class="tag">Caso {variant} &nbsp; / &nbsp; {series} &nbsp; · &nbsp; MSN {' · '.join(msns)}</div>
+    <div class="tag">Case {variant} &nbsp; / &nbsp; {series} &nbsp; · &nbsp; MSN {' · '.join(msns)}</div>
     <h3>{title}</h3>
-    <p class="context">Supporto <b>{h(subject['id'])}</b> · rev. {h(str(subject['revision']))} · posizione {h(str(subject['occurrence']))}</p>
-    <dl>{relation('PART_OF','Qual è l’assieme superiore?',nha)}
-    {relation('TRANSFERS_LOAD_TO','Chi riceve i carichi?',receiver)}</dl>
+    <p class="context">Support <b>{h(subject['id'])}</b> · rev. {h(str(subject['revision']))} · occurrence {h(str(subject['occurrence']))}</p>
+    <dl>{relation('PART_OF','What is the next higher assembly?',nha)}
+    {relation('TRANSFERS_LOAD_TO','What receives the loads?',receiver)}</dl>
     <div class="quote"><div class="tag">DM 21-50 &nbsp; / &nbsp; {decision}</div>
     <blockquote lang="en">{h(' '.join(sentences))}</blockquote></div>
     <div class="shortcut">
-    <a class="first" href="#dm-{variant}">Apri XML {variant}</a>
-    <a href="#{draft['id']}">Richiesta {draft['id']}</a>
-    <a href="#{ack['id']}">Ricevuta {ack['id']}</a></div>
+    <a class="first" href="#dm-{variant}">Open XML {variant}</a>
+    <a href="#{draft['id']}">Request {draft['id']}</a>
+    <a href="#{ack['id']}">Receipt {ack['id']}</a></div>
     </article>"""
 
 
@@ -237,12 +237,12 @@ def control():
     sentence=draft['payload']['load_path']['sentences'][0]
     current=(OUT/'csdb'/'current'/rejected['file']).read_bytes()
     check(current.count(sentence.encode())==1 and sha256(current.replace(sentence.encode(), rejected['sentence'].encode())).hexdigest()==rejected['sha256'], 'negative control mismatch')
-    return f"""<details class="negative-test"><summary><b>Prova di controllo</b> · Una frase errata può superare la verifica XML?</summary>
+    return f"""<details class="negative-test"><summary><b>Negative control</b> · Can incorrect wording pass XML validation?</summary>
     <div class="inset">
-    <p>In una copia di prova del modulo CUSTOM abbiamo sostituito la traversa con l’assieme superiore.</p>
-    <p class="txt"><b class="negative">Frase respinta</b> &nbsp; <q lang="en">{h(rejected['sentence'])}</q></p>
-    <p>La copia supera lo schema XSD e i controlli strutturali del BREX di default eseguiti. La verifica semantica di S-ATLAS la respinge perché il destinatario dei carichi è la traversa del pavimento. La copia resta fuori dalla CSDB.</p>
-    <p class="txt"><a href="#dm-B">Leggi la frase corretta nel modulo B</a></p>
+    <p>In a test copy of the CUSTOM module we replaced the reference to the floor crossbeam with a reference to the next higher assembly.</p>
+    <p class="txt"><b class="negative">Rejected sentence</b> &nbsp; <q lang="en">{h(rejected['sentence'])}</q></p>
+    <p>The copy passes XSD validation and the structural checks applied from the default BREX. The S-ATLAS semantic check rejects it because the cabin floor crossbeam receives the loads. The test copy stays outside the CSDB.</p>
+    <p class="txt"><a href="#dm-B">Read the correct statement in module B</a></p>
     </div></details>"""
 
 def series_panel(key):
@@ -254,32 +254,32 @@ def series_panel(key):
     check(all(row["part_number"]==chosen["part_number"] for row in members),"mixed part")
     html=f"""<article class="case{' new' if customer else ''}">
     <h3>{key} <span>MSN {' · '.join(ci['msns'])}</span></h3>
-    <p class="muted">{ci["profile"]["id"]} · Smorzamento del pavimento {ci["profile"]["floor_c_Ns_m"]:,.0f} N·s/m</p>""".replace("2,200","2.200").replace("11,000","11.000")
+    <p class="muted">{ci["profile"]["id"]} · Floor damping {ci["profile"]["floor_c_Ns_m"]:,.0f} N·s/m</p>"""
     for group in ('STACK-L','STACK-I'):
         c=cases[key,group]
-        status,meaning={'DRAFT':('good','In bozza'),'RESERVE':('','Riserva'),'REJECTED':('bad','Esclusa')}[c['outcome']]
+        status,meaning={'DRAFT':('good','Draft'),'RESERVE':('','Reserve'),'REJECTED':('bad','Rejected')}[c['outcome']]
         sign="negative" if c['margin_m_s2']<0 else "positive"
         html+=f"""<div class="candidate">
         <div class="row"><strong>{group} · {c['layout']}</strong><span class="chip {status}">{meaning}</span></div>
-        <div class="row"><span><span class="value">{fmt(c['peak_m_s2'],4)}</span> m/s² <small>a {c['frequency_hz']} Hz</small></span><strong class="{sign}">{c["verdict"]}</strong></div>
-        <div class="row muted"><span>Margine {fmt(c['margin_m_s2'],4,True)} m/s²</span><span>{c['failed']}/{len(freq)} oltre soglia</span></div>
-        <div class="row muted"><span>Staffa da {fmt(c['mass_g'])} g</span>{ref(c['assessment'])}</div>
+        <div class="row"><span><span class="value">{fmt(c['peak_m_s2'],4)}</span> m/s² <small>at {c['frequency_hz']} Hz</small></span><strong class="{sign}">{c["verdict"]}</strong></div>
+        <div class="row muted"><span>Margin {fmt(c['margin_m_s2'],4,True)} m/s²</span><span>{c['failed']}/{len(freq)} above limit</span></div>
+        <div class="row muted"><span>Bracket mass {fmt(c['mass_g'])} g</span>{ref(c['assessment'])}</div>
         </div>"""
     html+=f"""<p class="choice"><b>{chosen['part_number']} · {chosen['mountCode']}</b>
-    {'Entrambe le opzioni rispettano il limite. Si sceglie la staffa più leggera.' if customer else 'Solo STACK-I rispetta il limite in tutti i punti valutati.'}</p>
-    <div class="shortcut"><a href="#xml-{key}">Bozze {key}</a><a href="#{selection['receipt']}">Ricevuta {selection['receipt']}</a></div>
+    {'Both options meet the limit. The lighter bracket is selected.' if customer else 'Only STACK-I meets the limit at every point assessed.'}</p>
+    <div class="shortcut"><a href="#xml-{key}">{key} drafts</a><a href="#{selection['receipt']}">Receipt {selection['receipt']}</a></div>
     </article>"""
     return html
 
 def event_detail(e):
-    name={'CHANGE':'Richiesta di modifica','ASSESSMENT':'Valutazione '+e['payload'].get('stack',''),
-        'DISPOSITION':'Disposizione simulata','REVIEW':'Proposta di riesame','REACTIVATION':'Riattivazione di STACK-L',
-        'DRAFT_REQUEST':'Richiesta di bozza','RECEIPT':'Ricevuta delle bozze'}[e['kind']]
-    parents=" · ".join(ref(p["id"]) for p in e['parents']) or "Origine della richiesta"
+    name={'CHANGE':'Change request','ASSESSMENT':'Assessment '+e['payload'].get('stack',''),
+        'DISPOSITION':'Simulated disposition','REVIEW':'Review proposal','REACTIVATION':'Reactivation of STACK-L',
+        'DRAFT_REQUEST':'Draft request','RECEIPT':'Draft receipt'}[e['kind']]
+    parents=" · ".join(ref(p["id"]) for p in e['parents']) or "Origin of request"
     return f"""<details><summary><span class="fileTitle">{e['id']} &nbsp; {h(name)}</span>
     <span class="muted">{h(e['sender'])} → {h(e['receiver'])}</span></summary>
-    <div class="inset" id="{e['id']}"><p class="txt">Eventi precedenti &nbsp; {parents}</p>
-    <pre tabindex="0" aria-label="Evento {e['id']} in JSON" data-event="{e['id']}">{h(json.dumps(e,indent=2,ensure_ascii=False),quote=False)}</pre></div></details>"""
+    <div class="inset" id="{e['id']}"><p class="txt">Preceding events &nbsp; {parents}</p>
+    <pre tabindex="0" aria-label="Event {e['id']} in JSON" data-event="{e['id']}">{h(json.dumps(e,indent=2,ensure_ascii=False),quote=False)}</pre></div></details>"""
 
 xml_by_name={}
 def document(key,display,subtitle,anchor=None):
@@ -298,7 +298,7 @@ def document(key,display,subtitle,anchor=None):
     return f"""<details class="dm"><summary><span class="fileTitle">{h(display)}</span>
     <span class="muted">{h(subtitle)} · {version}</span></summary>
     <div class="inset"{detail_id}><span class="filename">{h(key)}</span><span class="hash">SHA-256 · {index['issues'][key]}</span>
-    {text}<pre tabindex="0" data-xml="{h(key)}" aria-label="Sorgente XML {h(display)}">{h(xml_by_name[key],quote=False)}</pre>
+    {text}<pre tabindex="0" data-xml="{h(key)}" aria-label="XML source for {h(display)}">{h(xml_by_name[key],quote=False)}</pre>
     </div></details>"""
 
 def by_series(key):
@@ -307,81 +307,81 @@ def by_series(key):
     check(index['issues']['current/'+ref0]==index['unchanged_21_20'] and len(items)==3, key)
     title=f"""<h3 id="xml-{key}">{key} · MSN {' · '.join(cabs[key]['msns'])}</h3>
     <div class="fold">"""
-    for sns,string in [('21-50','Supporto del pack'),('21-90','Sistema integrato')]:
+    for sns,string in [('21-50','Cooling pack support'),('21-90','Integrated system')]:
         file=next(f for f in items if '-'+sns+'-' in f)
         variant=file.split('-')[2]
-        title+=document('current/'+file,sns+' · '+string,'Variante '+variant,
+        title+=document('current/'+file,sns+' · '+string,'Variant '+variant,
                         'dm-'+variant if sns=='21-50' else None)
     return title+'</div>'
 
 def auxiliary():
     result=''
     for where,code,label,info in [
-        ('current','-21-20-','21-20 · Distribuzione','Comune alle due serie'),
-        ('current','-00WA-','ACT · Attributi di applicabilità','Tabella comune'),
-        ('current','-00PA-','PCT · Configurazioni di prodotto','Cinque matricole'),
-        ('history','-00PA-','PCT · Configurazioni di prodotto','Storico della serie STD'),
-        ('history','-A-21-50-','21-50 · Supporto del pack','Bozza precedente A · STD'),
-        ('history','-B-21-50-','21-50 · Supporto del pack','Bozza precedente B · CUSTOM')]:
+        ('current','-21-20-','21-20 · Air distribution','Common to both series'),
+        ('current','-00WA-','ACT · Applicability attributes','Common table'),
+        ('current','-00PA-','PCT · Product configurations','Five serial numbers'),
+        ('history','-00PA-','PCT · Product configurations','STD series history'),
+        ('history','-A-21-50-','21-50 · Cooling pack support','Previous draft A · STD'),
+        ('history','-B-21-50-','21-50 · Cooling pack support','Previous draft B · CUSTOM')]:
         key=next(k for k in index['issues'] if k.startswith(where+'/') and code in k)
         result+=document(key,label,info)
-    return '<h3>Moduli comuni e storico</h3><div class="fold">'+result+'</div>'
+    return '<h3>Common modules and previous versions</h3><div class="fold">'+result+'</div>'
 
 parts=[f"""<!doctype html>
-<html lang="it"><head><meta charset="utf-8">
+<html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>S-ATLAS X21 · Dal supporto del pack al Data Module 21-50</title>
+<title>S-ATLAS X21 · From the cooling pack support to Data Module 21-50</title>
 <style>{style}</style></head>
-<body><div class="masthead"><nav aria-label="Sezioni">
+<body><div class="masthead"><nav aria-label="Sections">
 <strong>S-ATLAS &nbsp; / &nbsp; X21</strong>
-<a href="#inizio">Inizio</a><a href="#nha">NHA</a><a href="#serie">Comfort</a><a href="#cldb">CLDB</a><a href="#csdb">XML S1000D</a><a href="#eventi">Eventi</a>
+<a href="#inizio">Home</a><a href="#nha">NHA</a><a href="#serie">Comfort</a><a href="#cldb">CLDB</a><a href="#csdb">S1000D XML</a><a href="#eventi">Events</a>
 </nav></div>
-<main tabindex="0" aria-label="Dossier scorrevole"><div class="page">
-<header id="inizio"><div class="tag">AMPEL360 &nbsp; / &nbsp; SNS 21-50 &nbsp; · &nbsp; Studio sintetico &nbsp; · &nbsp; Bozze senza rilascio</div>
-<h1>Chi riceve i carichi del pack?</h1>
-<p class="lead">Per scrivere il Data Module (DM) della staffa, S-ATLAS confronta l’assieme immediatamente superiore del supporto, o <b>Next Higher Assembly (NHA)</b>, con l’elemento che riceve i carichi. Il termine NHA è ammesso solo quando le due fonti identificano lo stesso elemento installato.</p>
+<main tabindex="0" aria-label="Scrollable report"><div class="page">
+<header id="inizio"><div class="tag">AMPEL360 &nbsp; / &nbsp; SNS 21-50 &nbsp; · &nbsp; Synthetic study &nbsp; · &nbsp; Unreleased drafts</div>
+<h1>What receives the cooling pack loads?</h1>
+<p class="lead">To draft the bracket Data Module (DM), S-ATLAS compares the support’s <b>next higher assembly (NHA)</b> with the component that receives the loads. The DM may name the NHA as the load receiver only if both sources identify the same installed item.</p>
 </header>
-<section id="nha"><div class="tag">01 &nbsp; / &nbsp; Regola S-ATLAS &nbsp; · &nbsp; SAT-X21-NHA-001</div>
-<h2>Due relazioni per lo stesso supporto</h2>
-<p>La distinta PLM identifica l’assieme superiore. L’analisi dei carichi identifica il ricevente diretto. Per ciascuna serie la regola confronta identificatore, revisione e posizione nella stessa configurazione. Le frasi in inglese sono estratte dai moduli XML.</p>
+<section id="nha"><div class="tag">01 &nbsp; / &nbsp; S-ATLAS rule &nbsp; · &nbsp; SAT-X21-NHA-001</div>
+<h2>Two relationships for the same support</h2>
+<p>The PLM bill of materials identifies the next higher assembly. The load analysis identifies the component that directly receives the loads. For each series, the rule compares the identifier, revision and occurrence within the same configuration. The quotations come from the XML modules.</p>
 <div class="double">{path_panel('STD')}{path_panel('CUSTOM')}</div>
-<div class="disclaimer"><strong>HOLD &nbsp;·&nbsp; Bozza sospesa</strong><span>Se un dato manca, è ambiguo o incoerente, serve un riscontro dell’ingegneria. Nessuna delle due relazioni basta per classificare un elemento come struttura primaria.</span></div>
+<div class="disclaimer"><strong>HOLD &nbsp;·&nbsp; Draft on hold</strong><span>Engineering must resolve any missing, ambiguous or inconsistent data. Neither relationship alone establishes that an item is part of the primary structure.</span></div>
 {control()}
 </section>
-<section id="serie"><div class="tag">02 &nbsp; / &nbsp; Ingegneria</div>
-<h2>Il comfort determina quali opzioni sono ammissibili</h2>
-<p>La staffa 597 supera il limite in {old['failed']} punti su {len(freq)} nella serie STD. Nella serie CUSTOM il maggiore smorzamento del pavimento la rende ammissibile a parità di requisito. La scelta del supporto e la redazione del DM sono decisioni distinte.</p>
-<p>Il limite sul pavimento della cabina è di <b>{fmt(req['limit_m_s2'])} m/s² RMS</b>. Si confronta il massimo dell’accelerazione verticale efficace non ponderata sui {len(freq)} toni da {min(freq)} a {max(freq)} Hz. Il margine è il limite meno il valore massimo.</p>
+<section id="serie"><div class="tag">02 &nbsp; / &nbsp; Engineering</div>
+<h2>Comfort determines which options qualify</h2>
+<p>Bracket 597 exceeds the limit at {old['failed']} of the {len(freq)} points on the STD series. Greater floor damping on the CUSTOM series allows the same bracket to meet the unchanged requirement. Selecting the support and drafting the DM are separate decisions.</p>
+<p>The cabin floor limit is <b>{fmt(req['limit_m_s2'])} m/s² RMS</b>. The check uses the highest unweighted vertical RMS acceleration, including the allowance, across {len(freq)} tones from {min(freq)} to {max(freq)} Hz. The margin equals the limit minus that peak.</p>
 <div class="double">{series_panel('STD')}{series_panel('CUSTOM')}</div>
-<p class="muted">{req['id']} · rev. {req['revision']} &nbsp; / &nbsp; {req['sensor']} &nbsp; / &nbsp; Forza di {fmt(req['force_rms_N'],0)} N RMS con maggiorazione del {fmt(req['amplitude_allowance_fraction']*100,0)}%. La verifica riguarda un singolo punto di misura e una sola metrica. Il codice CAB-ISO identifica l’interfaccia simulata.</p>
+<p class="muted">{req['id']} · rev. {req['revision']} &nbsp; / &nbsp; {req['sensor']} &nbsp; / &nbsp; Excitation force of {fmt(req['force_rms_N'],0)} N RMS with a {fmt(req['amplitude_allowance_fraction']*100,0)}% allowance. The check covers one measurement point and a single metric. CAB-ISO identifies the simulated interface.</p>
 </section>
-<section id="cldb"><div class="tag">03 &nbsp; / &nbsp; AGES e Common Latent Database</div>
-<h2>Quale evidenza ha riaperto la scelta?</h2>
+<section id="cldb"><div class="tag">03 &nbsp; / &nbsp; AGES and the Common Latent Database</div>
+<h2>What evidence prompted a review?</h2>
 <ol class="steps">
-<li>{ref('X21-002')}<b>Esclusione</b><span>STACK-L registra un margine di {fmt(old['margin_m_s2'],4,True)} m/s² con CAB-STD. La disposizione {ref('X21-005')} seleziona STACK-I per la bozza STD.</span></li>
-<li>{ref('X21-008')}<b>Nuova interfaccia</b><span>La richiesta CR-002 riguarda le matricole 004 e 005. CAB-ISO aumenta lo smorzamento del pavimento. Le due alternative restano invariate.</span></li>
-<li>{ref(rx['trigger_id'])}<b>Riattivazione</b><span>La CLDB recupera il motivo dell’esclusione di STACK-L e chiede un nuovo calcolo all’ingegneria. Il verdetto STD resta valido per la serie originaria.</span></li>
-<li>{ref('X21-010')}<b>Nuovo esito</b><span>Con CAB-ISO, il margine di STACK-L sale a {fmt(new['margin_m_s2'],4,True)} m/s². Anche STACK-I supera la verifica in {ref('X21-011')}.</span></li>
-<li>{ref('X21-013')}<b>Solo redazione</b><span>La disposizione simulata autorizza la bozza CUSTOM. La richiesta {ref('X21-014')} collega il calcolo ai moduli 21-50 e 21-90.</span></li>
+<li>{ref('X21-002')}<b>Rejection</b><span>STACK-L has a margin of {fmt(old['margin_m_s2'],4,True)} m/s² with CAB-STD. Disposition {ref('X21-005')} selects STACK-I for the STD draft.</span></li>
+<li>{ref('X21-008')}<b>New interface</b><span>Request CR-002 covers aircraft 004 and 005. CAB-ISO increases floor damping. Both alternatives remain unchanged.</span></li>
+<li>{ref(rx['trigger_id'])}<b>Reactivation</b><span>The CLDB retrieves the reason for rejecting STACK-L and asks engineering to repeat the calculation. The STD verdict remains valid for the original series.</span></li>
+<li>{ref('X21-010')}<b>New result</b><span>With CAB-ISO, the STACK-L margin increases to {fmt(new['margin_m_s2'],4,True)} m/s². STACK-I also passes in {ref('X21-011')}.</span></li>
+<li>{ref('X21-013')}<b>Drafting only</b><span>The simulated disposition authorises a CUSTOM draft. Request {ref('X21-014')} links the calculation to modules 21-50 and 21-90.</span></li>
 </ol>
-<p class="note"><strong>Perché vince STACK-L?</strong> La regola minimizza la massa della staffa tra le opzioni ammissibili. La 597 pesa {fmt(diff)} g in meno della 682. La differenza riguarda la sola staffa. Il bilancio di massa dell’intera installazione resta da valutare.</p>
+<p class="note"><strong>Why select STACK-L?</strong> The rule selects the lightest bracket among the eligible options. Bracket 597 weighs {fmt(diff)} g less than bracket 682. This difference covers the bracket alone. The total mass of the installation still needs to be assessed.</p>
 </section>
 <section id="csdb"><div class="tag">04 &nbsp; / &nbsp; Common Source Data Base</div>
-<h2>Bozze S1000D · Issue 6</h2>
-<p>Apri un modulo per leggere il testo e l’XML integrale. Le due bozze 21-50 passano da 000-01 a 000-02. Ciascuna matricola ha una coppia di moduli 21-50 e 21-90 specifica per la sua serie e un modulo 21-20 comune.</p>
+<h2>S1000D drafts · Issue 6</h2>
+<p>Open a module to read its text and full XML. Both 21-50 drafts advance from 000-01 to 000-02. Each aircraft has a pair of 21-50 and 21-90 modules specific to its series and a common 21-20 module.</p>
 {by_series('STD')}{by_series('CUSTOM')}{auxiliary()}
-<p class="txt muted">{summary['current_xml']} file correnti e {summary['historical_xml']} versioni storiche. L’impronta SHA-256 identifica i byte del file XML originale. Le regole BREX esterne sono richiamate dai moduli. Le bozze richiedono la revisione tecnica prima di qualsiasi rilascio. Tutte le configurazioni e le matricole sono simulate.</p>
+<p class="txt muted">{summary['current_xml']} current files and {summary['historical_xml']} previous versions. The SHA-256 hash identifies the exact bytes of the original XML file. The modules reference external BREX rules. The drafts require technical review before release. All configurations and serial numbers are simulated.</p>
 </section>
-<section id="eventi"><div class="tag">05 &nbsp; / &nbsp; Tracciabilità</div>
-<h2>Registro dei {summary['events']} eventi</h2>
-<p>Apri una riga per consultare i riferimenti alle fonti, la revisione e le impronte del messaggio. ENG.CM indica la gestione della configurazione e ENG.VV la verifica ingegneristica.</p>"""]
+<section id="eventi"><div class="tag">05 &nbsp; / &nbsp; Traceability</div>
+<h2>Event log · {summary['events']} events</h2>
+<p>Expand a row to inspect the source references, revision and message hashes. ENG.CM denotes configuration management and ENG.VV denotes engineering verification.</p>"""]
 for key in ("STD","CUSTOM"):
     parts.append(f'<h3>{key}</h3><div class="fold">')
     parts.extend(event_detail(e) for e in events if e['series']==key)
     parts.append('</div>')
-parts.append(f"""</section><footer><span>{h(summary['contract'])} &nbsp; · &nbsp; {summary['points']} punti di calcolo &nbsp; · &nbsp; Uso dimostrativo</span>
-<a href="#inizio">Torna all’inizio ↑</a></footer></div></main></body></html>""")
+parts.append(f"""</section><footer><span>{h(summary['contract'])} &nbsp; · &nbsp; {summary['points']} calculation points &nbsp; · &nbsp; Demonstration only</span>
+<a href="#inizio">Back to top ↑</a></footer></div></main></body></html>""")
 class Verify(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)

@@ -1,1071 +1,1071 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/cldb/README.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/cldb/README.md)
 
-# G1 · Staffa del pack di raffreddamento
+# G1 · Cooling pack bracket
 
 `AMPEL360/FAMILY-G1`
 
-Dieci nervature opzionali, 1.024 geometrie e 3.072 valutazioni statiche.
+Ten optional ribs, 1,024 layouts and 3,072 static assessments.
 
-### Come leggere una geometria
+### How to read a layout
 
-Il primo bit a sinistra codifica R01 e vale 1. L’ultimo codifica R10 e vale 512. Il numero della geometria somma i valori delle nervature presenti.
+The leftmost bit represents R01 and has a weight of 1. The last bit represents R10 and has a weight of 512. The layout ID is the sum of the bit weights for the ribs present.
 
-### Scenari indipendenti a partire da A
+### Independent scenarios based on A
 
-| Caso | Fattore λ | Freccia limite (mm) | Ammesse | Sul fronte | Massa minima (g) |
+| Case | Load factor λ | Deflection limit (mm) | Feasible | On the front | Minimum mass (g) |
 | --- | --- | --- | --- | --- | --- |
-| A | 1,000 | 0,550 | 107 | 19 | 155,689 |
-| B | 1,000 | 0,650 | 108 | 20 | 154,287 |
-| C | 1,150 | 0,550 | 38 | 5 | 159,318 |
+| A | 1.000 | 0.550 | 107 | 19 | 155.689 |
+| B | 1.000 | 0.650 | 108 | 20 | 154.287 |
+| C | 1.150 | 0.550 | 38 | 5 | 159.318 |
 
-Si minimizzano massa e indice di costo tra le geometrie che rispettano i vincoli. Una geometria ne domina un’altra se non peggiora alcun obiettivo e ne migliora almeno uno.
+The study minimises mass and cost index across all feasible layouts. A layout dominates another if it improves at least one objective without worsening any other.
 
-### Che cosa si perde osservando solo gli estremi
+### What an endpoint comparison misses
 
-Fra A e C, 40 geometrie raggiungono il fronte. Di queste, 16 compaiono solo a carichi intermedi. Tra le ammissibili in A, 67 restano fuori dal fronte per tutto lo studio. Gli intervalli derivano dal modello lineare con popolazione, obiettivi e vincoli di A invariati. B modifica un vincolo e richiede una valutazione separata. I risultati riguardano il modello sintetico G1 e non qualificano una staffa per il volo.
+Between A and C, 40 layouts reach the Pareto front. Of these, 16 appear only at intermediate loads. Of the feasible layouts in A, 67 never reach the front in this study. The linear model uses the same population, objectives and constraints as A to calculate these intervals. B changes a constraint and requires a separate assessment. The results apply to the synthetic G1 model. They do not qualify a bracket for flight.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → rimanda a → [Schema e validazione CLDB](../report/REPORT-CLDB.md) · `REPORT-CLDB`
-- Qui → rimanda a → [Staffa del pack](../report/REPORT-AGES.md) · `REPORT-AGES`
-- Qui → rimanda a → [Quando una staffa torna in gioco](../report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`
-- Qui → valuta → [Scenario A · Riferimento](../scenario/SCENARIO-A.md) · `SCENARIO-A`
-- Qui → valuta → [Scenario B · Soglia di freccia più alta](../scenario/SCENARIO-B.md) · `SCENARIO-B`
-- Qui → valuta → [Scenario C · Carichi maggiorati del 15%](../scenario/SCENARIO-C.md) · `SCENARIO-C`
-- Qui → illustra → [341 · Riaprire una scelta quando cambia la soglia](../review/REVIEW-341.md) · `REVIEW-341`
-- Qui → illustra → [597 → 405 · Cambia la composizione del fronte](../review/REVIEW-405.md) · `REVIEW-405`
-- Qui → illustra → [933 → 921 · Cambia la composizione del fronte](../review/REVIEW-921.md) · `REVIEW-921`
+- This node → refers to → [CLDB schema and validation](../report/REPORT-CLDB.md) · `REPORT-CLDB`
+- This node → refers to → [Cooling pack bracket](../report/REPORT-AGES.md) · `REPORT-AGES`
+- This node → refers to → [When to reconsider a bracket](../report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`
+- This node → assesses → [Scenario A · Reference](../scenario/SCENARIO-A.md) · `SCENARIO-A`
+- This node → assesses → [Scenario B · Higher deflection limit](../scenario/SCENARIO-B.md) · `SCENARIO-B`
+- This node → assesses → [Scenario C · 15% higher loads](../scenario/SCENARIO-C.md) · `SCENARIO-C`
+- This node → illustrates → [341 · Revisiting a decision when the limit changes](../review/REVIEW-341.md) · `REVIEW-341`
+- This node → illustrates → [597 → 405 · Change in Pareto front membership](../review/REVIEW-405.md) · `REVIEW-405`
+- This node → illustrates → [933 → 921 · Change in Pareto front membership](../review/REVIEW-921.md) · `REVIEW-921`
 
-## In ingresso
+## Incoming relationships
 
-- [CLDB](../../../../../System-of-Systems/navigation/nodes/core/CLDB.md) → conserva → Qui · `CLDB`
-- [AGES](../../../../../System-of-Systems/navigation/nodes/core/AGES.md) → riesamina → Qui · `AGES`
-- [Raffreddamento](../sns/SNS-21-50.md) → include → Qui · `SNS-21-50`
-- [QAOA e confronto classico](../doc/QAOA.md) → esplora → Qui · `QAOA`
-- [Staffa 0 · G1](../layout/LAYOUT-0.md) → appartiene a → Qui · `LAYOUT-0`
-- [Staffa 1 · G1](../layout/LAYOUT-1.md) → appartiene a → Qui · `LAYOUT-1`
-- [Staffa 2 · G1](../layout/LAYOUT-2.md) → appartiene a → Qui · `LAYOUT-2`
-- [Staffa 3 · G1](../layout/LAYOUT-3.md) → appartiene a → Qui · `LAYOUT-3`
-- [Staffa 4 · G1](../layout/LAYOUT-4.md) → appartiene a → Qui · `LAYOUT-4`
-- [Staffa 5 · G1](../layout/LAYOUT-5.md) → appartiene a → Qui · `LAYOUT-5`
-- [Staffa 6 · G1](../layout/LAYOUT-6.md) → appartiene a → Qui · `LAYOUT-6`
-- [Staffa 7 · G1](../layout/LAYOUT-7.md) → appartiene a → Qui · `LAYOUT-7`
-- [Staffa 8 · G1](../layout/LAYOUT-8.md) → appartiene a → Qui · `LAYOUT-8`
-- [Staffa 9 · G1](../layout/LAYOUT-9.md) → appartiene a → Qui · `LAYOUT-9`
-- [Staffa 10 · G1](../layout/LAYOUT-10.md) → appartiene a → Qui · `LAYOUT-10`
-- [Staffa 11 · G1](../layout/LAYOUT-11.md) → appartiene a → Qui · `LAYOUT-11`
-- [Staffa 12 · G1](../layout/LAYOUT-12.md) → appartiene a → Qui · `LAYOUT-12`
-- [Staffa 13 · G1](../layout/LAYOUT-13.md) → appartiene a → Qui · `LAYOUT-13`
-- [Staffa 14 · G1](../layout/LAYOUT-14.md) → appartiene a → Qui · `LAYOUT-14`
-- [Staffa 15 · G1](../layout/LAYOUT-15.md) → appartiene a → Qui · `LAYOUT-15`
-- [Staffa 16 · G1](../layout/LAYOUT-16.md) → appartiene a → Qui · `LAYOUT-16`
-- [Staffa 17 · G1](../layout/LAYOUT-17.md) → appartiene a → Qui · `LAYOUT-17`
-- [Staffa 18 · G1](../layout/LAYOUT-18.md) → appartiene a → Qui · `LAYOUT-18`
-- [Staffa 19 · G1](../layout/LAYOUT-19.md) → appartiene a → Qui · `LAYOUT-19`
-- [Staffa 20 · G1](../layout/LAYOUT-20.md) → appartiene a → Qui · `LAYOUT-20`
-- [Staffa 21 · G1](../layout/LAYOUT-21.md) → appartiene a → Qui · `LAYOUT-21`
-- [Staffa 22 · G1](../layout/LAYOUT-22.md) → appartiene a → Qui · `LAYOUT-22`
-- [Staffa 23 · G1](../layout/LAYOUT-23.md) → appartiene a → Qui · `LAYOUT-23`
-- [Staffa 24 · G1](../layout/LAYOUT-24.md) → appartiene a → Qui · `LAYOUT-24`
-- [Staffa 25 · G1](../layout/LAYOUT-25.md) → appartiene a → Qui · `LAYOUT-25`
-- [Staffa 26 · G1](../layout/LAYOUT-26.md) → appartiene a → Qui · `LAYOUT-26`
-- [Staffa 27 · G1](../layout/LAYOUT-27.md) → appartiene a → Qui · `LAYOUT-27`
-- [Staffa 28 · G1](../layout/LAYOUT-28.md) → appartiene a → Qui · `LAYOUT-28`
-- [Staffa 29 · G1](../layout/LAYOUT-29.md) → appartiene a → Qui · `LAYOUT-29`
-- [Staffa 30 · G1](../layout/LAYOUT-30.md) → appartiene a → Qui · `LAYOUT-30`
-- [Staffa 31 · G1](../layout/LAYOUT-31.md) → appartiene a → Qui · `LAYOUT-31`
-- [Staffa 32 · G1](../layout/LAYOUT-32.md) → appartiene a → Qui · `LAYOUT-32`
-- [Staffa 33 · G1](../layout/LAYOUT-33.md) → appartiene a → Qui · `LAYOUT-33`
-- [Staffa 34 · G1](../layout/LAYOUT-34.md) → appartiene a → Qui · `LAYOUT-34`
-- [Staffa 35 · G1](../layout/LAYOUT-35.md) → appartiene a → Qui · `LAYOUT-35`
-- [Staffa 36 · G1](../layout/LAYOUT-36.md) → appartiene a → Qui · `LAYOUT-36`
-- [Staffa 37 · G1](../layout/LAYOUT-37.md) → appartiene a → Qui · `LAYOUT-37`
-- [Staffa 38 · G1](../layout/LAYOUT-38.md) → appartiene a → Qui · `LAYOUT-38`
-- [Staffa 39 · G1](../layout/LAYOUT-39.md) → appartiene a → Qui · `LAYOUT-39`
-- [Staffa 40 · G1](../layout/LAYOUT-40.md) → appartiene a → Qui · `LAYOUT-40`
-- [Staffa 41 · G1](../layout/LAYOUT-41.md) → appartiene a → Qui · `LAYOUT-41`
-- [Staffa 42 · G1](../layout/LAYOUT-42.md) → appartiene a → Qui · `LAYOUT-42`
-- [Staffa 43 · G1](../layout/LAYOUT-43.md) → appartiene a → Qui · `LAYOUT-43`
-- [Staffa 44 · G1](../layout/LAYOUT-44.md) → appartiene a → Qui · `LAYOUT-44`
-- [Staffa 45 · G1](../layout/LAYOUT-45.md) → appartiene a → Qui · `LAYOUT-45`
-- [Staffa 46 · G1](../layout/LAYOUT-46.md) → appartiene a → Qui · `LAYOUT-46`
-- [Staffa 47 · G1](../layout/LAYOUT-47.md) → appartiene a → Qui · `LAYOUT-47`
-- [Staffa 48 · G1](../layout/LAYOUT-48.md) → appartiene a → Qui · `LAYOUT-48`
-- [Staffa 49 · G1](../layout/LAYOUT-49.md) → appartiene a → Qui · `LAYOUT-49`
-- [Staffa 50 · G1](../layout/LAYOUT-50.md) → appartiene a → Qui · `LAYOUT-50`
-- [Staffa 51 · G1](../layout/LAYOUT-51.md) → appartiene a → Qui · `LAYOUT-51`
-- [Staffa 52 · G1](../layout/LAYOUT-52.md) → appartiene a → Qui · `LAYOUT-52`
-- [Staffa 53 · G1](../layout/LAYOUT-53.md) → appartiene a → Qui · `LAYOUT-53`
-- [Staffa 54 · G1](../layout/LAYOUT-54.md) → appartiene a → Qui · `LAYOUT-54`
-- [Staffa 55 · G1](../layout/LAYOUT-55.md) → appartiene a → Qui · `LAYOUT-55`
-- [Staffa 56 · G1](../layout/LAYOUT-56.md) → appartiene a → Qui · `LAYOUT-56`
-- [Staffa 57 · G1](../layout/LAYOUT-57.md) → appartiene a → Qui · `LAYOUT-57`
-- [Staffa 58 · G1](../layout/LAYOUT-58.md) → appartiene a → Qui · `LAYOUT-58`
-- [Staffa 59 · G1](../layout/LAYOUT-59.md) → appartiene a → Qui · `LAYOUT-59`
-- [Staffa 60 · G1](../layout/LAYOUT-60.md) → appartiene a → Qui · `LAYOUT-60`
-- [Staffa 61 · G1](../layout/LAYOUT-61.md) → appartiene a → Qui · `LAYOUT-61`
-- [Staffa 62 · G1](../layout/LAYOUT-62.md) → appartiene a → Qui · `LAYOUT-62`
-- [Staffa 63 · G1](../layout/LAYOUT-63.md) → appartiene a → Qui · `LAYOUT-63`
-- [Staffa 64 · G1](../layout/LAYOUT-64.md) → appartiene a → Qui · `LAYOUT-64`
-- [Staffa 65 · G1](../layout/LAYOUT-65.md) → appartiene a → Qui · `LAYOUT-65`
-- [Staffa 66 · G1](../layout/LAYOUT-66.md) → appartiene a → Qui · `LAYOUT-66`
-- [Staffa 67 · G1](../layout/LAYOUT-67.md) → appartiene a → Qui · `LAYOUT-67`
-- [Staffa 68 · G1](../layout/LAYOUT-68.md) → appartiene a → Qui · `LAYOUT-68`
-- [Staffa 69 · G1](../layout/LAYOUT-69.md) → appartiene a → Qui · `LAYOUT-69`
-- [Staffa 70 · G1](../layout/LAYOUT-70.md) → appartiene a → Qui · `LAYOUT-70`
-- [Staffa 71 · G1](../layout/LAYOUT-71.md) → appartiene a → Qui · `LAYOUT-71`
-- [Staffa 72 · G1](../layout/LAYOUT-72.md) → appartiene a → Qui · `LAYOUT-72`
-- [Staffa 73 · G1](../layout/LAYOUT-73.md) → appartiene a → Qui · `LAYOUT-73`
-- [Staffa 74 · G1](../layout/LAYOUT-74.md) → appartiene a → Qui · `LAYOUT-74`
-- [Staffa 75 · G1](../layout/LAYOUT-75.md) → appartiene a → Qui · `LAYOUT-75`
-- [Staffa 76 · G1](../layout/LAYOUT-76.md) → appartiene a → Qui · `LAYOUT-76`
-- [Staffa 77 · G1](../layout/LAYOUT-77.md) → appartiene a → Qui · `LAYOUT-77`
-- [Staffa 78 · G1](../layout/LAYOUT-78.md) → appartiene a → Qui · `LAYOUT-78`
-- [Staffa 79 · G1](../layout/LAYOUT-79.md) → appartiene a → Qui · `LAYOUT-79`
-- [Staffa 80 · G1](../layout/LAYOUT-80.md) → appartiene a → Qui · `LAYOUT-80`
-- [Staffa 81 · G1](../layout/LAYOUT-81.md) → appartiene a → Qui · `LAYOUT-81`
-- [Staffa 82 · G1](../layout/LAYOUT-82.md) → appartiene a → Qui · `LAYOUT-82`
-- [Staffa 83 · G1](../layout/LAYOUT-83.md) → appartiene a → Qui · `LAYOUT-83`
-- [Staffa 84 · G1](../layout/LAYOUT-84.md) → appartiene a → Qui · `LAYOUT-84`
-- [Staffa 85 · G1](../layout/LAYOUT-85.md) → appartiene a → Qui · `LAYOUT-85`
-- [Staffa 86 · G1](../layout/LAYOUT-86.md) → appartiene a → Qui · `LAYOUT-86`
-- [Staffa 87 · G1](../layout/LAYOUT-87.md) → appartiene a → Qui · `LAYOUT-87`
-- [Staffa 88 · G1](../layout/LAYOUT-88.md) → appartiene a → Qui · `LAYOUT-88`
-- [Staffa 89 · G1](../layout/LAYOUT-89.md) → appartiene a → Qui · `LAYOUT-89`
-- [Staffa 90 · G1](../layout/LAYOUT-90.md) → appartiene a → Qui · `LAYOUT-90`
-- [Staffa 91 · G1](../layout/LAYOUT-91.md) → appartiene a → Qui · `LAYOUT-91`
-- [Staffa 92 · G1](../layout/LAYOUT-92.md) → appartiene a → Qui · `LAYOUT-92`
-- [Staffa 93 · G1](../layout/LAYOUT-93.md) → appartiene a → Qui · `LAYOUT-93`
-- [Staffa 94 · G1](../layout/LAYOUT-94.md) → appartiene a → Qui · `LAYOUT-94`
-- [Staffa 95 · G1](../layout/LAYOUT-95.md) → appartiene a → Qui · `LAYOUT-95`
-- [Staffa 96 · G1](../layout/LAYOUT-96.md) → appartiene a → Qui · `LAYOUT-96`
-- [Staffa 97 · G1](../layout/LAYOUT-97.md) → appartiene a → Qui · `LAYOUT-97`
-- [Staffa 98 · G1](../layout/LAYOUT-98.md) → appartiene a → Qui · `LAYOUT-98`
-- [Staffa 99 · G1](../layout/LAYOUT-99.md) → appartiene a → Qui · `LAYOUT-99`
-- [Staffa 100 · G1](../layout/LAYOUT-100.md) → appartiene a → Qui · `LAYOUT-100`
-- [Staffa 101 · G1](../layout/LAYOUT-101.md) → appartiene a → Qui · `LAYOUT-101`
-- [Staffa 102 · G1](../layout/LAYOUT-102.md) → appartiene a → Qui · `LAYOUT-102`
-- [Staffa 103 · G1](../layout/LAYOUT-103.md) → appartiene a → Qui · `LAYOUT-103`
-- [Staffa 104 · G1](../layout/LAYOUT-104.md) → appartiene a → Qui · `LAYOUT-104`
-- [Staffa 105 · G1](../layout/LAYOUT-105.md) → appartiene a → Qui · `LAYOUT-105`
-- [Staffa 106 · G1](../layout/LAYOUT-106.md) → appartiene a → Qui · `LAYOUT-106`
-- [Staffa 107 · G1](../layout/LAYOUT-107.md) → appartiene a → Qui · `LAYOUT-107`
-- [Staffa 108 · G1](../layout/LAYOUT-108.md) → appartiene a → Qui · `LAYOUT-108`
-- [Staffa 109 · G1](../layout/LAYOUT-109.md) → appartiene a → Qui · `LAYOUT-109`
-- [Staffa 110 · G1](../layout/LAYOUT-110.md) → appartiene a → Qui · `LAYOUT-110`
-- [Staffa 111 · G1](../layout/LAYOUT-111.md) → appartiene a → Qui · `LAYOUT-111`
-- [Staffa 112 · G1](../layout/LAYOUT-112.md) → appartiene a → Qui · `LAYOUT-112`
-- [Staffa 113 · G1](../layout/LAYOUT-113.md) → appartiene a → Qui · `LAYOUT-113`
-- [Staffa 114 · G1](../layout/LAYOUT-114.md) → appartiene a → Qui · `LAYOUT-114`
-- [Staffa 115 · G1](../layout/LAYOUT-115.md) → appartiene a → Qui · `LAYOUT-115`
-- [Staffa 116 · G1](../layout/LAYOUT-116.md) → appartiene a → Qui · `LAYOUT-116`
-- [Staffa 117 · G1](../layout/LAYOUT-117.md) → appartiene a → Qui · `LAYOUT-117`
-- [Staffa 118 · G1](../layout/LAYOUT-118.md) → appartiene a → Qui · `LAYOUT-118`
-- [Staffa 119 · G1](../layout/LAYOUT-119.md) → appartiene a → Qui · `LAYOUT-119`
-- [Staffa 120 · G1](../layout/LAYOUT-120.md) → appartiene a → Qui · `LAYOUT-120`
-- [Staffa 121 · G1](../layout/LAYOUT-121.md) → appartiene a → Qui · `LAYOUT-121`
-- [Staffa 122 · G1](../layout/LAYOUT-122.md) → appartiene a → Qui · `LAYOUT-122`
-- [Staffa 123 · G1](../layout/LAYOUT-123.md) → appartiene a → Qui · `LAYOUT-123`
-- [Staffa 124 · G1](../layout/LAYOUT-124.md) → appartiene a → Qui · `LAYOUT-124`
-- [Staffa 125 · G1](../layout/LAYOUT-125.md) → appartiene a → Qui · `LAYOUT-125`
-- [Staffa 126 · G1](../layout/LAYOUT-126.md) → appartiene a → Qui · `LAYOUT-126`
-- [Staffa 127 · G1](../layout/LAYOUT-127.md) → appartiene a → Qui · `LAYOUT-127`
-- [Staffa 128 · G1](../layout/LAYOUT-128.md) → appartiene a → Qui · `LAYOUT-128`
-- [Staffa 129 · G1](../layout/LAYOUT-129.md) → appartiene a → Qui · `LAYOUT-129`
-- [Staffa 130 · G1](../layout/LAYOUT-130.md) → appartiene a → Qui · `LAYOUT-130`
-- [Staffa 131 · G1](../layout/LAYOUT-131.md) → appartiene a → Qui · `LAYOUT-131`
-- [Staffa 132 · G1](../layout/LAYOUT-132.md) → appartiene a → Qui · `LAYOUT-132`
-- [Staffa 133 · G1](../layout/LAYOUT-133.md) → appartiene a → Qui · `LAYOUT-133`
-- [Staffa 134 · G1](../layout/LAYOUT-134.md) → appartiene a → Qui · `LAYOUT-134`
-- [Staffa 135 · G1](../layout/LAYOUT-135.md) → appartiene a → Qui · `LAYOUT-135`
-- [Staffa 136 · G1](../layout/LAYOUT-136.md) → appartiene a → Qui · `LAYOUT-136`
-- [Staffa 137 · G1](../layout/LAYOUT-137.md) → appartiene a → Qui · `LAYOUT-137`
-- [Staffa 138 · G1](../layout/LAYOUT-138.md) → appartiene a → Qui · `LAYOUT-138`
-- [Staffa 139 · G1](../layout/LAYOUT-139.md) → appartiene a → Qui · `LAYOUT-139`
-- [Staffa 140 · G1](../layout/LAYOUT-140.md) → appartiene a → Qui · `LAYOUT-140`
-- [Staffa 141 · G1](../layout/LAYOUT-141.md) → appartiene a → Qui · `LAYOUT-141`
-- [Staffa 142 · G1](../layout/LAYOUT-142.md) → appartiene a → Qui · `LAYOUT-142`
-- [Staffa 143 · G1](../layout/LAYOUT-143.md) → appartiene a → Qui · `LAYOUT-143`
-- [Staffa 144 · G1](../layout/LAYOUT-144.md) → appartiene a → Qui · `LAYOUT-144`
-- [Staffa 145 · G1](../layout/LAYOUT-145.md) → appartiene a → Qui · `LAYOUT-145`
-- [Staffa 146 · G1](../layout/LAYOUT-146.md) → appartiene a → Qui · `LAYOUT-146`
-- [Staffa 147 · G1](../layout/LAYOUT-147.md) → appartiene a → Qui · `LAYOUT-147`
-- [Staffa 148 · G1](../layout/LAYOUT-148.md) → appartiene a → Qui · `LAYOUT-148`
-- [Staffa 149 · G1](../layout/LAYOUT-149.md) → appartiene a → Qui · `LAYOUT-149`
-- [Staffa 150 · G1](../layout/LAYOUT-150.md) → appartiene a → Qui · `LAYOUT-150`
-- [Staffa 151 · G1](../layout/LAYOUT-151.md) → appartiene a → Qui · `LAYOUT-151`
-- [Staffa 152 · G1](../layout/LAYOUT-152.md) → appartiene a → Qui · `LAYOUT-152`
-- [Staffa 153 · G1](../layout/LAYOUT-153.md) → appartiene a → Qui · `LAYOUT-153`
-- [Staffa 154 · G1](../layout/LAYOUT-154.md) → appartiene a → Qui · `LAYOUT-154`
-- [Staffa 155 · G1](../layout/LAYOUT-155.md) → appartiene a → Qui · `LAYOUT-155`
-- [Staffa 156 · G1](../layout/LAYOUT-156.md) → appartiene a → Qui · `LAYOUT-156`
-- [Staffa 157 · G1](../layout/LAYOUT-157.md) → appartiene a → Qui · `LAYOUT-157`
-- [Staffa 158 · G1](../layout/LAYOUT-158.md) → appartiene a → Qui · `LAYOUT-158`
-- [Staffa 159 · G1](../layout/LAYOUT-159.md) → appartiene a → Qui · `LAYOUT-159`
-- [Staffa 160 · G1](../layout/LAYOUT-160.md) → appartiene a → Qui · `LAYOUT-160`
-- [Staffa 161 · G1](../layout/LAYOUT-161.md) → appartiene a → Qui · `LAYOUT-161`
-- [Staffa 162 · G1](../layout/LAYOUT-162.md) → appartiene a → Qui · `LAYOUT-162`
-- [Staffa 163 · G1](../layout/LAYOUT-163.md) → appartiene a → Qui · `LAYOUT-163`
-- [Staffa 164 · G1](../layout/LAYOUT-164.md) → appartiene a → Qui · `LAYOUT-164`
-- [Staffa 165 · G1](../layout/LAYOUT-165.md) → appartiene a → Qui · `LAYOUT-165`
-- [Staffa 166 · G1](../layout/LAYOUT-166.md) → appartiene a → Qui · `LAYOUT-166`
-- [Staffa 167 · G1](../layout/LAYOUT-167.md) → appartiene a → Qui · `LAYOUT-167`
-- [Staffa 168 · G1](../layout/LAYOUT-168.md) → appartiene a → Qui · `LAYOUT-168`
-- [Staffa 169 · G1](../layout/LAYOUT-169.md) → appartiene a → Qui · `LAYOUT-169`
-- [Staffa 170 · G1](../layout/LAYOUT-170.md) → appartiene a → Qui · `LAYOUT-170`
-- [Staffa 171 · G1](../layout/LAYOUT-171.md) → appartiene a → Qui · `LAYOUT-171`
-- [Staffa 172 · G1](../layout/LAYOUT-172.md) → appartiene a → Qui · `LAYOUT-172`
-- [Staffa 173 · G1](../layout/LAYOUT-173.md) → appartiene a → Qui · `LAYOUT-173`
-- [Staffa 174 · G1](../layout/LAYOUT-174.md) → appartiene a → Qui · `LAYOUT-174`
-- [Staffa 175 · G1](../layout/LAYOUT-175.md) → appartiene a → Qui · `LAYOUT-175`
-- [Staffa 176 · G1](../layout/LAYOUT-176.md) → appartiene a → Qui · `LAYOUT-176`
-- [Staffa 177 · G1](../layout/LAYOUT-177.md) → appartiene a → Qui · `LAYOUT-177`
-- [Staffa 178 · G1](../layout/LAYOUT-178.md) → appartiene a → Qui · `LAYOUT-178`
-- [Staffa 179 · G1](../layout/LAYOUT-179.md) → appartiene a → Qui · `LAYOUT-179`
-- [Staffa 180 · G1](../layout/LAYOUT-180.md) → appartiene a → Qui · `LAYOUT-180`
-- [Staffa 181 · G1](../layout/LAYOUT-181.md) → appartiene a → Qui · `LAYOUT-181`
-- [Staffa 182 · G1](../layout/LAYOUT-182.md) → appartiene a → Qui · `LAYOUT-182`
-- [Staffa 183 · G1](../layout/LAYOUT-183.md) → appartiene a → Qui · `LAYOUT-183`
-- [Staffa 184 · G1](../layout/LAYOUT-184.md) → appartiene a → Qui · `LAYOUT-184`
-- [Staffa 185 · G1](../layout/LAYOUT-185.md) → appartiene a → Qui · `LAYOUT-185`
-- [Staffa 186 · G1](../layout/LAYOUT-186.md) → appartiene a → Qui · `LAYOUT-186`
-- [Staffa 187 · G1](../layout/LAYOUT-187.md) → appartiene a → Qui · `LAYOUT-187`
-- [Staffa 188 · G1](../layout/LAYOUT-188.md) → appartiene a → Qui · `LAYOUT-188`
-- [Staffa 189 · G1](../layout/LAYOUT-189.md) → appartiene a → Qui · `LAYOUT-189`
-- [Staffa 190 · G1](../layout/LAYOUT-190.md) → appartiene a → Qui · `LAYOUT-190`
-- [Staffa 191 · G1](../layout/LAYOUT-191.md) → appartiene a → Qui · `LAYOUT-191`
-- [Staffa 192 · G1](../layout/LAYOUT-192.md) → appartiene a → Qui · `LAYOUT-192`
-- [Staffa 193 · G1](../layout/LAYOUT-193.md) → appartiene a → Qui · `LAYOUT-193`
-- [Staffa 194 · G1](../layout/LAYOUT-194.md) → appartiene a → Qui · `LAYOUT-194`
-- [Staffa 195 · G1](../layout/LAYOUT-195.md) → appartiene a → Qui · `LAYOUT-195`
-- [Staffa 196 · G1](../layout/LAYOUT-196.md) → appartiene a → Qui · `LAYOUT-196`
-- [Staffa 197 · G1](../layout/LAYOUT-197.md) → appartiene a → Qui · `LAYOUT-197`
-- [Staffa 198 · G1](../layout/LAYOUT-198.md) → appartiene a → Qui · `LAYOUT-198`
-- [Staffa 199 · G1](../layout/LAYOUT-199.md) → appartiene a → Qui · `LAYOUT-199`
-- [Staffa 200 · G1](../layout/LAYOUT-200.md) → appartiene a → Qui · `LAYOUT-200`
-- [Staffa 201 · G1](../layout/LAYOUT-201.md) → appartiene a → Qui · `LAYOUT-201`
-- [Staffa 202 · G1](../layout/LAYOUT-202.md) → appartiene a → Qui · `LAYOUT-202`
-- [Staffa 203 · G1](../layout/LAYOUT-203.md) → appartiene a → Qui · `LAYOUT-203`
-- [Staffa 204 · G1](../layout/LAYOUT-204.md) → appartiene a → Qui · `LAYOUT-204`
-- [Staffa 205 · G1](../layout/LAYOUT-205.md) → appartiene a → Qui · `LAYOUT-205`
-- [Staffa 206 · G1](../layout/LAYOUT-206.md) → appartiene a → Qui · `LAYOUT-206`
-- [Staffa 207 · G1](../layout/LAYOUT-207.md) → appartiene a → Qui · `LAYOUT-207`
-- [Staffa 208 · G1](../layout/LAYOUT-208.md) → appartiene a → Qui · `LAYOUT-208`
-- [Staffa 209 · G1](../layout/LAYOUT-209.md) → appartiene a → Qui · `LAYOUT-209`
-- [Staffa 210 · G1](../layout/LAYOUT-210.md) → appartiene a → Qui · `LAYOUT-210`
-- [Staffa 211 · G1](../layout/LAYOUT-211.md) → appartiene a → Qui · `LAYOUT-211`
-- [Staffa 212 · G1](../layout/LAYOUT-212.md) → appartiene a → Qui · `LAYOUT-212`
-- [Staffa 213 · G1](../layout/LAYOUT-213.md) → appartiene a → Qui · `LAYOUT-213`
-- [Staffa 214 · G1](../layout/LAYOUT-214.md) → appartiene a → Qui · `LAYOUT-214`
-- [Staffa 215 · G1](../layout/LAYOUT-215.md) → appartiene a → Qui · `LAYOUT-215`
-- [Staffa 216 · G1](../layout/LAYOUT-216.md) → appartiene a → Qui · `LAYOUT-216`
-- [Staffa 217 · G1](../layout/LAYOUT-217.md) → appartiene a → Qui · `LAYOUT-217`
-- [Staffa 218 · G1](../layout/LAYOUT-218.md) → appartiene a → Qui · `LAYOUT-218`
-- [Staffa 219 · G1](../layout/LAYOUT-219.md) → appartiene a → Qui · `LAYOUT-219`
-- [Staffa 220 · G1](../layout/LAYOUT-220.md) → appartiene a → Qui · `LAYOUT-220`
-- [Staffa 221 · G1](../layout/LAYOUT-221.md) → appartiene a → Qui · `LAYOUT-221`
-- [Staffa 222 · G1](../layout/LAYOUT-222.md) → appartiene a → Qui · `LAYOUT-222`
-- [Staffa 223 · G1](../layout/LAYOUT-223.md) → appartiene a → Qui · `LAYOUT-223`
-- [Staffa 224 · G1](../layout/LAYOUT-224.md) → appartiene a → Qui · `LAYOUT-224`
-- [Staffa 225 · G1](../layout/LAYOUT-225.md) → appartiene a → Qui · `LAYOUT-225`
-- [Staffa 226 · G1](../layout/LAYOUT-226.md) → appartiene a → Qui · `LAYOUT-226`
-- [Staffa 227 · G1](../layout/LAYOUT-227.md) → appartiene a → Qui · `LAYOUT-227`
-- [Staffa 228 · G1](../layout/LAYOUT-228.md) → appartiene a → Qui · `LAYOUT-228`
-- [Staffa 229 · G1](../layout/LAYOUT-229.md) → appartiene a → Qui · `LAYOUT-229`
-- [Staffa 230 · G1](../layout/LAYOUT-230.md) → appartiene a → Qui · `LAYOUT-230`
-- [Staffa 231 · G1](../layout/LAYOUT-231.md) → appartiene a → Qui · `LAYOUT-231`
-- [Staffa 232 · G1](../layout/LAYOUT-232.md) → appartiene a → Qui · `LAYOUT-232`
-- [Staffa 233 · G1](../layout/LAYOUT-233.md) → appartiene a → Qui · `LAYOUT-233`
-- [Staffa 234 · G1](../layout/LAYOUT-234.md) → appartiene a → Qui · `LAYOUT-234`
-- [Staffa 235 · G1](../layout/LAYOUT-235.md) → appartiene a → Qui · `LAYOUT-235`
-- [Staffa 236 · G1](../layout/LAYOUT-236.md) → appartiene a → Qui · `LAYOUT-236`
-- [Staffa 237 · G1](../layout/LAYOUT-237.md) → appartiene a → Qui · `LAYOUT-237`
-- [Staffa 238 · G1](../layout/LAYOUT-238.md) → appartiene a → Qui · `LAYOUT-238`
-- [Staffa 239 · G1](../layout/LAYOUT-239.md) → appartiene a → Qui · `LAYOUT-239`
-- [Staffa 240 · G1](../layout/LAYOUT-240.md) → appartiene a → Qui · `LAYOUT-240`
-- [Staffa 241 · G1](../layout/LAYOUT-241.md) → appartiene a → Qui · `LAYOUT-241`
-- [Staffa 242 · G1](../layout/LAYOUT-242.md) → appartiene a → Qui · `LAYOUT-242`
-- [Staffa 243 · G1](../layout/LAYOUT-243.md) → appartiene a → Qui · `LAYOUT-243`
-- [Staffa 244 · G1](../layout/LAYOUT-244.md) → appartiene a → Qui · `LAYOUT-244`
-- [Staffa 245 · G1](../layout/LAYOUT-245.md) → appartiene a → Qui · `LAYOUT-245`
-- [Staffa 246 · G1](../layout/LAYOUT-246.md) → appartiene a → Qui · `LAYOUT-246`
-- [Staffa 247 · G1](../layout/LAYOUT-247.md) → appartiene a → Qui · `LAYOUT-247`
-- [Staffa 248 · G1](../layout/LAYOUT-248.md) → appartiene a → Qui · `LAYOUT-248`
-- [Staffa 249 · G1](../layout/LAYOUT-249.md) → appartiene a → Qui · `LAYOUT-249`
-- [Staffa 250 · G1](../layout/LAYOUT-250.md) → appartiene a → Qui · `LAYOUT-250`
-- [Staffa 251 · G1](../layout/LAYOUT-251.md) → appartiene a → Qui · `LAYOUT-251`
-- [Staffa 252 · G1](../layout/LAYOUT-252.md) → appartiene a → Qui · `LAYOUT-252`
-- [Staffa 253 · G1](../layout/LAYOUT-253.md) → appartiene a → Qui · `LAYOUT-253`
-- [Staffa 254 · G1](../layout/LAYOUT-254.md) → appartiene a → Qui · `LAYOUT-254`
-- [Staffa 255 · G1](../layout/LAYOUT-255.md) → appartiene a → Qui · `LAYOUT-255`
-- [Staffa 256 · G1](../layout/LAYOUT-256.md) → appartiene a → Qui · `LAYOUT-256`
-- [Staffa 257 · G1](../layout/LAYOUT-257.md) → appartiene a → Qui · `LAYOUT-257`
-- [Staffa 258 · G1](../layout/LAYOUT-258.md) → appartiene a → Qui · `LAYOUT-258`
-- [Staffa 259 · G1](../layout/LAYOUT-259.md) → appartiene a → Qui · `LAYOUT-259`
-- [Staffa 260 · G1](../layout/LAYOUT-260.md) → appartiene a → Qui · `LAYOUT-260`
-- [Staffa 261 · G1](../layout/LAYOUT-261.md) → appartiene a → Qui · `LAYOUT-261`
-- [Staffa 262 · G1](../layout/LAYOUT-262.md) → appartiene a → Qui · `LAYOUT-262`
-- [Staffa 263 · G1](../layout/LAYOUT-263.md) → appartiene a → Qui · `LAYOUT-263`
-- [Staffa 264 · G1](../layout/LAYOUT-264.md) → appartiene a → Qui · `LAYOUT-264`
-- [Staffa 265 · G1](../layout/LAYOUT-265.md) → appartiene a → Qui · `LAYOUT-265`
-- [Staffa 266 · G1](../layout/LAYOUT-266.md) → appartiene a → Qui · `LAYOUT-266`
-- [Staffa 267 · G1](../layout/LAYOUT-267.md) → appartiene a → Qui · `LAYOUT-267`
-- [Staffa 268 · G1](../layout/LAYOUT-268.md) → appartiene a → Qui · `LAYOUT-268`
-- [Staffa 269 · G1](../layout/LAYOUT-269.md) → appartiene a → Qui · `LAYOUT-269`
-- [Staffa 270 · G1](../layout/LAYOUT-270.md) → appartiene a → Qui · `LAYOUT-270`
-- [Staffa 271 · G1](../layout/LAYOUT-271.md) → appartiene a → Qui · `LAYOUT-271`
-- [Staffa 272 · G1](../layout/LAYOUT-272.md) → appartiene a → Qui · `LAYOUT-272`
-- [Staffa 273 · G1](../layout/LAYOUT-273.md) → appartiene a → Qui · `LAYOUT-273`
-- [Staffa 274 · G1](../layout/LAYOUT-274.md) → appartiene a → Qui · `LAYOUT-274`
-- [Staffa 275 · G1](../layout/LAYOUT-275.md) → appartiene a → Qui · `LAYOUT-275`
-- [Staffa 276 · G1](../layout/LAYOUT-276.md) → appartiene a → Qui · `LAYOUT-276`
-- [Staffa 277 · G1](../layout/LAYOUT-277.md) → appartiene a → Qui · `LAYOUT-277`
-- [Staffa 278 · G1](../layout/LAYOUT-278.md) → appartiene a → Qui · `LAYOUT-278`
-- [Staffa 279 · G1](../layout/LAYOUT-279.md) → appartiene a → Qui · `LAYOUT-279`
-- [Staffa 280 · G1](../layout/LAYOUT-280.md) → appartiene a → Qui · `LAYOUT-280`
-- [Staffa 281 · G1](../layout/LAYOUT-281.md) → appartiene a → Qui · `LAYOUT-281`
-- [Staffa 282 · G1](../layout/LAYOUT-282.md) → appartiene a → Qui · `LAYOUT-282`
-- [Staffa 283 · G1](../layout/LAYOUT-283.md) → appartiene a → Qui · `LAYOUT-283`
-- [Staffa 284 · G1](../layout/LAYOUT-284.md) → appartiene a → Qui · `LAYOUT-284`
-- [Staffa 285 · G1](../layout/LAYOUT-285.md) → appartiene a → Qui · `LAYOUT-285`
-- [Staffa 286 · G1](../layout/LAYOUT-286.md) → appartiene a → Qui · `LAYOUT-286`
-- [Staffa 287 · G1](../layout/LAYOUT-287.md) → appartiene a → Qui · `LAYOUT-287`
-- [Staffa 288 · G1](../layout/LAYOUT-288.md) → appartiene a → Qui · `LAYOUT-288`
-- [Staffa 289 · G1](../layout/LAYOUT-289.md) → appartiene a → Qui · `LAYOUT-289`
-- [Staffa 290 · G1](../layout/LAYOUT-290.md) → appartiene a → Qui · `LAYOUT-290`
-- [Staffa 291 · G1](../layout/LAYOUT-291.md) → appartiene a → Qui · `LAYOUT-291`
-- [Staffa 292 · G1](../layout/LAYOUT-292.md) → appartiene a → Qui · `LAYOUT-292`
-- [Staffa 293 · G1](../layout/LAYOUT-293.md) → appartiene a → Qui · `LAYOUT-293`
-- [Staffa 294 · G1](../layout/LAYOUT-294.md) → appartiene a → Qui · `LAYOUT-294`
-- [Staffa 295 · G1](../layout/LAYOUT-295.md) → appartiene a → Qui · `LAYOUT-295`
-- [Staffa 296 · G1](../layout/LAYOUT-296.md) → appartiene a → Qui · `LAYOUT-296`
-- [Staffa 297 · G1](../layout/LAYOUT-297.md) → appartiene a → Qui · `LAYOUT-297`
-- [Staffa 298 · G1](../layout/LAYOUT-298.md) → appartiene a → Qui · `LAYOUT-298`
-- [Staffa 299 · G1](../layout/LAYOUT-299.md) → appartiene a → Qui · `LAYOUT-299`
-- [Staffa 300 · G1](../layout/LAYOUT-300.md) → appartiene a → Qui · `LAYOUT-300`
-- [Staffa 301 · G1](../layout/LAYOUT-301.md) → appartiene a → Qui · `LAYOUT-301`
-- [Staffa 302 · G1](../layout/LAYOUT-302.md) → appartiene a → Qui · `LAYOUT-302`
-- [Staffa 303 · G1](../layout/LAYOUT-303.md) → appartiene a → Qui · `LAYOUT-303`
-- [Staffa 304 · G1](../layout/LAYOUT-304.md) → appartiene a → Qui · `LAYOUT-304`
-- [Staffa 305 · G1](../layout/LAYOUT-305.md) → appartiene a → Qui · `LAYOUT-305`
-- [Staffa 306 · G1](../layout/LAYOUT-306.md) → appartiene a → Qui · `LAYOUT-306`
-- [Staffa 307 · G1](../layout/LAYOUT-307.md) → appartiene a → Qui · `LAYOUT-307`
-- [Staffa 308 · G1](../layout/LAYOUT-308.md) → appartiene a → Qui · `LAYOUT-308`
-- [Staffa 309 · G1](../layout/LAYOUT-309.md) → appartiene a → Qui · `LAYOUT-309`
-- [Staffa 310 · G1](../layout/LAYOUT-310.md) → appartiene a → Qui · `LAYOUT-310`
-- [Staffa 311 · G1](../layout/LAYOUT-311.md) → appartiene a → Qui · `LAYOUT-311`
-- [Staffa 312 · G1](../layout/LAYOUT-312.md) → appartiene a → Qui · `LAYOUT-312`
-- [Staffa 313 · G1](../layout/LAYOUT-313.md) → appartiene a → Qui · `LAYOUT-313`
-- [Staffa 314 · G1](../layout/LAYOUT-314.md) → appartiene a → Qui · `LAYOUT-314`
-- [Staffa 315 · G1](../layout/LAYOUT-315.md) → appartiene a → Qui · `LAYOUT-315`
-- [Staffa 316 · G1](../layout/LAYOUT-316.md) → appartiene a → Qui · `LAYOUT-316`
-- [Staffa 317 · G1](../layout/LAYOUT-317.md) → appartiene a → Qui · `LAYOUT-317`
-- [Staffa 318 · G1](../layout/LAYOUT-318.md) → appartiene a → Qui · `LAYOUT-318`
-- [Staffa 319 · G1](../layout/LAYOUT-319.md) → appartiene a → Qui · `LAYOUT-319`
-- [Staffa 320 · G1](../layout/LAYOUT-320.md) → appartiene a → Qui · `LAYOUT-320`
-- [Staffa 321 · G1](../layout/LAYOUT-321.md) → appartiene a → Qui · `LAYOUT-321`
-- [Staffa 322 · G1](../layout/LAYOUT-322.md) → appartiene a → Qui · `LAYOUT-322`
-- [Staffa 323 · G1](../layout/LAYOUT-323.md) → appartiene a → Qui · `LAYOUT-323`
-- [Staffa 324 · G1](../layout/LAYOUT-324.md) → appartiene a → Qui · `LAYOUT-324`
-- [Staffa 325 · G1](../layout/LAYOUT-325.md) → appartiene a → Qui · `LAYOUT-325`
-- [Staffa 326 · G1](../layout/LAYOUT-326.md) → appartiene a → Qui · `LAYOUT-326`
-- [Staffa 327 · G1](../layout/LAYOUT-327.md) → appartiene a → Qui · `LAYOUT-327`
-- [Staffa 328 · G1](../layout/LAYOUT-328.md) → appartiene a → Qui · `LAYOUT-328`
-- [Staffa 329 · G1](../layout/LAYOUT-329.md) → appartiene a → Qui · `LAYOUT-329`
-- [Staffa 330 · G1](../layout/LAYOUT-330.md) → appartiene a → Qui · `LAYOUT-330`
-- [Staffa 331 · G1](../layout/LAYOUT-331.md) → appartiene a → Qui · `LAYOUT-331`
-- [Staffa 332 · G1](../layout/LAYOUT-332.md) → appartiene a → Qui · `LAYOUT-332`
-- [Staffa 333 · G1](../layout/LAYOUT-333.md) → appartiene a → Qui · `LAYOUT-333`
-- [Staffa 334 · G1](../layout/LAYOUT-334.md) → appartiene a → Qui · `LAYOUT-334`
-- [Staffa 335 · G1](../layout/LAYOUT-335.md) → appartiene a → Qui · `LAYOUT-335`
-- [Staffa 336 · G1](../layout/LAYOUT-336.md) → appartiene a → Qui · `LAYOUT-336`
-- [Staffa 337 · G1](../layout/LAYOUT-337.md) → appartiene a → Qui · `LAYOUT-337`
-- [Staffa 338 · G1](../layout/LAYOUT-338.md) → appartiene a → Qui · `LAYOUT-338`
-- [Staffa 339 · G1](../layout/LAYOUT-339.md) → appartiene a → Qui · `LAYOUT-339`
-- [Staffa 340 · G1](../layout/LAYOUT-340.md) → appartiene a → Qui · `LAYOUT-340`
-- [Staffa 341 · G1](../layout/LAYOUT-341.md) → appartiene a → Qui · `LAYOUT-341`
-- [Staffa 342 · G1](../layout/LAYOUT-342.md) → appartiene a → Qui · `LAYOUT-342`
-- [Staffa 343 · G1](../layout/LAYOUT-343.md) → appartiene a → Qui · `LAYOUT-343`
-- [Staffa 344 · G1](../layout/LAYOUT-344.md) → appartiene a → Qui · `LAYOUT-344`
-- [Staffa 345 · G1](../layout/LAYOUT-345.md) → appartiene a → Qui · `LAYOUT-345`
-- [Staffa 346 · G1](../layout/LAYOUT-346.md) → appartiene a → Qui · `LAYOUT-346`
-- [Staffa 347 · G1](../layout/LAYOUT-347.md) → appartiene a → Qui · `LAYOUT-347`
-- [Staffa 348 · G1](../layout/LAYOUT-348.md) → appartiene a → Qui · `LAYOUT-348`
-- [Staffa 349 · G1](../layout/LAYOUT-349.md) → appartiene a → Qui · `LAYOUT-349`
-- [Staffa 350 · G1](../layout/LAYOUT-350.md) → appartiene a → Qui · `LAYOUT-350`
-- [Staffa 351 · G1](../layout/LAYOUT-351.md) → appartiene a → Qui · `LAYOUT-351`
-- [Staffa 352 · G1](../layout/LAYOUT-352.md) → appartiene a → Qui · `LAYOUT-352`
-- [Staffa 353 · G1](../layout/LAYOUT-353.md) → appartiene a → Qui · `LAYOUT-353`
-- [Staffa 354 · G1](../layout/LAYOUT-354.md) → appartiene a → Qui · `LAYOUT-354`
-- [Staffa 355 · G1](../layout/LAYOUT-355.md) → appartiene a → Qui · `LAYOUT-355`
-- [Staffa 356 · G1](../layout/LAYOUT-356.md) → appartiene a → Qui · `LAYOUT-356`
-- [Staffa 357 · G1](../layout/LAYOUT-357.md) → appartiene a → Qui · `LAYOUT-357`
-- [Staffa 358 · G1](../layout/LAYOUT-358.md) → appartiene a → Qui · `LAYOUT-358`
-- [Staffa 359 · G1](../layout/LAYOUT-359.md) → appartiene a → Qui · `LAYOUT-359`
-- [Staffa 360 · G1](../layout/LAYOUT-360.md) → appartiene a → Qui · `LAYOUT-360`
-- [Staffa 361 · G1](../layout/LAYOUT-361.md) → appartiene a → Qui · `LAYOUT-361`
-- [Staffa 362 · G1](../layout/LAYOUT-362.md) → appartiene a → Qui · `LAYOUT-362`
-- [Staffa 363 · G1](../layout/LAYOUT-363.md) → appartiene a → Qui · `LAYOUT-363`
-- [Staffa 364 · G1](../layout/LAYOUT-364.md) → appartiene a → Qui · `LAYOUT-364`
-- [Staffa 365 · G1](../layout/LAYOUT-365.md) → appartiene a → Qui · `LAYOUT-365`
-- [Staffa 366 · G1](../layout/LAYOUT-366.md) → appartiene a → Qui · `LAYOUT-366`
-- [Staffa 367 · G1](../layout/LAYOUT-367.md) → appartiene a → Qui · `LAYOUT-367`
-- [Staffa 368 · G1](../layout/LAYOUT-368.md) → appartiene a → Qui · `LAYOUT-368`
-- [Staffa 369 · G1](../layout/LAYOUT-369.md) → appartiene a → Qui · `LAYOUT-369`
-- [Staffa 370 · G1](../layout/LAYOUT-370.md) → appartiene a → Qui · `LAYOUT-370`
-- [Staffa 371 · G1](../layout/LAYOUT-371.md) → appartiene a → Qui · `LAYOUT-371`
-- [Staffa 372 · G1](../layout/LAYOUT-372.md) → appartiene a → Qui · `LAYOUT-372`
-- [Staffa 373 · G1](../layout/LAYOUT-373.md) → appartiene a → Qui · `LAYOUT-373`
-- [Staffa 374 · G1](../layout/LAYOUT-374.md) → appartiene a → Qui · `LAYOUT-374`
-- [Staffa 375 · G1](../layout/LAYOUT-375.md) → appartiene a → Qui · `LAYOUT-375`
-- [Staffa 376 · G1](../layout/LAYOUT-376.md) → appartiene a → Qui · `LAYOUT-376`
-- [Staffa 377 · G1](../layout/LAYOUT-377.md) → appartiene a → Qui · `LAYOUT-377`
-- [Staffa 378 · G1](../layout/LAYOUT-378.md) → appartiene a → Qui · `LAYOUT-378`
-- [Staffa 379 · G1](../layout/LAYOUT-379.md) → appartiene a → Qui · `LAYOUT-379`
-- [Staffa 380 · G1](../layout/LAYOUT-380.md) → appartiene a → Qui · `LAYOUT-380`
-- [Staffa 381 · G1](../layout/LAYOUT-381.md) → appartiene a → Qui · `LAYOUT-381`
-- [Staffa 382 · G1](../layout/LAYOUT-382.md) → appartiene a → Qui · `LAYOUT-382`
-- [Staffa 383 · G1](../layout/LAYOUT-383.md) → appartiene a → Qui · `LAYOUT-383`
-- [Staffa 384 · G1](../layout/LAYOUT-384.md) → appartiene a → Qui · `LAYOUT-384`
-- [Staffa 385 · G1](../layout/LAYOUT-385.md) → appartiene a → Qui · `LAYOUT-385`
-- [Staffa 386 · G1](../layout/LAYOUT-386.md) → appartiene a → Qui · `LAYOUT-386`
-- [Staffa 387 · G1](../layout/LAYOUT-387.md) → appartiene a → Qui · `LAYOUT-387`
-- [Staffa 388 · G1](../layout/LAYOUT-388.md) → appartiene a → Qui · `LAYOUT-388`
-- [Staffa 389 · G1](../layout/LAYOUT-389.md) → appartiene a → Qui · `LAYOUT-389`
-- [Staffa 390 · G1](../layout/LAYOUT-390.md) → appartiene a → Qui · `LAYOUT-390`
-- [Staffa 391 · G1](../layout/LAYOUT-391.md) → appartiene a → Qui · `LAYOUT-391`
-- [Staffa 392 · G1](../layout/LAYOUT-392.md) → appartiene a → Qui · `LAYOUT-392`
-- [Staffa 393 · G1](../layout/LAYOUT-393.md) → appartiene a → Qui · `LAYOUT-393`
-- [Staffa 394 · G1](../layout/LAYOUT-394.md) → appartiene a → Qui · `LAYOUT-394`
-- [Staffa 395 · G1](../layout/LAYOUT-395.md) → appartiene a → Qui · `LAYOUT-395`
-- [Staffa 396 · G1](../layout/LAYOUT-396.md) → appartiene a → Qui · `LAYOUT-396`
-- [Staffa 397 · G1](../layout/LAYOUT-397.md) → appartiene a → Qui · `LAYOUT-397`
-- [Staffa 398 · G1](../layout/LAYOUT-398.md) → appartiene a → Qui · `LAYOUT-398`
-- [Staffa 399 · G1](../layout/LAYOUT-399.md) → appartiene a → Qui · `LAYOUT-399`
-- [Staffa 400 · G1](../layout/LAYOUT-400.md) → appartiene a → Qui · `LAYOUT-400`
-- [Staffa 401 · G1](../layout/LAYOUT-401.md) → appartiene a → Qui · `LAYOUT-401`
-- [Staffa 402 · G1](../layout/LAYOUT-402.md) → appartiene a → Qui · `LAYOUT-402`
-- [Staffa 403 · G1](../layout/LAYOUT-403.md) → appartiene a → Qui · `LAYOUT-403`
-- [Staffa 404 · G1](../layout/LAYOUT-404.md) → appartiene a → Qui · `LAYOUT-404`
-- [Staffa 405 · G1](../layout/LAYOUT-405.md) → appartiene a → Qui · `LAYOUT-405`
-- [Staffa 406 · G1](../layout/LAYOUT-406.md) → appartiene a → Qui · `LAYOUT-406`
-- [Staffa 407 · G1](../layout/LAYOUT-407.md) → appartiene a → Qui · `LAYOUT-407`
-- [Staffa 408 · G1](../layout/LAYOUT-408.md) → appartiene a → Qui · `LAYOUT-408`
-- [Staffa 409 · G1](../layout/LAYOUT-409.md) → appartiene a → Qui · `LAYOUT-409`
-- [Staffa 410 · G1](../layout/LAYOUT-410.md) → appartiene a → Qui · `LAYOUT-410`
-- [Staffa 411 · G1](../layout/LAYOUT-411.md) → appartiene a → Qui · `LAYOUT-411`
-- [Staffa 412 · G1](../layout/LAYOUT-412.md) → appartiene a → Qui · `LAYOUT-412`
-- [Staffa 413 · G1](../layout/LAYOUT-413.md) → appartiene a → Qui · `LAYOUT-413`
-- [Staffa 414 · G1](../layout/LAYOUT-414.md) → appartiene a → Qui · `LAYOUT-414`
-- [Staffa 415 · G1](../layout/LAYOUT-415.md) → appartiene a → Qui · `LAYOUT-415`
-- [Staffa 416 · G1](../layout/LAYOUT-416.md) → appartiene a → Qui · `LAYOUT-416`
-- [Staffa 417 · G1](../layout/LAYOUT-417.md) → appartiene a → Qui · `LAYOUT-417`
-- [Staffa 418 · G1](../layout/LAYOUT-418.md) → appartiene a → Qui · `LAYOUT-418`
-- [Staffa 419 · G1](../layout/LAYOUT-419.md) → appartiene a → Qui · `LAYOUT-419`
-- [Staffa 420 · G1](../layout/LAYOUT-420.md) → appartiene a → Qui · `LAYOUT-420`
-- [Staffa 421 · G1](../layout/LAYOUT-421.md) → appartiene a → Qui · `LAYOUT-421`
-- [Staffa 422 · G1](../layout/LAYOUT-422.md) → appartiene a → Qui · `LAYOUT-422`
-- [Staffa 423 · G1](../layout/LAYOUT-423.md) → appartiene a → Qui · `LAYOUT-423`
-- [Staffa 424 · G1](../layout/LAYOUT-424.md) → appartiene a → Qui · `LAYOUT-424`
-- [Staffa 425 · G1](../layout/LAYOUT-425.md) → appartiene a → Qui · `LAYOUT-425`
-- [Staffa 426 · G1](../layout/LAYOUT-426.md) → appartiene a → Qui · `LAYOUT-426`
-- [Staffa 427 · G1](../layout/LAYOUT-427.md) → appartiene a → Qui · `LAYOUT-427`
-- [Staffa 428 · G1](../layout/LAYOUT-428.md) → appartiene a → Qui · `LAYOUT-428`
-- [Staffa 429 · G1](../layout/LAYOUT-429.md) → appartiene a → Qui · `LAYOUT-429`
-- [Staffa 430 · G1](../layout/LAYOUT-430.md) → appartiene a → Qui · `LAYOUT-430`
-- [Staffa 431 · G1](../layout/LAYOUT-431.md) → appartiene a → Qui · `LAYOUT-431`
-- [Staffa 432 · G1](../layout/LAYOUT-432.md) → appartiene a → Qui · `LAYOUT-432`
-- [Staffa 433 · G1](../layout/LAYOUT-433.md) → appartiene a → Qui · `LAYOUT-433`
-- [Staffa 434 · G1](../layout/LAYOUT-434.md) → appartiene a → Qui · `LAYOUT-434`
-- [Staffa 435 · G1](../layout/LAYOUT-435.md) → appartiene a → Qui · `LAYOUT-435`
-- [Staffa 436 · G1](../layout/LAYOUT-436.md) → appartiene a → Qui · `LAYOUT-436`
-- [Staffa 437 · G1](../layout/LAYOUT-437.md) → appartiene a → Qui · `LAYOUT-437`
-- [Staffa 438 · G1](../layout/LAYOUT-438.md) → appartiene a → Qui · `LAYOUT-438`
-- [Staffa 439 · G1](../layout/LAYOUT-439.md) → appartiene a → Qui · `LAYOUT-439`
-- [Staffa 440 · G1](../layout/LAYOUT-440.md) → appartiene a → Qui · `LAYOUT-440`
-- [Staffa 441 · G1](../layout/LAYOUT-441.md) → appartiene a → Qui · `LAYOUT-441`
-- [Staffa 442 · G1](../layout/LAYOUT-442.md) → appartiene a → Qui · `LAYOUT-442`
-- [Staffa 443 · G1](../layout/LAYOUT-443.md) → appartiene a → Qui · `LAYOUT-443`
-- [Staffa 444 · G1](../layout/LAYOUT-444.md) → appartiene a → Qui · `LAYOUT-444`
-- [Staffa 445 · G1](../layout/LAYOUT-445.md) → appartiene a → Qui · `LAYOUT-445`
-- [Staffa 446 · G1](../layout/LAYOUT-446.md) → appartiene a → Qui · `LAYOUT-446`
-- [Staffa 447 · G1](../layout/LAYOUT-447.md) → appartiene a → Qui · `LAYOUT-447`
-- [Staffa 448 · G1](../layout/LAYOUT-448.md) → appartiene a → Qui · `LAYOUT-448`
-- [Staffa 449 · G1](../layout/LAYOUT-449.md) → appartiene a → Qui · `LAYOUT-449`
-- [Staffa 450 · G1](../layout/LAYOUT-450.md) → appartiene a → Qui · `LAYOUT-450`
-- [Staffa 451 · G1](../layout/LAYOUT-451.md) → appartiene a → Qui · `LAYOUT-451`
-- [Staffa 452 · G1](../layout/LAYOUT-452.md) → appartiene a → Qui · `LAYOUT-452`
-- [Staffa 453 · G1](../layout/LAYOUT-453.md) → appartiene a → Qui · `LAYOUT-453`
-- [Staffa 454 · G1](../layout/LAYOUT-454.md) → appartiene a → Qui · `LAYOUT-454`
-- [Staffa 455 · G1](../layout/LAYOUT-455.md) → appartiene a → Qui · `LAYOUT-455`
-- [Staffa 456 · G1](../layout/LAYOUT-456.md) → appartiene a → Qui · `LAYOUT-456`
-- [Staffa 457 · G1](../layout/LAYOUT-457.md) → appartiene a → Qui · `LAYOUT-457`
-- [Staffa 458 · G1](../layout/LAYOUT-458.md) → appartiene a → Qui · `LAYOUT-458`
-- [Staffa 459 · G1](../layout/LAYOUT-459.md) → appartiene a → Qui · `LAYOUT-459`
-- [Staffa 460 · G1](../layout/LAYOUT-460.md) → appartiene a → Qui · `LAYOUT-460`
-- [Staffa 461 · G1](../layout/LAYOUT-461.md) → appartiene a → Qui · `LAYOUT-461`
-- [Staffa 462 · G1](../layout/LAYOUT-462.md) → appartiene a → Qui · `LAYOUT-462`
-- [Staffa 463 · G1](../layout/LAYOUT-463.md) → appartiene a → Qui · `LAYOUT-463`
-- [Staffa 464 · G1](../layout/LAYOUT-464.md) → appartiene a → Qui · `LAYOUT-464`
-- [Staffa 465 · G1](../layout/LAYOUT-465.md) → appartiene a → Qui · `LAYOUT-465`
-- [Staffa 466 · G1](../layout/LAYOUT-466.md) → appartiene a → Qui · `LAYOUT-466`
-- [Staffa 467 · G1](../layout/LAYOUT-467.md) → appartiene a → Qui · `LAYOUT-467`
-- [Staffa 468 · G1](../layout/LAYOUT-468.md) → appartiene a → Qui · `LAYOUT-468`
-- [Staffa 469 · G1](../layout/LAYOUT-469.md) → appartiene a → Qui · `LAYOUT-469`
-- [Staffa 470 · G1](../layout/LAYOUT-470.md) → appartiene a → Qui · `LAYOUT-470`
-- [Staffa 471 · G1](../layout/LAYOUT-471.md) → appartiene a → Qui · `LAYOUT-471`
-- [Staffa 472 · G1](../layout/LAYOUT-472.md) → appartiene a → Qui · `LAYOUT-472`
-- [Staffa 473 · G1](../layout/LAYOUT-473.md) → appartiene a → Qui · `LAYOUT-473`
-- [Staffa 474 · G1](../layout/LAYOUT-474.md) → appartiene a → Qui · `LAYOUT-474`
-- [Staffa 475 · G1](../layout/LAYOUT-475.md) → appartiene a → Qui · `LAYOUT-475`
-- [Staffa 476 · G1](../layout/LAYOUT-476.md) → appartiene a → Qui · `LAYOUT-476`
-- [Staffa 477 · G1](../layout/LAYOUT-477.md) → appartiene a → Qui · `LAYOUT-477`
-- [Staffa 478 · G1](../layout/LAYOUT-478.md) → appartiene a → Qui · `LAYOUT-478`
-- [Staffa 479 · G1](../layout/LAYOUT-479.md) → appartiene a → Qui · `LAYOUT-479`
-- [Staffa 480 · G1](../layout/LAYOUT-480.md) → appartiene a → Qui · `LAYOUT-480`
-- [Staffa 481 · G1](../layout/LAYOUT-481.md) → appartiene a → Qui · `LAYOUT-481`
-- [Staffa 482 · G1](../layout/LAYOUT-482.md) → appartiene a → Qui · `LAYOUT-482`
-- [Staffa 483 · G1](../layout/LAYOUT-483.md) → appartiene a → Qui · `LAYOUT-483`
-- [Staffa 484 · G1](../layout/LAYOUT-484.md) → appartiene a → Qui · `LAYOUT-484`
-- [Staffa 485 · G1](../layout/LAYOUT-485.md) → appartiene a → Qui · `LAYOUT-485`
-- [Staffa 486 · G1](../layout/LAYOUT-486.md) → appartiene a → Qui · `LAYOUT-486`
-- [Staffa 487 · G1](../layout/LAYOUT-487.md) → appartiene a → Qui · `LAYOUT-487`
-- [Staffa 488 · G1](../layout/LAYOUT-488.md) → appartiene a → Qui · `LAYOUT-488`
-- [Staffa 489 · G1](../layout/LAYOUT-489.md) → appartiene a → Qui · `LAYOUT-489`
-- [Staffa 490 · G1](../layout/LAYOUT-490.md) → appartiene a → Qui · `LAYOUT-490`
-- [Staffa 491 · G1](../layout/LAYOUT-491.md) → appartiene a → Qui · `LAYOUT-491`
-- [Staffa 492 · G1](../layout/LAYOUT-492.md) → appartiene a → Qui · `LAYOUT-492`
-- [Staffa 493 · G1](../layout/LAYOUT-493.md) → appartiene a → Qui · `LAYOUT-493`
-- [Staffa 494 · G1](../layout/LAYOUT-494.md) → appartiene a → Qui · `LAYOUT-494`
-- [Staffa 495 · G1](../layout/LAYOUT-495.md) → appartiene a → Qui · `LAYOUT-495`
-- [Staffa 496 · G1](../layout/LAYOUT-496.md) → appartiene a → Qui · `LAYOUT-496`
-- [Staffa 497 · G1](../layout/LAYOUT-497.md) → appartiene a → Qui · `LAYOUT-497`
-- [Staffa 498 · G1](../layout/LAYOUT-498.md) → appartiene a → Qui · `LAYOUT-498`
-- [Staffa 499 · G1](../layout/LAYOUT-499.md) → appartiene a → Qui · `LAYOUT-499`
-- [Staffa 500 · G1](../layout/LAYOUT-500.md) → appartiene a → Qui · `LAYOUT-500`
-- [Staffa 501 · G1](../layout/LAYOUT-501.md) → appartiene a → Qui · `LAYOUT-501`
-- [Staffa 502 · G1](../layout/LAYOUT-502.md) → appartiene a → Qui · `LAYOUT-502`
-- [Staffa 503 · G1](../layout/LAYOUT-503.md) → appartiene a → Qui · `LAYOUT-503`
-- [Staffa 504 · G1](../layout/LAYOUT-504.md) → appartiene a → Qui · `LAYOUT-504`
-- [Staffa 505 · G1](../layout/LAYOUT-505.md) → appartiene a → Qui · `LAYOUT-505`
-- [Staffa 506 · G1](../layout/LAYOUT-506.md) → appartiene a → Qui · `LAYOUT-506`
-- [Staffa 507 · G1](../layout/LAYOUT-507.md) → appartiene a → Qui · `LAYOUT-507`
-- [Staffa 508 · G1](../layout/LAYOUT-508.md) → appartiene a → Qui · `LAYOUT-508`
-- [Staffa 509 · G1](../layout/LAYOUT-509.md) → appartiene a → Qui · `LAYOUT-509`
-- [Staffa 510 · G1](../layout/LAYOUT-510.md) → appartiene a → Qui · `LAYOUT-510`
-- [Staffa 511 · G1](../layout/LAYOUT-511.md) → appartiene a → Qui · `LAYOUT-511`
-- [Staffa 512 · G1](../layout/LAYOUT-512.md) → appartiene a → Qui · `LAYOUT-512`
-- [Staffa 513 · G1](../layout/LAYOUT-513.md) → appartiene a → Qui · `LAYOUT-513`
-- [Staffa 514 · G1](../layout/LAYOUT-514.md) → appartiene a → Qui · `LAYOUT-514`
-- [Staffa 515 · G1](../layout/LAYOUT-515.md) → appartiene a → Qui · `LAYOUT-515`
-- [Staffa 516 · G1](../layout/LAYOUT-516.md) → appartiene a → Qui · `LAYOUT-516`
-- [Staffa 517 · G1](../layout/LAYOUT-517.md) → appartiene a → Qui · `LAYOUT-517`
-- [Staffa 518 · G1](../layout/LAYOUT-518.md) → appartiene a → Qui · `LAYOUT-518`
-- [Staffa 519 · G1](../layout/LAYOUT-519.md) → appartiene a → Qui · `LAYOUT-519`
-- [Staffa 520 · G1](../layout/LAYOUT-520.md) → appartiene a → Qui · `LAYOUT-520`
-- [Staffa 521 · G1](../layout/LAYOUT-521.md) → appartiene a → Qui · `LAYOUT-521`
-- [Staffa 522 · G1](../layout/LAYOUT-522.md) → appartiene a → Qui · `LAYOUT-522`
-- [Staffa 523 · G1](../layout/LAYOUT-523.md) → appartiene a → Qui · `LAYOUT-523`
-- [Staffa 524 · G1](../layout/LAYOUT-524.md) → appartiene a → Qui · `LAYOUT-524`
-- [Staffa 525 · G1](../layout/LAYOUT-525.md) → appartiene a → Qui · `LAYOUT-525`
-- [Staffa 526 · G1](../layout/LAYOUT-526.md) → appartiene a → Qui · `LAYOUT-526`
-- [Staffa 527 · G1](../layout/LAYOUT-527.md) → appartiene a → Qui · `LAYOUT-527`
-- [Staffa 528 · G1](../layout/LAYOUT-528.md) → appartiene a → Qui · `LAYOUT-528`
-- [Staffa 529 · G1](../layout/LAYOUT-529.md) → appartiene a → Qui · `LAYOUT-529`
-- [Staffa 530 · G1](../layout/LAYOUT-530.md) → appartiene a → Qui · `LAYOUT-530`
-- [Staffa 531 · G1](../layout/LAYOUT-531.md) → appartiene a → Qui · `LAYOUT-531`
-- [Staffa 532 · G1](../layout/LAYOUT-532.md) → appartiene a → Qui · `LAYOUT-532`
-- [Staffa 533 · G1](../layout/LAYOUT-533.md) → appartiene a → Qui · `LAYOUT-533`
-- [Staffa 534 · G1](../layout/LAYOUT-534.md) → appartiene a → Qui · `LAYOUT-534`
-- [Staffa 535 · G1](../layout/LAYOUT-535.md) → appartiene a → Qui · `LAYOUT-535`
-- [Staffa 536 · G1](../layout/LAYOUT-536.md) → appartiene a → Qui · `LAYOUT-536`
-- [Staffa 537 · G1](../layout/LAYOUT-537.md) → appartiene a → Qui · `LAYOUT-537`
-- [Staffa 538 · G1](../layout/LAYOUT-538.md) → appartiene a → Qui · `LAYOUT-538`
-- [Staffa 539 · G1](../layout/LAYOUT-539.md) → appartiene a → Qui · `LAYOUT-539`
-- [Staffa 540 · G1](../layout/LAYOUT-540.md) → appartiene a → Qui · `LAYOUT-540`
-- [Staffa 541 · G1](../layout/LAYOUT-541.md) → appartiene a → Qui · `LAYOUT-541`
-- [Staffa 542 · G1](../layout/LAYOUT-542.md) → appartiene a → Qui · `LAYOUT-542`
-- [Staffa 543 · G1](../layout/LAYOUT-543.md) → appartiene a → Qui · `LAYOUT-543`
-- [Staffa 544 · G1](../layout/LAYOUT-544.md) → appartiene a → Qui · `LAYOUT-544`
-- [Staffa 545 · G1](../layout/LAYOUT-545.md) → appartiene a → Qui · `LAYOUT-545`
-- [Staffa 546 · G1](../layout/LAYOUT-546.md) → appartiene a → Qui · `LAYOUT-546`
-- [Staffa 547 · G1](../layout/LAYOUT-547.md) → appartiene a → Qui · `LAYOUT-547`
-- [Staffa 548 · G1](../layout/LAYOUT-548.md) → appartiene a → Qui · `LAYOUT-548`
-- [Staffa 549 · G1](../layout/LAYOUT-549.md) → appartiene a → Qui · `LAYOUT-549`
-- [Staffa 550 · G1](../layout/LAYOUT-550.md) → appartiene a → Qui · `LAYOUT-550`
-- [Staffa 551 · G1](../layout/LAYOUT-551.md) → appartiene a → Qui · `LAYOUT-551`
-- [Staffa 552 · G1](../layout/LAYOUT-552.md) → appartiene a → Qui · `LAYOUT-552`
-- [Staffa 553 · G1](../layout/LAYOUT-553.md) → appartiene a → Qui · `LAYOUT-553`
-- [Staffa 554 · G1](../layout/LAYOUT-554.md) → appartiene a → Qui · `LAYOUT-554`
-- [Staffa 555 · G1](../layout/LAYOUT-555.md) → appartiene a → Qui · `LAYOUT-555`
-- [Staffa 556 · G1](../layout/LAYOUT-556.md) → appartiene a → Qui · `LAYOUT-556`
-- [Staffa 557 · G1](../layout/LAYOUT-557.md) → appartiene a → Qui · `LAYOUT-557`
-- [Staffa 558 · G1](../layout/LAYOUT-558.md) → appartiene a → Qui · `LAYOUT-558`
-- [Staffa 559 · G1](../layout/LAYOUT-559.md) → appartiene a → Qui · `LAYOUT-559`
-- [Staffa 560 · G1](../layout/LAYOUT-560.md) → appartiene a → Qui · `LAYOUT-560`
-- [Staffa 561 · G1](../layout/LAYOUT-561.md) → appartiene a → Qui · `LAYOUT-561`
-- [Staffa 562 · G1](../layout/LAYOUT-562.md) → appartiene a → Qui · `LAYOUT-562`
-- [Staffa 563 · G1](../layout/LAYOUT-563.md) → appartiene a → Qui · `LAYOUT-563`
-- [Staffa 564 · G1](../layout/LAYOUT-564.md) → appartiene a → Qui · `LAYOUT-564`
-- [Staffa 565 · G1](../layout/LAYOUT-565.md) → appartiene a → Qui · `LAYOUT-565`
-- [Staffa 566 · G1](../layout/LAYOUT-566.md) → appartiene a → Qui · `LAYOUT-566`
-- [Staffa 567 · G1](../layout/LAYOUT-567.md) → appartiene a → Qui · `LAYOUT-567`
-- [Staffa 568 · G1](../layout/LAYOUT-568.md) → appartiene a → Qui · `LAYOUT-568`
-- [Staffa 569 · G1](../layout/LAYOUT-569.md) → appartiene a → Qui · `LAYOUT-569`
-- [Staffa 570 · G1](../layout/LAYOUT-570.md) → appartiene a → Qui · `LAYOUT-570`
-- [Staffa 571 · G1](../layout/LAYOUT-571.md) → appartiene a → Qui · `LAYOUT-571`
-- [Staffa 572 · G1](../layout/LAYOUT-572.md) → appartiene a → Qui · `LAYOUT-572`
-- [Staffa 573 · G1](../layout/LAYOUT-573.md) → appartiene a → Qui · `LAYOUT-573`
-- [Staffa 574 · G1](../layout/LAYOUT-574.md) → appartiene a → Qui · `LAYOUT-574`
-- [Staffa 575 · G1](../layout/LAYOUT-575.md) → appartiene a → Qui · `LAYOUT-575`
-- [Staffa 576 · G1](../layout/LAYOUT-576.md) → appartiene a → Qui · `LAYOUT-576`
-- [Staffa 577 · G1](../layout/LAYOUT-577.md) → appartiene a → Qui · `LAYOUT-577`
-- [Staffa 578 · G1](../layout/LAYOUT-578.md) → appartiene a → Qui · `LAYOUT-578`
-- [Staffa 579 · G1](../layout/LAYOUT-579.md) → appartiene a → Qui · `LAYOUT-579`
-- [Staffa 580 · G1](../layout/LAYOUT-580.md) → appartiene a → Qui · `LAYOUT-580`
-- [Staffa 581 · G1](../layout/LAYOUT-581.md) → appartiene a → Qui · `LAYOUT-581`
-- [Staffa 582 · G1](../layout/LAYOUT-582.md) → appartiene a → Qui · `LAYOUT-582`
-- [Staffa 583 · G1](../layout/LAYOUT-583.md) → appartiene a → Qui · `LAYOUT-583`
-- [Staffa 584 · G1](../layout/LAYOUT-584.md) → appartiene a → Qui · `LAYOUT-584`
-- [Staffa 585 · G1](../layout/LAYOUT-585.md) → appartiene a → Qui · `LAYOUT-585`
-- [Staffa 586 · G1](../layout/LAYOUT-586.md) → appartiene a → Qui · `LAYOUT-586`
-- [Staffa 587 · G1](../layout/LAYOUT-587.md) → appartiene a → Qui · `LAYOUT-587`
-- [Staffa 588 · G1](../layout/LAYOUT-588.md) → appartiene a → Qui · `LAYOUT-588`
-- [Staffa 589 · G1](../layout/LAYOUT-589.md) → appartiene a → Qui · `LAYOUT-589`
-- [Staffa 590 · G1](../layout/LAYOUT-590.md) → appartiene a → Qui · `LAYOUT-590`
-- [Staffa 591 · G1](../layout/LAYOUT-591.md) → appartiene a → Qui · `LAYOUT-591`
-- [Staffa 592 · G1](../layout/LAYOUT-592.md) → appartiene a → Qui · `LAYOUT-592`
-- [Staffa 593 · G1](../layout/LAYOUT-593.md) → appartiene a → Qui · `LAYOUT-593`
-- [Staffa 594 · G1](../layout/LAYOUT-594.md) → appartiene a → Qui · `LAYOUT-594`
-- [Staffa 595 · G1](../layout/LAYOUT-595.md) → appartiene a → Qui · `LAYOUT-595`
-- [Staffa 596 · G1](../layout/LAYOUT-596.md) → appartiene a → Qui · `LAYOUT-596`
-- [Staffa 597 · G1](../layout/LAYOUT-597.md) → appartiene a → Qui · `LAYOUT-597`
-- [Staffa 598 · G1](../layout/LAYOUT-598.md) → appartiene a → Qui · `LAYOUT-598`
-- [Staffa 599 · G1](../layout/LAYOUT-599.md) → appartiene a → Qui · `LAYOUT-599`
-- [Staffa 600 · G1](../layout/LAYOUT-600.md) → appartiene a → Qui · `LAYOUT-600`
-- [Staffa 601 · G1](../layout/LAYOUT-601.md) → appartiene a → Qui · `LAYOUT-601`
-- [Staffa 602 · G1](../layout/LAYOUT-602.md) → appartiene a → Qui · `LAYOUT-602`
-- [Staffa 603 · G1](../layout/LAYOUT-603.md) → appartiene a → Qui · `LAYOUT-603`
-- [Staffa 604 · G1](../layout/LAYOUT-604.md) → appartiene a → Qui · `LAYOUT-604`
-- [Staffa 605 · G1](../layout/LAYOUT-605.md) → appartiene a → Qui · `LAYOUT-605`
-- [Staffa 606 · G1](../layout/LAYOUT-606.md) → appartiene a → Qui · `LAYOUT-606`
-- [Staffa 607 · G1](../layout/LAYOUT-607.md) → appartiene a → Qui · `LAYOUT-607`
-- [Staffa 608 · G1](../layout/LAYOUT-608.md) → appartiene a → Qui · `LAYOUT-608`
-- [Staffa 609 · G1](../layout/LAYOUT-609.md) → appartiene a → Qui · `LAYOUT-609`
-- [Staffa 610 · G1](../layout/LAYOUT-610.md) → appartiene a → Qui · `LAYOUT-610`
-- [Staffa 611 · G1](../layout/LAYOUT-611.md) → appartiene a → Qui · `LAYOUT-611`
-- [Staffa 612 · G1](../layout/LAYOUT-612.md) → appartiene a → Qui · `LAYOUT-612`
-- [Staffa 613 · G1](../layout/LAYOUT-613.md) → appartiene a → Qui · `LAYOUT-613`
-- [Staffa 614 · G1](../layout/LAYOUT-614.md) → appartiene a → Qui · `LAYOUT-614`
-- [Staffa 615 · G1](../layout/LAYOUT-615.md) → appartiene a → Qui · `LAYOUT-615`
-- [Staffa 616 · G1](../layout/LAYOUT-616.md) → appartiene a → Qui · `LAYOUT-616`
-- [Staffa 617 · G1](../layout/LAYOUT-617.md) → appartiene a → Qui · `LAYOUT-617`
-- [Staffa 618 · G1](../layout/LAYOUT-618.md) → appartiene a → Qui · `LAYOUT-618`
-- [Staffa 619 · G1](../layout/LAYOUT-619.md) → appartiene a → Qui · `LAYOUT-619`
-- [Staffa 620 · G1](../layout/LAYOUT-620.md) → appartiene a → Qui · `LAYOUT-620`
-- [Staffa 621 · G1](../layout/LAYOUT-621.md) → appartiene a → Qui · `LAYOUT-621`
-- [Staffa 622 · G1](../layout/LAYOUT-622.md) → appartiene a → Qui · `LAYOUT-622`
-- [Staffa 623 · G1](../layout/LAYOUT-623.md) → appartiene a → Qui · `LAYOUT-623`
-- [Staffa 624 · G1](../layout/LAYOUT-624.md) → appartiene a → Qui · `LAYOUT-624`
-- [Staffa 625 · G1](../layout/LAYOUT-625.md) → appartiene a → Qui · `LAYOUT-625`
-- [Staffa 626 · G1](../layout/LAYOUT-626.md) → appartiene a → Qui · `LAYOUT-626`
-- [Staffa 627 · G1](../layout/LAYOUT-627.md) → appartiene a → Qui · `LAYOUT-627`
-- [Staffa 628 · G1](../layout/LAYOUT-628.md) → appartiene a → Qui · `LAYOUT-628`
-- [Staffa 629 · G1](../layout/LAYOUT-629.md) → appartiene a → Qui · `LAYOUT-629`
-- [Staffa 630 · G1](../layout/LAYOUT-630.md) → appartiene a → Qui · `LAYOUT-630`
-- [Staffa 631 · G1](../layout/LAYOUT-631.md) → appartiene a → Qui · `LAYOUT-631`
-- [Staffa 632 · G1](../layout/LAYOUT-632.md) → appartiene a → Qui · `LAYOUT-632`
-- [Staffa 633 · G1](../layout/LAYOUT-633.md) → appartiene a → Qui · `LAYOUT-633`
-- [Staffa 634 · G1](../layout/LAYOUT-634.md) → appartiene a → Qui · `LAYOUT-634`
-- [Staffa 635 · G1](../layout/LAYOUT-635.md) → appartiene a → Qui · `LAYOUT-635`
-- [Staffa 636 · G1](../layout/LAYOUT-636.md) → appartiene a → Qui · `LAYOUT-636`
-- [Staffa 637 · G1](../layout/LAYOUT-637.md) → appartiene a → Qui · `LAYOUT-637`
-- [Staffa 638 · G1](../layout/LAYOUT-638.md) → appartiene a → Qui · `LAYOUT-638`
-- [Staffa 639 · G1](../layout/LAYOUT-639.md) → appartiene a → Qui · `LAYOUT-639`
-- [Staffa 640 · G1](../layout/LAYOUT-640.md) → appartiene a → Qui · `LAYOUT-640`
-- [Staffa 641 · G1](../layout/LAYOUT-641.md) → appartiene a → Qui · `LAYOUT-641`
-- [Staffa 642 · G1](../layout/LAYOUT-642.md) → appartiene a → Qui · `LAYOUT-642`
-- [Staffa 643 · G1](../layout/LAYOUT-643.md) → appartiene a → Qui · `LAYOUT-643`
-- [Staffa 644 · G1](../layout/LAYOUT-644.md) → appartiene a → Qui · `LAYOUT-644`
-- [Staffa 645 · G1](../layout/LAYOUT-645.md) → appartiene a → Qui · `LAYOUT-645`
-- [Staffa 646 · G1](../layout/LAYOUT-646.md) → appartiene a → Qui · `LAYOUT-646`
-- [Staffa 647 · G1](../layout/LAYOUT-647.md) → appartiene a → Qui · `LAYOUT-647`
-- [Staffa 648 · G1](../layout/LAYOUT-648.md) → appartiene a → Qui · `LAYOUT-648`
-- [Staffa 649 · G1](../layout/LAYOUT-649.md) → appartiene a → Qui · `LAYOUT-649`
-- [Staffa 650 · G1](../layout/LAYOUT-650.md) → appartiene a → Qui · `LAYOUT-650`
-- [Staffa 651 · G1](../layout/LAYOUT-651.md) → appartiene a → Qui · `LAYOUT-651`
-- [Staffa 652 · G1](../layout/LAYOUT-652.md) → appartiene a → Qui · `LAYOUT-652`
-- [Staffa 653 · G1](../layout/LAYOUT-653.md) → appartiene a → Qui · `LAYOUT-653`
-- [Staffa 654 · G1](../layout/LAYOUT-654.md) → appartiene a → Qui · `LAYOUT-654`
-- [Staffa 655 · G1](../layout/LAYOUT-655.md) → appartiene a → Qui · `LAYOUT-655`
-- [Staffa 656 · G1](../layout/LAYOUT-656.md) → appartiene a → Qui · `LAYOUT-656`
-- [Staffa 657 · G1](../layout/LAYOUT-657.md) → appartiene a → Qui · `LAYOUT-657`
-- [Staffa 658 · G1](../layout/LAYOUT-658.md) → appartiene a → Qui · `LAYOUT-658`
-- [Staffa 659 · G1](../layout/LAYOUT-659.md) → appartiene a → Qui · `LAYOUT-659`
-- [Staffa 660 · G1](../layout/LAYOUT-660.md) → appartiene a → Qui · `LAYOUT-660`
-- [Staffa 661 · G1](../layout/LAYOUT-661.md) → appartiene a → Qui · `LAYOUT-661`
-- [Staffa 662 · G1](../layout/LAYOUT-662.md) → appartiene a → Qui · `LAYOUT-662`
-- [Staffa 663 · G1](../layout/LAYOUT-663.md) → appartiene a → Qui · `LAYOUT-663`
-- [Staffa 664 · G1](../layout/LAYOUT-664.md) → appartiene a → Qui · `LAYOUT-664`
-- [Staffa 665 · G1](../layout/LAYOUT-665.md) → appartiene a → Qui · `LAYOUT-665`
-- [Staffa 666 · G1](../layout/LAYOUT-666.md) → appartiene a → Qui · `LAYOUT-666`
-- [Staffa 667 · G1](../layout/LAYOUT-667.md) → appartiene a → Qui · `LAYOUT-667`
-- [Staffa 668 · G1](../layout/LAYOUT-668.md) → appartiene a → Qui · `LAYOUT-668`
-- [Staffa 669 · G1](../layout/LAYOUT-669.md) → appartiene a → Qui · `LAYOUT-669`
-- [Staffa 670 · G1](../layout/LAYOUT-670.md) → appartiene a → Qui · `LAYOUT-670`
-- [Staffa 671 · G1](../layout/LAYOUT-671.md) → appartiene a → Qui · `LAYOUT-671`
-- [Staffa 672 · G1](../layout/LAYOUT-672.md) → appartiene a → Qui · `LAYOUT-672`
-- [Staffa 673 · G1](../layout/LAYOUT-673.md) → appartiene a → Qui · `LAYOUT-673`
-- [Staffa 674 · G1](../layout/LAYOUT-674.md) → appartiene a → Qui · `LAYOUT-674`
-- [Staffa 675 · G1](../layout/LAYOUT-675.md) → appartiene a → Qui · `LAYOUT-675`
-- [Staffa 676 · G1](../layout/LAYOUT-676.md) → appartiene a → Qui · `LAYOUT-676`
-- [Staffa 677 · G1](../layout/LAYOUT-677.md) → appartiene a → Qui · `LAYOUT-677`
-- [Staffa 678 · G1](../layout/LAYOUT-678.md) → appartiene a → Qui · `LAYOUT-678`
-- [Staffa 679 · G1](../layout/LAYOUT-679.md) → appartiene a → Qui · `LAYOUT-679`
-- [Staffa 680 · G1](../layout/LAYOUT-680.md) → appartiene a → Qui · `LAYOUT-680`
-- [Staffa 681 · G1](../layout/LAYOUT-681.md) → appartiene a → Qui · `LAYOUT-681`
-- [Staffa 682 · G1](../layout/LAYOUT-682.md) → appartiene a → Qui · `LAYOUT-682`
-- [Staffa 683 · G1](../layout/LAYOUT-683.md) → appartiene a → Qui · `LAYOUT-683`
-- [Staffa 684 · G1](../layout/LAYOUT-684.md) → appartiene a → Qui · `LAYOUT-684`
-- [Staffa 685 · G1](../layout/LAYOUT-685.md) → appartiene a → Qui · `LAYOUT-685`
-- [Staffa 686 · G1](../layout/LAYOUT-686.md) → appartiene a → Qui · `LAYOUT-686`
-- [Staffa 687 · G1](../layout/LAYOUT-687.md) → appartiene a → Qui · `LAYOUT-687`
-- [Staffa 688 · G1](../layout/LAYOUT-688.md) → appartiene a → Qui · `LAYOUT-688`
-- [Staffa 689 · G1](../layout/LAYOUT-689.md) → appartiene a → Qui · `LAYOUT-689`
-- [Staffa 690 · G1](../layout/LAYOUT-690.md) → appartiene a → Qui · `LAYOUT-690`
-- [Staffa 691 · G1](../layout/LAYOUT-691.md) → appartiene a → Qui · `LAYOUT-691`
-- [Staffa 692 · G1](../layout/LAYOUT-692.md) → appartiene a → Qui · `LAYOUT-692`
-- [Staffa 693 · G1](../layout/LAYOUT-693.md) → appartiene a → Qui · `LAYOUT-693`
-- [Staffa 694 · G1](../layout/LAYOUT-694.md) → appartiene a → Qui · `LAYOUT-694`
-- [Staffa 695 · G1](../layout/LAYOUT-695.md) → appartiene a → Qui · `LAYOUT-695`
-- [Staffa 696 · G1](../layout/LAYOUT-696.md) → appartiene a → Qui · `LAYOUT-696`
-- [Staffa 697 · G1](../layout/LAYOUT-697.md) → appartiene a → Qui · `LAYOUT-697`
-- [Staffa 698 · G1](../layout/LAYOUT-698.md) → appartiene a → Qui · `LAYOUT-698`
-- [Staffa 699 · G1](../layout/LAYOUT-699.md) → appartiene a → Qui · `LAYOUT-699`
-- [Staffa 700 · G1](../layout/LAYOUT-700.md) → appartiene a → Qui · `LAYOUT-700`
-- [Staffa 701 · G1](../layout/LAYOUT-701.md) → appartiene a → Qui · `LAYOUT-701`
-- [Staffa 702 · G1](../layout/LAYOUT-702.md) → appartiene a → Qui · `LAYOUT-702`
-- [Staffa 703 · G1](../layout/LAYOUT-703.md) → appartiene a → Qui · `LAYOUT-703`
-- [Staffa 704 · G1](../layout/LAYOUT-704.md) → appartiene a → Qui · `LAYOUT-704`
-- [Staffa 705 · G1](../layout/LAYOUT-705.md) → appartiene a → Qui · `LAYOUT-705`
-- [Staffa 706 · G1](../layout/LAYOUT-706.md) → appartiene a → Qui · `LAYOUT-706`
-- [Staffa 707 · G1](../layout/LAYOUT-707.md) → appartiene a → Qui · `LAYOUT-707`
-- [Staffa 708 · G1](../layout/LAYOUT-708.md) → appartiene a → Qui · `LAYOUT-708`
-- [Staffa 709 · G1](../layout/LAYOUT-709.md) → appartiene a → Qui · `LAYOUT-709`
-- [Staffa 710 · G1](../layout/LAYOUT-710.md) → appartiene a → Qui · `LAYOUT-710`
-- [Staffa 711 · G1](../layout/LAYOUT-711.md) → appartiene a → Qui · `LAYOUT-711`
-- [Staffa 712 · G1](../layout/LAYOUT-712.md) → appartiene a → Qui · `LAYOUT-712`
-- [Staffa 713 · G1](../layout/LAYOUT-713.md) → appartiene a → Qui · `LAYOUT-713`
-- [Staffa 714 · G1](../layout/LAYOUT-714.md) → appartiene a → Qui · `LAYOUT-714`
-- [Staffa 715 · G1](../layout/LAYOUT-715.md) → appartiene a → Qui · `LAYOUT-715`
-- [Staffa 716 · G1](../layout/LAYOUT-716.md) → appartiene a → Qui · `LAYOUT-716`
-- [Staffa 717 · G1](../layout/LAYOUT-717.md) → appartiene a → Qui · `LAYOUT-717`
-- [Staffa 718 · G1](../layout/LAYOUT-718.md) → appartiene a → Qui · `LAYOUT-718`
-- [Staffa 719 · G1](../layout/LAYOUT-719.md) → appartiene a → Qui · `LAYOUT-719`
-- [Staffa 720 · G1](../layout/LAYOUT-720.md) → appartiene a → Qui · `LAYOUT-720`
-- [Staffa 721 · G1](../layout/LAYOUT-721.md) → appartiene a → Qui · `LAYOUT-721`
-- [Staffa 722 · G1](../layout/LAYOUT-722.md) → appartiene a → Qui · `LAYOUT-722`
-- [Staffa 723 · G1](../layout/LAYOUT-723.md) → appartiene a → Qui · `LAYOUT-723`
-- [Staffa 724 · G1](../layout/LAYOUT-724.md) → appartiene a → Qui · `LAYOUT-724`
-- [Staffa 725 · G1](../layout/LAYOUT-725.md) → appartiene a → Qui · `LAYOUT-725`
-- [Staffa 726 · G1](../layout/LAYOUT-726.md) → appartiene a → Qui · `LAYOUT-726`
-- [Staffa 727 · G1](../layout/LAYOUT-727.md) → appartiene a → Qui · `LAYOUT-727`
-- [Staffa 728 · G1](../layout/LAYOUT-728.md) → appartiene a → Qui · `LAYOUT-728`
-- [Staffa 729 · G1](../layout/LAYOUT-729.md) → appartiene a → Qui · `LAYOUT-729`
-- [Staffa 730 · G1](../layout/LAYOUT-730.md) → appartiene a → Qui · `LAYOUT-730`
-- [Staffa 731 · G1](../layout/LAYOUT-731.md) → appartiene a → Qui · `LAYOUT-731`
-- [Staffa 732 · G1](../layout/LAYOUT-732.md) → appartiene a → Qui · `LAYOUT-732`
-- [Staffa 733 · G1](../layout/LAYOUT-733.md) → appartiene a → Qui · `LAYOUT-733`
-- [Staffa 734 · G1](../layout/LAYOUT-734.md) → appartiene a → Qui · `LAYOUT-734`
-- [Staffa 735 · G1](../layout/LAYOUT-735.md) → appartiene a → Qui · `LAYOUT-735`
-- [Staffa 736 · G1](../layout/LAYOUT-736.md) → appartiene a → Qui · `LAYOUT-736`
-- [Staffa 737 · G1](../layout/LAYOUT-737.md) → appartiene a → Qui · `LAYOUT-737`
-- [Staffa 738 · G1](../layout/LAYOUT-738.md) → appartiene a → Qui · `LAYOUT-738`
-- [Staffa 739 · G1](../layout/LAYOUT-739.md) → appartiene a → Qui · `LAYOUT-739`
-- [Staffa 740 · G1](../layout/LAYOUT-740.md) → appartiene a → Qui · `LAYOUT-740`
-- [Staffa 741 · G1](../layout/LAYOUT-741.md) → appartiene a → Qui · `LAYOUT-741`
-- [Staffa 742 · G1](../layout/LAYOUT-742.md) → appartiene a → Qui · `LAYOUT-742`
-- [Staffa 743 · G1](../layout/LAYOUT-743.md) → appartiene a → Qui · `LAYOUT-743`
-- [Staffa 744 · G1](../layout/LAYOUT-744.md) → appartiene a → Qui · `LAYOUT-744`
-- [Staffa 745 · G1](../layout/LAYOUT-745.md) → appartiene a → Qui · `LAYOUT-745`
-- [Staffa 746 · G1](../layout/LAYOUT-746.md) → appartiene a → Qui · `LAYOUT-746`
-- [Staffa 747 · G1](../layout/LAYOUT-747.md) → appartiene a → Qui · `LAYOUT-747`
-- [Staffa 748 · G1](../layout/LAYOUT-748.md) → appartiene a → Qui · `LAYOUT-748`
-- [Staffa 749 · G1](../layout/LAYOUT-749.md) → appartiene a → Qui · `LAYOUT-749`
-- [Staffa 750 · G1](../layout/LAYOUT-750.md) → appartiene a → Qui · `LAYOUT-750`
-- [Staffa 751 · G1](../layout/LAYOUT-751.md) → appartiene a → Qui · `LAYOUT-751`
-- [Staffa 752 · G1](../layout/LAYOUT-752.md) → appartiene a → Qui · `LAYOUT-752`
-- [Staffa 753 · G1](../layout/LAYOUT-753.md) → appartiene a → Qui · `LAYOUT-753`
-- [Staffa 754 · G1](../layout/LAYOUT-754.md) → appartiene a → Qui · `LAYOUT-754`
-- [Staffa 755 · G1](../layout/LAYOUT-755.md) → appartiene a → Qui · `LAYOUT-755`
-- [Staffa 756 · G1](../layout/LAYOUT-756.md) → appartiene a → Qui · `LAYOUT-756`
-- [Staffa 757 · G1](../layout/LAYOUT-757.md) → appartiene a → Qui · `LAYOUT-757`
-- [Staffa 758 · G1](../layout/LAYOUT-758.md) → appartiene a → Qui · `LAYOUT-758`
-- [Staffa 759 · G1](../layout/LAYOUT-759.md) → appartiene a → Qui · `LAYOUT-759`
-- [Staffa 760 · G1](../layout/LAYOUT-760.md) → appartiene a → Qui · `LAYOUT-760`
-- [Staffa 761 · G1](../layout/LAYOUT-761.md) → appartiene a → Qui · `LAYOUT-761`
-- [Staffa 762 · G1](../layout/LAYOUT-762.md) → appartiene a → Qui · `LAYOUT-762`
-- [Staffa 763 · G1](../layout/LAYOUT-763.md) → appartiene a → Qui · `LAYOUT-763`
-- [Staffa 764 · G1](../layout/LAYOUT-764.md) → appartiene a → Qui · `LAYOUT-764`
-- [Staffa 765 · G1](../layout/LAYOUT-765.md) → appartiene a → Qui · `LAYOUT-765`
-- [Staffa 766 · G1](../layout/LAYOUT-766.md) → appartiene a → Qui · `LAYOUT-766`
-- [Staffa 767 · G1](../layout/LAYOUT-767.md) → appartiene a → Qui · `LAYOUT-767`
-- [Staffa 768 · G1](../layout/LAYOUT-768.md) → appartiene a → Qui · `LAYOUT-768`
-- [Staffa 769 · G1](../layout/LAYOUT-769.md) → appartiene a → Qui · `LAYOUT-769`
-- [Staffa 770 · G1](../layout/LAYOUT-770.md) → appartiene a → Qui · `LAYOUT-770`
-- [Staffa 771 · G1](../layout/LAYOUT-771.md) → appartiene a → Qui · `LAYOUT-771`
-- [Staffa 772 · G1](../layout/LAYOUT-772.md) → appartiene a → Qui · `LAYOUT-772`
-- [Staffa 773 · G1](../layout/LAYOUT-773.md) → appartiene a → Qui · `LAYOUT-773`
-- [Staffa 774 · G1](../layout/LAYOUT-774.md) → appartiene a → Qui · `LAYOUT-774`
-- [Staffa 775 · G1](../layout/LAYOUT-775.md) → appartiene a → Qui · `LAYOUT-775`
-- [Staffa 776 · G1](../layout/LAYOUT-776.md) → appartiene a → Qui · `LAYOUT-776`
-- [Staffa 777 · G1](../layout/LAYOUT-777.md) → appartiene a → Qui · `LAYOUT-777`
-- [Staffa 778 · G1](../layout/LAYOUT-778.md) → appartiene a → Qui · `LAYOUT-778`
-- [Staffa 779 · G1](../layout/LAYOUT-779.md) → appartiene a → Qui · `LAYOUT-779`
-- [Staffa 780 · G1](../layout/LAYOUT-780.md) → appartiene a → Qui · `LAYOUT-780`
-- [Staffa 781 · G1](../layout/LAYOUT-781.md) → appartiene a → Qui · `LAYOUT-781`
-- [Staffa 782 · G1](../layout/LAYOUT-782.md) → appartiene a → Qui · `LAYOUT-782`
-- [Staffa 783 · G1](../layout/LAYOUT-783.md) → appartiene a → Qui · `LAYOUT-783`
-- [Staffa 784 · G1](../layout/LAYOUT-784.md) → appartiene a → Qui · `LAYOUT-784`
-- [Staffa 785 · G1](../layout/LAYOUT-785.md) → appartiene a → Qui · `LAYOUT-785`
-- [Staffa 786 · G1](../layout/LAYOUT-786.md) → appartiene a → Qui · `LAYOUT-786`
-- [Staffa 787 · G1](../layout/LAYOUT-787.md) → appartiene a → Qui · `LAYOUT-787`
-- [Staffa 788 · G1](../layout/LAYOUT-788.md) → appartiene a → Qui · `LAYOUT-788`
-- [Staffa 789 · G1](../layout/LAYOUT-789.md) → appartiene a → Qui · `LAYOUT-789`
-- [Staffa 790 · G1](../layout/LAYOUT-790.md) → appartiene a → Qui · `LAYOUT-790`
-- [Staffa 791 · G1](../layout/LAYOUT-791.md) → appartiene a → Qui · `LAYOUT-791`
-- [Staffa 792 · G1](../layout/LAYOUT-792.md) → appartiene a → Qui · `LAYOUT-792`
-- [Staffa 793 · G1](../layout/LAYOUT-793.md) → appartiene a → Qui · `LAYOUT-793`
-- [Staffa 794 · G1](../layout/LAYOUT-794.md) → appartiene a → Qui · `LAYOUT-794`
-- [Staffa 795 · G1](../layout/LAYOUT-795.md) → appartiene a → Qui · `LAYOUT-795`
-- [Staffa 796 · G1](../layout/LAYOUT-796.md) → appartiene a → Qui · `LAYOUT-796`
-- [Staffa 797 · G1](../layout/LAYOUT-797.md) → appartiene a → Qui · `LAYOUT-797`
-- [Staffa 798 · G1](../layout/LAYOUT-798.md) → appartiene a → Qui · `LAYOUT-798`
-- [Staffa 799 · G1](../layout/LAYOUT-799.md) → appartiene a → Qui · `LAYOUT-799`
-- [Staffa 800 · G1](../layout/LAYOUT-800.md) → appartiene a → Qui · `LAYOUT-800`
-- [Staffa 801 · G1](../layout/LAYOUT-801.md) → appartiene a → Qui · `LAYOUT-801`
-- [Staffa 802 · G1](../layout/LAYOUT-802.md) → appartiene a → Qui · `LAYOUT-802`
-- [Staffa 803 · G1](../layout/LAYOUT-803.md) → appartiene a → Qui · `LAYOUT-803`
-- [Staffa 804 · G1](../layout/LAYOUT-804.md) → appartiene a → Qui · `LAYOUT-804`
-- [Staffa 805 · G1](../layout/LAYOUT-805.md) → appartiene a → Qui · `LAYOUT-805`
-- [Staffa 806 · G1](../layout/LAYOUT-806.md) → appartiene a → Qui · `LAYOUT-806`
-- [Staffa 807 · G1](../layout/LAYOUT-807.md) → appartiene a → Qui · `LAYOUT-807`
-- [Staffa 808 · G1](../layout/LAYOUT-808.md) → appartiene a → Qui · `LAYOUT-808`
-- [Staffa 809 · G1](../layout/LAYOUT-809.md) → appartiene a → Qui · `LAYOUT-809`
-- [Staffa 810 · G1](../layout/LAYOUT-810.md) → appartiene a → Qui · `LAYOUT-810`
-- [Staffa 811 · G1](../layout/LAYOUT-811.md) → appartiene a → Qui · `LAYOUT-811`
-- [Staffa 812 · G1](../layout/LAYOUT-812.md) → appartiene a → Qui · `LAYOUT-812`
-- [Staffa 813 · G1](../layout/LAYOUT-813.md) → appartiene a → Qui · `LAYOUT-813`
-- [Staffa 814 · G1](../layout/LAYOUT-814.md) → appartiene a → Qui · `LAYOUT-814`
-- [Staffa 815 · G1](../layout/LAYOUT-815.md) → appartiene a → Qui · `LAYOUT-815`
-- [Staffa 816 · G1](../layout/LAYOUT-816.md) → appartiene a → Qui · `LAYOUT-816`
-- [Staffa 817 · G1](../layout/LAYOUT-817.md) → appartiene a → Qui · `LAYOUT-817`
-- [Staffa 818 · G1](../layout/LAYOUT-818.md) → appartiene a → Qui · `LAYOUT-818`
-- [Staffa 819 · G1](../layout/LAYOUT-819.md) → appartiene a → Qui · `LAYOUT-819`
-- [Staffa 820 · G1](../layout/LAYOUT-820.md) → appartiene a → Qui · `LAYOUT-820`
-- [Staffa 821 · G1](../layout/LAYOUT-821.md) → appartiene a → Qui · `LAYOUT-821`
-- [Staffa 822 · G1](../layout/LAYOUT-822.md) → appartiene a → Qui · `LAYOUT-822`
-- [Staffa 823 · G1](../layout/LAYOUT-823.md) → appartiene a → Qui · `LAYOUT-823`
-- [Staffa 824 · G1](../layout/LAYOUT-824.md) → appartiene a → Qui · `LAYOUT-824`
-- [Staffa 825 · G1](../layout/LAYOUT-825.md) → appartiene a → Qui · `LAYOUT-825`
-- [Staffa 826 · G1](../layout/LAYOUT-826.md) → appartiene a → Qui · `LAYOUT-826`
-- [Staffa 827 · G1](../layout/LAYOUT-827.md) → appartiene a → Qui · `LAYOUT-827`
-- [Staffa 828 · G1](../layout/LAYOUT-828.md) → appartiene a → Qui · `LAYOUT-828`
-- [Staffa 829 · G1](../layout/LAYOUT-829.md) → appartiene a → Qui · `LAYOUT-829`
-- [Staffa 830 · G1](../layout/LAYOUT-830.md) → appartiene a → Qui · `LAYOUT-830`
-- [Staffa 831 · G1](../layout/LAYOUT-831.md) → appartiene a → Qui · `LAYOUT-831`
-- [Staffa 832 · G1](../layout/LAYOUT-832.md) → appartiene a → Qui · `LAYOUT-832`
-- [Staffa 833 · G1](../layout/LAYOUT-833.md) → appartiene a → Qui · `LAYOUT-833`
-- [Staffa 834 · G1](../layout/LAYOUT-834.md) → appartiene a → Qui · `LAYOUT-834`
-- [Staffa 835 · G1](../layout/LAYOUT-835.md) → appartiene a → Qui · `LAYOUT-835`
-- [Staffa 836 · G1](../layout/LAYOUT-836.md) → appartiene a → Qui · `LAYOUT-836`
-- [Staffa 837 · G1](../layout/LAYOUT-837.md) → appartiene a → Qui · `LAYOUT-837`
-- [Staffa 838 · G1](../layout/LAYOUT-838.md) → appartiene a → Qui · `LAYOUT-838`
-- [Staffa 839 · G1](../layout/LAYOUT-839.md) → appartiene a → Qui · `LAYOUT-839`
-- [Staffa 840 · G1](../layout/LAYOUT-840.md) → appartiene a → Qui · `LAYOUT-840`
-- [Staffa 841 · G1](../layout/LAYOUT-841.md) → appartiene a → Qui · `LAYOUT-841`
-- [Staffa 842 · G1](../layout/LAYOUT-842.md) → appartiene a → Qui · `LAYOUT-842`
-- [Staffa 843 · G1](../layout/LAYOUT-843.md) → appartiene a → Qui · `LAYOUT-843`
-- [Staffa 844 · G1](../layout/LAYOUT-844.md) → appartiene a → Qui · `LAYOUT-844`
-- [Staffa 845 · G1](../layout/LAYOUT-845.md) → appartiene a → Qui · `LAYOUT-845`
-- [Staffa 846 · G1](../layout/LAYOUT-846.md) → appartiene a → Qui · `LAYOUT-846`
-- [Staffa 847 · G1](../layout/LAYOUT-847.md) → appartiene a → Qui · `LAYOUT-847`
-- [Staffa 848 · G1](../layout/LAYOUT-848.md) → appartiene a → Qui · `LAYOUT-848`
-- [Staffa 849 · G1](../layout/LAYOUT-849.md) → appartiene a → Qui · `LAYOUT-849`
-- [Staffa 850 · G1](../layout/LAYOUT-850.md) → appartiene a → Qui · `LAYOUT-850`
-- [Staffa 851 · G1](../layout/LAYOUT-851.md) → appartiene a → Qui · `LAYOUT-851`
-- [Staffa 852 · G1](../layout/LAYOUT-852.md) → appartiene a → Qui · `LAYOUT-852`
-- [Staffa 853 · G1](../layout/LAYOUT-853.md) → appartiene a → Qui · `LAYOUT-853`
-- [Staffa 854 · G1](../layout/LAYOUT-854.md) → appartiene a → Qui · `LAYOUT-854`
-- [Staffa 855 · G1](../layout/LAYOUT-855.md) → appartiene a → Qui · `LAYOUT-855`
-- [Staffa 856 · G1](../layout/LAYOUT-856.md) → appartiene a → Qui · `LAYOUT-856`
-- [Staffa 857 · G1](../layout/LAYOUT-857.md) → appartiene a → Qui · `LAYOUT-857`
-- [Staffa 858 · G1](../layout/LAYOUT-858.md) → appartiene a → Qui · `LAYOUT-858`
-- [Staffa 859 · G1](../layout/LAYOUT-859.md) → appartiene a → Qui · `LAYOUT-859`
-- [Staffa 860 · G1](../layout/LAYOUT-860.md) → appartiene a → Qui · `LAYOUT-860`
-- [Staffa 861 · G1](../layout/LAYOUT-861.md) → appartiene a → Qui · `LAYOUT-861`
-- [Staffa 862 · G1](../layout/LAYOUT-862.md) → appartiene a → Qui · `LAYOUT-862`
-- [Staffa 863 · G1](../layout/LAYOUT-863.md) → appartiene a → Qui · `LAYOUT-863`
-- [Staffa 864 · G1](../layout/LAYOUT-864.md) → appartiene a → Qui · `LAYOUT-864`
-- [Staffa 865 · G1](../layout/LAYOUT-865.md) → appartiene a → Qui · `LAYOUT-865`
-- [Staffa 866 · G1](../layout/LAYOUT-866.md) → appartiene a → Qui · `LAYOUT-866`
-- [Staffa 867 · G1](../layout/LAYOUT-867.md) → appartiene a → Qui · `LAYOUT-867`
-- [Staffa 868 · G1](../layout/LAYOUT-868.md) → appartiene a → Qui · `LAYOUT-868`
-- [Staffa 869 · G1](../layout/LAYOUT-869.md) → appartiene a → Qui · `LAYOUT-869`
-- [Staffa 870 · G1](../layout/LAYOUT-870.md) → appartiene a → Qui · `LAYOUT-870`
-- [Staffa 871 · G1](../layout/LAYOUT-871.md) → appartiene a → Qui · `LAYOUT-871`
-- [Staffa 872 · G1](../layout/LAYOUT-872.md) → appartiene a → Qui · `LAYOUT-872`
-- [Staffa 873 · G1](../layout/LAYOUT-873.md) → appartiene a → Qui · `LAYOUT-873`
-- [Staffa 874 · G1](../layout/LAYOUT-874.md) → appartiene a → Qui · `LAYOUT-874`
-- [Staffa 875 · G1](../layout/LAYOUT-875.md) → appartiene a → Qui · `LAYOUT-875`
-- [Staffa 876 · G1](../layout/LAYOUT-876.md) → appartiene a → Qui · `LAYOUT-876`
-- [Staffa 877 · G1](../layout/LAYOUT-877.md) → appartiene a → Qui · `LAYOUT-877`
-- [Staffa 878 · G1](../layout/LAYOUT-878.md) → appartiene a → Qui · `LAYOUT-878`
-- [Staffa 879 · G1](../layout/LAYOUT-879.md) → appartiene a → Qui · `LAYOUT-879`
-- [Staffa 880 · G1](../layout/LAYOUT-880.md) → appartiene a → Qui · `LAYOUT-880`
-- [Staffa 881 · G1](../layout/LAYOUT-881.md) → appartiene a → Qui · `LAYOUT-881`
-- [Staffa 882 · G1](../layout/LAYOUT-882.md) → appartiene a → Qui · `LAYOUT-882`
-- [Staffa 883 · G1](../layout/LAYOUT-883.md) → appartiene a → Qui · `LAYOUT-883`
-- [Staffa 884 · G1](../layout/LAYOUT-884.md) → appartiene a → Qui · `LAYOUT-884`
-- [Staffa 885 · G1](../layout/LAYOUT-885.md) → appartiene a → Qui · `LAYOUT-885`
-- [Staffa 886 · G1](../layout/LAYOUT-886.md) → appartiene a → Qui · `LAYOUT-886`
-- [Staffa 887 · G1](../layout/LAYOUT-887.md) → appartiene a → Qui · `LAYOUT-887`
-- [Staffa 888 · G1](../layout/LAYOUT-888.md) → appartiene a → Qui · `LAYOUT-888`
-- [Staffa 889 · G1](../layout/LAYOUT-889.md) → appartiene a → Qui · `LAYOUT-889`
-- [Staffa 890 · G1](../layout/LAYOUT-890.md) → appartiene a → Qui · `LAYOUT-890`
-- [Staffa 891 · G1](../layout/LAYOUT-891.md) → appartiene a → Qui · `LAYOUT-891`
-- [Staffa 892 · G1](../layout/LAYOUT-892.md) → appartiene a → Qui · `LAYOUT-892`
-- [Staffa 893 · G1](../layout/LAYOUT-893.md) → appartiene a → Qui · `LAYOUT-893`
-- [Staffa 894 · G1](../layout/LAYOUT-894.md) → appartiene a → Qui · `LAYOUT-894`
-- [Staffa 895 · G1](../layout/LAYOUT-895.md) → appartiene a → Qui · `LAYOUT-895`
-- [Staffa 896 · G1](../layout/LAYOUT-896.md) → appartiene a → Qui · `LAYOUT-896`
-- [Staffa 897 · G1](../layout/LAYOUT-897.md) → appartiene a → Qui · `LAYOUT-897`
-- [Staffa 898 · G1](../layout/LAYOUT-898.md) → appartiene a → Qui · `LAYOUT-898`
-- [Staffa 899 · G1](../layout/LAYOUT-899.md) → appartiene a → Qui · `LAYOUT-899`
-- [Staffa 900 · G1](../layout/LAYOUT-900.md) → appartiene a → Qui · `LAYOUT-900`
-- [Staffa 901 · G1](../layout/LAYOUT-901.md) → appartiene a → Qui · `LAYOUT-901`
-- [Staffa 902 · G1](../layout/LAYOUT-902.md) → appartiene a → Qui · `LAYOUT-902`
-- [Staffa 903 · G1](../layout/LAYOUT-903.md) → appartiene a → Qui · `LAYOUT-903`
-- [Staffa 904 · G1](../layout/LAYOUT-904.md) → appartiene a → Qui · `LAYOUT-904`
-- [Staffa 905 · G1](../layout/LAYOUT-905.md) → appartiene a → Qui · `LAYOUT-905`
-- [Staffa 906 · G1](../layout/LAYOUT-906.md) → appartiene a → Qui · `LAYOUT-906`
-- [Staffa 907 · G1](../layout/LAYOUT-907.md) → appartiene a → Qui · `LAYOUT-907`
-- [Staffa 908 · G1](../layout/LAYOUT-908.md) → appartiene a → Qui · `LAYOUT-908`
-- [Staffa 909 · G1](../layout/LAYOUT-909.md) → appartiene a → Qui · `LAYOUT-909`
-- [Staffa 910 · G1](../layout/LAYOUT-910.md) → appartiene a → Qui · `LAYOUT-910`
-- [Staffa 911 · G1](../layout/LAYOUT-911.md) → appartiene a → Qui · `LAYOUT-911`
-- [Staffa 912 · G1](../layout/LAYOUT-912.md) → appartiene a → Qui · `LAYOUT-912`
-- [Staffa 913 · G1](../layout/LAYOUT-913.md) → appartiene a → Qui · `LAYOUT-913`
-- [Staffa 914 · G1](../layout/LAYOUT-914.md) → appartiene a → Qui · `LAYOUT-914`
-- [Staffa 915 · G1](../layout/LAYOUT-915.md) → appartiene a → Qui · `LAYOUT-915`
-- [Staffa 916 · G1](../layout/LAYOUT-916.md) → appartiene a → Qui · `LAYOUT-916`
-- [Staffa 917 · G1](../layout/LAYOUT-917.md) → appartiene a → Qui · `LAYOUT-917`
-- [Staffa 918 · G1](../layout/LAYOUT-918.md) → appartiene a → Qui · `LAYOUT-918`
-- [Staffa 919 · G1](../layout/LAYOUT-919.md) → appartiene a → Qui · `LAYOUT-919`
-- [Staffa 920 · G1](../layout/LAYOUT-920.md) → appartiene a → Qui · `LAYOUT-920`
-- [Staffa 921 · G1](../layout/LAYOUT-921.md) → appartiene a → Qui · `LAYOUT-921`
-- [Staffa 922 · G1](../layout/LAYOUT-922.md) → appartiene a → Qui · `LAYOUT-922`
-- [Staffa 923 · G1](../layout/LAYOUT-923.md) → appartiene a → Qui · `LAYOUT-923`
-- [Staffa 924 · G1](../layout/LAYOUT-924.md) → appartiene a → Qui · `LAYOUT-924`
-- [Staffa 925 · G1](../layout/LAYOUT-925.md) → appartiene a → Qui · `LAYOUT-925`
-- [Staffa 926 · G1](../layout/LAYOUT-926.md) → appartiene a → Qui · `LAYOUT-926`
-- [Staffa 927 · G1](../layout/LAYOUT-927.md) → appartiene a → Qui · `LAYOUT-927`
-- [Staffa 928 · G1](../layout/LAYOUT-928.md) → appartiene a → Qui · `LAYOUT-928`
-- [Staffa 929 · G1](../layout/LAYOUT-929.md) → appartiene a → Qui · `LAYOUT-929`
-- [Staffa 930 · G1](../layout/LAYOUT-930.md) → appartiene a → Qui · `LAYOUT-930`
-- [Staffa 931 · G1](../layout/LAYOUT-931.md) → appartiene a → Qui · `LAYOUT-931`
-- [Staffa 932 · G1](../layout/LAYOUT-932.md) → appartiene a → Qui · `LAYOUT-932`
-- [Staffa 933 · G1](../layout/LAYOUT-933.md) → appartiene a → Qui · `LAYOUT-933`
-- [Staffa 934 · G1](../layout/LAYOUT-934.md) → appartiene a → Qui · `LAYOUT-934`
-- [Staffa 935 · G1](../layout/LAYOUT-935.md) → appartiene a → Qui · `LAYOUT-935`
-- [Staffa 936 · G1](../layout/LAYOUT-936.md) → appartiene a → Qui · `LAYOUT-936`
-- [Staffa 937 · G1](../layout/LAYOUT-937.md) → appartiene a → Qui · `LAYOUT-937`
-- [Staffa 938 · G1](../layout/LAYOUT-938.md) → appartiene a → Qui · `LAYOUT-938`
-- [Staffa 939 · G1](../layout/LAYOUT-939.md) → appartiene a → Qui · `LAYOUT-939`
-- [Staffa 940 · G1](../layout/LAYOUT-940.md) → appartiene a → Qui · `LAYOUT-940`
-- [Staffa 941 · G1](../layout/LAYOUT-941.md) → appartiene a → Qui · `LAYOUT-941`
-- [Staffa 942 · G1](../layout/LAYOUT-942.md) → appartiene a → Qui · `LAYOUT-942`
-- [Staffa 943 · G1](../layout/LAYOUT-943.md) → appartiene a → Qui · `LAYOUT-943`
-- [Staffa 944 · G1](../layout/LAYOUT-944.md) → appartiene a → Qui · `LAYOUT-944`
-- [Staffa 945 · G1](../layout/LAYOUT-945.md) → appartiene a → Qui · `LAYOUT-945`
-- [Staffa 946 · G1](../layout/LAYOUT-946.md) → appartiene a → Qui · `LAYOUT-946`
-- [Staffa 947 · G1](../layout/LAYOUT-947.md) → appartiene a → Qui · `LAYOUT-947`
-- [Staffa 948 · G1](../layout/LAYOUT-948.md) → appartiene a → Qui · `LAYOUT-948`
-- [Staffa 949 · G1](../layout/LAYOUT-949.md) → appartiene a → Qui · `LAYOUT-949`
-- [Staffa 950 · G1](../layout/LAYOUT-950.md) → appartiene a → Qui · `LAYOUT-950`
-- [Staffa 951 · G1](../layout/LAYOUT-951.md) → appartiene a → Qui · `LAYOUT-951`
-- [Staffa 952 · G1](../layout/LAYOUT-952.md) → appartiene a → Qui · `LAYOUT-952`
-- [Staffa 953 · G1](../layout/LAYOUT-953.md) → appartiene a → Qui · `LAYOUT-953`
-- [Staffa 954 · G1](../layout/LAYOUT-954.md) → appartiene a → Qui · `LAYOUT-954`
-- [Staffa 955 · G1](../layout/LAYOUT-955.md) → appartiene a → Qui · `LAYOUT-955`
-- [Staffa 956 · G1](../layout/LAYOUT-956.md) → appartiene a → Qui · `LAYOUT-956`
-- [Staffa 957 · G1](../layout/LAYOUT-957.md) → appartiene a → Qui · `LAYOUT-957`
-- [Staffa 958 · G1](../layout/LAYOUT-958.md) → appartiene a → Qui · `LAYOUT-958`
-- [Staffa 959 · G1](../layout/LAYOUT-959.md) → appartiene a → Qui · `LAYOUT-959`
-- [Staffa 960 · G1](../layout/LAYOUT-960.md) → appartiene a → Qui · `LAYOUT-960`
-- [Staffa 961 · G1](../layout/LAYOUT-961.md) → appartiene a → Qui · `LAYOUT-961`
-- [Staffa 962 · G1](../layout/LAYOUT-962.md) → appartiene a → Qui · `LAYOUT-962`
-- [Staffa 963 · G1](../layout/LAYOUT-963.md) → appartiene a → Qui · `LAYOUT-963`
-- [Staffa 964 · G1](../layout/LAYOUT-964.md) → appartiene a → Qui · `LAYOUT-964`
-- [Staffa 965 · G1](../layout/LAYOUT-965.md) → appartiene a → Qui · `LAYOUT-965`
-- [Staffa 966 · G1](../layout/LAYOUT-966.md) → appartiene a → Qui · `LAYOUT-966`
-- [Staffa 967 · G1](../layout/LAYOUT-967.md) → appartiene a → Qui · `LAYOUT-967`
-- [Staffa 968 · G1](../layout/LAYOUT-968.md) → appartiene a → Qui · `LAYOUT-968`
-- [Staffa 969 · G1](../layout/LAYOUT-969.md) → appartiene a → Qui · `LAYOUT-969`
-- [Staffa 970 · G1](../layout/LAYOUT-970.md) → appartiene a → Qui · `LAYOUT-970`
-- [Staffa 971 · G1](../layout/LAYOUT-971.md) → appartiene a → Qui · `LAYOUT-971`
-- [Staffa 972 · G1](../layout/LAYOUT-972.md) → appartiene a → Qui · `LAYOUT-972`
-- [Staffa 973 · G1](../layout/LAYOUT-973.md) → appartiene a → Qui · `LAYOUT-973`
-- [Staffa 974 · G1](../layout/LAYOUT-974.md) → appartiene a → Qui · `LAYOUT-974`
-- [Staffa 975 · G1](../layout/LAYOUT-975.md) → appartiene a → Qui · `LAYOUT-975`
-- [Staffa 976 · G1](../layout/LAYOUT-976.md) → appartiene a → Qui · `LAYOUT-976`
-- [Staffa 977 · G1](../layout/LAYOUT-977.md) → appartiene a → Qui · `LAYOUT-977`
-- [Staffa 978 · G1](../layout/LAYOUT-978.md) → appartiene a → Qui · `LAYOUT-978`
-- [Staffa 979 · G1](../layout/LAYOUT-979.md) → appartiene a → Qui · `LAYOUT-979`
-- [Staffa 980 · G1](../layout/LAYOUT-980.md) → appartiene a → Qui · `LAYOUT-980`
-- [Staffa 981 · G1](../layout/LAYOUT-981.md) → appartiene a → Qui · `LAYOUT-981`
-- [Staffa 982 · G1](../layout/LAYOUT-982.md) → appartiene a → Qui · `LAYOUT-982`
-- [Staffa 983 · G1](../layout/LAYOUT-983.md) → appartiene a → Qui · `LAYOUT-983`
-- [Staffa 984 · G1](../layout/LAYOUT-984.md) → appartiene a → Qui · `LAYOUT-984`
-- [Staffa 985 · G1](../layout/LAYOUT-985.md) → appartiene a → Qui · `LAYOUT-985`
-- [Staffa 986 · G1](../layout/LAYOUT-986.md) → appartiene a → Qui · `LAYOUT-986`
-- [Staffa 987 · G1](../layout/LAYOUT-987.md) → appartiene a → Qui · `LAYOUT-987`
-- [Staffa 988 · G1](../layout/LAYOUT-988.md) → appartiene a → Qui · `LAYOUT-988`
-- [Staffa 989 · G1](../layout/LAYOUT-989.md) → appartiene a → Qui · `LAYOUT-989`
-- [Staffa 990 · G1](../layout/LAYOUT-990.md) → appartiene a → Qui · `LAYOUT-990`
-- [Staffa 991 · G1](../layout/LAYOUT-991.md) → appartiene a → Qui · `LAYOUT-991`
-- [Staffa 992 · G1](../layout/LAYOUT-992.md) → appartiene a → Qui · `LAYOUT-992`
-- [Staffa 993 · G1](../layout/LAYOUT-993.md) → appartiene a → Qui · `LAYOUT-993`
-- [Staffa 994 · G1](../layout/LAYOUT-994.md) → appartiene a → Qui · `LAYOUT-994`
-- [Staffa 995 · G1](../layout/LAYOUT-995.md) → appartiene a → Qui · `LAYOUT-995`
-- [Staffa 996 · G1](../layout/LAYOUT-996.md) → appartiene a → Qui · `LAYOUT-996`
-- [Staffa 997 · G1](../layout/LAYOUT-997.md) → appartiene a → Qui · `LAYOUT-997`
-- [Staffa 998 · G1](../layout/LAYOUT-998.md) → appartiene a → Qui · `LAYOUT-998`
-- [Staffa 999 · G1](../layout/LAYOUT-999.md) → appartiene a → Qui · `LAYOUT-999`
-- [Staffa 1000 · G1](../layout/LAYOUT-1000.md) → appartiene a → Qui · `LAYOUT-1000`
-- [Staffa 1001 · G1](../layout/LAYOUT-1001.md) → appartiene a → Qui · `LAYOUT-1001`
-- [Staffa 1002 · G1](../layout/LAYOUT-1002.md) → appartiene a → Qui · `LAYOUT-1002`
-- [Staffa 1003 · G1](../layout/LAYOUT-1003.md) → appartiene a → Qui · `LAYOUT-1003`
-- [Staffa 1004 · G1](../layout/LAYOUT-1004.md) → appartiene a → Qui · `LAYOUT-1004`
-- [Staffa 1005 · G1](../layout/LAYOUT-1005.md) → appartiene a → Qui · `LAYOUT-1005`
-- [Staffa 1006 · G1](../layout/LAYOUT-1006.md) → appartiene a → Qui · `LAYOUT-1006`
-- [Staffa 1007 · G1](../layout/LAYOUT-1007.md) → appartiene a → Qui · `LAYOUT-1007`
-- [Staffa 1008 · G1](../layout/LAYOUT-1008.md) → appartiene a → Qui · `LAYOUT-1008`
-- [Staffa 1009 · G1](../layout/LAYOUT-1009.md) → appartiene a → Qui · `LAYOUT-1009`
-- [Staffa 1010 · G1](../layout/LAYOUT-1010.md) → appartiene a → Qui · `LAYOUT-1010`
-- [Staffa 1011 · G1](../layout/LAYOUT-1011.md) → appartiene a → Qui · `LAYOUT-1011`
-- [Staffa 1012 · G1](../layout/LAYOUT-1012.md) → appartiene a → Qui · `LAYOUT-1012`
-- [Staffa 1013 · G1](../layout/LAYOUT-1013.md) → appartiene a → Qui · `LAYOUT-1013`
-- [Staffa 1014 · G1](../layout/LAYOUT-1014.md) → appartiene a → Qui · `LAYOUT-1014`
-- [Staffa 1015 · G1](../layout/LAYOUT-1015.md) → appartiene a → Qui · `LAYOUT-1015`
-- [Staffa 1016 · G1](../layout/LAYOUT-1016.md) → appartiene a → Qui · `LAYOUT-1016`
-- [Staffa 1017 · G1](../layout/LAYOUT-1017.md) → appartiene a → Qui · `LAYOUT-1017`
-- [Staffa 1018 · G1](../layout/LAYOUT-1018.md) → appartiene a → Qui · `LAYOUT-1018`
-- [Staffa 1019 · G1](../layout/LAYOUT-1019.md) → appartiene a → Qui · `LAYOUT-1019`
-- [Staffa 1020 · G1](../layout/LAYOUT-1020.md) → appartiene a → Qui · `LAYOUT-1020`
-- [Staffa 1021 · G1](../layout/LAYOUT-1021.md) → appartiene a → Qui · `LAYOUT-1021`
-- [Staffa 1022 · G1](../layout/LAYOUT-1022.md) → appartiene a → Qui · `LAYOUT-1022`
-- [Staffa 1023 · G1](../layout/LAYOUT-1023.md) → appartiene a → Qui · `LAYOUT-1023`
-- [Modello SQLite](../doc/CLDB-SQL.md) → indicizza → Qui · `CLDB-SQL`
-- [Raffreddamento](../sns/SNS-21-50.md) → studia → Qui · `SNS-21-50`
-- [AMPEL360](../programme/AMPEL360.md) → confronta → Qui · `AMPEL360`
+- [CLDB](../../../../../System-of-Systems/navigation/nodes/core/CLDB.md) → retains → This node · `CLDB`
+- [AGES](../../../../../System-of-Systems/navigation/nodes/core/AGES.md) → reassesses → This node · `AGES`
+- [Cooling](../sns/SNS-21-50.md) → includes → This node · `SNS-21-50`
+- [QAOA and classical optimisation](../doc/QAOA.md) → explores → This node · `QAOA`
+- [Bracket 0 · G1](../layout/LAYOUT-0.md) → belongs to → This node · `LAYOUT-0`
+- [Bracket 1 · G1](../layout/LAYOUT-1.md) → belongs to → This node · `LAYOUT-1`
+- [Bracket 2 · G1](../layout/LAYOUT-2.md) → belongs to → This node · `LAYOUT-2`
+- [Bracket 3 · G1](../layout/LAYOUT-3.md) → belongs to → This node · `LAYOUT-3`
+- [Bracket 4 · G1](../layout/LAYOUT-4.md) → belongs to → This node · `LAYOUT-4`
+- [Bracket 5 · G1](../layout/LAYOUT-5.md) → belongs to → This node · `LAYOUT-5`
+- [Bracket 6 · G1](../layout/LAYOUT-6.md) → belongs to → This node · `LAYOUT-6`
+- [Bracket 7 · G1](../layout/LAYOUT-7.md) → belongs to → This node · `LAYOUT-7`
+- [Bracket 8 · G1](../layout/LAYOUT-8.md) → belongs to → This node · `LAYOUT-8`
+- [Bracket 9 · G1](../layout/LAYOUT-9.md) → belongs to → This node · `LAYOUT-9`
+- [Bracket 10 · G1](../layout/LAYOUT-10.md) → belongs to → This node · `LAYOUT-10`
+- [Bracket 11 · G1](../layout/LAYOUT-11.md) → belongs to → This node · `LAYOUT-11`
+- [Bracket 12 · G1](../layout/LAYOUT-12.md) → belongs to → This node · `LAYOUT-12`
+- [Bracket 13 · G1](../layout/LAYOUT-13.md) → belongs to → This node · `LAYOUT-13`
+- [Bracket 14 · G1](../layout/LAYOUT-14.md) → belongs to → This node · `LAYOUT-14`
+- [Bracket 15 · G1](../layout/LAYOUT-15.md) → belongs to → This node · `LAYOUT-15`
+- [Bracket 16 · G1](../layout/LAYOUT-16.md) → belongs to → This node · `LAYOUT-16`
+- [Bracket 17 · G1](../layout/LAYOUT-17.md) → belongs to → This node · `LAYOUT-17`
+- [Bracket 18 · G1](../layout/LAYOUT-18.md) → belongs to → This node · `LAYOUT-18`
+- [Bracket 19 · G1](../layout/LAYOUT-19.md) → belongs to → This node · `LAYOUT-19`
+- [Bracket 20 · G1](../layout/LAYOUT-20.md) → belongs to → This node · `LAYOUT-20`
+- [Bracket 21 · G1](../layout/LAYOUT-21.md) → belongs to → This node · `LAYOUT-21`
+- [Bracket 22 · G1](../layout/LAYOUT-22.md) → belongs to → This node · `LAYOUT-22`
+- [Bracket 23 · G1](../layout/LAYOUT-23.md) → belongs to → This node · `LAYOUT-23`
+- [Bracket 24 · G1](../layout/LAYOUT-24.md) → belongs to → This node · `LAYOUT-24`
+- [Bracket 25 · G1](../layout/LAYOUT-25.md) → belongs to → This node · `LAYOUT-25`
+- [Bracket 26 · G1](../layout/LAYOUT-26.md) → belongs to → This node · `LAYOUT-26`
+- [Bracket 27 · G1](../layout/LAYOUT-27.md) → belongs to → This node · `LAYOUT-27`
+- [Bracket 28 · G1](../layout/LAYOUT-28.md) → belongs to → This node · `LAYOUT-28`
+- [Bracket 29 · G1](../layout/LAYOUT-29.md) → belongs to → This node · `LAYOUT-29`
+- [Bracket 30 · G1](../layout/LAYOUT-30.md) → belongs to → This node · `LAYOUT-30`
+- [Bracket 31 · G1](../layout/LAYOUT-31.md) → belongs to → This node · `LAYOUT-31`
+- [Bracket 32 · G1](../layout/LAYOUT-32.md) → belongs to → This node · `LAYOUT-32`
+- [Bracket 33 · G1](../layout/LAYOUT-33.md) → belongs to → This node · `LAYOUT-33`
+- [Bracket 34 · G1](../layout/LAYOUT-34.md) → belongs to → This node · `LAYOUT-34`
+- [Bracket 35 · G1](../layout/LAYOUT-35.md) → belongs to → This node · `LAYOUT-35`
+- [Bracket 36 · G1](../layout/LAYOUT-36.md) → belongs to → This node · `LAYOUT-36`
+- [Bracket 37 · G1](../layout/LAYOUT-37.md) → belongs to → This node · `LAYOUT-37`
+- [Bracket 38 · G1](../layout/LAYOUT-38.md) → belongs to → This node · `LAYOUT-38`
+- [Bracket 39 · G1](../layout/LAYOUT-39.md) → belongs to → This node · `LAYOUT-39`
+- [Bracket 40 · G1](../layout/LAYOUT-40.md) → belongs to → This node · `LAYOUT-40`
+- [Bracket 41 · G1](../layout/LAYOUT-41.md) → belongs to → This node · `LAYOUT-41`
+- [Bracket 42 · G1](../layout/LAYOUT-42.md) → belongs to → This node · `LAYOUT-42`
+- [Bracket 43 · G1](../layout/LAYOUT-43.md) → belongs to → This node · `LAYOUT-43`
+- [Bracket 44 · G1](../layout/LAYOUT-44.md) → belongs to → This node · `LAYOUT-44`
+- [Bracket 45 · G1](../layout/LAYOUT-45.md) → belongs to → This node · `LAYOUT-45`
+- [Bracket 46 · G1](../layout/LAYOUT-46.md) → belongs to → This node · `LAYOUT-46`
+- [Bracket 47 · G1](../layout/LAYOUT-47.md) → belongs to → This node · `LAYOUT-47`
+- [Bracket 48 · G1](../layout/LAYOUT-48.md) → belongs to → This node · `LAYOUT-48`
+- [Bracket 49 · G1](../layout/LAYOUT-49.md) → belongs to → This node · `LAYOUT-49`
+- [Bracket 50 · G1](../layout/LAYOUT-50.md) → belongs to → This node · `LAYOUT-50`
+- [Bracket 51 · G1](../layout/LAYOUT-51.md) → belongs to → This node · `LAYOUT-51`
+- [Bracket 52 · G1](../layout/LAYOUT-52.md) → belongs to → This node · `LAYOUT-52`
+- [Bracket 53 · G1](../layout/LAYOUT-53.md) → belongs to → This node · `LAYOUT-53`
+- [Bracket 54 · G1](../layout/LAYOUT-54.md) → belongs to → This node · `LAYOUT-54`
+- [Bracket 55 · G1](../layout/LAYOUT-55.md) → belongs to → This node · `LAYOUT-55`
+- [Bracket 56 · G1](../layout/LAYOUT-56.md) → belongs to → This node · `LAYOUT-56`
+- [Bracket 57 · G1](../layout/LAYOUT-57.md) → belongs to → This node · `LAYOUT-57`
+- [Bracket 58 · G1](../layout/LAYOUT-58.md) → belongs to → This node · `LAYOUT-58`
+- [Bracket 59 · G1](../layout/LAYOUT-59.md) → belongs to → This node · `LAYOUT-59`
+- [Bracket 60 · G1](../layout/LAYOUT-60.md) → belongs to → This node · `LAYOUT-60`
+- [Bracket 61 · G1](../layout/LAYOUT-61.md) → belongs to → This node · `LAYOUT-61`
+- [Bracket 62 · G1](../layout/LAYOUT-62.md) → belongs to → This node · `LAYOUT-62`
+- [Bracket 63 · G1](../layout/LAYOUT-63.md) → belongs to → This node · `LAYOUT-63`
+- [Bracket 64 · G1](../layout/LAYOUT-64.md) → belongs to → This node · `LAYOUT-64`
+- [Bracket 65 · G1](../layout/LAYOUT-65.md) → belongs to → This node · `LAYOUT-65`
+- [Bracket 66 · G1](../layout/LAYOUT-66.md) → belongs to → This node · `LAYOUT-66`
+- [Bracket 67 · G1](../layout/LAYOUT-67.md) → belongs to → This node · `LAYOUT-67`
+- [Bracket 68 · G1](../layout/LAYOUT-68.md) → belongs to → This node · `LAYOUT-68`
+- [Bracket 69 · G1](../layout/LAYOUT-69.md) → belongs to → This node · `LAYOUT-69`
+- [Bracket 70 · G1](../layout/LAYOUT-70.md) → belongs to → This node · `LAYOUT-70`
+- [Bracket 71 · G1](../layout/LAYOUT-71.md) → belongs to → This node · `LAYOUT-71`
+- [Bracket 72 · G1](../layout/LAYOUT-72.md) → belongs to → This node · `LAYOUT-72`
+- [Bracket 73 · G1](../layout/LAYOUT-73.md) → belongs to → This node · `LAYOUT-73`
+- [Bracket 74 · G1](../layout/LAYOUT-74.md) → belongs to → This node · `LAYOUT-74`
+- [Bracket 75 · G1](../layout/LAYOUT-75.md) → belongs to → This node · `LAYOUT-75`
+- [Bracket 76 · G1](../layout/LAYOUT-76.md) → belongs to → This node · `LAYOUT-76`
+- [Bracket 77 · G1](../layout/LAYOUT-77.md) → belongs to → This node · `LAYOUT-77`
+- [Bracket 78 · G1](../layout/LAYOUT-78.md) → belongs to → This node · `LAYOUT-78`
+- [Bracket 79 · G1](../layout/LAYOUT-79.md) → belongs to → This node · `LAYOUT-79`
+- [Bracket 80 · G1](../layout/LAYOUT-80.md) → belongs to → This node · `LAYOUT-80`
+- [Bracket 81 · G1](../layout/LAYOUT-81.md) → belongs to → This node · `LAYOUT-81`
+- [Bracket 82 · G1](../layout/LAYOUT-82.md) → belongs to → This node · `LAYOUT-82`
+- [Bracket 83 · G1](../layout/LAYOUT-83.md) → belongs to → This node · `LAYOUT-83`
+- [Bracket 84 · G1](../layout/LAYOUT-84.md) → belongs to → This node · `LAYOUT-84`
+- [Bracket 85 · G1](../layout/LAYOUT-85.md) → belongs to → This node · `LAYOUT-85`
+- [Bracket 86 · G1](../layout/LAYOUT-86.md) → belongs to → This node · `LAYOUT-86`
+- [Bracket 87 · G1](../layout/LAYOUT-87.md) → belongs to → This node · `LAYOUT-87`
+- [Bracket 88 · G1](../layout/LAYOUT-88.md) → belongs to → This node · `LAYOUT-88`
+- [Bracket 89 · G1](../layout/LAYOUT-89.md) → belongs to → This node · `LAYOUT-89`
+- [Bracket 90 · G1](../layout/LAYOUT-90.md) → belongs to → This node · `LAYOUT-90`
+- [Bracket 91 · G1](../layout/LAYOUT-91.md) → belongs to → This node · `LAYOUT-91`
+- [Bracket 92 · G1](../layout/LAYOUT-92.md) → belongs to → This node · `LAYOUT-92`
+- [Bracket 93 · G1](../layout/LAYOUT-93.md) → belongs to → This node · `LAYOUT-93`
+- [Bracket 94 · G1](../layout/LAYOUT-94.md) → belongs to → This node · `LAYOUT-94`
+- [Bracket 95 · G1](../layout/LAYOUT-95.md) → belongs to → This node · `LAYOUT-95`
+- [Bracket 96 · G1](../layout/LAYOUT-96.md) → belongs to → This node · `LAYOUT-96`
+- [Bracket 97 · G1](../layout/LAYOUT-97.md) → belongs to → This node · `LAYOUT-97`
+- [Bracket 98 · G1](../layout/LAYOUT-98.md) → belongs to → This node · `LAYOUT-98`
+- [Bracket 99 · G1](../layout/LAYOUT-99.md) → belongs to → This node · `LAYOUT-99`
+- [Bracket 100 · G1](../layout/LAYOUT-100.md) → belongs to → This node · `LAYOUT-100`
+- [Bracket 101 · G1](../layout/LAYOUT-101.md) → belongs to → This node · `LAYOUT-101`
+- [Bracket 102 · G1](../layout/LAYOUT-102.md) → belongs to → This node · `LAYOUT-102`
+- [Bracket 103 · G1](../layout/LAYOUT-103.md) → belongs to → This node · `LAYOUT-103`
+- [Bracket 104 · G1](../layout/LAYOUT-104.md) → belongs to → This node · `LAYOUT-104`
+- [Bracket 105 · G1](../layout/LAYOUT-105.md) → belongs to → This node · `LAYOUT-105`
+- [Bracket 106 · G1](../layout/LAYOUT-106.md) → belongs to → This node · `LAYOUT-106`
+- [Bracket 107 · G1](../layout/LAYOUT-107.md) → belongs to → This node · `LAYOUT-107`
+- [Bracket 108 · G1](../layout/LAYOUT-108.md) → belongs to → This node · `LAYOUT-108`
+- [Bracket 109 · G1](../layout/LAYOUT-109.md) → belongs to → This node · `LAYOUT-109`
+- [Bracket 110 · G1](../layout/LAYOUT-110.md) → belongs to → This node · `LAYOUT-110`
+- [Bracket 111 · G1](../layout/LAYOUT-111.md) → belongs to → This node · `LAYOUT-111`
+- [Bracket 112 · G1](../layout/LAYOUT-112.md) → belongs to → This node · `LAYOUT-112`
+- [Bracket 113 · G1](../layout/LAYOUT-113.md) → belongs to → This node · `LAYOUT-113`
+- [Bracket 114 · G1](../layout/LAYOUT-114.md) → belongs to → This node · `LAYOUT-114`
+- [Bracket 115 · G1](../layout/LAYOUT-115.md) → belongs to → This node · `LAYOUT-115`
+- [Bracket 116 · G1](../layout/LAYOUT-116.md) → belongs to → This node · `LAYOUT-116`
+- [Bracket 117 · G1](../layout/LAYOUT-117.md) → belongs to → This node · `LAYOUT-117`
+- [Bracket 118 · G1](../layout/LAYOUT-118.md) → belongs to → This node · `LAYOUT-118`
+- [Bracket 119 · G1](../layout/LAYOUT-119.md) → belongs to → This node · `LAYOUT-119`
+- [Bracket 120 · G1](../layout/LAYOUT-120.md) → belongs to → This node · `LAYOUT-120`
+- [Bracket 121 · G1](../layout/LAYOUT-121.md) → belongs to → This node · `LAYOUT-121`
+- [Bracket 122 · G1](../layout/LAYOUT-122.md) → belongs to → This node · `LAYOUT-122`
+- [Bracket 123 · G1](../layout/LAYOUT-123.md) → belongs to → This node · `LAYOUT-123`
+- [Bracket 124 · G1](../layout/LAYOUT-124.md) → belongs to → This node · `LAYOUT-124`
+- [Bracket 125 · G1](../layout/LAYOUT-125.md) → belongs to → This node · `LAYOUT-125`
+- [Bracket 126 · G1](../layout/LAYOUT-126.md) → belongs to → This node · `LAYOUT-126`
+- [Bracket 127 · G1](../layout/LAYOUT-127.md) → belongs to → This node · `LAYOUT-127`
+- [Bracket 128 · G1](../layout/LAYOUT-128.md) → belongs to → This node · `LAYOUT-128`
+- [Bracket 129 · G1](../layout/LAYOUT-129.md) → belongs to → This node · `LAYOUT-129`
+- [Bracket 130 · G1](../layout/LAYOUT-130.md) → belongs to → This node · `LAYOUT-130`
+- [Bracket 131 · G1](../layout/LAYOUT-131.md) → belongs to → This node · `LAYOUT-131`
+- [Bracket 132 · G1](../layout/LAYOUT-132.md) → belongs to → This node · `LAYOUT-132`
+- [Bracket 133 · G1](../layout/LAYOUT-133.md) → belongs to → This node · `LAYOUT-133`
+- [Bracket 134 · G1](../layout/LAYOUT-134.md) → belongs to → This node · `LAYOUT-134`
+- [Bracket 135 · G1](../layout/LAYOUT-135.md) → belongs to → This node · `LAYOUT-135`
+- [Bracket 136 · G1](../layout/LAYOUT-136.md) → belongs to → This node · `LAYOUT-136`
+- [Bracket 137 · G1](../layout/LAYOUT-137.md) → belongs to → This node · `LAYOUT-137`
+- [Bracket 138 · G1](../layout/LAYOUT-138.md) → belongs to → This node · `LAYOUT-138`
+- [Bracket 139 · G1](../layout/LAYOUT-139.md) → belongs to → This node · `LAYOUT-139`
+- [Bracket 140 · G1](../layout/LAYOUT-140.md) → belongs to → This node · `LAYOUT-140`
+- [Bracket 141 · G1](../layout/LAYOUT-141.md) → belongs to → This node · `LAYOUT-141`
+- [Bracket 142 · G1](../layout/LAYOUT-142.md) → belongs to → This node · `LAYOUT-142`
+- [Bracket 143 · G1](../layout/LAYOUT-143.md) → belongs to → This node · `LAYOUT-143`
+- [Bracket 144 · G1](../layout/LAYOUT-144.md) → belongs to → This node · `LAYOUT-144`
+- [Bracket 145 · G1](../layout/LAYOUT-145.md) → belongs to → This node · `LAYOUT-145`
+- [Bracket 146 · G1](../layout/LAYOUT-146.md) → belongs to → This node · `LAYOUT-146`
+- [Bracket 147 · G1](../layout/LAYOUT-147.md) → belongs to → This node · `LAYOUT-147`
+- [Bracket 148 · G1](../layout/LAYOUT-148.md) → belongs to → This node · `LAYOUT-148`
+- [Bracket 149 · G1](../layout/LAYOUT-149.md) → belongs to → This node · `LAYOUT-149`
+- [Bracket 150 · G1](../layout/LAYOUT-150.md) → belongs to → This node · `LAYOUT-150`
+- [Bracket 151 · G1](../layout/LAYOUT-151.md) → belongs to → This node · `LAYOUT-151`
+- [Bracket 152 · G1](../layout/LAYOUT-152.md) → belongs to → This node · `LAYOUT-152`
+- [Bracket 153 · G1](../layout/LAYOUT-153.md) → belongs to → This node · `LAYOUT-153`
+- [Bracket 154 · G1](../layout/LAYOUT-154.md) → belongs to → This node · `LAYOUT-154`
+- [Bracket 155 · G1](../layout/LAYOUT-155.md) → belongs to → This node · `LAYOUT-155`
+- [Bracket 156 · G1](../layout/LAYOUT-156.md) → belongs to → This node · `LAYOUT-156`
+- [Bracket 157 · G1](../layout/LAYOUT-157.md) → belongs to → This node · `LAYOUT-157`
+- [Bracket 158 · G1](../layout/LAYOUT-158.md) → belongs to → This node · `LAYOUT-158`
+- [Bracket 159 · G1](../layout/LAYOUT-159.md) → belongs to → This node · `LAYOUT-159`
+- [Bracket 160 · G1](../layout/LAYOUT-160.md) → belongs to → This node · `LAYOUT-160`
+- [Bracket 161 · G1](../layout/LAYOUT-161.md) → belongs to → This node · `LAYOUT-161`
+- [Bracket 162 · G1](../layout/LAYOUT-162.md) → belongs to → This node · `LAYOUT-162`
+- [Bracket 163 · G1](../layout/LAYOUT-163.md) → belongs to → This node · `LAYOUT-163`
+- [Bracket 164 · G1](../layout/LAYOUT-164.md) → belongs to → This node · `LAYOUT-164`
+- [Bracket 165 · G1](../layout/LAYOUT-165.md) → belongs to → This node · `LAYOUT-165`
+- [Bracket 166 · G1](../layout/LAYOUT-166.md) → belongs to → This node · `LAYOUT-166`
+- [Bracket 167 · G1](../layout/LAYOUT-167.md) → belongs to → This node · `LAYOUT-167`
+- [Bracket 168 · G1](../layout/LAYOUT-168.md) → belongs to → This node · `LAYOUT-168`
+- [Bracket 169 · G1](../layout/LAYOUT-169.md) → belongs to → This node · `LAYOUT-169`
+- [Bracket 170 · G1](../layout/LAYOUT-170.md) → belongs to → This node · `LAYOUT-170`
+- [Bracket 171 · G1](../layout/LAYOUT-171.md) → belongs to → This node · `LAYOUT-171`
+- [Bracket 172 · G1](../layout/LAYOUT-172.md) → belongs to → This node · `LAYOUT-172`
+- [Bracket 173 · G1](../layout/LAYOUT-173.md) → belongs to → This node · `LAYOUT-173`
+- [Bracket 174 · G1](../layout/LAYOUT-174.md) → belongs to → This node · `LAYOUT-174`
+- [Bracket 175 · G1](../layout/LAYOUT-175.md) → belongs to → This node · `LAYOUT-175`
+- [Bracket 176 · G1](../layout/LAYOUT-176.md) → belongs to → This node · `LAYOUT-176`
+- [Bracket 177 · G1](../layout/LAYOUT-177.md) → belongs to → This node · `LAYOUT-177`
+- [Bracket 178 · G1](../layout/LAYOUT-178.md) → belongs to → This node · `LAYOUT-178`
+- [Bracket 179 · G1](../layout/LAYOUT-179.md) → belongs to → This node · `LAYOUT-179`
+- [Bracket 180 · G1](../layout/LAYOUT-180.md) → belongs to → This node · `LAYOUT-180`
+- [Bracket 181 · G1](../layout/LAYOUT-181.md) → belongs to → This node · `LAYOUT-181`
+- [Bracket 182 · G1](../layout/LAYOUT-182.md) → belongs to → This node · `LAYOUT-182`
+- [Bracket 183 · G1](../layout/LAYOUT-183.md) → belongs to → This node · `LAYOUT-183`
+- [Bracket 184 · G1](../layout/LAYOUT-184.md) → belongs to → This node · `LAYOUT-184`
+- [Bracket 185 · G1](../layout/LAYOUT-185.md) → belongs to → This node · `LAYOUT-185`
+- [Bracket 186 · G1](../layout/LAYOUT-186.md) → belongs to → This node · `LAYOUT-186`
+- [Bracket 187 · G1](../layout/LAYOUT-187.md) → belongs to → This node · `LAYOUT-187`
+- [Bracket 188 · G1](../layout/LAYOUT-188.md) → belongs to → This node · `LAYOUT-188`
+- [Bracket 189 · G1](../layout/LAYOUT-189.md) → belongs to → This node · `LAYOUT-189`
+- [Bracket 190 · G1](../layout/LAYOUT-190.md) → belongs to → This node · `LAYOUT-190`
+- [Bracket 191 · G1](../layout/LAYOUT-191.md) → belongs to → This node · `LAYOUT-191`
+- [Bracket 192 · G1](../layout/LAYOUT-192.md) → belongs to → This node · `LAYOUT-192`
+- [Bracket 193 · G1](../layout/LAYOUT-193.md) → belongs to → This node · `LAYOUT-193`
+- [Bracket 194 · G1](../layout/LAYOUT-194.md) → belongs to → This node · `LAYOUT-194`
+- [Bracket 195 · G1](../layout/LAYOUT-195.md) → belongs to → This node · `LAYOUT-195`
+- [Bracket 196 · G1](../layout/LAYOUT-196.md) → belongs to → This node · `LAYOUT-196`
+- [Bracket 197 · G1](../layout/LAYOUT-197.md) → belongs to → This node · `LAYOUT-197`
+- [Bracket 198 · G1](../layout/LAYOUT-198.md) → belongs to → This node · `LAYOUT-198`
+- [Bracket 199 · G1](../layout/LAYOUT-199.md) → belongs to → This node · `LAYOUT-199`
+- [Bracket 200 · G1](../layout/LAYOUT-200.md) → belongs to → This node · `LAYOUT-200`
+- [Bracket 201 · G1](../layout/LAYOUT-201.md) → belongs to → This node · `LAYOUT-201`
+- [Bracket 202 · G1](../layout/LAYOUT-202.md) → belongs to → This node · `LAYOUT-202`
+- [Bracket 203 · G1](../layout/LAYOUT-203.md) → belongs to → This node · `LAYOUT-203`
+- [Bracket 204 · G1](../layout/LAYOUT-204.md) → belongs to → This node · `LAYOUT-204`
+- [Bracket 205 · G1](../layout/LAYOUT-205.md) → belongs to → This node · `LAYOUT-205`
+- [Bracket 206 · G1](../layout/LAYOUT-206.md) → belongs to → This node · `LAYOUT-206`
+- [Bracket 207 · G1](../layout/LAYOUT-207.md) → belongs to → This node · `LAYOUT-207`
+- [Bracket 208 · G1](../layout/LAYOUT-208.md) → belongs to → This node · `LAYOUT-208`
+- [Bracket 209 · G1](../layout/LAYOUT-209.md) → belongs to → This node · `LAYOUT-209`
+- [Bracket 210 · G1](../layout/LAYOUT-210.md) → belongs to → This node · `LAYOUT-210`
+- [Bracket 211 · G1](../layout/LAYOUT-211.md) → belongs to → This node · `LAYOUT-211`
+- [Bracket 212 · G1](../layout/LAYOUT-212.md) → belongs to → This node · `LAYOUT-212`
+- [Bracket 213 · G1](../layout/LAYOUT-213.md) → belongs to → This node · `LAYOUT-213`
+- [Bracket 214 · G1](../layout/LAYOUT-214.md) → belongs to → This node · `LAYOUT-214`
+- [Bracket 215 · G1](../layout/LAYOUT-215.md) → belongs to → This node · `LAYOUT-215`
+- [Bracket 216 · G1](../layout/LAYOUT-216.md) → belongs to → This node · `LAYOUT-216`
+- [Bracket 217 · G1](../layout/LAYOUT-217.md) → belongs to → This node · `LAYOUT-217`
+- [Bracket 218 · G1](../layout/LAYOUT-218.md) → belongs to → This node · `LAYOUT-218`
+- [Bracket 219 · G1](../layout/LAYOUT-219.md) → belongs to → This node · `LAYOUT-219`
+- [Bracket 220 · G1](../layout/LAYOUT-220.md) → belongs to → This node · `LAYOUT-220`
+- [Bracket 221 · G1](../layout/LAYOUT-221.md) → belongs to → This node · `LAYOUT-221`
+- [Bracket 222 · G1](../layout/LAYOUT-222.md) → belongs to → This node · `LAYOUT-222`
+- [Bracket 223 · G1](../layout/LAYOUT-223.md) → belongs to → This node · `LAYOUT-223`
+- [Bracket 224 · G1](../layout/LAYOUT-224.md) → belongs to → This node · `LAYOUT-224`
+- [Bracket 225 · G1](../layout/LAYOUT-225.md) → belongs to → This node · `LAYOUT-225`
+- [Bracket 226 · G1](../layout/LAYOUT-226.md) → belongs to → This node · `LAYOUT-226`
+- [Bracket 227 · G1](../layout/LAYOUT-227.md) → belongs to → This node · `LAYOUT-227`
+- [Bracket 228 · G1](../layout/LAYOUT-228.md) → belongs to → This node · `LAYOUT-228`
+- [Bracket 229 · G1](../layout/LAYOUT-229.md) → belongs to → This node · `LAYOUT-229`
+- [Bracket 230 · G1](../layout/LAYOUT-230.md) → belongs to → This node · `LAYOUT-230`
+- [Bracket 231 · G1](../layout/LAYOUT-231.md) → belongs to → This node · `LAYOUT-231`
+- [Bracket 232 · G1](../layout/LAYOUT-232.md) → belongs to → This node · `LAYOUT-232`
+- [Bracket 233 · G1](../layout/LAYOUT-233.md) → belongs to → This node · `LAYOUT-233`
+- [Bracket 234 · G1](../layout/LAYOUT-234.md) → belongs to → This node · `LAYOUT-234`
+- [Bracket 235 · G1](../layout/LAYOUT-235.md) → belongs to → This node · `LAYOUT-235`
+- [Bracket 236 · G1](../layout/LAYOUT-236.md) → belongs to → This node · `LAYOUT-236`
+- [Bracket 237 · G1](../layout/LAYOUT-237.md) → belongs to → This node · `LAYOUT-237`
+- [Bracket 238 · G1](../layout/LAYOUT-238.md) → belongs to → This node · `LAYOUT-238`
+- [Bracket 239 · G1](../layout/LAYOUT-239.md) → belongs to → This node · `LAYOUT-239`
+- [Bracket 240 · G1](../layout/LAYOUT-240.md) → belongs to → This node · `LAYOUT-240`
+- [Bracket 241 · G1](../layout/LAYOUT-241.md) → belongs to → This node · `LAYOUT-241`
+- [Bracket 242 · G1](../layout/LAYOUT-242.md) → belongs to → This node · `LAYOUT-242`
+- [Bracket 243 · G1](../layout/LAYOUT-243.md) → belongs to → This node · `LAYOUT-243`
+- [Bracket 244 · G1](../layout/LAYOUT-244.md) → belongs to → This node · `LAYOUT-244`
+- [Bracket 245 · G1](../layout/LAYOUT-245.md) → belongs to → This node · `LAYOUT-245`
+- [Bracket 246 · G1](../layout/LAYOUT-246.md) → belongs to → This node · `LAYOUT-246`
+- [Bracket 247 · G1](../layout/LAYOUT-247.md) → belongs to → This node · `LAYOUT-247`
+- [Bracket 248 · G1](../layout/LAYOUT-248.md) → belongs to → This node · `LAYOUT-248`
+- [Bracket 249 · G1](../layout/LAYOUT-249.md) → belongs to → This node · `LAYOUT-249`
+- [Bracket 250 · G1](../layout/LAYOUT-250.md) → belongs to → This node · `LAYOUT-250`
+- [Bracket 251 · G1](../layout/LAYOUT-251.md) → belongs to → This node · `LAYOUT-251`
+- [Bracket 252 · G1](../layout/LAYOUT-252.md) → belongs to → This node · `LAYOUT-252`
+- [Bracket 253 · G1](../layout/LAYOUT-253.md) → belongs to → This node · `LAYOUT-253`
+- [Bracket 254 · G1](../layout/LAYOUT-254.md) → belongs to → This node · `LAYOUT-254`
+- [Bracket 255 · G1](../layout/LAYOUT-255.md) → belongs to → This node · `LAYOUT-255`
+- [Bracket 256 · G1](../layout/LAYOUT-256.md) → belongs to → This node · `LAYOUT-256`
+- [Bracket 257 · G1](../layout/LAYOUT-257.md) → belongs to → This node · `LAYOUT-257`
+- [Bracket 258 · G1](../layout/LAYOUT-258.md) → belongs to → This node · `LAYOUT-258`
+- [Bracket 259 · G1](../layout/LAYOUT-259.md) → belongs to → This node · `LAYOUT-259`
+- [Bracket 260 · G1](../layout/LAYOUT-260.md) → belongs to → This node · `LAYOUT-260`
+- [Bracket 261 · G1](../layout/LAYOUT-261.md) → belongs to → This node · `LAYOUT-261`
+- [Bracket 262 · G1](../layout/LAYOUT-262.md) → belongs to → This node · `LAYOUT-262`
+- [Bracket 263 · G1](../layout/LAYOUT-263.md) → belongs to → This node · `LAYOUT-263`
+- [Bracket 264 · G1](../layout/LAYOUT-264.md) → belongs to → This node · `LAYOUT-264`
+- [Bracket 265 · G1](../layout/LAYOUT-265.md) → belongs to → This node · `LAYOUT-265`
+- [Bracket 266 · G1](../layout/LAYOUT-266.md) → belongs to → This node · `LAYOUT-266`
+- [Bracket 267 · G1](../layout/LAYOUT-267.md) → belongs to → This node · `LAYOUT-267`
+- [Bracket 268 · G1](../layout/LAYOUT-268.md) → belongs to → This node · `LAYOUT-268`
+- [Bracket 269 · G1](../layout/LAYOUT-269.md) → belongs to → This node · `LAYOUT-269`
+- [Bracket 270 · G1](../layout/LAYOUT-270.md) → belongs to → This node · `LAYOUT-270`
+- [Bracket 271 · G1](../layout/LAYOUT-271.md) → belongs to → This node · `LAYOUT-271`
+- [Bracket 272 · G1](../layout/LAYOUT-272.md) → belongs to → This node · `LAYOUT-272`
+- [Bracket 273 · G1](../layout/LAYOUT-273.md) → belongs to → This node · `LAYOUT-273`
+- [Bracket 274 · G1](../layout/LAYOUT-274.md) → belongs to → This node · `LAYOUT-274`
+- [Bracket 275 · G1](../layout/LAYOUT-275.md) → belongs to → This node · `LAYOUT-275`
+- [Bracket 276 · G1](../layout/LAYOUT-276.md) → belongs to → This node · `LAYOUT-276`
+- [Bracket 277 · G1](../layout/LAYOUT-277.md) → belongs to → This node · `LAYOUT-277`
+- [Bracket 278 · G1](../layout/LAYOUT-278.md) → belongs to → This node · `LAYOUT-278`
+- [Bracket 279 · G1](../layout/LAYOUT-279.md) → belongs to → This node · `LAYOUT-279`
+- [Bracket 280 · G1](../layout/LAYOUT-280.md) → belongs to → This node · `LAYOUT-280`
+- [Bracket 281 · G1](../layout/LAYOUT-281.md) → belongs to → This node · `LAYOUT-281`
+- [Bracket 282 · G1](../layout/LAYOUT-282.md) → belongs to → This node · `LAYOUT-282`
+- [Bracket 283 · G1](../layout/LAYOUT-283.md) → belongs to → This node · `LAYOUT-283`
+- [Bracket 284 · G1](../layout/LAYOUT-284.md) → belongs to → This node · `LAYOUT-284`
+- [Bracket 285 · G1](../layout/LAYOUT-285.md) → belongs to → This node · `LAYOUT-285`
+- [Bracket 286 · G1](../layout/LAYOUT-286.md) → belongs to → This node · `LAYOUT-286`
+- [Bracket 287 · G1](../layout/LAYOUT-287.md) → belongs to → This node · `LAYOUT-287`
+- [Bracket 288 · G1](../layout/LAYOUT-288.md) → belongs to → This node · `LAYOUT-288`
+- [Bracket 289 · G1](../layout/LAYOUT-289.md) → belongs to → This node · `LAYOUT-289`
+- [Bracket 290 · G1](../layout/LAYOUT-290.md) → belongs to → This node · `LAYOUT-290`
+- [Bracket 291 · G1](../layout/LAYOUT-291.md) → belongs to → This node · `LAYOUT-291`
+- [Bracket 292 · G1](../layout/LAYOUT-292.md) → belongs to → This node · `LAYOUT-292`
+- [Bracket 293 · G1](../layout/LAYOUT-293.md) → belongs to → This node · `LAYOUT-293`
+- [Bracket 294 · G1](../layout/LAYOUT-294.md) → belongs to → This node · `LAYOUT-294`
+- [Bracket 295 · G1](../layout/LAYOUT-295.md) → belongs to → This node · `LAYOUT-295`
+- [Bracket 296 · G1](../layout/LAYOUT-296.md) → belongs to → This node · `LAYOUT-296`
+- [Bracket 297 · G1](../layout/LAYOUT-297.md) → belongs to → This node · `LAYOUT-297`
+- [Bracket 298 · G1](../layout/LAYOUT-298.md) → belongs to → This node · `LAYOUT-298`
+- [Bracket 299 · G1](../layout/LAYOUT-299.md) → belongs to → This node · `LAYOUT-299`
+- [Bracket 300 · G1](../layout/LAYOUT-300.md) → belongs to → This node · `LAYOUT-300`
+- [Bracket 301 · G1](../layout/LAYOUT-301.md) → belongs to → This node · `LAYOUT-301`
+- [Bracket 302 · G1](../layout/LAYOUT-302.md) → belongs to → This node · `LAYOUT-302`
+- [Bracket 303 · G1](../layout/LAYOUT-303.md) → belongs to → This node · `LAYOUT-303`
+- [Bracket 304 · G1](../layout/LAYOUT-304.md) → belongs to → This node · `LAYOUT-304`
+- [Bracket 305 · G1](../layout/LAYOUT-305.md) → belongs to → This node · `LAYOUT-305`
+- [Bracket 306 · G1](../layout/LAYOUT-306.md) → belongs to → This node · `LAYOUT-306`
+- [Bracket 307 · G1](../layout/LAYOUT-307.md) → belongs to → This node · `LAYOUT-307`
+- [Bracket 308 · G1](../layout/LAYOUT-308.md) → belongs to → This node · `LAYOUT-308`
+- [Bracket 309 · G1](../layout/LAYOUT-309.md) → belongs to → This node · `LAYOUT-309`
+- [Bracket 310 · G1](../layout/LAYOUT-310.md) → belongs to → This node · `LAYOUT-310`
+- [Bracket 311 · G1](../layout/LAYOUT-311.md) → belongs to → This node · `LAYOUT-311`
+- [Bracket 312 · G1](../layout/LAYOUT-312.md) → belongs to → This node · `LAYOUT-312`
+- [Bracket 313 · G1](../layout/LAYOUT-313.md) → belongs to → This node · `LAYOUT-313`
+- [Bracket 314 · G1](../layout/LAYOUT-314.md) → belongs to → This node · `LAYOUT-314`
+- [Bracket 315 · G1](../layout/LAYOUT-315.md) → belongs to → This node · `LAYOUT-315`
+- [Bracket 316 · G1](../layout/LAYOUT-316.md) → belongs to → This node · `LAYOUT-316`
+- [Bracket 317 · G1](../layout/LAYOUT-317.md) → belongs to → This node · `LAYOUT-317`
+- [Bracket 318 · G1](../layout/LAYOUT-318.md) → belongs to → This node · `LAYOUT-318`
+- [Bracket 319 · G1](../layout/LAYOUT-319.md) → belongs to → This node · `LAYOUT-319`
+- [Bracket 320 · G1](../layout/LAYOUT-320.md) → belongs to → This node · `LAYOUT-320`
+- [Bracket 321 · G1](../layout/LAYOUT-321.md) → belongs to → This node · `LAYOUT-321`
+- [Bracket 322 · G1](../layout/LAYOUT-322.md) → belongs to → This node · `LAYOUT-322`
+- [Bracket 323 · G1](../layout/LAYOUT-323.md) → belongs to → This node · `LAYOUT-323`
+- [Bracket 324 · G1](../layout/LAYOUT-324.md) → belongs to → This node · `LAYOUT-324`
+- [Bracket 325 · G1](../layout/LAYOUT-325.md) → belongs to → This node · `LAYOUT-325`
+- [Bracket 326 · G1](../layout/LAYOUT-326.md) → belongs to → This node · `LAYOUT-326`
+- [Bracket 327 · G1](../layout/LAYOUT-327.md) → belongs to → This node · `LAYOUT-327`
+- [Bracket 328 · G1](../layout/LAYOUT-328.md) → belongs to → This node · `LAYOUT-328`
+- [Bracket 329 · G1](../layout/LAYOUT-329.md) → belongs to → This node · `LAYOUT-329`
+- [Bracket 330 · G1](../layout/LAYOUT-330.md) → belongs to → This node · `LAYOUT-330`
+- [Bracket 331 · G1](../layout/LAYOUT-331.md) → belongs to → This node · `LAYOUT-331`
+- [Bracket 332 · G1](../layout/LAYOUT-332.md) → belongs to → This node · `LAYOUT-332`
+- [Bracket 333 · G1](../layout/LAYOUT-333.md) → belongs to → This node · `LAYOUT-333`
+- [Bracket 334 · G1](../layout/LAYOUT-334.md) → belongs to → This node · `LAYOUT-334`
+- [Bracket 335 · G1](../layout/LAYOUT-335.md) → belongs to → This node · `LAYOUT-335`
+- [Bracket 336 · G1](../layout/LAYOUT-336.md) → belongs to → This node · `LAYOUT-336`
+- [Bracket 337 · G1](../layout/LAYOUT-337.md) → belongs to → This node · `LAYOUT-337`
+- [Bracket 338 · G1](../layout/LAYOUT-338.md) → belongs to → This node · `LAYOUT-338`
+- [Bracket 339 · G1](../layout/LAYOUT-339.md) → belongs to → This node · `LAYOUT-339`
+- [Bracket 340 · G1](../layout/LAYOUT-340.md) → belongs to → This node · `LAYOUT-340`
+- [Bracket 341 · G1](../layout/LAYOUT-341.md) → belongs to → This node · `LAYOUT-341`
+- [Bracket 342 · G1](../layout/LAYOUT-342.md) → belongs to → This node · `LAYOUT-342`
+- [Bracket 343 · G1](../layout/LAYOUT-343.md) → belongs to → This node · `LAYOUT-343`
+- [Bracket 344 · G1](../layout/LAYOUT-344.md) → belongs to → This node · `LAYOUT-344`
+- [Bracket 345 · G1](../layout/LAYOUT-345.md) → belongs to → This node · `LAYOUT-345`
+- [Bracket 346 · G1](../layout/LAYOUT-346.md) → belongs to → This node · `LAYOUT-346`
+- [Bracket 347 · G1](../layout/LAYOUT-347.md) → belongs to → This node · `LAYOUT-347`
+- [Bracket 348 · G1](../layout/LAYOUT-348.md) → belongs to → This node · `LAYOUT-348`
+- [Bracket 349 · G1](../layout/LAYOUT-349.md) → belongs to → This node · `LAYOUT-349`
+- [Bracket 350 · G1](../layout/LAYOUT-350.md) → belongs to → This node · `LAYOUT-350`
+- [Bracket 351 · G1](../layout/LAYOUT-351.md) → belongs to → This node · `LAYOUT-351`
+- [Bracket 352 · G1](../layout/LAYOUT-352.md) → belongs to → This node · `LAYOUT-352`
+- [Bracket 353 · G1](../layout/LAYOUT-353.md) → belongs to → This node · `LAYOUT-353`
+- [Bracket 354 · G1](../layout/LAYOUT-354.md) → belongs to → This node · `LAYOUT-354`
+- [Bracket 355 · G1](../layout/LAYOUT-355.md) → belongs to → This node · `LAYOUT-355`
+- [Bracket 356 · G1](../layout/LAYOUT-356.md) → belongs to → This node · `LAYOUT-356`
+- [Bracket 357 · G1](../layout/LAYOUT-357.md) → belongs to → This node · `LAYOUT-357`
+- [Bracket 358 · G1](../layout/LAYOUT-358.md) → belongs to → This node · `LAYOUT-358`
+- [Bracket 359 · G1](../layout/LAYOUT-359.md) → belongs to → This node · `LAYOUT-359`
+- [Bracket 360 · G1](../layout/LAYOUT-360.md) → belongs to → This node · `LAYOUT-360`
+- [Bracket 361 · G1](../layout/LAYOUT-361.md) → belongs to → This node · `LAYOUT-361`
+- [Bracket 362 · G1](../layout/LAYOUT-362.md) → belongs to → This node · `LAYOUT-362`
+- [Bracket 363 · G1](../layout/LAYOUT-363.md) → belongs to → This node · `LAYOUT-363`
+- [Bracket 364 · G1](../layout/LAYOUT-364.md) → belongs to → This node · `LAYOUT-364`
+- [Bracket 365 · G1](../layout/LAYOUT-365.md) → belongs to → This node · `LAYOUT-365`
+- [Bracket 366 · G1](../layout/LAYOUT-366.md) → belongs to → This node · `LAYOUT-366`
+- [Bracket 367 · G1](../layout/LAYOUT-367.md) → belongs to → This node · `LAYOUT-367`
+- [Bracket 368 · G1](../layout/LAYOUT-368.md) → belongs to → This node · `LAYOUT-368`
+- [Bracket 369 · G1](../layout/LAYOUT-369.md) → belongs to → This node · `LAYOUT-369`
+- [Bracket 370 · G1](../layout/LAYOUT-370.md) → belongs to → This node · `LAYOUT-370`
+- [Bracket 371 · G1](../layout/LAYOUT-371.md) → belongs to → This node · `LAYOUT-371`
+- [Bracket 372 · G1](../layout/LAYOUT-372.md) → belongs to → This node · `LAYOUT-372`
+- [Bracket 373 · G1](../layout/LAYOUT-373.md) → belongs to → This node · `LAYOUT-373`
+- [Bracket 374 · G1](../layout/LAYOUT-374.md) → belongs to → This node · `LAYOUT-374`
+- [Bracket 375 · G1](../layout/LAYOUT-375.md) → belongs to → This node · `LAYOUT-375`
+- [Bracket 376 · G1](../layout/LAYOUT-376.md) → belongs to → This node · `LAYOUT-376`
+- [Bracket 377 · G1](../layout/LAYOUT-377.md) → belongs to → This node · `LAYOUT-377`
+- [Bracket 378 · G1](../layout/LAYOUT-378.md) → belongs to → This node · `LAYOUT-378`
+- [Bracket 379 · G1](../layout/LAYOUT-379.md) → belongs to → This node · `LAYOUT-379`
+- [Bracket 380 · G1](../layout/LAYOUT-380.md) → belongs to → This node · `LAYOUT-380`
+- [Bracket 381 · G1](../layout/LAYOUT-381.md) → belongs to → This node · `LAYOUT-381`
+- [Bracket 382 · G1](../layout/LAYOUT-382.md) → belongs to → This node · `LAYOUT-382`
+- [Bracket 383 · G1](../layout/LAYOUT-383.md) → belongs to → This node · `LAYOUT-383`
+- [Bracket 384 · G1](../layout/LAYOUT-384.md) → belongs to → This node · `LAYOUT-384`
+- [Bracket 385 · G1](../layout/LAYOUT-385.md) → belongs to → This node · `LAYOUT-385`
+- [Bracket 386 · G1](../layout/LAYOUT-386.md) → belongs to → This node · `LAYOUT-386`
+- [Bracket 387 · G1](../layout/LAYOUT-387.md) → belongs to → This node · `LAYOUT-387`
+- [Bracket 388 · G1](../layout/LAYOUT-388.md) → belongs to → This node · `LAYOUT-388`
+- [Bracket 389 · G1](../layout/LAYOUT-389.md) → belongs to → This node · `LAYOUT-389`
+- [Bracket 390 · G1](../layout/LAYOUT-390.md) → belongs to → This node · `LAYOUT-390`
+- [Bracket 391 · G1](../layout/LAYOUT-391.md) → belongs to → This node · `LAYOUT-391`
+- [Bracket 392 · G1](../layout/LAYOUT-392.md) → belongs to → This node · `LAYOUT-392`
+- [Bracket 393 · G1](../layout/LAYOUT-393.md) → belongs to → This node · `LAYOUT-393`
+- [Bracket 394 · G1](../layout/LAYOUT-394.md) → belongs to → This node · `LAYOUT-394`
+- [Bracket 395 · G1](../layout/LAYOUT-395.md) → belongs to → This node · `LAYOUT-395`
+- [Bracket 396 · G1](../layout/LAYOUT-396.md) → belongs to → This node · `LAYOUT-396`
+- [Bracket 397 · G1](../layout/LAYOUT-397.md) → belongs to → This node · `LAYOUT-397`
+- [Bracket 398 · G1](../layout/LAYOUT-398.md) → belongs to → This node · `LAYOUT-398`
+- [Bracket 399 · G1](../layout/LAYOUT-399.md) → belongs to → This node · `LAYOUT-399`
+- [Bracket 400 · G1](../layout/LAYOUT-400.md) → belongs to → This node · `LAYOUT-400`
+- [Bracket 401 · G1](../layout/LAYOUT-401.md) → belongs to → This node · `LAYOUT-401`
+- [Bracket 402 · G1](../layout/LAYOUT-402.md) → belongs to → This node · `LAYOUT-402`
+- [Bracket 403 · G1](../layout/LAYOUT-403.md) → belongs to → This node · `LAYOUT-403`
+- [Bracket 404 · G1](../layout/LAYOUT-404.md) → belongs to → This node · `LAYOUT-404`
+- [Bracket 405 · G1](../layout/LAYOUT-405.md) → belongs to → This node · `LAYOUT-405`
+- [Bracket 406 · G1](../layout/LAYOUT-406.md) → belongs to → This node · `LAYOUT-406`
+- [Bracket 407 · G1](../layout/LAYOUT-407.md) → belongs to → This node · `LAYOUT-407`
+- [Bracket 408 · G1](../layout/LAYOUT-408.md) → belongs to → This node · `LAYOUT-408`
+- [Bracket 409 · G1](../layout/LAYOUT-409.md) → belongs to → This node · `LAYOUT-409`
+- [Bracket 410 · G1](../layout/LAYOUT-410.md) → belongs to → This node · `LAYOUT-410`
+- [Bracket 411 · G1](../layout/LAYOUT-411.md) → belongs to → This node · `LAYOUT-411`
+- [Bracket 412 · G1](../layout/LAYOUT-412.md) → belongs to → This node · `LAYOUT-412`
+- [Bracket 413 · G1](../layout/LAYOUT-413.md) → belongs to → This node · `LAYOUT-413`
+- [Bracket 414 · G1](../layout/LAYOUT-414.md) → belongs to → This node · `LAYOUT-414`
+- [Bracket 415 · G1](../layout/LAYOUT-415.md) → belongs to → This node · `LAYOUT-415`
+- [Bracket 416 · G1](../layout/LAYOUT-416.md) → belongs to → This node · `LAYOUT-416`
+- [Bracket 417 · G1](../layout/LAYOUT-417.md) → belongs to → This node · `LAYOUT-417`
+- [Bracket 418 · G1](../layout/LAYOUT-418.md) → belongs to → This node · `LAYOUT-418`
+- [Bracket 419 · G1](../layout/LAYOUT-419.md) → belongs to → This node · `LAYOUT-419`
+- [Bracket 420 · G1](../layout/LAYOUT-420.md) → belongs to → This node · `LAYOUT-420`
+- [Bracket 421 · G1](../layout/LAYOUT-421.md) → belongs to → This node · `LAYOUT-421`
+- [Bracket 422 · G1](../layout/LAYOUT-422.md) → belongs to → This node · `LAYOUT-422`
+- [Bracket 423 · G1](../layout/LAYOUT-423.md) → belongs to → This node · `LAYOUT-423`
+- [Bracket 424 · G1](../layout/LAYOUT-424.md) → belongs to → This node · `LAYOUT-424`
+- [Bracket 425 · G1](../layout/LAYOUT-425.md) → belongs to → This node · `LAYOUT-425`
+- [Bracket 426 · G1](../layout/LAYOUT-426.md) → belongs to → This node · `LAYOUT-426`
+- [Bracket 427 · G1](../layout/LAYOUT-427.md) → belongs to → This node · `LAYOUT-427`
+- [Bracket 428 · G1](../layout/LAYOUT-428.md) → belongs to → This node · `LAYOUT-428`
+- [Bracket 429 · G1](../layout/LAYOUT-429.md) → belongs to → This node · `LAYOUT-429`
+- [Bracket 430 · G1](../layout/LAYOUT-430.md) → belongs to → This node · `LAYOUT-430`
+- [Bracket 431 · G1](../layout/LAYOUT-431.md) → belongs to → This node · `LAYOUT-431`
+- [Bracket 432 · G1](../layout/LAYOUT-432.md) → belongs to → This node · `LAYOUT-432`
+- [Bracket 433 · G1](../layout/LAYOUT-433.md) → belongs to → This node · `LAYOUT-433`
+- [Bracket 434 · G1](../layout/LAYOUT-434.md) → belongs to → This node · `LAYOUT-434`
+- [Bracket 435 · G1](../layout/LAYOUT-435.md) → belongs to → This node · `LAYOUT-435`
+- [Bracket 436 · G1](../layout/LAYOUT-436.md) → belongs to → This node · `LAYOUT-436`
+- [Bracket 437 · G1](../layout/LAYOUT-437.md) → belongs to → This node · `LAYOUT-437`
+- [Bracket 438 · G1](../layout/LAYOUT-438.md) → belongs to → This node · `LAYOUT-438`
+- [Bracket 439 · G1](../layout/LAYOUT-439.md) → belongs to → This node · `LAYOUT-439`
+- [Bracket 440 · G1](../layout/LAYOUT-440.md) → belongs to → This node · `LAYOUT-440`
+- [Bracket 441 · G1](../layout/LAYOUT-441.md) → belongs to → This node · `LAYOUT-441`
+- [Bracket 442 · G1](../layout/LAYOUT-442.md) → belongs to → This node · `LAYOUT-442`
+- [Bracket 443 · G1](../layout/LAYOUT-443.md) → belongs to → This node · `LAYOUT-443`
+- [Bracket 444 · G1](../layout/LAYOUT-444.md) → belongs to → This node · `LAYOUT-444`
+- [Bracket 445 · G1](../layout/LAYOUT-445.md) → belongs to → This node · `LAYOUT-445`
+- [Bracket 446 · G1](../layout/LAYOUT-446.md) → belongs to → This node · `LAYOUT-446`
+- [Bracket 447 · G1](../layout/LAYOUT-447.md) → belongs to → This node · `LAYOUT-447`
+- [Bracket 448 · G1](../layout/LAYOUT-448.md) → belongs to → This node · `LAYOUT-448`
+- [Bracket 449 · G1](../layout/LAYOUT-449.md) → belongs to → This node · `LAYOUT-449`
+- [Bracket 450 · G1](../layout/LAYOUT-450.md) → belongs to → This node · `LAYOUT-450`
+- [Bracket 451 · G1](../layout/LAYOUT-451.md) → belongs to → This node · `LAYOUT-451`
+- [Bracket 452 · G1](../layout/LAYOUT-452.md) → belongs to → This node · `LAYOUT-452`
+- [Bracket 453 · G1](../layout/LAYOUT-453.md) → belongs to → This node · `LAYOUT-453`
+- [Bracket 454 · G1](../layout/LAYOUT-454.md) → belongs to → This node · `LAYOUT-454`
+- [Bracket 455 · G1](../layout/LAYOUT-455.md) → belongs to → This node · `LAYOUT-455`
+- [Bracket 456 · G1](../layout/LAYOUT-456.md) → belongs to → This node · `LAYOUT-456`
+- [Bracket 457 · G1](../layout/LAYOUT-457.md) → belongs to → This node · `LAYOUT-457`
+- [Bracket 458 · G1](../layout/LAYOUT-458.md) → belongs to → This node · `LAYOUT-458`
+- [Bracket 459 · G1](../layout/LAYOUT-459.md) → belongs to → This node · `LAYOUT-459`
+- [Bracket 460 · G1](../layout/LAYOUT-460.md) → belongs to → This node · `LAYOUT-460`
+- [Bracket 461 · G1](../layout/LAYOUT-461.md) → belongs to → This node · `LAYOUT-461`
+- [Bracket 462 · G1](../layout/LAYOUT-462.md) → belongs to → This node · `LAYOUT-462`
+- [Bracket 463 · G1](../layout/LAYOUT-463.md) → belongs to → This node · `LAYOUT-463`
+- [Bracket 464 · G1](../layout/LAYOUT-464.md) → belongs to → This node · `LAYOUT-464`
+- [Bracket 465 · G1](../layout/LAYOUT-465.md) → belongs to → This node · `LAYOUT-465`
+- [Bracket 466 · G1](../layout/LAYOUT-466.md) → belongs to → This node · `LAYOUT-466`
+- [Bracket 467 · G1](../layout/LAYOUT-467.md) → belongs to → This node · `LAYOUT-467`
+- [Bracket 468 · G1](../layout/LAYOUT-468.md) → belongs to → This node · `LAYOUT-468`
+- [Bracket 469 · G1](../layout/LAYOUT-469.md) → belongs to → This node · `LAYOUT-469`
+- [Bracket 470 · G1](../layout/LAYOUT-470.md) → belongs to → This node · `LAYOUT-470`
+- [Bracket 471 · G1](../layout/LAYOUT-471.md) → belongs to → This node · `LAYOUT-471`
+- [Bracket 472 · G1](../layout/LAYOUT-472.md) → belongs to → This node · `LAYOUT-472`
+- [Bracket 473 · G1](../layout/LAYOUT-473.md) → belongs to → This node · `LAYOUT-473`
+- [Bracket 474 · G1](../layout/LAYOUT-474.md) → belongs to → This node · `LAYOUT-474`
+- [Bracket 475 · G1](../layout/LAYOUT-475.md) → belongs to → This node · `LAYOUT-475`
+- [Bracket 476 · G1](../layout/LAYOUT-476.md) → belongs to → This node · `LAYOUT-476`
+- [Bracket 477 · G1](../layout/LAYOUT-477.md) → belongs to → This node · `LAYOUT-477`
+- [Bracket 478 · G1](../layout/LAYOUT-478.md) → belongs to → This node · `LAYOUT-478`
+- [Bracket 479 · G1](../layout/LAYOUT-479.md) → belongs to → This node · `LAYOUT-479`
+- [Bracket 480 · G1](../layout/LAYOUT-480.md) → belongs to → This node · `LAYOUT-480`
+- [Bracket 481 · G1](../layout/LAYOUT-481.md) → belongs to → This node · `LAYOUT-481`
+- [Bracket 482 · G1](../layout/LAYOUT-482.md) → belongs to → This node · `LAYOUT-482`
+- [Bracket 483 · G1](../layout/LAYOUT-483.md) → belongs to → This node · `LAYOUT-483`
+- [Bracket 484 · G1](../layout/LAYOUT-484.md) → belongs to → This node · `LAYOUT-484`
+- [Bracket 485 · G1](../layout/LAYOUT-485.md) → belongs to → This node · `LAYOUT-485`
+- [Bracket 486 · G1](../layout/LAYOUT-486.md) → belongs to → This node · `LAYOUT-486`
+- [Bracket 487 · G1](../layout/LAYOUT-487.md) → belongs to → This node · `LAYOUT-487`
+- [Bracket 488 · G1](../layout/LAYOUT-488.md) → belongs to → This node · `LAYOUT-488`
+- [Bracket 489 · G1](../layout/LAYOUT-489.md) → belongs to → This node · `LAYOUT-489`
+- [Bracket 490 · G1](../layout/LAYOUT-490.md) → belongs to → This node · `LAYOUT-490`
+- [Bracket 491 · G1](../layout/LAYOUT-491.md) → belongs to → This node · `LAYOUT-491`
+- [Bracket 492 · G1](../layout/LAYOUT-492.md) → belongs to → This node · `LAYOUT-492`
+- [Bracket 493 · G1](../layout/LAYOUT-493.md) → belongs to → This node · `LAYOUT-493`
+- [Bracket 494 · G1](../layout/LAYOUT-494.md) → belongs to → This node · `LAYOUT-494`
+- [Bracket 495 · G1](../layout/LAYOUT-495.md) → belongs to → This node · `LAYOUT-495`
+- [Bracket 496 · G1](../layout/LAYOUT-496.md) → belongs to → This node · `LAYOUT-496`
+- [Bracket 497 · G1](../layout/LAYOUT-497.md) → belongs to → This node · `LAYOUT-497`
+- [Bracket 498 · G1](../layout/LAYOUT-498.md) → belongs to → This node · `LAYOUT-498`
+- [Bracket 499 · G1](../layout/LAYOUT-499.md) → belongs to → This node · `LAYOUT-499`
+- [Bracket 500 · G1](../layout/LAYOUT-500.md) → belongs to → This node · `LAYOUT-500`
+- [Bracket 501 · G1](../layout/LAYOUT-501.md) → belongs to → This node · `LAYOUT-501`
+- [Bracket 502 · G1](../layout/LAYOUT-502.md) → belongs to → This node · `LAYOUT-502`
+- [Bracket 503 · G1](../layout/LAYOUT-503.md) → belongs to → This node · `LAYOUT-503`
+- [Bracket 504 · G1](../layout/LAYOUT-504.md) → belongs to → This node · `LAYOUT-504`
+- [Bracket 505 · G1](../layout/LAYOUT-505.md) → belongs to → This node · `LAYOUT-505`
+- [Bracket 506 · G1](../layout/LAYOUT-506.md) → belongs to → This node · `LAYOUT-506`
+- [Bracket 507 · G1](../layout/LAYOUT-507.md) → belongs to → This node · `LAYOUT-507`
+- [Bracket 508 · G1](../layout/LAYOUT-508.md) → belongs to → This node · `LAYOUT-508`
+- [Bracket 509 · G1](../layout/LAYOUT-509.md) → belongs to → This node · `LAYOUT-509`
+- [Bracket 510 · G1](../layout/LAYOUT-510.md) → belongs to → This node · `LAYOUT-510`
+- [Bracket 511 · G1](../layout/LAYOUT-511.md) → belongs to → This node · `LAYOUT-511`
+- [Bracket 512 · G1](../layout/LAYOUT-512.md) → belongs to → This node · `LAYOUT-512`
+- [Bracket 513 · G1](../layout/LAYOUT-513.md) → belongs to → This node · `LAYOUT-513`
+- [Bracket 514 · G1](../layout/LAYOUT-514.md) → belongs to → This node · `LAYOUT-514`
+- [Bracket 515 · G1](../layout/LAYOUT-515.md) → belongs to → This node · `LAYOUT-515`
+- [Bracket 516 · G1](../layout/LAYOUT-516.md) → belongs to → This node · `LAYOUT-516`
+- [Bracket 517 · G1](../layout/LAYOUT-517.md) → belongs to → This node · `LAYOUT-517`
+- [Bracket 518 · G1](../layout/LAYOUT-518.md) → belongs to → This node · `LAYOUT-518`
+- [Bracket 519 · G1](../layout/LAYOUT-519.md) → belongs to → This node · `LAYOUT-519`
+- [Bracket 520 · G1](../layout/LAYOUT-520.md) → belongs to → This node · `LAYOUT-520`
+- [Bracket 521 · G1](../layout/LAYOUT-521.md) → belongs to → This node · `LAYOUT-521`
+- [Bracket 522 · G1](../layout/LAYOUT-522.md) → belongs to → This node · `LAYOUT-522`
+- [Bracket 523 · G1](../layout/LAYOUT-523.md) → belongs to → This node · `LAYOUT-523`
+- [Bracket 524 · G1](../layout/LAYOUT-524.md) → belongs to → This node · `LAYOUT-524`
+- [Bracket 525 · G1](../layout/LAYOUT-525.md) → belongs to → This node · `LAYOUT-525`
+- [Bracket 526 · G1](../layout/LAYOUT-526.md) → belongs to → This node · `LAYOUT-526`
+- [Bracket 527 · G1](../layout/LAYOUT-527.md) → belongs to → This node · `LAYOUT-527`
+- [Bracket 528 · G1](../layout/LAYOUT-528.md) → belongs to → This node · `LAYOUT-528`
+- [Bracket 529 · G1](../layout/LAYOUT-529.md) → belongs to → This node · `LAYOUT-529`
+- [Bracket 530 · G1](../layout/LAYOUT-530.md) → belongs to → This node · `LAYOUT-530`
+- [Bracket 531 · G1](../layout/LAYOUT-531.md) → belongs to → This node · `LAYOUT-531`
+- [Bracket 532 · G1](../layout/LAYOUT-532.md) → belongs to → This node · `LAYOUT-532`
+- [Bracket 533 · G1](../layout/LAYOUT-533.md) → belongs to → This node · `LAYOUT-533`
+- [Bracket 534 · G1](../layout/LAYOUT-534.md) → belongs to → This node · `LAYOUT-534`
+- [Bracket 535 · G1](../layout/LAYOUT-535.md) → belongs to → This node · `LAYOUT-535`
+- [Bracket 536 · G1](../layout/LAYOUT-536.md) → belongs to → This node · `LAYOUT-536`
+- [Bracket 537 · G1](../layout/LAYOUT-537.md) → belongs to → This node · `LAYOUT-537`
+- [Bracket 538 · G1](../layout/LAYOUT-538.md) → belongs to → This node · `LAYOUT-538`
+- [Bracket 539 · G1](../layout/LAYOUT-539.md) → belongs to → This node · `LAYOUT-539`
+- [Bracket 540 · G1](../layout/LAYOUT-540.md) → belongs to → This node · `LAYOUT-540`
+- [Bracket 541 · G1](../layout/LAYOUT-541.md) → belongs to → This node · `LAYOUT-541`
+- [Bracket 542 · G1](../layout/LAYOUT-542.md) → belongs to → This node · `LAYOUT-542`
+- [Bracket 543 · G1](../layout/LAYOUT-543.md) → belongs to → This node · `LAYOUT-543`
+- [Bracket 544 · G1](../layout/LAYOUT-544.md) → belongs to → This node · `LAYOUT-544`
+- [Bracket 545 · G1](../layout/LAYOUT-545.md) → belongs to → This node · `LAYOUT-545`
+- [Bracket 546 · G1](../layout/LAYOUT-546.md) → belongs to → This node · `LAYOUT-546`
+- [Bracket 547 · G1](../layout/LAYOUT-547.md) → belongs to → This node · `LAYOUT-547`
+- [Bracket 548 · G1](../layout/LAYOUT-548.md) → belongs to → This node · `LAYOUT-548`
+- [Bracket 549 · G1](../layout/LAYOUT-549.md) → belongs to → This node · `LAYOUT-549`
+- [Bracket 550 · G1](../layout/LAYOUT-550.md) → belongs to → This node · `LAYOUT-550`
+- [Bracket 551 · G1](../layout/LAYOUT-551.md) → belongs to → This node · `LAYOUT-551`
+- [Bracket 552 · G1](../layout/LAYOUT-552.md) → belongs to → This node · `LAYOUT-552`
+- [Bracket 553 · G1](../layout/LAYOUT-553.md) → belongs to → This node · `LAYOUT-553`
+- [Bracket 554 · G1](../layout/LAYOUT-554.md) → belongs to → This node · `LAYOUT-554`
+- [Bracket 555 · G1](../layout/LAYOUT-555.md) → belongs to → This node · `LAYOUT-555`
+- [Bracket 556 · G1](../layout/LAYOUT-556.md) → belongs to → This node · `LAYOUT-556`
+- [Bracket 557 · G1](../layout/LAYOUT-557.md) → belongs to → This node · `LAYOUT-557`
+- [Bracket 558 · G1](../layout/LAYOUT-558.md) → belongs to → This node · `LAYOUT-558`
+- [Bracket 559 · G1](../layout/LAYOUT-559.md) → belongs to → This node · `LAYOUT-559`
+- [Bracket 560 · G1](../layout/LAYOUT-560.md) → belongs to → This node · `LAYOUT-560`
+- [Bracket 561 · G1](../layout/LAYOUT-561.md) → belongs to → This node · `LAYOUT-561`
+- [Bracket 562 · G1](../layout/LAYOUT-562.md) → belongs to → This node · `LAYOUT-562`
+- [Bracket 563 · G1](../layout/LAYOUT-563.md) → belongs to → This node · `LAYOUT-563`
+- [Bracket 564 · G1](../layout/LAYOUT-564.md) → belongs to → This node · `LAYOUT-564`
+- [Bracket 565 · G1](../layout/LAYOUT-565.md) → belongs to → This node · `LAYOUT-565`
+- [Bracket 566 · G1](../layout/LAYOUT-566.md) → belongs to → This node · `LAYOUT-566`
+- [Bracket 567 · G1](../layout/LAYOUT-567.md) → belongs to → This node · `LAYOUT-567`
+- [Bracket 568 · G1](../layout/LAYOUT-568.md) → belongs to → This node · `LAYOUT-568`
+- [Bracket 569 · G1](../layout/LAYOUT-569.md) → belongs to → This node · `LAYOUT-569`
+- [Bracket 570 · G1](../layout/LAYOUT-570.md) → belongs to → This node · `LAYOUT-570`
+- [Bracket 571 · G1](../layout/LAYOUT-571.md) → belongs to → This node · `LAYOUT-571`
+- [Bracket 572 · G1](../layout/LAYOUT-572.md) → belongs to → This node · `LAYOUT-572`
+- [Bracket 573 · G1](../layout/LAYOUT-573.md) → belongs to → This node · `LAYOUT-573`
+- [Bracket 574 · G1](../layout/LAYOUT-574.md) → belongs to → This node · `LAYOUT-574`
+- [Bracket 575 · G1](../layout/LAYOUT-575.md) → belongs to → This node · `LAYOUT-575`
+- [Bracket 576 · G1](../layout/LAYOUT-576.md) → belongs to → This node · `LAYOUT-576`
+- [Bracket 577 · G1](../layout/LAYOUT-577.md) → belongs to → This node · `LAYOUT-577`
+- [Bracket 578 · G1](../layout/LAYOUT-578.md) → belongs to → This node · `LAYOUT-578`
+- [Bracket 579 · G1](../layout/LAYOUT-579.md) → belongs to → This node · `LAYOUT-579`
+- [Bracket 580 · G1](../layout/LAYOUT-580.md) → belongs to → This node · `LAYOUT-580`
+- [Bracket 581 · G1](../layout/LAYOUT-581.md) → belongs to → This node · `LAYOUT-581`
+- [Bracket 582 · G1](../layout/LAYOUT-582.md) → belongs to → This node · `LAYOUT-582`
+- [Bracket 583 · G1](../layout/LAYOUT-583.md) → belongs to → This node · `LAYOUT-583`
+- [Bracket 584 · G1](../layout/LAYOUT-584.md) → belongs to → This node · `LAYOUT-584`
+- [Bracket 585 · G1](../layout/LAYOUT-585.md) → belongs to → This node · `LAYOUT-585`
+- [Bracket 586 · G1](../layout/LAYOUT-586.md) → belongs to → This node · `LAYOUT-586`
+- [Bracket 587 · G1](../layout/LAYOUT-587.md) → belongs to → This node · `LAYOUT-587`
+- [Bracket 588 · G1](../layout/LAYOUT-588.md) → belongs to → This node · `LAYOUT-588`
+- [Bracket 589 · G1](../layout/LAYOUT-589.md) → belongs to → This node · `LAYOUT-589`
+- [Bracket 590 · G1](../layout/LAYOUT-590.md) → belongs to → This node · `LAYOUT-590`
+- [Bracket 591 · G1](../layout/LAYOUT-591.md) → belongs to → This node · `LAYOUT-591`
+- [Bracket 592 · G1](../layout/LAYOUT-592.md) → belongs to → This node · `LAYOUT-592`
+- [Bracket 593 · G1](../layout/LAYOUT-593.md) → belongs to → This node · `LAYOUT-593`
+- [Bracket 594 · G1](../layout/LAYOUT-594.md) → belongs to → This node · `LAYOUT-594`
+- [Bracket 595 · G1](../layout/LAYOUT-595.md) → belongs to → This node · `LAYOUT-595`
+- [Bracket 596 · G1](../layout/LAYOUT-596.md) → belongs to → This node · `LAYOUT-596`
+- [Bracket 597 · G1](../layout/LAYOUT-597.md) → belongs to → This node · `LAYOUT-597`
+- [Bracket 598 · G1](../layout/LAYOUT-598.md) → belongs to → This node · `LAYOUT-598`
+- [Bracket 599 · G1](../layout/LAYOUT-599.md) → belongs to → This node · `LAYOUT-599`
+- [Bracket 600 · G1](../layout/LAYOUT-600.md) → belongs to → This node · `LAYOUT-600`
+- [Bracket 601 · G1](../layout/LAYOUT-601.md) → belongs to → This node · `LAYOUT-601`
+- [Bracket 602 · G1](../layout/LAYOUT-602.md) → belongs to → This node · `LAYOUT-602`
+- [Bracket 603 · G1](../layout/LAYOUT-603.md) → belongs to → This node · `LAYOUT-603`
+- [Bracket 604 · G1](../layout/LAYOUT-604.md) → belongs to → This node · `LAYOUT-604`
+- [Bracket 605 · G1](../layout/LAYOUT-605.md) → belongs to → This node · `LAYOUT-605`
+- [Bracket 606 · G1](../layout/LAYOUT-606.md) → belongs to → This node · `LAYOUT-606`
+- [Bracket 607 · G1](../layout/LAYOUT-607.md) → belongs to → This node · `LAYOUT-607`
+- [Bracket 608 · G1](../layout/LAYOUT-608.md) → belongs to → This node · `LAYOUT-608`
+- [Bracket 609 · G1](../layout/LAYOUT-609.md) → belongs to → This node · `LAYOUT-609`
+- [Bracket 610 · G1](../layout/LAYOUT-610.md) → belongs to → This node · `LAYOUT-610`
+- [Bracket 611 · G1](../layout/LAYOUT-611.md) → belongs to → This node · `LAYOUT-611`
+- [Bracket 612 · G1](../layout/LAYOUT-612.md) → belongs to → This node · `LAYOUT-612`
+- [Bracket 613 · G1](../layout/LAYOUT-613.md) → belongs to → This node · `LAYOUT-613`
+- [Bracket 614 · G1](../layout/LAYOUT-614.md) → belongs to → This node · `LAYOUT-614`
+- [Bracket 615 · G1](../layout/LAYOUT-615.md) → belongs to → This node · `LAYOUT-615`
+- [Bracket 616 · G1](../layout/LAYOUT-616.md) → belongs to → This node · `LAYOUT-616`
+- [Bracket 617 · G1](../layout/LAYOUT-617.md) → belongs to → This node · `LAYOUT-617`
+- [Bracket 618 · G1](../layout/LAYOUT-618.md) → belongs to → This node · `LAYOUT-618`
+- [Bracket 619 · G1](../layout/LAYOUT-619.md) → belongs to → This node · `LAYOUT-619`
+- [Bracket 620 · G1](../layout/LAYOUT-620.md) → belongs to → This node · `LAYOUT-620`
+- [Bracket 621 · G1](../layout/LAYOUT-621.md) → belongs to → This node · `LAYOUT-621`
+- [Bracket 622 · G1](../layout/LAYOUT-622.md) → belongs to → This node · `LAYOUT-622`
+- [Bracket 623 · G1](../layout/LAYOUT-623.md) → belongs to → This node · `LAYOUT-623`
+- [Bracket 624 · G1](../layout/LAYOUT-624.md) → belongs to → This node · `LAYOUT-624`
+- [Bracket 625 · G1](../layout/LAYOUT-625.md) → belongs to → This node · `LAYOUT-625`
+- [Bracket 626 · G1](../layout/LAYOUT-626.md) → belongs to → This node · `LAYOUT-626`
+- [Bracket 627 · G1](../layout/LAYOUT-627.md) → belongs to → This node · `LAYOUT-627`
+- [Bracket 628 · G1](../layout/LAYOUT-628.md) → belongs to → This node · `LAYOUT-628`
+- [Bracket 629 · G1](../layout/LAYOUT-629.md) → belongs to → This node · `LAYOUT-629`
+- [Bracket 630 · G1](../layout/LAYOUT-630.md) → belongs to → This node · `LAYOUT-630`
+- [Bracket 631 · G1](../layout/LAYOUT-631.md) → belongs to → This node · `LAYOUT-631`
+- [Bracket 632 · G1](../layout/LAYOUT-632.md) → belongs to → This node · `LAYOUT-632`
+- [Bracket 633 · G1](../layout/LAYOUT-633.md) → belongs to → This node · `LAYOUT-633`
+- [Bracket 634 · G1](../layout/LAYOUT-634.md) → belongs to → This node · `LAYOUT-634`
+- [Bracket 635 · G1](../layout/LAYOUT-635.md) → belongs to → This node · `LAYOUT-635`
+- [Bracket 636 · G1](../layout/LAYOUT-636.md) → belongs to → This node · `LAYOUT-636`
+- [Bracket 637 · G1](../layout/LAYOUT-637.md) → belongs to → This node · `LAYOUT-637`
+- [Bracket 638 · G1](../layout/LAYOUT-638.md) → belongs to → This node · `LAYOUT-638`
+- [Bracket 639 · G1](../layout/LAYOUT-639.md) → belongs to → This node · `LAYOUT-639`
+- [Bracket 640 · G1](../layout/LAYOUT-640.md) → belongs to → This node · `LAYOUT-640`
+- [Bracket 641 · G1](../layout/LAYOUT-641.md) → belongs to → This node · `LAYOUT-641`
+- [Bracket 642 · G1](../layout/LAYOUT-642.md) → belongs to → This node · `LAYOUT-642`
+- [Bracket 643 · G1](../layout/LAYOUT-643.md) → belongs to → This node · `LAYOUT-643`
+- [Bracket 644 · G1](../layout/LAYOUT-644.md) → belongs to → This node · `LAYOUT-644`
+- [Bracket 645 · G1](../layout/LAYOUT-645.md) → belongs to → This node · `LAYOUT-645`
+- [Bracket 646 · G1](../layout/LAYOUT-646.md) → belongs to → This node · `LAYOUT-646`
+- [Bracket 647 · G1](../layout/LAYOUT-647.md) → belongs to → This node · `LAYOUT-647`
+- [Bracket 648 · G1](../layout/LAYOUT-648.md) → belongs to → This node · `LAYOUT-648`
+- [Bracket 649 · G1](../layout/LAYOUT-649.md) → belongs to → This node · `LAYOUT-649`
+- [Bracket 650 · G1](../layout/LAYOUT-650.md) → belongs to → This node · `LAYOUT-650`
+- [Bracket 651 · G1](../layout/LAYOUT-651.md) → belongs to → This node · `LAYOUT-651`
+- [Bracket 652 · G1](../layout/LAYOUT-652.md) → belongs to → This node · `LAYOUT-652`
+- [Bracket 653 · G1](../layout/LAYOUT-653.md) → belongs to → This node · `LAYOUT-653`
+- [Bracket 654 · G1](../layout/LAYOUT-654.md) → belongs to → This node · `LAYOUT-654`
+- [Bracket 655 · G1](../layout/LAYOUT-655.md) → belongs to → This node · `LAYOUT-655`
+- [Bracket 656 · G1](../layout/LAYOUT-656.md) → belongs to → This node · `LAYOUT-656`
+- [Bracket 657 · G1](../layout/LAYOUT-657.md) → belongs to → This node · `LAYOUT-657`
+- [Bracket 658 · G1](../layout/LAYOUT-658.md) → belongs to → This node · `LAYOUT-658`
+- [Bracket 659 · G1](../layout/LAYOUT-659.md) → belongs to → This node · `LAYOUT-659`
+- [Bracket 660 · G1](../layout/LAYOUT-660.md) → belongs to → This node · `LAYOUT-660`
+- [Bracket 661 · G1](../layout/LAYOUT-661.md) → belongs to → This node · `LAYOUT-661`
+- [Bracket 662 · G1](../layout/LAYOUT-662.md) → belongs to → This node · `LAYOUT-662`
+- [Bracket 663 · G1](../layout/LAYOUT-663.md) → belongs to → This node · `LAYOUT-663`
+- [Bracket 664 · G1](../layout/LAYOUT-664.md) → belongs to → This node · `LAYOUT-664`
+- [Bracket 665 · G1](../layout/LAYOUT-665.md) → belongs to → This node · `LAYOUT-665`
+- [Bracket 666 · G1](../layout/LAYOUT-666.md) → belongs to → This node · `LAYOUT-666`
+- [Bracket 667 · G1](../layout/LAYOUT-667.md) → belongs to → This node · `LAYOUT-667`
+- [Bracket 668 · G1](../layout/LAYOUT-668.md) → belongs to → This node · `LAYOUT-668`
+- [Bracket 669 · G1](../layout/LAYOUT-669.md) → belongs to → This node · `LAYOUT-669`
+- [Bracket 670 · G1](../layout/LAYOUT-670.md) → belongs to → This node · `LAYOUT-670`
+- [Bracket 671 · G1](../layout/LAYOUT-671.md) → belongs to → This node · `LAYOUT-671`
+- [Bracket 672 · G1](../layout/LAYOUT-672.md) → belongs to → This node · `LAYOUT-672`
+- [Bracket 673 · G1](../layout/LAYOUT-673.md) → belongs to → This node · `LAYOUT-673`
+- [Bracket 674 · G1](../layout/LAYOUT-674.md) → belongs to → This node · `LAYOUT-674`
+- [Bracket 675 · G1](../layout/LAYOUT-675.md) → belongs to → This node · `LAYOUT-675`
+- [Bracket 676 · G1](../layout/LAYOUT-676.md) → belongs to → This node · `LAYOUT-676`
+- [Bracket 677 · G1](../layout/LAYOUT-677.md) → belongs to → This node · `LAYOUT-677`
+- [Bracket 678 · G1](../layout/LAYOUT-678.md) → belongs to → This node · `LAYOUT-678`
+- [Bracket 679 · G1](../layout/LAYOUT-679.md) → belongs to → This node · `LAYOUT-679`
+- [Bracket 680 · G1](../layout/LAYOUT-680.md) → belongs to → This node · `LAYOUT-680`
+- [Bracket 681 · G1](../layout/LAYOUT-681.md) → belongs to → This node · `LAYOUT-681`
+- [Bracket 682 · G1](../layout/LAYOUT-682.md) → belongs to → This node · `LAYOUT-682`
+- [Bracket 683 · G1](../layout/LAYOUT-683.md) → belongs to → This node · `LAYOUT-683`
+- [Bracket 684 · G1](../layout/LAYOUT-684.md) → belongs to → This node · `LAYOUT-684`
+- [Bracket 685 · G1](../layout/LAYOUT-685.md) → belongs to → This node · `LAYOUT-685`
+- [Bracket 686 · G1](../layout/LAYOUT-686.md) → belongs to → This node · `LAYOUT-686`
+- [Bracket 687 · G1](../layout/LAYOUT-687.md) → belongs to → This node · `LAYOUT-687`
+- [Bracket 688 · G1](../layout/LAYOUT-688.md) → belongs to → This node · `LAYOUT-688`
+- [Bracket 689 · G1](../layout/LAYOUT-689.md) → belongs to → This node · `LAYOUT-689`
+- [Bracket 690 · G1](../layout/LAYOUT-690.md) → belongs to → This node · `LAYOUT-690`
+- [Bracket 691 · G1](../layout/LAYOUT-691.md) → belongs to → This node · `LAYOUT-691`
+- [Bracket 692 · G1](../layout/LAYOUT-692.md) → belongs to → This node · `LAYOUT-692`
+- [Bracket 693 · G1](../layout/LAYOUT-693.md) → belongs to → This node · `LAYOUT-693`
+- [Bracket 694 · G1](../layout/LAYOUT-694.md) → belongs to → This node · `LAYOUT-694`
+- [Bracket 695 · G1](../layout/LAYOUT-695.md) → belongs to → This node · `LAYOUT-695`
+- [Bracket 696 · G1](../layout/LAYOUT-696.md) → belongs to → This node · `LAYOUT-696`
+- [Bracket 697 · G1](../layout/LAYOUT-697.md) → belongs to → This node · `LAYOUT-697`
+- [Bracket 698 · G1](../layout/LAYOUT-698.md) → belongs to → This node · `LAYOUT-698`
+- [Bracket 699 · G1](../layout/LAYOUT-699.md) → belongs to → This node · `LAYOUT-699`
+- [Bracket 700 · G1](../layout/LAYOUT-700.md) → belongs to → This node · `LAYOUT-700`
+- [Bracket 701 · G1](../layout/LAYOUT-701.md) → belongs to → This node · `LAYOUT-701`
+- [Bracket 702 · G1](../layout/LAYOUT-702.md) → belongs to → This node · `LAYOUT-702`
+- [Bracket 703 · G1](../layout/LAYOUT-703.md) → belongs to → This node · `LAYOUT-703`
+- [Bracket 704 · G1](../layout/LAYOUT-704.md) → belongs to → This node · `LAYOUT-704`
+- [Bracket 705 · G1](../layout/LAYOUT-705.md) → belongs to → This node · `LAYOUT-705`
+- [Bracket 706 · G1](../layout/LAYOUT-706.md) → belongs to → This node · `LAYOUT-706`
+- [Bracket 707 · G1](../layout/LAYOUT-707.md) → belongs to → This node · `LAYOUT-707`
+- [Bracket 708 · G1](../layout/LAYOUT-708.md) → belongs to → This node · `LAYOUT-708`
+- [Bracket 709 · G1](../layout/LAYOUT-709.md) → belongs to → This node · `LAYOUT-709`
+- [Bracket 710 · G1](../layout/LAYOUT-710.md) → belongs to → This node · `LAYOUT-710`
+- [Bracket 711 · G1](../layout/LAYOUT-711.md) → belongs to → This node · `LAYOUT-711`
+- [Bracket 712 · G1](../layout/LAYOUT-712.md) → belongs to → This node · `LAYOUT-712`
+- [Bracket 713 · G1](../layout/LAYOUT-713.md) → belongs to → This node · `LAYOUT-713`
+- [Bracket 714 · G1](../layout/LAYOUT-714.md) → belongs to → This node · `LAYOUT-714`
+- [Bracket 715 · G1](../layout/LAYOUT-715.md) → belongs to → This node · `LAYOUT-715`
+- [Bracket 716 · G1](../layout/LAYOUT-716.md) → belongs to → This node · `LAYOUT-716`
+- [Bracket 717 · G1](../layout/LAYOUT-717.md) → belongs to → This node · `LAYOUT-717`
+- [Bracket 718 · G1](../layout/LAYOUT-718.md) → belongs to → This node · `LAYOUT-718`
+- [Bracket 719 · G1](../layout/LAYOUT-719.md) → belongs to → This node · `LAYOUT-719`
+- [Bracket 720 · G1](../layout/LAYOUT-720.md) → belongs to → This node · `LAYOUT-720`
+- [Bracket 721 · G1](../layout/LAYOUT-721.md) → belongs to → This node · `LAYOUT-721`
+- [Bracket 722 · G1](../layout/LAYOUT-722.md) → belongs to → This node · `LAYOUT-722`
+- [Bracket 723 · G1](../layout/LAYOUT-723.md) → belongs to → This node · `LAYOUT-723`
+- [Bracket 724 · G1](../layout/LAYOUT-724.md) → belongs to → This node · `LAYOUT-724`
+- [Bracket 725 · G1](../layout/LAYOUT-725.md) → belongs to → This node · `LAYOUT-725`
+- [Bracket 726 · G1](../layout/LAYOUT-726.md) → belongs to → This node · `LAYOUT-726`
+- [Bracket 727 · G1](../layout/LAYOUT-727.md) → belongs to → This node · `LAYOUT-727`
+- [Bracket 728 · G1](../layout/LAYOUT-728.md) → belongs to → This node · `LAYOUT-728`
+- [Bracket 729 · G1](../layout/LAYOUT-729.md) → belongs to → This node · `LAYOUT-729`
+- [Bracket 730 · G1](../layout/LAYOUT-730.md) → belongs to → This node · `LAYOUT-730`
+- [Bracket 731 · G1](../layout/LAYOUT-731.md) → belongs to → This node · `LAYOUT-731`
+- [Bracket 732 · G1](../layout/LAYOUT-732.md) → belongs to → This node · `LAYOUT-732`
+- [Bracket 733 · G1](../layout/LAYOUT-733.md) → belongs to → This node · `LAYOUT-733`
+- [Bracket 734 · G1](../layout/LAYOUT-734.md) → belongs to → This node · `LAYOUT-734`
+- [Bracket 735 · G1](../layout/LAYOUT-735.md) → belongs to → This node · `LAYOUT-735`
+- [Bracket 736 · G1](../layout/LAYOUT-736.md) → belongs to → This node · `LAYOUT-736`
+- [Bracket 737 · G1](../layout/LAYOUT-737.md) → belongs to → This node · `LAYOUT-737`
+- [Bracket 738 · G1](../layout/LAYOUT-738.md) → belongs to → This node · `LAYOUT-738`
+- [Bracket 739 · G1](../layout/LAYOUT-739.md) → belongs to → This node · `LAYOUT-739`
+- [Bracket 740 · G1](../layout/LAYOUT-740.md) → belongs to → This node · `LAYOUT-740`
+- [Bracket 741 · G1](../layout/LAYOUT-741.md) → belongs to → This node · `LAYOUT-741`
+- [Bracket 742 · G1](../layout/LAYOUT-742.md) → belongs to → This node · `LAYOUT-742`
+- [Bracket 743 · G1](../layout/LAYOUT-743.md) → belongs to → This node · `LAYOUT-743`
+- [Bracket 744 · G1](../layout/LAYOUT-744.md) → belongs to → This node · `LAYOUT-744`
+- [Bracket 745 · G1](../layout/LAYOUT-745.md) → belongs to → This node · `LAYOUT-745`
+- [Bracket 746 · G1](../layout/LAYOUT-746.md) → belongs to → This node · `LAYOUT-746`
+- [Bracket 747 · G1](../layout/LAYOUT-747.md) → belongs to → This node · `LAYOUT-747`
+- [Bracket 748 · G1](../layout/LAYOUT-748.md) → belongs to → This node · `LAYOUT-748`
+- [Bracket 749 · G1](../layout/LAYOUT-749.md) → belongs to → This node · `LAYOUT-749`
+- [Bracket 750 · G1](../layout/LAYOUT-750.md) → belongs to → This node · `LAYOUT-750`
+- [Bracket 751 · G1](../layout/LAYOUT-751.md) → belongs to → This node · `LAYOUT-751`
+- [Bracket 752 · G1](../layout/LAYOUT-752.md) → belongs to → This node · `LAYOUT-752`
+- [Bracket 753 · G1](../layout/LAYOUT-753.md) → belongs to → This node · `LAYOUT-753`
+- [Bracket 754 · G1](../layout/LAYOUT-754.md) → belongs to → This node · `LAYOUT-754`
+- [Bracket 755 · G1](../layout/LAYOUT-755.md) → belongs to → This node · `LAYOUT-755`
+- [Bracket 756 · G1](../layout/LAYOUT-756.md) → belongs to → This node · `LAYOUT-756`
+- [Bracket 757 · G1](../layout/LAYOUT-757.md) → belongs to → This node · `LAYOUT-757`
+- [Bracket 758 · G1](../layout/LAYOUT-758.md) → belongs to → This node · `LAYOUT-758`
+- [Bracket 759 · G1](../layout/LAYOUT-759.md) → belongs to → This node · `LAYOUT-759`
+- [Bracket 760 · G1](../layout/LAYOUT-760.md) → belongs to → This node · `LAYOUT-760`
+- [Bracket 761 · G1](../layout/LAYOUT-761.md) → belongs to → This node · `LAYOUT-761`
+- [Bracket 762 · G1](../layout/LAYOUT-762.md) → belongs to → This node · `LAYOUT-762`
+- [Bracket 763 · G1](../layout/LAYOUT-763.md) → belongs to → This node · `LAYOUT-763`
+- [Bracket 764 · G1](../layout/LAYOUT-764.md) → belongs to → This node · `LAYOUT-764`
+- [Bracket 765 · G1](../layout/LAYOUT-765.md) → belongs to → This node · `LAYOUT-765`
+- [Bracket 766 · G1](../layout/LAYOUT-766.md) → belongs to → This node · `LAYOUT-766`
+- [Bracket 767 · G1](../layout/LAYOUT-767.md) → belongs to → This node · `LAYOUT-767`
+- [Bracket 768 · G1](../layout/LAYOUT-768.md) → belongs to → This node · `LAYOUT-768`
+- [Bracket 769 · G1](../layout/LAYOUT-769.md) → belongs to → This node · `LAYOUT-769`
+- [Bracket 770 · G1](../layout/LAYOUT-770.md) → belongs to → This node · `LAYOUT-770`
+- [Bracket 771 · G1](../layout/LAYOUT-771.md) → belongs to → This node · `LAYOUT-771`
+- [Bracket 772 · G1](../layout/LAYOUT-772.md) → belongs to → This node · `LAYOUT-772`
+- [Bracket 773 · G1](../layout/LAYOUT-773.md) → belongs to → This node · `LAYOUT-773`
+- [Bracket 774 · G1](../layout/LAYOUT-774.md) → belongs to → This node · `LAYOUT-774`
+- [Bracket 775 · G1](../layout/LAYOUT-775.md) → belongs to → This node · `LAYOUT-775`
+- [Bracket 776 · G1](../layout/LAYOUT-776.md) → belongs to → This node · `LAYOUT-776`
+- [Bracket 777 · G1](../layout/LAYOUT-777.md) → belongs to → This node · `LAYOUT-777`
+- [Bracket 778 · G1](../layout/LAYOUT-778.md) → belongs to → This node · `LAYOUT-778`
+- [Bracket 779 · G1](../layout/LAYOUT-779.md) → belongs to → This node · `LAYOUT-779`
+- [Bracket 780 · G1](../layout/LAYOUT-780.md) → belongs to → This node · `LAYOUT-780`
+- [Bracket 781 · G1](../layout/LAYOUT-781.md) → belongs to → This node · `LAYOUT-781`
+- [Bracket 782 · G1](../layout/LAYOUT-782.md) → belongs to → This node · `LAYOUT-782`
+- [Bracket 783 · G1](../layout/LAYOUT-783.md) → belongs to → This node · `LAYOUT-783`
+- [Bracket 784 · G1](../layout/LAYOUT-784.md) → belongs to → This node · `LAYOUT-784`
+- [Bracket 785 · G1](../layout/LAYOUT-785.md) → belongs to → This node · `LAYOUT-785`
+- [Bracket 786 · G1](../layout/LAYOUT-786.md) → belongs to → This node · `LAYOUT-786`
+- [Bracket 787 · G1](../layout/LAYOUT-787.md) → belongs to → This node · `LAYOUT-787`
+- [Bracket 788 · G1](../layout/LAYOUT-788.md) → belongs to → This node · `LAYOUT-788`
+- [Bracket 789 · G1](../layout/LAYOUT-789.md) → belongs to → This node · `LAYOUT-789`
+- [Bracket 790 · G1](../layout/LAYOUT-790.md) → belongs to → This node · `LAYOUT-790`
+- [Bracket 791 · G1](../layout/LAYOUT-791.md) → belongs to → This node · `LAYOUT-791`
+- [Bracket 792 · G1](../layout/LAYOUT-792.md) → belongs to → This node · `LAYOUT-792`
+- [Bracket 793 · G1](../layout/LAYOUT-793.md) → belongs to → This node · `LAYOUT-793`
+- [Bracket 794 · G1](../layout/LAYOUT-794.md) → belongs to → This node · `LAYOUT-794`
+- [Bracket 795 · G1](../layout/LAYOUT-795.md) → belongs to → This node · `LAYOUT-795`
+- [Bracket 796 · G1](../layout/LAYOUT-796.md) → belongs to → This node · `LAYOUT-796`
+- [Bracket 797 · G1](../layout/LAYOUT-797.md) → belongs to → This node · `LAYOUT-797`
+- [Bracket 798 · G1](../layout/LAYOUT-798.md) → belongs to → This node · `LAYOUT-798`
+- [Bracket 799 · G1](../layout/LAYOUT-799.md) → belongs to → This node · `LAYOUT-799`
+- [Bracket 800 · G1](../layout/LAYOUT-800.md) → belongs to → This node · `LAYOUT-800`
+- [Bracket 801 · G1](../layout/LAYOUT-801.md) → belongs to → This node · `LAYOUT-801`
+- [Bracket 802 · G1](../layout/LAYOUT-802.md) → belongs to → This node · `LAYOUT-802`
+- [Bracket 803 · G1](../layout/LAYOUT-803.md) → belongs to → This node · `LAYOUT-803`
+- [Bracket 804 · G1](../layout/LAYOUT-804.md) → belongs to → This node · `LAYOUT-804`
+- [Bracket 805 · G1](../layout/LAYOUT-805.md) → belongs to → This node · `LAYOUT-805`
+- [Bracket 806 · G1](../layout/LAYOUT-806.md) → belongs to → This node · `LAYOUT-806`
+- [Bracket 807 · G1](../layout/LAYOUT-807.md) → belongs to → This node · `LAYOUT-807`
+- [Bracket 808 · G1](../layout/LAYOUT-808.md) → belongs to → This node · `LAYOUT-808`
+- [Bracket 809 · G1](../layout/LAYOUT-809.md) → belongs to → This node · `LAYOUT-809`
+- [Bracket 810 · G1](../layout/LAYOUT-810.md) → belongs to → This node · `LAYOUT-810`
+- [Bracket 811 · G1](../layout/LAYOUT-811.md) → belongs to → This node · `LAYOUT-811`
+- [Bracket 812 · G1](../layout/LAYOUT-812.md) → belongs to → This node · `LAYOUT-812`
+- [Bracket 813 · G1](../layout/LAYOUT-813.md) → belongs to → This node · `LAYOUT-813`
+- [Bracket 814 · G1](../layout/LAYOUT-814.md) → belongs to → This node · `LAYOUT-814`
+- [Bracket 815 · G1](../layout/LAYOUT-815.md) → belongs to → This node · `LAYOUT-815`
+- [Bracket 816 · G1](../layout/LAYOUT-816.md) → belongs to → This node · `LAYOUT-816`
+- [Bracket 817 · G1](../layout/LAYOUT-817.md) → belongs to → This node · `LAYOUT-817`
+- [Bracket 818 · G1](../layout/LAYOUT-818.md) → belongs to → This node · `LAYOUT-818`
+- [Bracket 819 · G1](../layout/LAYOUT-819.md) → belongs to → This node · `LAYOUT-819`
+- [Bracket 820 · G1](../layout/LAYOUT-820.md) → belongs to → This node · `LAYOUT-820`
+- [Bracket 821 · G1](../layout/LAYOUT-821.md) → belongs to → This node · `LAYOUT-821`
+- [Bracket 822 · G1](../layout/LAYOUT-822.md) → belongs to → This node · `LAYOUT-822`
+- [Bracket 823 · G1](../layout/LAYOUT-823.md) → belongs to → This node · `LAYOUT-823`
+- [Bracket 824 · G1](../layout/LAYOUT-824.md) → belongs to → This node · `LAYOUT-824`
+- [Bracket 825 · G1](../layout/LAYOUT-825.md) → belongs to → This node · `LAYOUT-825`
+- [Bracket 826 · G1](../layout/LAYOUT-826.md) → belongs to → This node · `LAYOUT-826`
+- [Bracket 827 · G1](../layout/LAYOUT-827.md) → belongs to → This node · `LAYOUT-827`
+- [Bracket 828 · G1](../layout/LAYOUT-828.md) → belongs to → This node · `LAYOUT-828`
+- [Bracket 829 · G1](../layout/LAYOUT-829.md) → belongs to → This node · `LAYOUT-829`
+- [Bracket 830 · G1](../layout/LAYOUT-830.md) → belongs to → This node · `LAYOUT-830`
+- [Bracket 831 · G1](../layout/LAYOUT-831.md) → belongs to → This node · `LAYOUT-831`
+- [Bracket 832 · G1](../layout/LAYOUT-832.md) → belongs to → This node · `LAYOUT-832`
+- [Bracket 833 · G1](../layout/LAYOUT-833.md) → belongs to → This node · `LAYOUT-833`
+- [Bracket 834 · G1](../layout/LAYOUT-834.md) → belongs to → This node · `LAYOUT-834`
+- [Bracket 835 · G1](../layout/LAYOUT-835.md) → belongs to → This node · `LAYOUT-835`
+- [Bracket 836 · G1](../layout/LAYOUT-836.md) → belongs to → This node · `LAYOUT-836`
+- [Bracket 837 · G1](../layout/LAYOUT-837.md) → belongs to → This node · `LAYOUT-837`
+- [Bracket 838 · G1](../layout/LAYOUT-838.md) → belongs to → This node · `LAYOUT-838`
+- [Bracket 839 · G1](../layout/LAYOUT-839.md) → belongs to → This node · `LAYOUT-839`
+- [Bracket 840 · G1](../layout/LAYOUT-840.md) → belongs to → This node · `LAYOUT-840`
+- [Bracket 841 · G1](../layout/LAYOUT-841.md) → belongs to → This node · `LAYOUT-841`
+- [Bracket 842 · G1](../layout/LAYOUT-842.md) → belongs to → This node · `LAYOUT-842`
+- [Bracket 843 · G1](../layout/LAYOUT-843.md) → belongs to → This node · `LAYOUT-843`
+- [Bracket 844 · G1](../layout/LAYOUT-844.md) → belongs to → This node · `LAYOUT-844`
+- [Bracket 845 · G1](../layout/LAYOUT-845.md) → belongs to → This node · `LAYOUT-845`
+- [Bracket 846 · G1](../layout/LAYOUT-846.md) → belongs to → This node · `LAYOUT-846`
+- [Bracket 847 · G1](../layout/LAYOUT-847.md) → belongs to → This node · `LAYOUT-847`
+- [Bracket 848 · G1](../layout/LAYOUT-848.md) → belongs to → This node · `LAYOUT-848`
+- [Bracket 849 · G1](../layout/LAYOUT-849.md) → belongs to → This node · `LAYOUT-849`
+- [Bracket 850 · G1](../layout/LAYOUT-850.md) → belongs to → This node · `LAYOUT-850`
+- [Bracket 851 · G1](../layout/LAYOUT-851.md) → belongs to → This node · `LAYOUT-851`
+- [Bracket 852 · G1](../layout/LAYOUT-852.md) → belongs to → This node · `LAYOUT-852`
+- [Bracket 853 · G1](../layout/LAYOUT-853.md) → belongs to → This node · `LAYOUT-853`
+- [Bracket 854 · G1](../layout/LAYOUT-854.md) → belongs to → This node · `LAYOUT-854`
+- [Bracket 855 · G1](../layout/LAYOUT-855.md) → belongs to → This node · `LAYOUT-855`
+- [Bracket 856 · G1](../layout/LAYOUT-856.md) → belongs to → This node · `LAYOUT-856`
+- [Bracket 857 · G1](../layout/LAYOUT-857.md) → belongs to → This node · `LAYOUT-857`
+- [Bracket 858 · G1](../layout/LAYOUT-858.md) → belongs to → This node · `LAYOUT-858`
+- [Bracket 859 · G1](../layout/LAYOUT-859.md) → belongs to → This node · `LAYOUT-859`
+- [Bracket 860 · G1](../layout/LAYOUT-860.md) → belongs to → This node · `LAYOUT-860`
+- [Bracket 861 · G1](../layout/LAYOUT-861.md) → belongs to → This node · `LAYOUT-861`
+- [Bracket 862 · G1](../layout/LAYOUT-862.md) → belongs to → This node · `LAYOUT-862`
+- [Bracket 863 · G1](../layout/LAYOUT-863.md) → belongs to → This node · `LAYOUT-863`
+- [Bracket 864 · G1](../layout/LAYOUT-864.md) → belongs to → This node · `LAYOUT-864`
+- [Bracket 865 · G1](../layout/LAYOUT-865.md) → belongs to → This node · `LAYOUT-865`
+- [Bracket 866 · G1](../layout/LAYOUT-866.md) → belongs to → This node · `LAYOUT-866`
+- [Bracket 867 · G1](../layout/LAYOUT-867.md) → belongs to → This node · `LAYOUT-867`
+- [Bracket 868 · G1](../layout/LAYOUT-868.md) → belongs to → This node · `LAYOUT-868`
+- [Bracket 869 · G1](../layout/LAYOUT-869.md) → belongs to → This node · `LAYOUT-869`
+- [Bracket 870 · G1](../layout/LAYOUT-870.md) → belongs to → This node · `LAYOUT-870`
+- [Bracket 871 · G1](../layout/LAYOUT-871.md) → belongs to → This node · `LAYOUT-871`
+- [Bracket 872 · G1](../layout/LAYOUT-872.md) → belongs to → This node · `LAYOUT-872`
+- [Bracket 873 · G1](../layout/LAYOUT-873.md) → belongs to → This node · `LAYOUT-873`
+- [Bracket 874 · G1](../layout/LAYOUT-874.md) → belongs to → This node · `LAYOUT-874`
+- [Bracket 875 · G1](../layout/LAYOUT-875.md) → belongs to → This node · `LAYOUT-875`
+- [Bracket 876 · G1](../layout/LAYOUT-876.md) → belongs to → This node · `LAYOUT-876`
+- [Bracket 877 · G1](../layout/LAYOUT-877.md) → belongs to → This node · `LAYOUT-877`
+- [Bracket 878 · G1](../layout/LAYOUT-878.md) → belongs to → This node · `LAYOUT-878`
+- [Bracket 879 · G1](../layout/LAYOUT-879.md) → belongs to → This node · `LAYOUT-879`
+- [Bracket 880 · G1](../layout/LAYOUT-880.md) → belongs to → This node · `LAYOUT-880`
+- [Bracket 881 · G1](../layout/LAYOUT-881.md) → belongs to → This node · `LAYOUT-881`
+- [Bracket 882 · G1](../layout/LAYOUT-882.md) → belongs to → This node · `LAYOUT-882`
+- [Bracket 883 · G1](../layout/LAYOUT-883.md) → belongs to → This node · `LAYOUT-883`
+- [Bracket 884 · G1](../layout/LAYOUT-884.md) → belongs to → This node · `LAYOUT-884`
+- [Bracket 885 · G1](../layout/LAYOUT-885.md) → belongs to → This node · `LAYOUT-885`
+- [Bracket 886 · G1](../layout/LAYOUT-886.md) → belongs to → This node · `LAYOUT-886`
+- [Bracket 887 · G1](../layout/LAYOUT-887.md) → belongs to → This node · `LAYOUT-887`
+- [Bracket 888 · G1](../layout/LAYOUT-888.md) → belongs to → This node · `LAYOUT-888`
+- [Bracket 889 · G1](../layout/LAYOUT-889.md) → belongs to → This node · `LAYOUT-889`
+- [Bracket 890 · G1](../layout/LAYOUT-890.md) → belongs to → This node · `LAYOUT-890`
+- [Bracket 891 · G1](../layout/LAYOUT-891.md) → belongs to → This node · `LAYOUT-891`
+- [Bracket 892 · G1](../layout/LAYOUT-892.md) → belongs to → This node · `LAYOUT-892`
+- [Bracket 893 · G1](../layout/LAYOUT-893.md) → belongs to → This node · `LAYOUT-893`
+- [Bracket 894 · G1](../layout/LAYOUT-894.md) → belongs to → This node · `LAYOUT-894`
+- [Bracket 895 · G1](../layout/LAYOUT-895.md) → belongs to → This node · `LAYOUT-895`
+- [Bracket 896 · G1](../layout/LAYOUT-896.md) → belongs to → This node · `LAYOUT-896`
+- [Bracket 897 · G1](../layout/LAYOUT-897.md) → belongs to → This node · `LAYOUT-897`
+- [Bracket 898 · G1](../layout/LAYOUT-898.md) → belongs to → This node · `LAYOUT-898`
+- [Bracket 899 · G1](../layout/LAYOUT-899.md) → belongs to → This node · `LAYOUT-899`
+- [Bracket 900 · G1](../layout/LAYOUT-900.md) → belongs to → This node · `LAYOUT-900`
+- [Bracket 901 · G1](../layout/LAYOUT-901.md) → belongs to → This node · `LAYOUT-901`
+- [Bracket 902 · G1](../layout/LAYOUT-902.md) → belongs to → This node · `LAYOUT-902`
+- [Bracket 903 · G1](../layout/LAYOUT-903.md) → belongs to → This node · `LAYOUT-903`
+- [Bracket 904 · G1](../layout/LAYOUT-904.md) → belongs to → This node · `LAYOUT-904`
+- [Bracket 905 · G1](../layout/LAYOUT-905.md) → belongs to → This node · `LAYOUT-905`
+- [Bracket 906 · G1](../layout/LAYOUT-906.md) → belongs to → This node · `LAYOUT-906`
+- [Bracket 907 · G1](../layout/LAYOUT-907.md) → belongs to → This node · `LAYOUT-907`
+- [Bracket 908 · G1](../layout/LAYOUT-908.md) → belongs to → This node · `LAYOUT-908`
+- [Bracket 909 · G1](../layout/LAYOUT-909.md) → belongs to → This node · `LAYOUT-909`
+- [Bracket 910 · G1](../layout/LAYOUT-910.md) → belongs to → This node · `LAYOUT-910`
+- [Bracket 911 · G1](../layout/LAYOUT-911.md) → belongs to → This node · `LAYOUT-911`
+- [Bracket 912 · G1](../layout/LAYOUT-912.md) → belongs to → This node · `LAYOUT-912`
+- [Bracket 913 · G1](../layout/LAYOUT-913.md) → belongs to → This node · `LAYOUT-913`
+- [Bracket 914 · G1](../layout/LAYOUT-914.md) → belongs to → This node · `LAYOUT-914`
+- [Bracket 915 · G1](../layout/LAYOUT-915.md) → belongs to → This node · `LAYOUT-915`
+- [Bracket 916 · G1](../layout/LAYOUT-916.md) → belongs to → This node · `LAYOUT-916`
+- [Bracket 917 · G1](../layout/LAYOUT-917.md) → belongs to → This node · `LAYOUT-917`
+- [Bracket 918 · G1](../layout/LAYOUT-918.md) → belongs to → This node · `LAYOUT-918`
+- [Bracket 919 · G1](../layout/LAYOUT-919.md) → belongs to → This node · `LAYOUT-919`
+- [Bracket 920 · G1](../layout/LAYOUT-920.md) → belongs to → This node · `LAYOUT-920`
+- [Bracket 921 · G1](../layout/LAYOUT-921.md) → belongs to → This node · `LAYOUT-921`
+- [Bracket 922 · G1](../layout/LAYOUT-922.md) → belongs to → This node · `LAYOUT-922`
+- [Bracket 923 · G1](../layout/LAYOUT-923.md) → belongs to → This node · `LAYOUT-923`
+- [Bracket 924 · G1](../layout/LAYOUT-924.md) → belongs to → This node · `LAYOUT-924`
+- [Bracket 925 · G1](../layout/LAYOUT-925.md) → belongs to → This node · `LAYOUT-925`
+- [Bracket 926 · G1](../layout/LAYOUT-926.md) → belongs to → This node · `LAYOUT-926`
+- [Bracket 927 · G1](../layout/LAYOUT-927.md) → belongs to → This node · `LAYOUT-927`
+- [Bracket 928 · G1](../layout/LAYOUT-928.md) → belongs to → This node · `LAYOUT-928`
+- [Bracket 929 · G1](../layout/LAYOUT-929.md) → belongs to → This node · `LAYOUT-929`
+- [Bracket 930 · G1](../layout/LAYOUT-930.md) → belongs to → This node · `LAYOUT-930`
+- [Bracket 931 · G1](../layout/LAYOUT-931.md) → belongs to → This node · `LAYOUT-931`
+- [Bracket 932 · G1](../layout/LAYOUT-932.md) → belongs to → This node · `LAYOUT-932`
+- [Bracket 933 · G1](../layout/LAYOUT-933.md) → belongs to → This node · `LAYOUT-933`
+- [Bracket 934 · G1](../layout/LAYOUT-934.md) → belongs to → This node · `LAYOUT-934`
+- [Bracket 935 · G1](../layout/LAYOUT-935.md) → belongs to → This node · `LAYOUT-935`
+- [Bracket 936 · G1](../layout/LAYOUT-936.md) → belongs to → This node · `LAYOUT-936`
+- [Bracket 937 · G1](../layout/LAYOUT-937.md) → belongs to → This node · `LAYOUT-937`
+- [Bracket 938 · G1](../layout/LAYOUT-938.md) → belongs to → This node · `LAYOUT-938`
+- [Bracket 939 · G1](../layout/LAYOUT-939.md) → belongs to → This node · `LAYOUT-939`
+- [Bracket 940 · G1](../layout/LAYOUT-940.md) → belongs to → This node · `LAYOUT-940`
+- [Bracket 941 · G1](../layout/LAYOUT-941.md) → belongs to → This node · `LAYOUT-941`
+- [Bracket 942 · G1](../layout/LAYOUT-942.md) → belongs to → This node · `LAYOUT-942`
+- [Bracket 943 · G1](../layout/LAYOUT-943.md) → belongs to → This node · `LAYOUT-943`
+- [Bracket 944 · G1](../layout/LAYOUT-944.md) → belongs to → This node · `LAYOUT-944`
+- [Bracket 945 · G1](../layout/LAYOUT-945.md) → belongs to → This node · `LAYOUT-945`
+- [Bracket 946 · G1](../layout/LAYOUT-946.md) → belongs to → This node · `LAYOUT-946`
+- [Bracket 947 · G1](../layout/LAYOUT-947.md) → belongs to → This node · `LAYOUT-947`
+- [Bracket 948 · G1](../layout/LAYOUT-948.md) → belongs to → This node · `LAYOUT-948`
+- [Bracket 949 · G1](../layout/LAYOUT-949.md) → belongs to → This node · `LAYOUT-949`
+- [Bracket 950 · G1](../layout/LAYOUT-950.md) → belongs to → This node · `LAYOUT-950`
+- [Bracket 951 · G1](../layout/LAYOUT-951.md) → belongs to → This node · `LAYOUT-951`
+- [Bracket 952 · G1](../layout/LAYOUT-952.md) → belongs to → This node · `LAYOUT-952`
+- [Bracket 953 · G1](../layout/LAYOUT-953.md) → belongs to → This node · `LAYOUT-953`
+- [Bracket 954 · G1](../layout/LAYOUT-954.md) → belongs to → This node · `LAYOUT-954`
+- [Bracket 955 · G1](../layout/LAYOUT-955.md) → belongs to → This node · `LAYOUT-955`
+- [Bracket 956 · G1](../layout/LAYOUT-956.md) → belongs to → This node · `LAYOUT-956`
+- [Bracket 957 · G1](../layout/LAYOUT-957.md) → belongs to → This node · `LAYOUT-957`
+- [Bracket 958 · G1](../layout/LAYOUT-958.md) → belongs to → This node · `LAYOUT-958`
+- [Bracket 959 · G1](../layout/LAYOUT-959.md) → belongs to → This node · `LAYOUT-959`
+- [Bracket 960 · G1](../layout/LAYOUT-960.md) → belongs to → This node · `LAYOUT-960`
+- [Bracket 961 · G1](../layout/LAYOUT-961.md) → belongs to → This node · `LAYOUT-961`
+- [Bracket 962 · G1](../layout/LAYOUT-962.md) → belongs to → This node · `LAYOUT-962`
+- [Bracket 963 · G1](../layout/LAYOUT-963.md) → belongs to → This node · `LAYOUT-963`
+- [Bracket 964 · G1](../layout/LAYOUT-964.md) → belongs to → This node · `LAYOUT-964`
+- [Bracket 965 · G1](../layout/LAYOUT-965.md) → belongs to → This node · `LAYOUT-965`
+- [Bracket 966 · G1](../layout/LAYOUT-966.md) → belongs to → This node · `LAYOUT-966`
+- [Bracket 967 · G1](../layout/LAYOUT-967.md) → belongs to → This node · `LAYOUT-967`
+- [Bracket 968 · G1](../layout/LAYOUT-968.md) → belongs to → This node · `LAYOUT-968`
+- [Bracket 969 · G1](../layout/LAYOUT-969.md) → belongs to → This node · `LAYOUT-969`
+- [Bracket 970 · G1](../layout/LAYOUT-970.md) → belongs to → This node · `LAYOUT-970`
+- [Bracket 971 · G1](../layout/LAYOUT-971.md) → belongs to → This node · `LAYOUT-971`
+- [Bracket 972 · G1](../layout/LAYOUT-972.md) → belongs to → This node · `LAYOUT-972`
+- [Bracket 973 · G1](../layout/LAYOUT-973.md) → belongs to → This node · `LAYOUT-973`
+- [Bracket 974 · G1](../layout/LAYOUT-974.md) → belongs to → This node · `LAYOUT-974`
+- [Bracket 975 · G1](../layout/LAYOUT-975.md) → belongs to → This node · `LAYOUT-975`
+- [Bracket 976 · G1](../layout/LAYOUT-976.md) → belongs to → This node · `LAYOUT-976`
+- [Bracket 977 · G1](../layout/LAYOUT-977.md) → belongs to → This node · `LAYOUT-977`
+- [Bracket 978 · G1](../layout/LAYOUT-978.md) → belongs to → This node · `LAYOUT-978`
+- [Bracket 979 · G1](../layout/LAYOUT-979.md) → belongs to → This node · `LAYOUT-979`
+- [Bracket 980 · G1](../layout/LAYOUT-980.md) → belongs to → This node · `LAYOUT-980`
+- [Bracket 981 · G1](../layout/LAYOUT-981.md) → belongs to → This node · `LAYOUT-981`
+- [Bracket 982 · G1](../layout/LAYOUT-982.md) → belongs to → This node · `LAYOUT-982`
+- [Bracket 983 · G1](../layout/LAYOUT-983.md) → belongs to → This node · `LAYOUT-983`
+- [Bracket 984 · G1](../layout/LAYOUT-984.md) → belongs to → This node · `LAYOUT-984`
+- [Bracket 985 · G1](../layout/LAYOUT-985.md) → belongs to → This node · `LAYOUT-985`
+- [Bracket 986 · G1](../layout/LAYOUT-986.md) → belongs to → This node · `LAYOUT-986`
+- [Bracket 987 · G1](../layout/LAYOUT-987.md) → belongs to → This node · `LAYOUT-987`
+- [Bracket 988 · G1](../layout/LAYOUT-988.md) → belongs to → This node · `LAYOUT-988`
+- [Bracket 989 · G1](../layout/LAYOUT-989.md) → belongs to → This node · `LAYOUT-989`
+- [Bracket 990 · G1](../layout/LAYOUT-990.md) → belongs to → This node · `LAYOUT-990`
+- [Bracket 991 · G1](../layout/LAYOUT-991.md) → belongs to → This node · `LAYOUT-991`
+- [Bracket 992 · G1](../layout/LAYOUT-992.md) → belongs to → This node · `LAYOUT-992`
+- [Bracket 993 · G1](../layout/LAYOUT-993.md) → belongs to → This node · `LAYOUT-993`
+- [Bracket 994 · G1](../layout/LAYOUT-994.md) → belongs to → This node · `LAYOUT-994`
+- [Bracket 995 · G1](../layout/LAYOUT-995.md) → belongs to → This node · `LAYOUT-995`
+- [Bracket 996 · G1](../layout/LAYOUT-996.md) → belongs to → This node · `LAYOUT-996`
+- [Bracket 997 · G1](../layout/LAYOUT-997.md) → belongs to → This node · `LAYOUT-997`
+- [Bracket 998 · G1](../layout/LAYOUT-998.md) → belongs to → This node · `LAYOUT-998`
+- [Bracket 999 · G1](../layout/LAYOUT-999.md) → belongs to → This node · `LAYOUT-999`
+- [Bracket 1000 · G1](../layout/LAYOUT-1000.md) → belongs to → This node · `LAYOUT-1000`
+- [Bracket 1001 · G1](../layout/LAYOUT-1001.md) → belongs to → This node · `LAYOUT-1001`
+- [Bracket 1002 · G1](../layout/LAYOUT-1002.md) → belongs to → This node · `LAYOUT-1002`
+- [Bracket 1003 · G1](../layout/LAYOUT-1003.md) → belongs to → This node · `LAYOUT-1003`
+- [Bracket 1004 · G1](../layout/LAYOUT-1004.md) → belongs to → This node · `LAYOUT-1004`
+- [Bracket 1005 · G1](../layout/LAYOUT-1005.md) → belongs to → This node · `LAYOUT-1005`
+- [Bracket 1006 · G1](../layout/LAYOUT-1006.md) → belongs to → This node · `LAYOUT-1006`
+- [Bracket 1007 · G1](../layout/LAYOUT-1007.md) → belongs to → This node · `LAYOUT-1007`
+- [Bracket 1008 · G1](../layout/LAYOUT-1008.md) → belongs to → This node · `LAYOUT-1008`
+- [Bracket 1009 · G1](../layout/LAYOUT-1009.md) → belongs to → This node · `LAYOUT-1009`
+- [Bracket 1010 · G1](../layout/LAYOUT-1010.md) → belongs to → This node · `LAYOUT-1010`
+- [Bracket 1011 · G1](../layout/LAYOUT-1011.md) → belongs to → This node · `LAYOUT-1011`
+- [Bracket 1012 · G1](../layout/LAYOUT-1012.md) → belongs to → This node · `LAYOUT-1012`
+- [Bracket 1013 · G1](../layout/LAYOUT-1013.md) → belongs to → This node · `LAYOUT-1013`
+- [Bracket 1014 · G1](../layout/LAYOUT-1014.md) → belongs to → This node · `LAYOUT-1014`
+- [Bracket 1015 · G1](../layout/LAYOUT-1015.md) → belongs to → This node · `LAYOUT-1015`
+- [Bracket 1016 · G1](../layout/LAYOUT-1016.md) → belongs to → This node · `LAYOUT-1016`
+- [Bracket 1017 · G1](../layout/LAYOUT-1017.md) → belongs to → This node · `LAYOUT-1017`
+- [Bracket 1018 · G1](../layout/LAYOUT-1018.md) → belongs to → This node · `LAYOUT-1018`
+- [Bracket 1019 · G1](../layout/LAYOUT-1019.md) → belongs to → This node · `LAYOUT-1019`
+- [Bracket 1020 · G1](../layout/LAYOUT-1020.md) → belongs to → This node · `LAYOUT-1020`
+- [Bracket 1021 · G1](../layout/LAYOUT-1021.md) → belongs to → This node · `LAYOUT-1021`
+- [Bracket 1022 · G1](../layout/LAYOUT-1022.md) → belongs to → This node · `LAYOUT-1022`
+- [Bracket 1023 · G1](../layout/LAYOUT-1023.md) → belongs to → This node · `LAYOUT-1023`
+- [SQLite model](../doc/CLDB-SQL.md) → indexes → This node · `CLDB-SQL`
+- [Cooling](../sns/SNS-21-50.md) → examines → This node · `SNS-21-50`
+- [AMPEL360](../programme/AMPEL360.md) → compares → This node · `AMPEL360`

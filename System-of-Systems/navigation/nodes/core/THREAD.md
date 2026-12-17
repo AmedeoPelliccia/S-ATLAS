@@ -1,28 +1,28 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Filo digitale
+# Digital thread
 
 `core/THREAD`
 
-Una modifica si segue verso gli effetti. Un’affermazione si segue all’indietro verso la fonte.
+Follow a change forwards to see its effects. Trace a statement backwards to find its source.
 
-### Sei domande per ogni interfaccia
+### Six questions for every interface
 
-- Quali funzioni e oggetti fisici sono coinvolti?
-- Quale informazione passa al destinatario?
-- Quali edizioni e regole si applicano?
-- Chi produce, custodisce e riceve il dato?
-- Quali legami e condizioni devono sopravvivere?
-- Quali verifiche sono automatiche e chi decide?
+- Which functions and physical items are involved?
+- What information does the recipient receive?
+- Which editions and rules apply?
+- Who produces, maintains and receives the data?
+- Which links and conditions must survive the handoff?
+- Which checks are automatic and who makes the decision?
 
-## In uscita
+## Outgoing relationships
 
-- Qui → parte dal requisito → [Requisito](REQ.md) · `REQ`
-- Qui → raggiunge → [Pubblicazioni e formazione](PUB.md) · `PUB`
-- Qui → mantiene → [Identità e configurazione](IDENTITY.md) · `IDENTITY`
+- This node → starts with → [Requirement](REQ.md) · `REQ`
+- This node → extends to → [Publications and training](PUB.md) · `PUB`
+- This node → preserves → [Identity and configuration](IDENTITY.md) · `IDENTITY`
 
-## In ingresso
+## Incoming relationships
 
-- [S-ATLAS](S-ATLAS.md) → collega → Qui · `S-ATLAS`
-- [Contratto di scambio](CONTRACT.md) → verifica → Qui · `CONTRACT`
-- [Architettura di riferimento](../doc/ARCHITECTURE.md) → descrive → Qui · `ARCHITECTURE`
+- [S-ATLAS](S-ATLAS.md) → connects through → This node · `S-ATLAS`
+- [Exchange contract](CONTRACT.md) → checks → This node · `CONTRACT`
+- [Reference architecture](../doc/ARCHITECTURE.md) → describes → This node · `ARCHITECTURE`

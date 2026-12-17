@@ -1,13 +1,13 @@
-[System of Systems](../../README.md) · [Fonte](../../../docs/AGES_Evolution_Ontology.md)
+[System of Systems](../../README.md) · [Source](../../../docs/AGES_Evolution_Ontology.md)
 
-# Ontologia evolutiva
+# Evolution ontology
 
 `core/ONTOLOGY`
 
-Documento di riferimento · Inglese
+Reference document · English
 
-[Apri il documento integrale](../../../docs/AGES_Evolution_Ontology.md)
+[Open the full document](../../../docs/AGES_Evolution_Ontology.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → descrive → [AGES](../core/AGES.md) · `AGES`
+- This node → describes → [AGES](../core/AGES.md) · `AGES`

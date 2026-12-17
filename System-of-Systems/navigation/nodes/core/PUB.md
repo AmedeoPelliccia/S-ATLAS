@@ -1,18 +1,18 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Pubblicazioni e formazione
+# Publications and training
 
 `core/PUB`
 
-Una frase tecnica deve restare riconducibile alla configurazione, all’evidenza e al destinatario per cui è valida.
+Each technical statement must remain traceable to the configuration, evidence and intended audience for which it is valid.
 
-L’autore utilizza fonti controllate. Le regole formali verificano struttura, riferimenti e applicabilità. Il confronto tecnico valuta il significato. Un revisore competente dispone dei commenti prima del rilascio.
+The author uses controlled sources. Formal rules check structure, references and applicability. Technical review checks meaning. A qualified reviewer resolves the comments before release.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → può adottare → [S1000D](S1000D.md) · `S1000D`
+- This node → may adopt → [S1000D](S1000D.md) · `S1000D`
 
-## In ingresso
+## Incoming relationships
 
-- [Filo digitale](THREAD.md) → raggiunge → Qui · `THREAD`
-- [Decisione autorizzata](DECISION.md) → attiva il riesame → Qui · `DECISION`
+- [Digital thread](THREAD.md) → extends to → This node · `THREAD`
+- [Authorised decision](DECISION.md) → triggers a review of → This node · `DECISION`

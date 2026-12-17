@@ -1,4 +1,4 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../README.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../README.md)
 
 # AMPEL360
 
@@ -6,23 +6,23 @@
 
 Aircraft Master Programme for the Engineering Lifecycle
 
-### Implementazione personale di Amedeo Pelliccia
+### Personal implementation by Amedeo Pelliccia
 
-La ricerca eWTW applica S-ATLAS al sistema di controllo ambientale. Geometrie, dimostrazioni, codici dei moduli e matricole appartengono a questo profilo sperimentale.
+The eWTW study applies S-ATLAS to the environmental control system. Its bracket layouts, demonstrators, Data Module Codes and aircraft serial numbers belong to this experimental profile.
 
-Parti da **21-50** per seguire i passaggi tra strumenti. Scegli una **matricola** per verificare le descrizioni applicabili o una **staffa** per seguire le sue valutazioni.
+Start at **21-50** to trace the handoffs between tools. Choose a **serial number** to see which descriptions apply or a **bracket** to trace its assessments.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → implementa → [Profilo di programma](../../../../../System-of-Systems/navigation/nodes/core/PROFILE.md) · `PROFILE`
-- Qui → presenta → [Profilo e risultati](../doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
-- Qui → studia → [Environmental Control](../system/SYSTEM-21.md) · `SYSTEM-21`
-- Qui → raccoglie → [Rapporti tecnici](../doc/REPORTS.md) · `REPORTS`
-- Qui → confronta → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
-- Qui → dimostra → [Contratto X21 · 0.2.0](../doc/X21.md) · `X21`
-- Qui → simula → [CSDB](../../../../../System-of-Systems/navigation/nodes/core/CSDB.md) · `CSDB`
-- Qui → simula → [MSN 001 · STD](../msn/MSN-001.md) · `MSN-001`
-- Qui → simula → [MSN 002 · STD](../msn/MSN-002.md) · `MSN-002`
-- Qui → simula → [MSN 003 · STD](../msn/MSN-003.md) · `MSN-003`
-- Qui → simula → [MSN 004 · CUSTOM](../msn/MSN-004.md) · `MSN-004`
-- Qui → simula → [MSN 005 · CUSTOM](../msn/MSN-005.md) · `MSN-005`
+- This node → implements → [Programme profile](../../../../../System-of-Systems/navigation/nodes/core/PROFILE.md) · `PROFILE`
+- This node → presents → [Profile and results](../doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
+- This node → examines → [Environmental Control](../system/SYSTEM-21.md) · `SYSTEM-21`
+- This node → collects → [Technical reports](../doc/REPORTS.md) · `REPORTS`
+- This node → compares → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → demonstrates → [X21 contract · 0.2.0](../doc/X21.md) · `X21`
+- This node → simulates → [CSDB](../../../../../System-of-Systems/navigation/nodes/core/CSDB.md) · `CSDB`
+- This node → simulates → [MSN 001 · STD](../msn/MSN-001.md) · `MSN-001`
+- This node → simulates → [MSN 002 · STD](../msn/MSN-002.md) · `MSN-002`
+- This node → simulates → [MSN 003 · STD](../msn/MSN-003.md) · `MSN-003`
+- This node → simulates → [MSN 004 · CUSTOM](../msn/MSN-004.md) · `MSN-004`
+- This node → simulates → [MSN 005 · CUSTOM](../msn/MSN-005.md) · `MSN-005`

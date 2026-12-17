@@ -10,16 +10,16 @@ cards=data['subsystems']
 st=data['stages']
 sources=data['sources']
 log=validate.run()
-Path("test-results.txt").write_text(log+'\n',encoding='utf8')
+Path("test-results.txt").write_text(log+'\n',encoding='utf8',newline='\n')
 for name,file in [('R','calibri'),('B','calibrib'),('L','calibril')]:
     met.registerFont(TTFont(name,os.path.join(os.getenv('FONTDIR','C:/Windows/Fonts'),file+'.ttf')))
 out="S-ATLAS_21_ECS_v"+data['version']
 W,H=A4
-pdf=canvas.Canvas(out+".pdf",pagesize=A4)
-pdf.setTitle("S-ATLAS | 21 Environmental control | Dossier di interoperabilità")
-pdf.setAuthor("S-ATLAS • Studio di architettura")
+pdf=canvas.Canvas(out+".pdf",pagesize=A4,invariant=1,lang="en-GB")
+pdf.setTitle("S-ATLAS | 21 Environmental control | Interoperability dossier")
+pdf.setAuthor("S-ATLAS • Architecture study")
 dark="#102C42"; ink="#1C3547"; muted="#476174"; teal="#006D6B"; aqua="#DDF1EC"; mid="#B9D2D1"; pale="#F0F5F7"; amber="#97511F"; cream="#FFF0E1"; white='#FFFFFF'
-m=36;w=W-2*m; md=['# S-ATLAS · System 21 — Environmental control','**S-ATLAS-ECS-021 / v0.1.0 / 16 dicembre 2026 / Proposta LC-A**']; p=0; y=0
+m=36;w=W-2*m; md=['# S-ATLAS · System 21 — Environmental control','**S-ATLAS-ECS-021 / v0.1.0 / 16 December 2026 / LC-A proposal**',f'[Report index](../../docs/REPORTS.md) · [PDF]({out}.pdf)']; p=0; y=0
 def box(x,t,b,h,color):
     pdf.setFillColor(HexColor(color));pdf.rect(x,H-t-h,b,h,stroke=0,fill=1)
 def line(x,t,b,col=mid):
@@ -52,7 +52,7 @@ def start(cat,title,sub='',num=None):
     txt(W-m,25,cat.upper(),8.8,'B',muted,'r')
     line(m,43,w)
     line(m,798,w)
-    txt(m,808,'S-ATLAS-ECS-021     /     v0.1.0     •     16 DIC 2026     /     PROPOSTA LC-A',8.4,'B',muted)
+    txt(m,808,'S-ATLAS-ECS-021     /     v0.1.0     •     16 DEC 2026     /     LC-A PROPOSAL',8.4,'B',muted)
     txt(W-m,806,f'{p:02d}   /   19',10,'B',teal,'r')
     y=58
     if num:
@@ -83,12 +83,21 @@ def note(h,s,alert=False,z=10.6):
     ht=35+len(ss)*z*1.22
     c=amber if alert else teal
     box(m,y,w,ht,cream if alert else aqua);box(m,y,3,ht,c);txt(m+13,y+9,h,10.6,'B',c)
-    block(m+13,y+24,ss,z,'R',ink,1.22);y+=ht+11;md.append('**'+h+'**  \n'+s)
+    block(m+13,y+24,ss,z,'R',ink,1.22);y+=ht+11;md.append('**'+h+'**\n\n'+s)
 def table(labels,rows,cols,z=10.5,pad=6,lh=1.2,link=False):
     global y
     cols=cols+[round(w-sum(cols),2)]
     def mk(row):return '| '+' | '.join(str(v).replace('\n',' · ').replace('|','/').strip() for v in row)+' |'
-    md.append(mk(labels)+'\n'+mk(['---']*len(labels))+'\n'+'\n'.join(mk(r) for r in rows))
+    if link:
+        import re
+        def index_entry(row):
+            sns,title,focus,page=row
+            anchor=re.sub(r'[^a-z0-9 -]','',title.lower()).replace(' ','-')
+            return [f'[{sns}](#{sns}--{anchor})',title,focus,page]
+        md_rows=[index_entry(row) for row in rows]
+    else:
+        md_rows=rows
+    md.append(mk(labels)+'\n'+mk(['---']*len(labels))+'\n'+'\n'.join(mk(r) for r in md_rows))
     box(m,y,w,22,dark);x=m
     for b,a in zip(cols,labels):
         txt(x+7,y+6,a,9.0,'B',white);x+=b
@@ -103,104 +112,104 @@ def table(labels,rows,cols,z=10.5,pad=6,lh=1.2,link=False):
         if link:pdf.linkRect('',f'p{i+5}',(m,H-y-ht,W-m,H-y),relative=0,thickness=0)
         y+=ht;line(m,y,w)
     y+=12
-start("Dossier di interoperabilità    /    eWTW","21   Environmental control","Dai requisiti alla pianificazione delle pubblicazioni tecniche")
-para("Il primo caso da provare è il raffreddamento del pack. Se il punto di prova cambia, chi esamina la capacità dichiarata deve poter risalire al modello, all’allestimento provato e alle voci editoriali da riesaminare. Un valore in kW, da solo, non basta.",12)
-note("Decisione proposta  /  iniziare dal 21-50","Usare il punto di funzionamento come identificatore comune. Mantenere aperta la scelta del ciclo e verificare la propagazione verso 21-90. Usare 21-20 come controllo indipendente solo finché portata e interfacce di distribuzione restano invariate.")
-head("Indice delle dieci schede SNS")
-table(["SNS","Perimetro della Table 4","Oggetto della prova","Pag."],[[c['sns'],c['title'],c['focus'],str(i+5).zfill(2)] for i,c in enumerate(cards)],[54,205,225],10.6,6.6,1.19,True)
-para("Le righe dell’indice aprono le schede nel PDF. Metodo e confini alle pp. 2–4. Caso integrato, indice P0 e risultati alle pp. 15–17. Fonti e limiti alle pp. 18–19.",10.4)
-note("Stato dell’analisi  /  70 passaggi da verificare","Ogni scheda espone sette rischi di perdita del significato e una prova prioritaria. I controlli già eseguiti usano dati sintetici. Nessuna anomalia è attribuita a un prodotto, a uno standard o a un fornitore senza evidenza di scambio.",True)
+start("Interoperability dossier    /    eWTW","21   Environmental control","From requirements to technical publication planning")
+para("Start with pack cooling. When the test point changes, the reviewer must be able to trace the declared cooling capacity to the model, the configuration tested and the publication entries that need review. A value in kW alone cannot establish that link.",12)
+note("Proposed decision  /  start with 21-50","Use the operating point as the shared identifier. Keep the cycle selection open and check how changes propagate to 21-90. Use 21-20 as an independent control only while flow and distribution interfaces remain unchanged.")
+head("Index of the ten SNS data sheets")
+table(["SNS","Scope in Table 4","Test focus","Page"],[[c['sns'],c['title'],c['focus'],str(i+5).zfill(2)] for i,c in enumerate(cards)],[54,205,222],10.6,6.6,1.19,True)
+para("Select a row in the PDF index to open a data sheet. See pages 2–4 for methods and boundaries, pages 15–17 for the integrated case, P0 index and results, and pages 18–19 for sources and limitations.",10.4)
+note("Study status  /  70 handoffs to verify","Each sheet identifies seven ways an exchange could lose meaning and one priority test. The checks run so far use synthetic data. Attributing a fault to a product, standard or supplier requires evidence from an actual exchange.",True)
 end()
-start("01   /   Metodo","Un albero di prodotto, più viste","Che cosa conservare ora e quali collegamenti predisporre per le fasi successive")
-para("L’SNS classifica la funzione. La PBS identifica la parte e la sua posizione. La stessa unità può contribuire a più funzioni. L’associazione tra SNS e oggetti di programma va quindi gestita come relazione molti-a-molti, con un responsabile per ogni dato autorevole.")
-head("Ambienti proposti per la configurazione di base")
-table(["Dominio","LC-A  /  sorgente da governare","Interfaccia futura da provare"],[
-["Requisiti","Record versionati in Git, ID stabili di requisito, funzione e caso. KNOT per la decisione, KNU per studi ed evidenze.","RM e MBSE. Scambio ReqIF, elementi SysML v2 e accesso API se supportato."],
-["Definizione","PBS esistente e CAD sorgente. FreeCAD o generatore CadQuery con parametri, dichiarando quale si modifica.","PDM/PLM. Esportazione STEP, confronto di occorrenze, attributi e viste dopo reimportazione."],
-["Calcolo","Python o Modelica, manifest degli input e dipendenze. Separare script di analisi e codice installato a bordo.","CAE, gestione delle simulazioni e co-simulazione. Qualificare i collegamenti per versione."],
-["Produzione","Esempi sintetici di posizione, operazione, seriale, lotto e deviazione. Nessuna MBOM autonoma in LC-A.","Distinta produttiva derivata, MES e gestione qualità. Collegare l’as-built alla definizione."],
-["V&V e conformità","Registro dei criteri, casi, esecuzioni ed evidenze. Stato aperto quando manca un input o una giustificazione.","Banco o HIL, gestione prove e dossier di conformità. Identificare l’articolo as-tested."],
-["Supporto","Vista TPuBS riferita alla PBS, indice DMRL preliminare e piano figure. Una voce editoriale può servire più task.","LSA e CSDB. Applicabilità, dati XML, controlli XSD e BREX, validazione tecnica e IETP."]],[100,212],10.65,7.8)
-head("Perimetro eWTW")
-para("Si adotta come ipotesi la proposta LC-A del 14 dicembre 2026. Una configurazione attiva e una versione di riferimento per programma. Git conserva la storia. Gli ID sintetici del dossier non creano parti, varianti cliente o baseline aggiuntive.")
-note("Criterio di applicabilità","Registrare per ciascuna funzione lo stato proposta, allocata, condivisa, esclusa con motivazione o da decidere. Per una funzione esclusa conservare decisione e criterio di riapertura. Le tecnologie e gli ambienti elencati sono candidati.",False)
+start("01   /   Method","One product tree, multiple views","What to retain now and which links to prepare for later phases")
+para("The SNS classifies a function. The PBS identifies a part and its position. A single unit can support several functions. Manage the links between SNS entries and programme objects as a many-to-many relationship, with an owner for each authoritative data item.")
+head("Proposed work environments for the baseline configuration")
+table(["Domain","LC-A  /  controlled source","Future interface to test"],[
+["Requirements","Versioned records in Git. Stable IDs for requirements, functions and cases. A KNOT records the decision. KNUs hold studies and evidence.","RM and MBSE. Exchange ReqIF data and SysML v2 elements. Use API access where supported."],
+["Product definition","Existing PBS and source CAD. Use FreeCAD or a parametric CadQuery generator and identify the editable source.","PDM/PLM. Export to STEP. Compare occurrences, attributes and views after reimport."],
+["Analysis","Python or Modelica with a manifest of inputs and dependencies. Keep analysis scripts separate from airborne code.","CAE, simulation management and co-simulation. Qualify each interface for the tool versions in use."],
+["Production","Synthetic examples of positions, operations, serial numbers, batches and deviations. No separate MBOM in LC-A.","Derived manufacturing bill of materials, MES and quality management. Link the as-built configuration to the design."],
+["V&V and compliance","Register criteria, cases, runs and evidence. Keep the item open if any input or justification is missing.","Test bench or HIL, test management and compliance dossier. Identify the as-tested article."],
+["Support","TPuBS view linked to the PBS, preliminary DMRL index and illustration plan. One entry may support several tasks.","LSA and CSDB. Applicability, XML data, XSD and BREX checks, technical validation and IETP."]],[100,212],10.65,7.8)
+head("eWTW scope")
+para("The study assumes the LC-A proposal of 14 December 2026. Each programme has one active configuration and one reference version. Git preserves the history. The synthetic IDs in this dossier create no additional parts, customer variants or baselines.")
+note("Applicability criterion","Record each function as proposed, allocated, shared, excluded with justification or pending decision. For an excluded function, retain the decision and the criterion for reopening it. The listed technologies and work environments are candidates.",False)
 end()
-start("02   /   Digital thread","Sette passaggi da controllare","Come leggere i codici R, D, C, P, V, Q e L nelle dieci schede")
-para("Le righe sono punti di controllo. V&V e conformità si pianificano già con il requisito. Produzione e certificazione usano evidenze distinte e possono avanzare in parallelo. Ogni scheda aggiunge ai riferimenti comuni quelli propri della funzione.")
-table(["ID","Percorso","Contratto minimo di scambio","Riferimenti"],[[k,v["path"],v["contract"],v["standards"]+'\n'+' · '.join(v['sources'])] for k,v in st.items()],[30,102,249],10.25,7)
-para("¹ DO-160 riguarda prove ambientali di apparati. Le prove del sistema ECS installato hanno obiettivi propri. Per il software e l’hardware elettronico di bordo, valutare DO-178C e DO-254 in funzione del perimetro di assurance. Nessun livello è assegnato qui.",10.1)
-head("Identità da far viaggiare insieme al dato")
-para("Il record di scambio conserva ID e revisione della sorgente, tipo di relazione, ID di destinazione, configurazione, condizione operativa, significato fisico, unità, tolleranza, origine del criterio, responsabile e stato. Per un risultato si aggiungono esecuzione e impronte degli input.")
-note("Regola di modifica","Confrontare i record prima e dopo l’importazione. Se manca un campo essenziale, sospendere l’uso a valle. Se cambia una sorgente, aprire il riesame delle sole dipendenze dimostrate. La decisione di rilascio resta al ruolo competente.")
+start("02   /   Digital thread","Seven handoffs to check","How to read codes R, D, C, P, V, Q and L across the ten data sheets")
+para("Each row is a checkpoint. Plan V&V and compliance when defining the requirement. Production and certification use distinct evidence and can proceed in parallel. Each sheet supplements the common references with those specific to its function.")
+table(["ID","Path","Minimum exchange contract","References"],[[k,v["path"],v["contract"],v["standards"]+'\n'+' · '.join(v['sources'])] for k,v in st.items()],[30,102,249],10.25,7)
+para("¹ DO-160 covers environmental testing of equipment. Tests of the installed ECS have their own objectives. Assess the relevance of DO-178C and DO-254 to airborne software and electronic hardware within the assurance scope. This study assigns no assurance levels.",10.1)
+head("Information that must travel with the data")
+para("The exchange record includes the source ID and revision, relationship type, target ID, configuration, operating condition, physical meaning, unit, tolerance, source of the criterion, owner and status. For a result, also record the run and input hashes.")
+note("Change rule","Compare records before and after import. Suspend downstream use if an essential field is missing. When a source changes, review only the dependencies supported by evidence. The designated authority decides on release.")
 end()
-start("03   /   Allocazione","Confini tra funzioni condivise","Una relazione funzionale aggiuntiva non richiede una nuova parte")
-table(["Interfaccia","Criterio di allocazione proposto","Controllo sulla PBS"],[
-["21-00 / 90","La vista generale possiede l’indice comune. L’integrazione possiede requisiti emergenti, modi e prove di più sottosistemi.","Nessun duplicato di parti o manuali per la sola presenza di viste diverse."],
-["21-10 / 30","La sorgente fornisce aria. Il controllo cabina governa pressione, valvole e indicazioni pertinenti.","Separare la mappa compressore dal profilo cabina e collegarli mediante stazione e scenario."],
-["21-20 / 30 / 60","Classificare le valvole secondo la funzione controllata. Per attuazione condivisa, conservare più legami alla stessa occorrenza.","Verificare funzione primaria, autorità di comando e rinvii incrociati."],
-["21-20 / 80 / 90","Aria distribuita ai rack, servizio di refrigerante e capacità integrata sono tre viste possibili della stessa utenza.","Un solo ID per il rack. Porte e servizi distinti. Esplicitare l’interfaccia col proprietario dell’apparato."],
-["21-40 / 50 / 60","Riscaldamento e raffreddamento comprendono i comandi locali. La regolazione di zona coordina gli attuatori.","Un pack condiviso ha una definizione fisica. Collegare anche le funzioni che non generano una parte."],
-["21-50 / 70","La condensazione può contribuire al trattamento dell’aria. Identificare separatamente il requisito di rimozione dell’umidità.","Separatore e scarico si contano una volta. Riconciliare bilancio energetico e di acqua."],
-["21-80 / altre reti","Attribuire il servizio secondo utenza e confine contrattuale, compresi eventuali scambi con sistemi esterni all’ECS.","Non estendere il circuito alle reti di propulsione senza un’interfaccia approvata."]],[108,219],10.8,7.5)
-head("Cosa resta da decidere")
-para("L’estratto fornito della Table 4 governa titoli e perimetro. Guarnizioni, disappannamento, anti-g, guide d’onda e trattamenti speciali restano nel catalogo SNS. Per il dimostratore civile la loro presenza va motivata caso per caso. Il solo codice di sistema non stabilisce l’installazione.")
-note("Regola di tracciabilità","Registrare l’alias del programma separatamente dal codice SNS. Il riferimento locale 021-510 serve per trovare l’e-pack. DMC, InfoCode, ICC e identificativi delle illustrazioni richiedono una decisione distinta sulle regole applicabili.",True)
+start("03   /   Allocation","Boundaries between shared functions","An additional functional relationship need not create another part")
+table(["Interface","Proposed allocation criterion","PBS check"],[
+["21-00 / 90","The general view owns the common index. Integration owns emergent requirements, modes and tests involving multiple subsystems.","Avoid duplicating parts or manuals solely because the views differ."],
+["21-10 / 30","The source supplies air. Cabin pressure control governs pressure and its associated valves and indications.","Keep the compressor map and cabin profile separate. Link them by station and scenario."],
+["21-20 / 30 / 60","Classify valves by the function they control. Where functions share an actuator, retain multiple links to the same occurrence.","Check the primary function, command authority and cross-references."],
+["21-20 / 80 / 90","Air distribution to racks, coolant supply and integrated capacity can describe the same load from three perspectives.","Use one rack ID. Distinguish ports and services. Specify the interface with the equipment owner."],
+["21-40 / 50 / 60","Heating and cooling include local controls. Zone temperature control coordinates the actuators.","A shared pack has one physical definition. Link functions even if they require no separate part."],
+["21-50 / 70","Condensation may contribute to air treatment. Identify the moisture removal requirement separately.","Count the separator and drain once each. Reconcile energy and water balances."],
+["21-80 / other networks","Allocate the service by load and contractual boundary. Include exchanges with systems outside the ECS where applicable.","Extending the circuit to propulsion networks requires an approved interface."]],[108,219],10.8,7.5)
+head("Open decisions")
+para("The supplied extract of Table 4 defines the titles and scope. Seals, demisting, anti-g systems, waveguides and special treatments remain in the SNS catalogue. Justify their inclusion in the civil demonstrator individually. A system code alone cannot establish what is installed.")
+note("Traceability rule","Record the programme alias separately from the SNS code. Local reference 021-510 locates the e-pack. The project must decide separately which rules govern the DMC, InfoCode, ICC and illustration identifiers.",True)
 end()
 for c in cards:
     num=c['sns']
-    start("Scheda funzionale    /    "+num,c["title"],c["focus"],num)
+    start("Functional data sheet    /    "+num,c["title"],c["focus"],num)
     para(c["scope"],10.8)
-    note("Riferimenti specifici   /   "+'  '.join(c["sources"]),c["standards"],False,10.05)
+    note("Specific references   /   "+'  '.join(c["sources"]),c["standards"],False,10.05)
     t=c['test']
     rows=[[a['id']+'\n'+st[a['stage']]['name'],a['environment']+'\n'+a['flow'],a['hypothesis_and_check']] for a in c['links']]
-    table(["ID e fase","Ambiente e informazione trasferita","Gap ipotizzato e controllo proposto"],rows,[77,222],10.25,6.3,1.18)
-    note(t['id']+'   /   '+t['gap']+'    •    '+c['owner'],t['scenario']+'  Evidenza attesa — '+t['evidence'],True,10.25)
-    para("Attributi da conservare  /  "+", ".join(c["exchange_keys"])+".",10.35)
+    table(["ID and stage","Work environment and data exchanged","Potential gap and proposed check"],rows,[77,222],10.25,6.3,1.18)
+    note(t['id']+'   /   '+t['gap']+'    •    '+c['owner'],t['scenario']+'  Expected evidence — '+t['evidence'],True,10.25)
+    para("Attributes to retain  /  "+", ".join(c["exchange_keys"])+".",10.35)
     o=c['p0']
     para(o['id']+'   /   '+o['dm']+'   •   '+o['illustration']+'. '+o['condition']+'.',10.3)
     end()
-start("04   /   Caso pilota","21-50   Dal requisito alla voce P0","Esempio sintetico di riesame per un cambio del punto di prova")
-para("Si supponga di voler dimostrare la capacità frigorifera totale alle stazioni dichiarate del pack. Il requisito rimane aperto fino alla definizione del valore, delle condizioni, delle tolleranze e della regola di accettazione. Qui si prova soltanto l’identità del punto.")
-head("Scheda minima del punto CP-A")
-table(["Gruppo di dati","Dati da vincolare nella futura prova fisica"],[
-["Requisito e criterio","ID e revisione, modo, regime, capacità totale o sensibile, unità, tolleranza, incertezza ammissibile e fonte del criterio."],
-["Stazioni e aria","Identità di ingresso e uscita, pressione e temperatura con rispettiva definizione, umidità e base di portata. Dichiarare se riferita ad aria secca o umida."],
-["Scambio energetico","Bilancio adottato, trattamento della condensa, condizioni del dissipatore e potenza assorbita. Esplicitare confini e ipotesi prima di confrontare i risultati."],
-["Configurazione","Modello, revisione, solver, proprietà, dati di ingresso, allestimento provato, strumenti e tarature. Identificare la tecnologia solo se selezionata."]],[128],10.5,6)
-head("Se cambia CP-A, quali oggetti tornano in riesame?")
-table(["Nodo","Dipende da","Azione prevista nel caso dimostrativo"],[
-["RUN-50","CP-A","Ripetere il calcolo e registrare input, versione ed esito."],
-["EV-50","RUN-50","Rivalutare se il rapporto copre il nuovo punto e il criterio."],
-["INT-90","EV-50","Riesaminare lo scenario che utilizza la prestazione del pack."],
-["P0-50 / P0-90","EV-50 / INT-90","Riesaminare descrizioni e figure dipendenti, senza rilascio."],
-["P0-20","Indipendente¹","Mantenere invariata la voce solo nel grafo di prova."]],[108,103],10.5,6.4)
-para("Nel campione, CP-A indica soltanto l’identità del punto. Il controllo fisico richiederà anche il confronto degli attributi e delle unità della scheda, persino quando l’identificativo rimane invariato.",10.6)
-para("¹ Se cambiano anche portata, condizioni alle porte o geometria della rete, aggiungere il legame con 21-20 e ripetere l’analisi. Un grafo incompleto produce falsi negativi.",10.15)
-note("Decisione aperta   /   KNOT-EWTW-ECS-001","Usare lo stesso contratto esterno per confrontare ciclo ad aria, a vapore o combinato. Conservare gli studi come evidenze distinte. Il dossier non seleziona il ciclo e non crea una configurazione fisica per ogni alternativa.",True,10.2)
+start("04   /   Pilot case","21-50   From requirement to P0 entry","Synthetic review triggered by a change in the test point")
+para("Consider a demonstration of total cooling capacity at the specified pack stations. The requirement remains open until the value, conditions, tolerances and acceptance rule are defined. This example tests only the identity of the operating point.")
+head("Minimum data for operating point CP-A")
+table(["Data group","Data to fix for a future physical test"],[
+["Requirement and criterion","ID and revision, mode, operating regime, total or sensible cooling capacity, unit, tolerance, allowable uncertainty and source of the criterion."],
+["Stations and air","Inlet and outlet IDs, pressure and temperature with their definitions, humidity and flow basis. Specify whether the flow refers to dry or moist air."],
+["Energy transfer","Energy balance, treatment of condensate, heat sink conditions and power input. State the boundaries and assumptions before comparing results."],
+["Configuration","Model, revision, solver, properties, inputs, test configuration, instruments and calibration. Identify the technology only after selection."]],[128],10.5,6)
+head("Which objects need review if CP-A changes?")
+table(["Node","Depends on","Action in the demonstration"],[
+["RUN-50","CP-A","Repeat the calculation. Record the inputs, version and result."],
+["EV-50","RUN-50","Check whether the report covers the new point and criterion."],
+["INT-90","EV-50","Review the scenario that uses pack performance."],
+["P0-50 / P0-90","EV-50 / INT-90","Review dependent descriptions and figures without releasing them."],
+["P0-20","Independent¹","Keep the entry unchanged in this test graph only."]],[108,103],10.5,6.4)
+para("In the sample, CP-A identifies the point only. Physical verification will also require comparison of the attributes and units above, even if the ID stays the same.",10.6)
+para("¹ If the flow, port conditions or network geometry also change, add the link to 21-20 and repeat the analysis. An incomplete graph can produce false negatives.",10.15)
+note("Open decision   /   KNOT-EWTW-ECS-001","Use the same external contract to compare air, vapour and combined cycles. Keep the studies as separate evidence. The dossier leaves the cycle open and creates no separate physical configuration for each alternative.",True,10.2)
 end()
-start("05   /   Pubblicazioni","Indice editoriale preliminare P0","Dieci proposte DMRL con illustrazioni e condizioni di apertura")
-para("Ogni voce rappresenta un bisogno informativo. Una singola voce potrà generare più Data Module, oppure convergere con un’altra. I codici P0 sono chiavi locali. La numerazione DMC e ICN resta da definire con le business rules di progetto.")
-table(["ID","Contenuto candidato","Figura da pianificare","Prerequisito o vincolo"],[[s['p0'][k] for k in ['id','dm','illustration','condition']] for s in cards],[52,148,147],10,5.5)
-head("Dalla funzione al contenuto pubblicabile")
-para("Per la descrizione, legare funzione e interfaccia alla fonte di progetto. Per una procedura aggiungere il task analizzato, le risorse e i criteri autorizzati. Per i ricambi associare posizione, P/N ed eventuali sostituzioni approvate. Una figura deve identificare le occorrenze corrette.",10.65)
-note("Controllo prima della redazione","Verificare origine e stato di ogni valore. I limiti di progetto, i limiti di collaudo di produzione e le soglie in servizio hanno finalità diverse. Una modifica avvia il riesame delle voci interessate. L’eventuale rilascio richiede le approvazioni previste.",False,10.3)
+start("05   /   Publications","Preliminary publication index P0","Ten proposed DMRL entries with illustrations and prerequisites")
+para("Each entry represents an information need. One entry may lead to several Data Modules or merge with another entry. P0 codes are local keys. The project business rules must still define DMC and ICN numbering.")
+table(["ID","Proposed content","Planned illustration","Prerequisite or constraint"],[[s['p0'][k] for k in ['id','dm','illustration','condition']] for s in cards],[52,148,147],10,5.5)
+head("From function to publishable content")
+para("For a description, link the function and interface to the design source. For a procedure, add the analysed task, resources and authorised criteria. For spares, link the position, P/N and any approved replacements. Each illustration must identify the correct occurrences.",10.65)
+note("Check before authoring","Check the origin and status of every value. Design limits, production acceptance limits and in-service thresholds serve different purposes. A change triggers review of the affected entries. Release requires the specified approvals.",False,10.3)
 end()
-start("06   /   Prove e priorità","Esito dei controlli sintetici","Eseguiti con validate.py sui record di esempio inclusi nel pacchetto")
-para("Il validatore confronta SNS, baseline, oggetto e un campo discriminante per scheda. Per ogni caso verifica un record coerente, uno con campo alterato e uno con campo assente. I valori sono simboli di prova locali e non identificano hardware o dati di volo reali.",10.9)
-table(["ID","Campo confrontato","Valore atteso","Valore respinto","Esito¹"],[[c['test']['id'],c['test']['field'],c['test']['required'][c['test']['field']],c['test']['invalid'],'3 / 3'] for c in cards],[41,126,133,126],10.3,5.9)
-para("¹ Tutti e 30 i confronti hanno dato l’esito previsto. Il caso aggiuntivo di propagazione raggiunge cinque nodi dipendenti e lascia invariato il controllo P0-20. I controlli non verificano la completezza del grafo reale, la fisica dell’ECS o la validità dei criteri.",10.35)
-head("Primo esperimento con strumenti reali")
-para("1. Il responsabile del pack identifica una KNU con il punto documentato e il requisito sorgente. Il responsabile V&V registra il criterio e prepara un rapporto di prova simulato, distinto dalla previsione.",10.6)
-para("2. Esportare dal modello e reimportare nell’ambiente ricevente. Variare solo il riferimento CP. Conservare file iniziali e finali, versioni degli strumenti, log e differenze. Ripetere lo scambio con una condizione fisica diversa a ID invariato.",10.6)
-para("3. Il responsabile pubblicazioni confronta le voci P0 attese con quelle segnalate. Chiudere il gap solo se il caso valido passa, i casi alterati sono rilevati e ogni impatto o esclusione è spiegabile. Registrare eventuali falsi positivi e negativi.",10.6)
-note("Stato dei 70 passaggi","Tutti da verificare su scambio reale. Classificare ogni esito come preservato, perdita riprodotta, non conclusivo o non applicabile con motivazione. Separare limiti della norma, del profilo, dello strumento, dei dati e del processo.",True,10.2)
+start("06   /   Tests and priorities","Synthetic check results","Results from validate.py using the sample records in the package")
+para("The validator compares the SNS code, baseline, subject and one distinguishing field per sheet. For each case it checks a valid record, one with the field changed and one with the field missing. The values are local test symbols unrelated to actual hardware or flight data.",10.9)
+table(["ID","Field compared","Expected value","Rejected value","Result¹"],[[c['test']['id'],c['test']['field'],c['test']['required'][c['test']['field']],c['test']['invalid'],'3 / 3'] for c in cards],[41,126,133,126],10.3,5.9)
+para("¹ All 30 comparisons produced the expected result. The additional propagation case reached five dependent nodes and left control P0-20 unchanged. These checks do not establish the completeness of the real graph, the physics of the ECS or the validity of the criteria.",10.35)
+head("First experiment with actual tools")
+para("1. The pack lead identifies a KNU with the documented point and source requirement. The V&V lead records the criterion and prepares a simulated test report separate from the prediction.",10.6)
+para("2. Export from the model and reimport into the receiving environment. Change only the CP reference. Keep the original and final files, tool versions, logs and differences. Repeat the exchange with a different physical condition under the same ID.",10.6)
+para("3. The publications lead compares the expected P0 entries with those flagged. Close the gap only if the valid case passes, the changes are detected and each impact or exclusion can be explained. Record false positives and false negatives.",10.6)
+note("Status of the 70 handoffs","All require testing in an actual exchange. Classify each result as preserved, loss reproduced, inconclusive or not applicable with justification. Distinguish limitations of the standard, profile, tool, data and process.",True,10.2)
 end()
-for group,title,subtitle in [('A',"Requisiti e riferimenti ECS","A  /  Aeronavigabilità e criteri tecnici"),('B',"Standard e dati di scambio","B  /  Sviluppo, modelli, produzione e supporto")]:
-    start("07   /   Registro delle fonti",title,subtitle)
+for group,title,subtitle in [('A',"ECS requirements and references","A  /  Airworthiness and technical criteria"),('B',"Standards and exchange data","B  /  Development, models, production and support")]:
+    start("07   /   Source register",title,subtitle)
     if group=='A':
-        para("I paragrafi EASA sono una selezione per lo studio civile CS-25. I testi Easy Access di lavoro e la pagina dell’emendamento 28 non costituiscono una base concordata. Controllare edizioni, applicabilità e mezzi di rispondenza prima di ogni uso formale.",10.5)
+        para("The selected EASA paragraphs support the civil CS-25 study. The Easy Access working texts and the Amendment 28 page do not establish an agreed certification basis. Verify editions, applicability and means of compliance before formal use.",10.5)
     else:
-        para("Le schede pubbliche confermano lo scopo dei riferimenti. La mappa dei campi, le edizioni di programma e le regole di scambio sono ancora da concordare. Il registro non attesta un audit integrale delle norme a pagamento.",10.5)
+        para("The public summaries confirm the scope of each reference. Field mappings, programme editions and exchange rules still require agreement. This register does not claim a full audit of standards available for purchase.",10.5)
     for s in sources:
         if not s['id'].startswith(group):continue
         ss=wrap(s["use"],w-45,9.95)
@@ -212,15 +221,14 @@ for group,title,subtitle in [('A',"Requisiti e riferimenti ECS","A  /  Aeronavig
         links=[]
         for j,url in enumerate(s['urls']):
             right=W-m-54*(len(s['urls'])-1-j)
-            txt(right,y+5,'Fonte '+str(j+1)+' ↗',9.15,'B',teal,'r')
+            txt(right,y+5,'Source '+str(j+1)+' ↗',9.15,'B',teal,'r')
             pdf.linkURL(url,(right-47,H-y-16,right,H-y),relative=0,thickness=0)
-            links.append('[Fonte '+str(j+1)+']('+url+')')
+            links.append('[Source '+str(j+1)+']('+url+')')
         md.append("**"+s["id"]+" · "+s["title"]+"** — "+s["use"]+" "+' · '.join(links))
         y+=ht+1
     y+=9
-    if group=='A':para("Le SAE ARP sono raccomandazioni tecniche. Gli AIR forniscono informazioni di contesto. La selezione delle prove e i criteri di accettazione restano di competenza del programma.",9.9)
-    else:para("Fonti di perimetro • Table 4, System 21 – Environmental control, estratto fornito per questo dossier. LC-A_Configurazione-di-base_SSOT-PUB.md, proposta Q+ATLANTIDE del 14 dicembre 2026. Data di compilazione 16 dicembre 2026.",9.9)
+    if group=='A':para("SAE ARPs provide recommended engineering practices. AIRs provide background information. The programme remains responsible for test selection and acceptance criteria.",9.9)
+    else:para("Scope sources • Table 4, System 21 — Environmental control, extract supplied for this dossier. LC-A_Configurazione-di-base_SSOT-PUB.md, Q+ATLANTIDE proposal of 14 December 2026. Compiled on 16 December 2026.",9.9)
     end()
 pdf.save()
-Path(out+'.md').write_text('\n\n'.join(md)+'\n',encoding='utf8')
-
+Path(out+'.md').write_text('\n\n'.join(md)+'\n',encoding='utf8',newline='\n')

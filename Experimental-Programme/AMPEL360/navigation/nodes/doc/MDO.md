@@ -1,19 +1,19 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../docs/SUSTAINABILITY_AND_MDO.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../docs/SUSTAINABILITY_AND_MDO.md)
 
-# Ottimizzazione e sostenibilità
+# Optimisation and sustainability
 
 `AMPEL360/MDO`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../docs/SUSTAINABILITY_AND_MDO.md)
+[Open the full document](../../../docs/SUSTAINABILITY_AND_MDO.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → esplora → [Orientamento di costruzione](ALM.md) · `ALM`
-- Qui → misura → [Sostenibilità](../../../../../System-of-Systems/navigation/nodes/core/SUSTAIN.md) · `SUSTAIN`
+- This node → explores → [Build orientation](ALM.md) · `ALM`
+- This node → measures → [Sustainability](../../../../../System-of-Systems/navigation/nodes/core/SUSTAIN.md) · `SUSTAIN`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
-- [Gemello digitale](TWIN.md) → informa → Qui · `TWIN`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`
+- [Digital twin](TWIN.md) → informs → This node · `TWIN`

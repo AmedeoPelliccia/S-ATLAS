@@ -1,18 +1,18 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/README.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/README.md)
 
-# Guida al profilo X21
+# X21 profile guide
 
 `AMPEL360/X21-GUIDE`
 
-Studio sperimentale · Documentazione tecnica.
+Experimental study · Technical documentation.
 
-[Apri il documento integrale](../../../demonstrators/x21/README.md)
+[Open the full document](../../../demonstrators/x21/README.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → include → [Riproduzione portabile di X21](X21-PORTABLE.md) · `X21-PORTABLE`
+- This node → includes → [Portable X21 replay](X21-PORTABLE.md) · `X21-PORTABLE`
 
-## In ingresso
+## Incoming relationships
 
-- [Profilo e risultati](EXAMPLE-OVERVIEW.md) → approfondisce → Qui · `EXAMPLE-OVERVIEW`
-- [Contratto X21 · 0.2.0](X21.md) → si riproduce con → Qui · `X21`
+- [Profile and results](EXAMPLE-OVERVIEW.md) → explores → This node · `EXAMPLE-OVERVIEW`
+- [X21 contract · 0.2.0](X21.md) → can be reproduced with → This node · `X21`

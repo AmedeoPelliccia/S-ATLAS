@@ -1,42 +1,42 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/cldb/reports/assessments.csv)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/cldb/reports/assessments.csv)
 
-# Staffa 682 · G1
+# Bracket 682 · G1
 
 `AMPEL360/LAYOUT-682`
 
-A sul fronte · B sul fronte · C esclusa
+A on the front · B on the front · C rejected
 
-### Geometria G1
+### G1 layout
 
-`0101010101` da R01 a R10. Nervature presenti: R02, R04, R06, R08, R10. Massa **162,631 g**. Indice di costo **139,583**.
+`0101010101` from R01 to R10. Ribs present · R02, R04, R06, R08, R10. Mass **162.631 g**. Cost index **139.583**.
 
-### Risposte e giudizi
+### Responses and assessments
 
-| Caso | Esito | Freccia (mm) | Margine (mm) | Tensione (MPa) | Varchi ostruiti | Vincoli violati |
+| Case | Result | Tip deflection (mm) | Margin (mm) | Nominal stress (MPa) | Blocked openings | Violated constraints |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | Sul fronte | 0,53321912 | 0,01678088 | 90,50462 | 0 | — |
-| B | Sul fronte | 0,53321912 | 0,11678088 | 90,50462 | 0 | — |
-| C | Esclusa | 0,61320199 | -0,06320199 | 104,08032 | 0 | freccia |
+| A | On the front | 0.53321912 | 0.01678088 | 90.50462 | 0 | — |
+| B | On the front | 0.53321912 | 0.11678088 | 90.50462 | 0 | — |
+| C | Rejected | 0.61320199 | -0.06320199 | 104.08032 | 0 | tip deflection |
 
-Il margine è il limite di freccia meno la risposta. B cambia la soglia di A. C aumenta i carichi di A del 15%. Studio statico sintetico, senza approvazione di prodotto.
+The margin is the deflection limit minus the calculated tip deflection. B revises the limit used in A. C increases the loads in A by 15%. This synthetic static study confers no product approval.
 
-### Carichi proporzionali
+### Proportional loading
 
-**Fronte di Pareto** · `[1 ; 1,031470881305903]`. Dominatori in A: 0. L’intervallo vale per λ da 1 a 1,15, con i vincoli di A. Gli estremi tra parentesi quadre sono inclusi.
+**Pareto interval** · `[1, 1.031470881305903]`. Number of layouts that dominate this candidate in A · 0. The interval applies to load factors λ from 1 to 1.15 under the constraints of A. Square brackets indicate inclusive bounds.
 
-### Impronte SHA-256 delle risposte
+### SHA-256 hashes of the responses
 
-- A e B · `f65f64d95a4614b0d41b0a7fe8b9d22ceb773f968318f8098e90c742450b991b`
+- A and B · `f65f64d95a4614b0d41b0a7fe8b9d22ceb773f968318f8098e90c742450b991b`
 - C · `217112a92e55a3cf55cfcfc60b76ab82e5eda1e6bffc1a821f13effda8e49aba`
 
-## In uscita
+## Outgoing relationships
 
-- Qui → appartiene a → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → belongs to → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
 
-## In ingresso
+## Incoming relationships
 
-- [Contratto X21 · 0.2.0](../doc/X21.md) → confronta → Qui · `X21`
-- [Scenario A · Riferimento](../scenario/SCENARIO-A.md) → include nel fronte → Qui · `SCENARIO-A`
-- [Scenario B · Soglia di freccia più alta](../scenario/SCENARIO-B.md) → include nel fronte → Qui · `SCENARIO-B`
-- [STACK-I · Staffa 682](../evidence/STACK-I.md) → integra → Qui · `STACK-I`
-- [Verifica statica ereditata da G1](../evidence/STATIC-G1-A.md) → valuta → Qui · `STATIC-G1-A`
+- [X21 contract · 0.2.0](../doc/X21.md) → compares → This node · `X21`
+- [Scenario A · Reference](../scenario/SCENARIO-A.md) → includes on the front → This node · `SCENARIO-A`
+- [Scenario B · Higher deflection limit](../scenario/SCENARIO-B.md) → includes on the front → This node · `SCENARIO-B`
+- [STACK-I · Bracket 682](../evidence/STACK-I.md) → incorporates → This node · `STACK-I`
+- [Static check inherited from G1](../evidence/STATIC-G1-A.md) → assesses → This node · `STATIC-G1-A`

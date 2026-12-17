@@ -24,9 +24,9 @@ For an example of a rejected alternative that becomes relevant again, start from
 ## Read locally
 
 - Open **S-ATLAS_Navigator.html** in a recent browser with JavaScript enabled. The file contains the reader, graph, study documents and source snapshots. No account or local server is required. External references open separately when selected.
-- Use **Percorsi** for guided walks, **Mappa** for nearby nodes, **Relazioni** for the complete list and **Fonte / XML** for the underlying record. Use **/** to search by code, serial number, term or document title. Use your browser’s Back button to return.
+- Use **Routes** for guided walks, **Map** for nearby nodes, **Relationships** for the complete list and **Source / XML** for the underlying record. Use **/** to search by code, serial number, term or document title. Use your browser’s Back button to return.
 - In a Markdown viewer, follow the relative links in either index. Incoming and outgoing links show the original direction. The core stays independent, so cross-profile references are listed in the implementation.
-- The interface is in Italian. The reference documents are in English. The five [technical reports](Experimental-Programme/AMPEL360/docs/REPORTS.md) are available in Italian as Markdown and PDF.
+- The interface and reference documents are in English. All five [technical reports](Experimental-Programme/AMPEL360/docs/REPORTS.md) are available in English as Markdown and PDF.
 
 ## Identification
 

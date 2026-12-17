@@ -1,32 +1,32 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../experiments/21-50-windows/derived/sweep.csv)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../experiments/21-50-windows/derived/sweep.csv)
 
-# 597 → 405 · Cambia la composizione del fronte
+# 597 → 405 · Change in Pareto front membership
 
 `AMPEL360/REVIEW-405`
 
-La 597 è l’unica dominante della 405 in A.
+Layout 597 is the only one that dominates 405 in A.
 
-### Due carichi vicini
+### Two closely spaced load factors
 
-| λ | Ammesse | Sul fronte | Staffa 597 | Staffa 405 |
+| λ | Feasible | On the front | Bracket 597 | Bracket 405 |
 | --- | --- | --- | --- | --- |
-| 1,002 | 107 | 19 | Sul fronte | Fuori dal fronte |
-| 1,003 | 106 | 19 | Fuori dal fronte | Sul fronte |
+| 1.002 | 107 | 19 | On the front | Off the front |
+| 1.003 | 106 | 19 | Off the front | On the front |
 
-La 597 supera il limite di freccia. Nel test separato D la stessa sostituzione avviene escludendo la 597 dalla popolazione, senza modificare i carichi.
+Layout 597 exceeds the deflection limit. In the separate test D, the same replacement occurs when 597 is removed from the population without changing the loads.
 
-### Intervallo della 405
+### Interval for layout 405
 
-**Fronte di Pareto** · `(1,0022918594695118 ; 1,066711722452718]`. Dominatori in A: 1. L’ultima geometria dominante è la 597. Al limite inferiore è ancora ammissibile. La candidata entra nel fronte solo oltre quel valore. L’intervallo vale per λ da 1 a 1,15, con i vincoli di A. Gli estremi tra parentesi quadre sono inclusi.
+**Pareto interval** · `(1.0022918594695118, 1.066711722452718]`. Number of layouts that dominate this candidate in A · 1. Layout 597 is the last to dominate the candidate. It remains feasible at the lower bound. The candidate joins the front only above that bound. The interval applies to load factors λ from 1 to 1.15 under the constraints of A. Square brackets indicate inclusive bounds.
 
-Questo confronto illustra quando riaprire l’analisi. Non registra una decisione di prodotto.
+This comparison illustrates when to reopen the analysis. It records no product decision.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → riesamina → [Staffa 405 · G1](../layout/LAYOUT-405.md) · `LAYOUT-405`
-- Qui → confronta → [Staffa 597 · G1](../layout/LAYOUT-597.md) · `LAYOUT-597`
-- Qui → rimanda a → [Quando una staffa torna in gioco](../report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`
+- This node → reassesses → [Bracket 405 · G1](../layout/LAYOUT-405.md) · `LAYOUT-405`
+- This node → compares → [Bracket 597 · G1](../layout/LAYOUT-597.md) · `LAYOUT-597`
+- This node → refers to → [When to reconsider a bracket](../report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`
 
-## In ingresso
+## Incoming relationships
 
-- [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) → illustra → Qui · `FAMILY-G1`
+- [G1 · Cooling pack bracket](../family/FAMILY-G1.md) → illustrates → This node · `FAMILY-G1`

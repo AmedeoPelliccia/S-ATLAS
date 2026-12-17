@@ -1,7 +1,7 @@
 {
   "gap_id": "G50-V",
-  "status": "Da verificare su scambio reale",
-  "owner_role": "Responsabile pack ECS",
+  "status": "To be verified in an actual exchange",
+  "owner_role": "ECS pack lead",
   "date": null,
   "inputs": {
     "baseline": null,
@@ -23,31 +23,31 @@
   },
   "cases": [
     {
-      "case": "positivo",
+      "case": "valid record",
       "expected_result": null,
       "actual_result": null,
       "evidence_ref": null
     },
     {
-      "case": "ID modificato",
+      "case": "changed ID",
       "expected_result": null,
       "actual_result": null,
       "evidence_ref": null
     },
     {
-      "case": "condizioni mutate a ID invariato",
+      "case": "changed conditions with the same ID",
       "expected_result": null,
       "actual_result": null,
       "evidence_ref": null
     },
     {
-      "case": "campo mancante",
+      "case": "missing field",
       "expected_result": null,
       "actual_result": null,
       "evidence_ref": null
     },
     {
-      "case": "controllo indipendente",
+      "case": "independent control",
       "expected_result": null,
       "actual_result": null,
       "evidence_ref": null

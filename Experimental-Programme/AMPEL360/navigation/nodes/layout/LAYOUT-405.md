@@ -1,39 +1,39 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/cldb/reports/assessments.csv)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/cldb/reports/assessments.csv)
 
-# Staffa 405 · G1
+# Bracket 405 · G1
 
 `AMPEL360/LAYOUT-405`
 
-A dominata · B dominata · C esclusa
+A dominated · B dominated · C rejected
 
-### Geometria G1
+### G1 layout
 
-`1010100110` da R01 a R10. Nervature presenti: R01, R03, R05, R08, R09. Massa **155,798 g**. Indice di costo **194,142**.
+`1010100110` from R01 to R10. Ribs present · R01, R03, R05, R08, R09. Mass **155.798 g**. Cost index **194.142**.
 
-### Risposte e giudizi
+### Responses and assessments
 
-| Caso | Esito | Freccia (mm) | Margine (mm) | Tensione (MPa) | Varchi ostruiti | Vincoli violati |
+| Case | Result | Tip deflection (mm) | Margin (mm) | Nominal stress (MPa) | Blocked openings | Violated constraints |
 | --- | --- | --- | --- | --- | --- | --- |
-| A | Dominata | 0,51560322 | 0,03439678 | 96,21082 | 0 | — |
-| B | Dominata | 0,51560322 | 0,13439678 | 96,21082 | 0 | — |
-| C | Esclusa | 0,59294370 | -0,04294370 | 110,64244 | 0 | freccia |
+| A | Dominated | 0.51560322 | 0.03439678 | 96.21082 | 0 | — |
+| B | Dominated | 0.51560322 | 0.13439678 | 96.21082 | 0 | — |
+| C | Rejected | 0.59294370 | -0.04294370 | 110.64244 | 0 | tip deflection |
 
-Il margine è il limite di freccia meno la risposta. B cambia la soglia di A. C aumenta i carichi di A del 15%. Studio statico sintetico, senza approvazione di prodotto.
+The margin is the deflection limit minus the calculated tip deflection. B revises the limit used in A. C increases the loads in A by 15%. This synthetic static study confers no product approval.
 
-### Carichi proporzionali
+### Proportional loading
 
-**Fronte di Pareto** · `(1,0022918594695118 ; 1,066711722452718]`. Dominatori in A: 1. L’ultima geometria dominante è la 597. Al limite inferiore è ancora ammissibile. La candidata entra nel fronte solo oltre quel valore. L’intervallo vale per λ da 1 a 1,15, con i vincoli di A. Gli estremi tra parentesi quadre sono inclusi.
+**Pareto interval** · `(1.0022918594695118, 1.066711722452718]`. Number of layouts that dominate this candidate in A · 1. Layout 597 is the last to dominate the candidate. It remains feasible at the lower bound. The candidate joins the front only above that bound. The interval applies to load factors λ from 1 to 1.15 under the constraints of A. Square brackets indicate inclusive bounds.
 
-### Impronte SHA-256 delle risposte
+### SHA-256 hashes of the responses
 
-- A e B · `511d5a0c34e375c90e6ce5c238f134252084747579e502aea68072205033da71`
+- A and B · `511d5a0c34e375c90e6ce5c238f134252084747579e502aea68072205033da71`
 - C · `e7dfab4bd7ced74326abfbe16f0c53ef12d6d625872fe6f54db9876f08b85d4a`
 
-## In uscita
+## Outgoing relationships
 
-- Qui → appartiene a → [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) · `FAMILY-G1`
-- Qui → ha come ultimo dominatore → [Staffa 597 · G1](LAYOUT-597.md) · `LAYOUT-597`
+- This node → belongs to → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
+- This node → has as its last dominating layout → [Bracket 597 · G1](LAYOUT-597.md) · `LAYOUT-597`
 
-## In ingresso
+## Incoming relationships
 
-- [597 → 405 · Cambia la composizione del fronte](../review/REVIEW-405.md) → riesamina → Qui · `REVIEW-405`
+- [597 → 405 · Change in Pareto front membership](../review/REVIEW-405.md) → reassesses → This node · `REVIEW-405`

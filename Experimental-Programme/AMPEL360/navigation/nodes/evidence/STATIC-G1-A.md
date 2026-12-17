@@ -1,23 +1,23 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/sources/static.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/sources/static.json)
 
-# Verifica statica ereditata da G1
+# Static check inherited from G1
 
 `AMPEL360/STATIC-G1-A`
 
-Il filtro statico precede il confronto dinamico.
+Static screening precedes the dynamic comparison.
 
-| Layout | Bit | Scenario | Esito |
+| Layout | Bits | Scenario | Result |
 | --- | --- | --- | --- |
 | 597 | 1010101001 | A | pareto |
 | 682 | 0101010101 | A | pareto |
 
-## In uscita
+## Outgoing relationships
 
-- Qui → valuta → [Staffa 597 · G1](../layout/LAYOUT-597.md) · `LAYOUT-597`
-- Qui → valuta → [Staffa 682 · G1](../layout/LAYOUT-682.md) · `LAYOUT-682`
+- This node → assesses → [Bracket 597 · G1](../layout/LAYOUT-597.md) · `LAYOUT-597`
+- This node → assesses → [Bracket 682 · G1](../layout/LAYOUT-682.md) · `LAYOUT-682`
 
-## In ingresso
+## Incoming relationships
 
-- [CUSTOM · Interfaccia CAB-ISO](OPT-CUSTOM.md) → eredita → Qui · `OPT-CUSTOM`
-- [STD · Interfaccia CAB-STD](OPT-STD.md) → eredita → Qui · `OPT-STD`
-- [CLDB](../../../../../System-of-Systems/navigation/nodes/core/CLDB.md) → conserva → Qui · `CLDB`
+- [CUSTOM · Interface CAB-ISO](OPT-CUSTOM.md) → inherits → This node · `OPT-CUSTOM`
+- [STD · Interface CAB-STD](OPT-STD.md) → inherits → This node · `OPT-STD`
+- [CLDB](../../../../../System-of-Systems/navigation/nodes/core/CLDB.md) → retains → This node · `CLDB`

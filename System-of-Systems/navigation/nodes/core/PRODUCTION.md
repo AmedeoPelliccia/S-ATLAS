@@ -1,17 +1,17 @@
-[System of Systems](../../README.md) · [Fonte](../../core.json)
+[System of Systems](../../README.md) · [Source](../../core.json)
 
-# Produzione
+# Production
 
 `core/PRODUCTION`
 
-Il record di produzione identifica cosa è stato effettivamente costruito e sottoposto a prova.
+The production record identifies what was actually built and tested.
 
-Collegare revisione prevista, configurazione realizzata, deviazioni, lotto, seriale, operazioni e controlli. Una differenza fra articolo di prova e installazione richiede una valutazione esplicita.
+Link the planned revision, as-built configuration, deviations, batch, serial number, operations and inspections. Explicitly assess any difference between the test article and the installation.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → fornisce l’articolo → [Verifica e validazione](VV.md) · `VV`
+- This node → supplies the test article for → [Verification and validation](VV.md) · `VV`
 
-## In ingresso
+## Incoming relationships
 
-- [Definizione del prodotto](DESIGN.md) → specifica → Qui · `DESIGN`
+- [Product definition](DESIGN.md) → specifies the product for → This node · `DESIGN`

@@ -1,42 +1,42 @@
-# AMPEL360 · Experimental Programme · Navigazione
+# AMPEL360 · Experimental Programme · Navigation
 
-[Pagina principale](../README.md) · [Grafo JSON](graph.json)
+[Home](../README.md) · [JSON graph](graph.json)
 
-Le schede conservano la direzione di ciascuna relazione. Usa i riferimenti in ingresso per risalire alle fonti. I codici locali identificano i nodi del grafo. Il DMC resta riservato ai Data Module.
+Each card shows the direction of every relationship. Follow incoming links to trace the sources. Local codes identify graph nodes. DMCs are reserved for Data Modules.
 
-## Percorsi guidati
+## Guided routes
 
-**21-50 · Dal requisito alla pianificazione**
+**21-50 · From requirements to publication planning**
 
 [SNS-21-50](nodes/sns/SNS-21-50.md) → [G50-R](nodes/handoff/G50-R.md) → [G50-D](nodes/handoff/G50-D.md) → [G50-C](nodes/handoff/G50-C.md) → [G50-P](nodes/handoff/G50-P.md) → [G50-V](nodes/handoff/G50-V.md) → [G50-Q](nodes/handoff/G50-Q.md) → [G50-L](nodes/handoff/G50-L.md) → [P0-50](nodes/plan/P0-50.md)
 
-**STD · Dal DM al percorso dei carichi**
+**STD · From the DM to the load path**
 
 [MSN-001](nodes/msn/MSN-001.md) → [DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US](nodes/dm/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.md) → [PATH-STD](nodes/evidence/PATH-STD.md) → [SIM-STRESS-2150-A](nodes/evidence/SIM-STRESS-2150-A.md)
 
-**CUSTOM · Dal DM al percorso dei carichi**
+**CUSTOM · From the DM to the load path**
 
 [MSN-004](nodes/msn/MSN-004.md) → [DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US](nodes/dm/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.md) → [PATH-CUSTOM](nodes/evidence/PATH-CUSTOM.md) → [SIM-STRESS-2150-B](nodes/evidence/SIM-STRESS-2150-B.md)
 
-**Staffa 597 · Dallo scarto alla bozza**
+**Bracket 597 · From rejection to draft**
 
 [X21-002](nodes/event/X21-002.md) → [X21-009](nodes/event/X21-009.md) → [X21-010](nodes/event/X21-010.md) → [X21-012](nodes/event/X21-012.md) → [X21-013](nodes/event/X21-013.md) → [X21-014](nodes/event/X21-014.md) → [X21-015](nodes/event/X21-015.md) → [DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US](nodes/dm/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.md)
 
-**Staffa 921 · Perché torna sul fronte di Pareto**
+**Bracket 921 · Why it returns to the Pareto front**
 
 [LAYOUT-933](nodes/layout/LAYOUT-933.md) → [REVIEW-921](nodes/review/REVIEW-921.md) → [LAYOUT-921](nodes/layout/LAYOUT-921.md) → [SCENARIO-C](nodes/scenario/SCENARIO-C.md)
 
-## Indice delle schede
+## Node index
 
 ### Family · 1
 
-- [G1 · Staffa del pack di raffreddamento](nodes/family/FAMILY-G1.md) · `FAMILY-G1`
+- [G1 · Cooling pack bracket](nodes/family/FAMILY-G1.md) · `FAMILY-G1`
 
 ### Scenario · 3
 
-- [Scenario A · Riferimento](nodes/scenario/SCENARIO-A.md) · `SCENARIO-A`
-- [Scenario B · Soglia di freccia più alta](nodes/scenario/SCENARIO-B.md) · `SCENARIO-B`
-- [Scenario C · Carichi maggiorati del 15%](nodes/scenario/SCENARIO-C.md) · `SCENARIO-C`
+- [Scenario A · Reference](nodes/scenario/SCENARIO-A.md) · `SCENARIO-A`
+- [Scenario B · Higher deflection limit](nodes/scenario/SCENARIO-B.md) · `SCENARIO-B`
+- [Scenario C · 15% higher loads](nodes/scenario/SCENARIO-C.md) · `SCENARIO-C`
 
 ### Layout · 1024
 
@@ -138,22 +138,22 @@ Le schede conservano la direzione di ciascuna relazione. Usa i riferimenti in in
 
 ### Review · 3
 
-- [341 · Riaprire una scelta quando cambia la soglia](nodes/review/REVIEW-341.md) · `REVIEW-341`
-- [597 → 405 · Cambia la composizione del fronte](nodes/review/REVIEW-405.md) · `REVIEW-405`
-- [933 → 921 · Cambia la composizione del fronte](nodes/review/REVIEW-921.md) · `REVIEW-921`
+- [341 · Revisiting a decision when the limit changes](nodes/review/REVIEW-341.md) · `REVIEW-341`
+- [597 → 405 · Change in Pareto front membership](nodes/review/REVIEW-405.md) · `REVIEW-405`
+- [933 → 921 · Change in Pareto front membership](nodes/review/REVIEW-921.md) · `REVIEW-921`
 
 ### Dm · 10
 
-- [PCT · Configurazioni di serie · 000-02](nodes/dm/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.md) · `DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US`
-- [ACT · Attributi di applicabilità · 000-01](nodes/dm/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.md) · `DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US`
-- [Distribuzione dell’aria · Comune · 000-01](nodes/dm/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.md) · `DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US`
-- [Supporto del pack · STD · 000-02](nodes/dm/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.md) · `DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US`
-- [Trasmissione delle vibrazioni · STD · 000-01](nodes/dm/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.md) · `DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US`
-- [Supporto del pack · CUSTOM · 000-02](nodes/dm/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.md) · `DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US`
-- [Trasmissione delle vibrazioni · CUSTOM · 000-01](nodes/dm/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.md) · `DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US`
-- [PCT · Configurazioni di serie · 000-01](nodes/dm/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.md) · `DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US`
-- [Supporto del pack · STD · 000-01](nodes/dm/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.md) · `DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US`
-- [Supporto del pack · CUSTOM · 000-01](nodes/dm/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.md) · `DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US`
+- [PCT · Configurations by serial number · 000-02](nodes/dm/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.md) · `DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US`
+- [ACT · Applicability attributes · 000-01](nodes/dm/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.md) · `DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US`
+- [Air distribution · Common · 000-01](nodes/dm/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.md) · `DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US`
+- [Cooling pack support · STD · 000-02](nodes/dm/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.md) · `DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US`
+- [Vibration transmission · STD · 000-01](nodes/dm/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.md) · `DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US`
+- [Cooling pack support · CUSTOM · 000-02](nodes/dm/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.md) · `DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US`
+- [Vibration transmission · CUSTOM · 000-01](nodes/dm/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.md) · `DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US`
+- [PCT · Configurations by serial number · 000-01](nodes/dm/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.md) · `DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US`
+- [Cooling pack support · STD · 000-01](nodes/dm/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.md) · `DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US`
+- [Cooling pack support · CUSTOM · 000-01](nodes/dm/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.md) · `DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US`
 
 ### Msn · 5
 
@@ -165,52 +165,52 @@ Le schede conservano la direzione di ciascuna relazione. Usa i riferimenti in in
 
 ### Evidence · 28
 
-- [Configurazione iniziale del pack](nodes/evidence/PACK-REF-00.md) · `PACK-REF-00`
-- [CUSTOM · Interfaccia CAB-ISO](nodes/evidence/OPT-CUSTOM.md) · `OPT-CUSTOM`
-- [STD · Interfaccia CAB-STD](nodes/evidence/OPT-STD.md) · `OPT-STD`
+- [Initial cooling pack configuration](nodes/evidence/PACK-REF-00.md) · `PACK-REF-00`
+- [CUSTOM · Interface CAB-ISO](nodes/evidence/OPT-CUSTOM.md) · `OPT-CUSTOM`
+- [STD · Interface CAB-STD](nodes/evidence/OPT-STD.md) · `OPT-STD`
 - [SUP-L · CUSTOM](nodes/evidence/SUP-L.md) · `SUP-L`
 - [ASSY-2150-02 · CUSTOM](nodes/evidence/ASSY-2150-02.md) · `ASSY-2150-02`
 - [XBM-5300-02 · CUSTOM](nodes/evidence/XBM-5300-02.md) · `XBM-5300-02`
-- [Catalogo delle occorrenze · CUSTOM](nodes/evidence/SIM-CAT-B.md) · `SIM-CAT-B`
+- [Occurrence catalogue · CUSTOM](nodes/evidence/SIM-CAT-B.md) · `SIM-CAT-B`
 - [SUP-I · STD](nodes/evidence/SUP-I.md) · `SUP-I`
 - [FRM-2150-01 · STD](nodes/evidence/FRM-2150-01.md) · `FRM-2150-01`
-- [Catalogo delle occorrenze · STD](nodes/evidence/SIM-CAT-A.md) · `SIM-CAT-A`
-- [Requisito di comfort al pavimento](nodes/evidence/REQ-COMF-21-50-001.md) · `REQ-COMF-21-50-001`
-- [Decisione di configurazione · STACK-L](nodes/evidence/SIM-CM-CUSTOM.md) · `SIM-CM-CUSTOM`
-- [Decisione di configurazione · STACK-I](nodes/evidence/SIM-CM-STD.md) · `SIM-CM-STD`
-- [Modello dinamico a due gradi di libertà](nodes/evidence/VIB-2DOF-21-50.md) · `VIB-2DOF-21-50`
-- [Assieme superiore · CUSTOM](nodes/evidence/SIM-PLM-2150-B.md) · `SIM-PLM-2150-B`
-- [Assieme superiore · STD](nodes/evidence/SIM-PLM-2150-A.md) · `SIM-PLM-2150-A`
-- [STACK-I · Staffa 682](nodes/evidence/STACK-I.md) · `STACK-I`
-- [STACK-L · Staffa 597](nodes/evidence/STACK-L.md) · `STACK-L`
-- [Verifica statica ereditata da G1](nodes/evidence/STATIC-G1-A.md) · `STATIC-G1-A`
-- [Destinatario dei carichi · CUSTOM](nodes/evidence/SIM-STRESS-2150-B.md) · `SIM-STRESS-2150-B`
-- [Destinatario dei carichi · STD](nodes/evidence/SIM-STRESS-2150-A.md) · `SIM-STRESS-2150-A`
-- [Quando il DM può indicare la NHA](nodes/evidence/SAT-X21-NHA-001.md) · `SAT-X21-NHA-001`
-- [Percorso dei carichi · STD](nodes/evidence/PATH-STD.md) · `PATH-STD`
-- [Percorso dei carichi · CUSTOM](nodes/evidence/PATH-CUSTOM.md) · `PATH-CUSTOM`
-- [Risposta in frequenza · STD · STACK-L](nodes/evidence/VIB-STD-STACK-L.md) · `VIB-STD-STACK-L`
-- [Risposta in frequenza · STD · STACK-I](nodes/evidence/VIB-STD-STACK-I.md) · `VIB-STD-STACK-I`
-- [Risposta in frequenza · CUSTOM · STACK-L](nodes/evidence/VIB-CUSTOM-STACK-L.md) · `VIB-CUSTOM-STACK-L`
-- [Risposta in frequenza · CUSTOM · STACK-I](nodes/evidence/VIB-CUSTOM-STACK-I.md) · `VIB-CUSTOM-STACK-I`
+- [Occurrence catalogue · STD](nodes/evidence/SIM-CAT-A.md) · `SIM-CAT-A`
+- [Floor vibration comfort requirement](nodes/evidence/REQ-COMF-21-50-001.md) · `REQ-COMF-21-50-001`
+- [Configuration decision · STACK-L](nodes/evidence/SIM-CM-CUSTOM.md) · `SIM-CM-CUSTOM`
+- [Configuration decision · STACK-I](nodes/evidence/SIM-CM-STD.md) · `SIM-CM-STD`
+- [Dynamic model with two degrees of freedom](nodes/evidence/VIB-2DOF-21-50.md) · `VIB-2DOF-21-50`
+- [Next higher assembly · CUSTOM](nodes/evidence/SIM-PLM-2150-B.md) · `SIM-PLM-2150-B`
+- [Next higher assembly · STD](nodes/evidence/SIM-PLM-2150-A.md) · `SIM-PLM-2150-A`
+- [STACK-I · Bracket 682](nodes/evidence/STACK-I.md) · `STACK-I`
+- [STACK-L · Bracket 597](nodes/evidence/STACK-L.md) · `STACK-L`
+- [Static check inherited from G1](nodes/evidence/STATIC-G1-A.md) · `STATIC-G1-A`
+- [Load receiver · CUSTOM](nodes/evidence/SIM-STRESS-2150-B.md) · `SIM-STRESS-2150-B`
+- [Load receiver · STD](nodes/evidence/SIM-STRESS-2150-A.md) · `SIM-STRESS-2150-A`
+- [When the DM can name the NHA as the load receiver](nodes/evidence/SAT-X21-NHA-001.md) · `SAT-X21-NHA-001`
+- [Load path · STD](nodes/evidence/PATH-STD.md) · `PATH-STD`
+- [Load path · CUSTOM](nodes/evidence/PATH-CUSTOM.md) · `PATH-CUSTOM`
+- [Frequency response · STD · STACK-L](nodes/evidence/VIB-STD-STACK-L.md) · `VIB-STD-STACK-L`
+- [Frequency response · STD · STACK-I](nodes/evidence/VIB-STD-STACK-I.md) · `VIB-STD-STACK-I`
+- [Frequency response · CUSTOM · STACK-L](nodes/evidence/VIB-CUSTOM-STACK-L.md) · `VIB-CUSTOM-STACK-L`
+- [Frequency response · CUSTOM · STACK-I](nodes/evidence/VIB-CUSTOM-STACK-I.md) · `VIB-CUSTOM-STACK-I`
 
 ### Event · 15
 
-- [STD · Richiesta di modifica CR-001](nodes/event/X21-001.md) · `X21-001`
+- [STD · Change request CR-001](nodes/event/X21-001.md) · `X21-001`
 - [STD · STACK-L · FAIL](nodes/event/X21-002.md) · `X21-002`
 - [STD · STACK-I · PASS](nodes/event/X21-003.md) · `X21-003`
-- [STD · Confronto delle alternative](nodes/event/X21-004.md) · `X21-004`
-- [STD · Decisione su STACK-I](nodes/event/X21-005.md) · `X21-005`
-- [STD · Richiesta di bozza alla CSDB](nodes/event/X21-006.md) · `X21-006`
-- [STD · Ricevuta CSDB](nodes/event/X21-007.md) · `X21-007`
-- [CUSTOM · Richiesta di modifica CR-002](nodes/event/X21-008.md) · `X21-008`
-- [CUSTOM · Riattivazione di STACK-L](nodes/event/X21-009.md) · `X21-009`
+- [STD · Comparison of alternatives](nodes/event/X21-004.md) · `X21-004`
+- [STD · Decision on STACK-I](nodes/event/X21-005.md) · `X21-005`
+- [STD · Draft request to the CSDB](nodes/event/X21-006.md) · `X21-006`
+- [STD · CSDB receipt](nodes/event/X21-007.md) · `X21-007`
+- [CUSTOM · Change request CR-002](nodes/event/X21-008.md) · `X21-008`
+- [CUSTOM · Reactivation of STACK-L](nodes/event/X21-009.md) · `X21-009`
 - [CUSTOM · STACK-L · PASS](nodes/event/X21-010.md) · `X21-010`
 - [CUSTOM · STACK-I · PASS](nodes/event/X21-011.md) · `X21-011`
-- [CUSTOM · Confronto delle alternative](nodes/event/X21-012.md) · `X21-012`
-- [CUSTOM · Decisione su STACK-L](nodes/event/X21-013.md) · `X21-013`
-- [CUSTOM · Richiesta di bozza alla CSDB](nodes/event/X21-014.md) · `X21-014`
-- [CUSTOM · Ricevuta CSDB](nodes/event/X21-015.md) · `X21-015`
+- [CUSTOM · Comparison of alternatives](nodes/event/X21-012.md) · `X21-012`
+- [CUSTOM · Decision on STACK-L](nodes/event/X21-013.md) · `X21-013`
+- [CUSTOM · Draft request to the CSDB](nodes/event/X21-014.md) · `X21-014`
+- [CUSTOM · CSDB receipt](nodes/event/X21-015.md) · `X21-015`
 
 ### Programme · 1
 
@@ -218,23 +218,23 @@ Le schede conservano la direzione di ciascuna relazione. Usa i riferimenti in in
 
 ### Doc · 17
 
-- [Profilo e risultati](nodes/doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
-- [Rapporti tecnici](nodes/doc/REPORTS.md) · `REPORTS`
-- [Guida al dossier del sistema 21](nodes/doc/ECS-GUIDE.md) · `ECS-GUIDE`
-- [Riproduzione della CLDB](nodes/doc/SQL-GUIDE.md) · `SQL-GUIDE`
-- [Intervalli di riesame della staffa](nodes/doc/WINDOW-GUIDE.md) · `WINDOW-GUIDE`
-- [Guida al profilo X21](nodes/doc/X21-GUIDE.md) · `X21-GUIDE`
-- [Riproduzione portabile di X21](nodes/doc/X21-PORTABLE.md) · `X21-PORTABLE`
-- [Contratto X21 · 0.2.0](nodes/doc/X21.md) · `X21`
-- [QAOA e confronto classico](nodes/doc/QAOA.md) · `QAOA`
-- [Stima di potenza e umidità in ingresso](nodes/doc/HUMIDITY.md) · `HUMIDITY`
-- [Capacità di raffreddamento e umidità](nodes/doc/COOLING.md) · `COOLING`
-- [Orientamento di costruzione](nodes/doc/ALM.md) · `ALM`
-- [Gemello digitale](nodes/doc/TWIN.md) · `TWIN`
-- [Ottimizzazione e sostenibilità](nodes/doc/MDO.md) · `MDO`
-- [Verifica della vibrazione](nodes/doc/COMFORT.md) · `COMFORT`
-- [Guida alla riproduzione](nodes/doc/REPLAY.md) · `REPLAY`
-- [Modello SQLite](nodes/doc/CLDB-SQL.md) · `CLDB-SQL`
+- [Profile and results](nodes/doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
+- [Technical reports](nodes/doc/REPORTS.md) · `REPORTS`
+- [Guide to the System 21 dossier](nodes/doc/ECS-GUIDE.md) · `ECS-GUIDE`
+- [Reproducing the CLDB study](nodes/doc/SQL-GUIDE.md) · `SQL-GUIDE`
+- [Load intervals for bracket reassessment](nodes/doc/WINDOW-GUIDE.md) · `WINDOW-GUIDE`
+- [X21 profile guide](nodes/doc/X21-GUIDE.md) · `X21-GUIDE`
+- [Portable X21 replay](nodes/doc/X21-PORTABLE.md) · `X21-PORTABLE`
+- [X21 contract · 0.2.0](nodes/doc/X21.md) · `X21`
+- [QAOA and classical optimisation](nodes/doc/QAOA.md) · `QAOA`
+- [Power estimation and inlet humidity](nodes/doc/HUMIDITY.md) · `HUMIDITY`
+- [Cooling capacity and humidity](nodes/doc/COOLING.md) · `COOLING`
+- [Build orientation](nodes/doc/ALM.md) · `ALM`
+- [Digital twin](nodes/doc/TWIN.md) · `TWIN`
+- [Optimisation and sustainability](nodes/doc/MDO.md) · `MDO`
+- [Vibration check](nodes/doc/COMFORT.md) · `COMFORT`
+- [Reproduction guide](nodes/doc/REPLAY.md) · `REPLAY`
+- [SQLite model](nodes/doc/CLDB-SQL.md) · `CLDB-SQL`
 
 ### System · 1
 
@@ -244,18 +244,18 @@ Le schede conservano la direzione di ciascuna relazione. Usa i riferimenti in in
 
 - [EASA • CS-25 Amendment 28](nodes/reference/A01.md) · `A01`
 - [EASA • CS 25.831, .832, .833](nodes/reference/A02.md) · `A02`
-- [EASA • CS 25.841 e .843](nodes/reference/A03.md) · `A03`
-- [EASA • CS 25.859 e .863](nodes/reference/A04.md) · `A04`
-- [EASA • CS 25.1301 e .1309](nodes/reference/A05.md) · `A05`
-- [EASA • CS 25.1436 e .1438](nodes/reference/A06.md) · `A06`
-- [EASA • CS 25.1529 e Appendix H](nodes/reference/A07.md) · `A07`
+- [EASA • CS 25.841 and .843](nodes/reference/A03.md) · `A03`
+- [EASA • CS 25.859 and .863](nodes/reference/A04.md) · `A04`
+- [EASA • CS 25.1301 and .1309](nodes/reference/A05.md) · `A05`
+- [EASA • CS 25.1436 and .1438](nodes/reference/A06.md) · `A06`
+- [EASA • CS 25.1529 and Appendix H](nodes/reference/A07.md) · `A07`
 - [EASA • Part 21, 21.A.20, .31, .33](nodes/reference/A08.md) · `A08`
 - [EASA • Part 21, 21.A.165](nodes/reference/A09.md) · `A09`
-- [SAE ARP85G • ECS per velivoli subsonici](nodes/reference/A10.md) · `A10`
-- [SAE ARP217D • Prove ECS installato](nodes/reference/A11.md) · `A11`
-- [SAE ARP1270C • Pressurizzazione](nodes/reference/A12.md) · `A12`
-- [SAE ARP987B • Umidità e avionica](nodes/reference/A13.md) · `A13`
-- [SAE AIR1811A / AIR4766 • Rapporti informativi](nodes/reference/A14.md) · `A14`
+- [SAE ARP85G • ECS for subsonic aircraft](nodes/reference/A10.md) · `A10`
+- [SAE ARP217D • Installed ECS tests](nodes/reference/A11.md) · `A11`
+- [SAE ARP1270C • Pressurisation](nodes/reference/A12.md) · `A12`
+- [SAE ARP987B • Humidity and avionics](nodes/reference/A13.md) · `A13`
+- [SAE AIR1811A / AIR4766 • Information reports](nodes/reference/A14.md) · `A14`
 - [SAE ARP4754B / ARP4761A](nodes/reference/B01.md) · `B01`
 - [RTCA DO-160 / DO-178C](nodes/reference/B02.md) · `B02`
 - [RTCA SC-243 • DO-254 / ED-80](nodes/reference/B03.md) · `B03`
@@ -266,127 +266,127 @@ Le schede conservano la direzione di ciascuna relazione. Usa i riferimenti in in
 - [Modelica Association • FMI 3.0.2](nodes/reference/B08.md) · `B08`
 - [ISO 23952:2020 • QIF](nodes/reference/B09.md) · `B09`
 - [ISO 10303-239:2024 • PLCS](nodes/reference/B10.md) · `B10`
-- [AIA • S-Series e supporto al model-based engineering](nodes/reference/B11.md) · `B11`
-- [S1000D • Issue 6, pacchetto ufficiale](nodes/reference/B12.md) · `B12`
+- [AIA • S-Series and support for model-based engineering](nodes/reference/B11.md) · `B11`
+- [S1000D • Issue 6, official package](nodes/reference/B12.md) · `B12`
 - [IEC 81355-1:2024 • ICC](nodes/reference/B13.md) · `B13`
 - [ISO/IEC 18670:2025 • SWHID](nodes/reference/B14.md) · `B14`
 
 ### Sns · 10
 
-- [Generale](nodes/sns/SNS-21-00.md) · `SNS-21-00`
-- [Compressione](nodes/sns/SNS-21-10.md) · `SNS-21-10`
-- [Distribuzione](nodes/sns/SNS-21-20.md) · `SNS-21-20`
-- [Pressurizzazione](nodes/sns/SNS-21-30.md) · `SNS-21-30`
-- [Riscaldamento](nodes/sns/SNS-21-40.md) · `SNS-21-40`
-- [Raffreddamento](nodes/sns/SNS-21-50.md) · `SNS-21-50`
-- [Regolazione della temperatura](nodes/sns/SNS-21-60.md) · `SNS-21-60`
-- [Umidità e contaminanti](nodes/sns/SNS-21-70.md) · `SNS-21-70`
-- [Refrigerante liquido o gassoso](nodes/sns/SNS-21-80.md) · `SNS-21-80`
-- [ECS integrato](nodes/sns/SNS-21-90.md) · `SNS-21-90`
+- [General](nodes/sns/SNS-21-00.md) · `SNS-21-00`
+- [Compression](nodes/sns/SNS-21-10.md) · `SNS-21-10`
+- [Distribution](nodes/sns/SNS-21-20.md) · `SNS-21-20`
+- [Pressurisation control](nodes/sns/SNS-21-30.md) · `SNS-21-30`
+- [Heating](nodes/sns/SNS-21-40.md) · `SNS-21-40`
+- [Cooling](nodes/sns/SNS-21-50.md) · `SNS-21-50`
+- [Temperature control](nodes/sns/SNS-21-60.md) · `SNS-21-60`
+- [Moisture and air contaminants](nodes/sns/SNS-21-70.md) · `SNS-21-70`
+- [Liquid or gas coolant](nodes/sns/SNS-21-80.md) · `SNS-21-80`
+- [Integrated ECS](nodes/sns/SNS-21-90.md) · `SNS-21-90`
 
 ### Handoff · 70
 
-- [Requisiti · Generale](nodes/handoff/G00-R.md) · `G00-R`
-- [Disegno · Generale](nodes/handoff/G00-D.md) · `G00-D`
-- [Calcolo · Generale](nodes/handoff/G00-C.md) · `G00-C`
-- [Produzione · Generale](nodes/handoff/G00-P.md) · `G00-P`
-- [V&V · Generale](nodes/handoff/G00-V.md) · `G00-V`
-- [Conformità · Generale](nodes/handoff/G00-Q.md) · `G00-Q`
-- [Supporto · Generale](nodes/handoff/G00-L.md) · `G00-L`
-- [Requisiti · Compressione](nodes/handoff/G10-R.md) · `G10-R`
-- [Disegno · Compressione](nodes/handoff/G10-D.md) · `G10-D`
-- [Calcolo · Compressione](nodes/handoff/G10-C.md) · `G10-C`
-- [Produzione · Compressione](nodes/handoff/G10-P.md) · `G10-P`
-- [V&V · Compressione](nodes/handoff/G10-V.md) · `G10-V`
-- [Conformità · Compressione](nodes/handoff/G10-Q.md) · `G10-Q`
-- [Supporto · Compressione](nodes/handoff/G10-L.md) · `G10-L`
-- [Requisiti · Distribuzione](nodes/handoff/G20-R.md) · `G20-R`
-- [Disegno · Distribuzione](nodes/handoff/G20-D.md) · `G20-D`
-- [Calcolo · Distribuzione](nodes/handoff/G20-C.md) · `G20-C`
-- [Produzione · Distribuzione](nodes/handoff/G20-P.md) · `G20-P`
-- [V&V · Distribuzione](nodes/handoff/G20-V.md) · `G20-V`
-- [Conformità · Distribuzione](nodes/handoff/G20-Q.md) · `G20-Q`
-- [Supporto · Distribuzione](nodes/handoff/G20-L.md) · `G20-L`
-- [Requisiti · Pressurizzazione](nodes/handoff/G30-R.md) · `G30-R`
-- [Disegno · Pressurizzazione](nodes/handoff/G30-D.md) · `G30-D`
-- [Calcolo · Pressurizzazione](nodes/handoff/G30-C.md) · `G30-C`
-- [Produzione · Pressurizzazione](nodes/handoff/G30-P.md) · `G30-P`
-- [V&V · Pressurizzazione](nodes/handoff/G30-V.md) · `G30-V`
-- [Conformità · Pressurizzazione](nodes/handoff/G30-Q.md) · `G30-Q`
-- [Supporto · Pressurizzazione](nodes/handoff/G30-L.md) · `G30-L`
-- [Requisiti · Riscaldamento](nodes/handoff/G40-R.md) · `G40-R`
-- [Disegno · Riscaldamento](nodes/handoff/G40-D.md) · `G40-D`
-- [Calcolo · Riscaldamento](nodes/handoff/G40-C.md) · `G40-C`
-- [Produzione · Riscaldamento](nodes/handoff/G40-P.md) · `G40-P`
-- [V&V · Riscaldamento](nodes/handoff/G40-V.md) · `G40-V`
-- [Conformità · Riscaldamento](nodes/handoff/G40-Q.md) · `G40-Q`
-- [Supporto · Riscaldamento](nodes/handoff/G40-L.md) · `G40-L`
-- [Requisiti · Raffreddamento](nodes/handoff/G50-R.md) · `G50-R`
-- [Disegno · Raffreddamento](nodes/handoff/G50-D.md) · `G50-D`
-- [Calcolo · Raffreddamento](nodes/handoff/G50-C.md) · `G50-C`
-- [Produzione · Raffreddamento](nodes/handoff/G50-P.md) · `G50-P`
-- [V&V · Raffreddamento](nodes/handoff/G50-V.md) · `G50-V`
-- [Conformità · Raffreddamento](nodes/handoff/G50-Q.md) · `G50-Q`
-- [Supporto · Raffreddamento](nodes/handoff/G50-L.md) · `G50-L`
-- [Requisiti · Regolazione della temperatura](nodes/handoff/G60-R.md) · `G60-R`
-- [Disegno · Regolazione della temperatura](nodes/handoff/G60-D.md) · `G60-D`
-- [Calcolo · Regolazione della temperatura](nodes/handoff/G60-C.md) · `G60-C`
-- [Produzione · Regolazione della temperatura](nodes/handoff/G60-P.md) · `G60-P`
-- [V&V · Regolazione della temperatura](nodes/handoff/G60-V.md) · `G60-V`
-- [Conformità · Regolazione della temperatura](nodes/handoff/G60-Q.md) · `G60-Q`
-- [Supporto · Regolazione della temperatura](nodes/handoff/G60-L.md) · `G60-L`
-- [Requisiti · Umidità e contaminanti](nodes/handoff/G70-R.md) · `G70-R`
-- [Disegno · Umidità e contaminanti](nodes/handoff/G70-D.md) · `G70-D`
-- [Calcolo · Umidità e contaminanti](nodes/handoff/G70-C.md) · `G70-C`
-- [Produzione · Umidità e contaminanti](nodes/handoff/G70-P.md) · `G70-P`
-- [V&V · Umidità e contaminanti](nodes/handoff/G70-V.md) · `G70-V`
-- [Conformità · Umidità e contaminanti](nodes/handoff/G70-Q.md) · `G70-Q`
-- [Supporto · Umidità e contaminanti](nodes/handoff/G70-L.md) · `G70-L`
-- [Requisiti · Refrigerante liquido o gassoso](nodes/handoff/G80-R.md) · `G80-R`
-- [Disegno · Refrigerante liquido o gassoso](nodes/handoff/G80-D.md) · `G80-D`
-- [Calcolo · Refrigerante liquido o gassoso](nodes/handoff/G80-C.md) · `G80-C`
-- [Produzione · Refrigerante liquido o gassoso](nodes/handoff/G80-P.md) · `G80-P`
-- [V&V · Refrigerante liquido o gassoso](nodes/handoff/G80-V.md) · `G80-V`
-- [Conformità · Refrigerante liquido o gassoso](nodes/handoff/G80-Q.md) · `G80-Q`
-- [Supporto · Refrigerante liquido o gassoso](nodes/handoff/G80-L.md) · `G80-L`
-- [Requisiti · ECS integrato](nodes/handoff/G90-R.md) · `G90-R`
-- [Disegno · ECS integrato](nodes/handoff/G90-D.md) · `G90-D`
-- [Calcolo · ECS integrato](nodes/handoff/G90-C.md) · `G90-C`
-- [Produzione · ECS integrato](nodes/handoff/G90-P.md) · `G90-P`
-- [V&V · ECS integrato](nodes/handoff/G90-V.md) · `G90-V`
-- [Conformità · ECS integrato](nodes/handoff/G90-Q.md) · `G90-Q`
-- [Supporto · ECS integrato](nodes/handoff/G90-L.md) · `G90-L`
+- [Requirements · General](nodes/handoff/G00-R.md) · `G00-R`
+- [Design · General](nodes/handoff/G00-D.md) · `G00-D`
+- [Analysis · General](nodes/handoff/G00-C.md) · `G00-C`
+- [Production · General](nodes/handoff/G00-P.md) · `G00-P`
+- [V&V · General](nodes/handoff/G00-V.md) · `G00-V`
+- [Compliance · General](nodes/handoff/G00-Q.md) · `G00-Q`
+- [Support · General](nodes/handoff/G00-L.md) · `G00-L`
+- [Requirements · Compression](nodes/handoff/G10-R.md) · `G10-R`
+- [Design · Compression](nodes/handoff/G10-D.md) · `G10-D`
+- [Analysis · Compression](nodes/handoff/G10-C.md) · `G10-C`
+- [Production · Compression](nodes/handoff/G10-P.md) · `G10-P`
+- [V&V · Compression](nodes/handoff/G10-V.md) · `G10-V`
+- [Compliance · Compression](nodes/handoff/G10-Q.md) · `G10-Q`
+- [Support · Compression](nodes/handoff/G10-L.md) · `G10-L`
+- [Requirements · Distribution](nodes/handoff/G20-R.md) · `G20-R`
+- [Design · Distribution](nodes/handoff/G20-D.md) · `G20-D`
+- [Analysis · Distribution](nodes/handoff/G20-C.md) · `G20-C`
+- [Production · Distribution](nodes/handoff/G20-P.md) · `G20-P`
+- [V&V · Distribution](nodes/handoff/G20-V.md) · `G20-V`
+- [Compliance · Distribution](nodes/handoff/G20-Q.md) · `G20-Q`
+- [Support · Distribution](nodes/handoff/G20-L.md) · `G20-L`
+- [Requirements · Pressurisation control](nodes/handoff/G30-R.md) · `G30-R`
+- [Design · Pressurisation control](nodes/handoff/G30-D.md) · `G30-D`
+- [Analysis · Pressurisation control](nodes/handoff/G30-C.md) · `G30-C`
+- [Production · Pressurisation control](nodes/handoff/G30-P.md) · `G30-P`
+- [V&V · Pressurisation control](nodes/handoff/G30-V.md) · `G30-V`
+- [Compliance · Pressurisation control](nodes/handoff/G30-Q.md) · `G30-Q`
+- [Support · Pressurisation control](nodes/handoff/G30-L.md) · `G30-L`
+- [Requirements · Heating](nodes/handoff/G40-R.md) · `G40-R`
+- [Design · Heating](nodes/handoff/G40-D.md) · `G40-D`
+- [Analysis · Heating](nodes/handoff/G40-C.md) · `G40-C`
+- [Production · Heating](nodes/handoff/G40-P.md) · `G40-P`
+- [V&V · Heating](nodes/handoff/G40-V.md) · `G40-V`
+- [Compliance · Heating](nodes/handoff/G40-Q.md) · `G40-Q`
+- [Support · Heating](nodes/handoff/G40-L.md) · `G40-L`
+- [Requirements · Cooling](nodes/handoff/G50-R.md) · `G50-R`
+- [Design · Cooling](nodes/handoff/G50-D.md) · `G50-D`
+- [Analysis · Cooling](nodes/handoff/G50-C.md) · `G50-C`
+- [Production · Cooling](nodes/handoff/G50-P.md) · `G50-P`
+- [V&V · Cooling](nodes/handoff/G50-V.md) · `G50-V`
+- [Compliance · Cooling](nodes/handoff/G50-Q.md) · `G50-Q`
+- [Support · Cooling](nodes/handoff/G50-L.md) · `G50-L`
+- [Requirements · Temperature control](nodes/handoff/G60-R.md) · `G60-R`
+- [Design · Temperature control](nodes/handoff/G60-D.md) · `G60-D`
+- [Analysis · Temperature control](nodes/handoff/G60-C.md) · `G60-C`
+- [Production · Temperature control](nodes/handoff/G60-P.md) · `G60-P`
+- [V&V · Temperature control](nodes/handoff/G60-V.md) · `G60-V`
+- [Compliance · Temperature control](nodes/handoff/G60-Q.md) · `G60-Q`
+- [Support · Temperature control](nodes/handoff/G60-L.md) · `G60-L`
+- [Requirements · Moisture and air contaminants](nodes/handoff/G70-R.md) · `G70-R`
+- [Design · Moisture and air contaminants](nodes/handoff/G70-D.md) · `G70-D`
+- [Analysis · Moisture and air contaminants](nodes/handoff/G70-C.md) · `G70-C`
+- [Production · Moisture and air contaminants](nodes/handoff/G70-P.md) · `G70-P`
+- [V&V · Moisture and air contaminants](nodes/handoff/G70-V.md) · `G70-V`
+- [Compliance · Moisture and air contaminants](nodes/handoff/G70-Q.md) · `G70-Q`
+- [Support · Moisture and air contaminants](nodes/handoff/G70-L.md) · `G70-L`
+- [Requirements · Liquid or gas coolant](nodes/handoff/G80-R.md) · `G80-R`
+- [Design · Liquid or gas coolant](nodes/handoff/G80-D.md) · `G80-D`
+- [Analysis · Liquid or gas coolant](nodes/handoff/G80-C.md) · `G80-C`
+- [Production · Liquid or gas coolant](nodes/handoff/G80-P.md) · `G80-P`
+- [V&V · Liquid or gas coolant](nodes/handoff/G80-V.md) · `G80-V`
+- [Compliance · Liquid or gas coolant](nodes/handoff/G80-Q.md) · `G80-Q`
+- [Support · Liquid or gas coolant](nodes/handoff/G80-L.md) · `G80-L`
+- [Requirements · Integrated ECS](nodes/handoff/G90-R.md) · `G90-R`
+- [Design · Integrated ECS](nodes/handoff/G90-D.md) · `G90-D`
+- [Analysis · Integrated ECS](nodes/handoff/G90-C.md) · `G90-C`
+- [Production · Integrated ECS](nodes/handoff/G90-P.md) · `G90-P`
+- [V&V · Integrated ECS](nodes/handoff/G90-V.md) · `G90-V`
+- [Compliance · Integrated ECS](nodes/handoff/G90-Q.md) · `G90-Q`
+- [Support · Integrated ECS](nodes/handoff/G90-L.md) · `G90-L`
 
 ### Plan · 10
 
-- [Descrizione generale ECS](nodes/plan/P0-00.md) · `P0-00`
-- [Compressore e controlli locali](nodes/plan/P0-10.md) · `P0-10`
-- [Distribuzione aria per zona](nodes/plan/P0-20.md) · `P0-20`
-- [Controllo della pressione cabina](nodes/plan/P0-30.md) · `P0-30`
-- [Fornitura di calore](nodes/plan/P0-40.md) · `P0-40`
-- [Pack di condizionamento](nodes/plan/P0-50.md) · `P0-50`
-- [Regolazione per zona](nodes/plan/P0-60.md) · `P0-60`
-- [Trattamento dell’aria](nodes/plan/P0-70.md) · `P0-70`
-- [Servizio refrigerante agli apparati](nodes/plan/P0-80.md) · `P0-80`
-- [Funzionamento coordinato ECS](nodes/plan/P0-90.md) · `P0-90`
+- [ECS overview](nodes/plan/P0-00.md) · `P0-00`
+- [Compressor and local controls](nodes/plan/P0-10.md) · `P0-10`
+- [Air distribution by zone](nodes/plan/P0-20.md) · `P0-20`
+- [Cabin pressure control](nodes/plan/P0-30.md) · `P0-30`
+- [Heat supply](nodes/plan/P0-40.md) · `P0-40`
+- [Air conditioning pack](nodes/plan/P0-50.md) · `P0-50`
+- [Zone temperature control](nodes/plan/P0-60.md) · `P0-60`
+- [Air treatment](nodes/plan/P0-70.md) · `P0-70`
+- [Coolant supply to equipment](nodes/plan/P0-80.md) · `P0-80`
+- [Coordinated ECS operation](nodes/plan/P0-90.md) · `P0-90`
 
 ### Test · 10
 
-- [Prova · Generale](nodes/test/T00.md) · `T00`
-- [Prova · Compressione](nodes/test/T10.md) · `T10`
-- [Prova · Distribuzione](nodes/test/T20.md) · `T20`
-- [Prova · Pressurizzazione](nodes/test/T30.md) · `T30`
-- [Prova · Riscaldamento](nodes/test/T40.md) · `T40`
-- [Prova · Raffreddamento](nodes/test/T50.md) · `T50`
-- [Prova · Regolazione della temperatura](nodes/test/T60.md) · `T60`
-- [Prova · Umidità e contaminanti](nodes/test/T70.md) · `T70`
-- [Prova · Refrigerante liquido o gassoso](nodes/test/T80.md) · `T80`
-- [Prova · ECS integrato](nodes/test/T90.md) · `T90`
+- [Test · General](nodes/test/T00.md) · `T00`
+- [Test · Compression](nodes/test/T10.md) · `T10`
+- [Test · Distribution](nodes/test/T20.md) · `T20`
+- [Test · Pressurisation control](nodes/test/T30.md) · `T30`
+- [Test · Heating](nodes/test/T40.md) · `T40`
+- [Test · Cooling](nodes/test/T50.md) · `T50`
+- [Test · Temperature control](nodes/test/T60.md) · `T60`
+- [Test · Moisture and air contaminants](nodes/test/T70.md) · `T70`
+- [Test · Liquid or gas coolant](nodes/test/T80.md) · `T80`
+- [Test · Integrated ECS](nodes/test/T90.md) · `T90`
 
 ### Report · 5
 
 - [Environmental Control](nodes/report/REPORT-ECS.md) · `REPORT-ECS`
-- [Staffa del pack](nodes/report/REPORT-AGES.md) · `REPORT-AGES`
-- [Schema e validazione CLDB](nodes/report/REPORT-CLDB.md) · `REPORT-CLDB`
-- [Una staffa scartata torna in valutazione](nodes/report/REPORT-X21.md) · `REPORT-X21`
-- [Quando una staffa torna in gioco](nodes/report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`
+- [Cooling pack bracket](nodes/report/REPORT-AGES.md) · `REPORT-AGES`
+- [CLDB schema and validation](nodes/report/REPORT-CLDB.md) · `REPORT-CLDB`
+- [Reassessing a rejected bracket](nodes/report/REPORT-X21.md) · `REPORT-X21`
+- [When to reconsider a bracket](nodes/report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`

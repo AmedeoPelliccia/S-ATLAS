@@ -1,33 +1,33 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../experiments/21-50-windows/derived/sweep.csv)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../experiments/21-50-windows/derived/sweep.csv)
 
-# 933 → 921 · Cambia la composizione del fronte
+# 933 → 921 · Change in Pareto front membership
 
 `AMPEL360/REVIEW-921`
 
-La 921 ha 29 dominatori in A. L’ultimo a uscire è la 933.
+In A, 29 layouts dominate 921. Layout 933 is the last of these to leave.
 
-### Due carichi vicini
+### Two closely spaced load factors
 
-| λ | Ammesse | Sul fronte | Staffa 933 | Staffa 921 |
+| λ | Feasible | On the front | Bracket 933 | Bracket 921 |
 | --- | --- | --- | --- | --- |
-| 1,146 | 40 | 5 | Sul fronte | Fuori dal fronte |
-| 1,147 | 39 | 5 | Fuori dal fronte | Sul fronte |
+| 1.146 | 40 | 5 | On the front | Off the front |
+| 1.147 | 39 | 5 | Off the front | On the front |
 
-La 921 sfugge a una ricerca limitata alla distanza di Hamming 2 dal fronte di A. Il confronto completo la recupera quando esce la 933.
+A search restricted to a Hamming distance of two or less from the front in A misses layout 921. The full comparison recovers it when layout 933 leaves the front.
 
-### Intervallo della 921
+### Interval for layout 921
 
-**Fronte di Pareto** · `(1,1464004915395756 ; 1,15]`. Dominatori in A: 29. L’ultima geometria dominante è la 933. Al limite inferiore è ancora ammissibile. La candidata entra nel fronte solo oltre quel valore. L’intervallo vale per λ da 1 a 1,15, con i vincoli di A. Gli estremi tra parentesi quadre sono inclusi.
+**Pareto interval** · `(1.1464004915395756, 1.15]`. Number of layouts that dominate this candidate in A · 29. Layout 933 is the last to dominate the candidate. It remains feasible at the lower bound. The candidate joins the front only above that bound. The interval applies to load factors λ from 1 to 1.15 under the constraints of A. Square brackets indicate inclusive bounds.
 
-Questo confronto illustra quando riaprire l’analisi. Non registra una decisione di prodotto.
+This comparison illustrates when to reopen the analysis. It records no product decision.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → riesamina → [Staffa 921 · G1](../layout/LAYOUT-921.md) · `LAYOUT-921`
-- Qui → confronta → [Staffa 933 · G1](../layout/LAYOUT-933.md) · `LAYOUT-933`
-- Qui → rimanda a → [Quando una staffa torna in gioco](../report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`
+- This node → reassesses → [Bracket 921 · G1](../layout/LAYOUT-921.md) · `LAYOUT-921`
+- This node → compares → [Bracket 933 · G1](../layout/LAYOUT-933.md) · `LAYOUT-933`
+- This node → refers to → [When to reconsider a bracket](../report/REPORT-WINDOWS.md) · `REPORT-WINDOWS`
 
-## In ingresso
+## Incoming relationships
 
-- [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) → illustra → Qui · `FAMILY-G1`
-- [Quando una staffa torna in gioco](../report/REPORT-WINDOWS.md) → documenta → Qui · `REPORT-WINDOWS`
+- [G1 · Cooling pack bracket](../family/FAMILY-G1.md) → illustrates → This node · `FAMILY-G1`
+- [When to reconsider a bracket](../report/REPORT-WINDOWS.md) → documents → This node · `REPORT-WINDOWS`

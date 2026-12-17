@@ -1,18 +1,18 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../docs/S-ATLAS_CLDB_v0.1.0.md)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../docs/S-ATLAS_CLDB_v0.1.0.md)
 
-# Schema e validazione CLDB
+# CLDB schema and validation
 
 `AMPEL360/REPORT-CLDB`
 
-Lo schema, le regole e i 50 controlli.
+The schema, rules and 50 checks.
 
-[Apri il documento integrale](../../../docs/S-ATLAS_CLDB_v0.1.0.md)
+[Open the full document](../../../docs/S-ATLAS_CLDB_v0.1.0.md)
 
-## In uscita
+## Outgoing relationships
 
-- Qui → illustra → [Modello SQLite](../doc/CLDB-SQL.md) · `CLDB-SQL`
+- This node → illustrates → [SQLite model](../doc/CLDB-SQL.md) · `CLDB-SQL`
 
-## In ingresso
+## Incoming relationships
 
-- [G1 · Staffa del pack di raffreddamento](../family/FAMILY-G1.md) → rimanda a → Qui · `FAMILY-G1`
-- [Rapporti tecnici](../doc/REPORTS.md) → include → Qui · `REPORTS`
+- [G1 · Cooling pack bracket](../family/FAMILY-G1.md) → refers to → This node · `FAMILY-G1`
+- [Technical reports](../doc/REPORTS.md) → includes → This node · `REPORTS`

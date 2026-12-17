@@ -1,4 +1,4 @@
-[AMPEL360 · Experimental Programme](../../README.md) · [Fonte](../../../demonstrators/x21/sources/catalog_CUSTOM.json)
+[AMPEL360 · Experimental Programme](../../README.md) · [Source](../../../demonstrators/x21/sources/catalog_CUSTOM.json)
 
 # SUP-L · CUSTOM
 
@@ -6,16 +6,16 @@
 
 cooling pack support
 
-Occorrenza `PACK-01-SUPPORT-B`, revisione `01`. Configurazione `STACK-L` all’interfaccia `CAB-ISO`.
+Occurrence `PACK-01-SUPPORT-B`, revision `01`. Configuration `STACK-L` at interface `CAB-ISO`.
 
-## In uscita
+## Outgoing relationships
 
-- Qui → appartiene a → [ASSY-2150-02 · CUSTOM](ASSY-2150-02.md) · `ASSY-2150-02`
-- Qui → trasferisce carichi a → [XBM-5300-02 · CUSTOM](XBM-5300-02.md) · `XBM-5300-02`
+- This node → is part of → [ASSY-2150-02 · CUSTOM](ASSY-2150-02.md) · `ASSY-2150-02`
+- This node → transfers loads to → [XBM-5300-02 · CUSTOM](XBM-5300-02.md) · `XBM-5300-02`
 
-## In ingresso
+## Incoming relationships
 
-- [Catalogo delle occorrenze · CUSTOM](SIM-CAT-B.md) → identifica → Qui · `SIM-CAT-B`
-- [Assieme superiore · CUSTOM](SIM-PLM-2150-B.md) → riguarda → Qui · `SIM-PLM-2150-B`
-- [STACK-L · Staffa 597](STACK-L.md) → include → Qui · `STACK-L`
-- [Destinatario dei carichi · CUSTOM](SIM-STRESS-2150-B.md) → riguarda → Qui · `SIM-STRESS-2150-B`
+- [Occurrence catalogue · CUSTOM](SIM-CAT-B.md) → identifies → This node · `SIM-CAT-B`
+- [Next higher assembly · CUSTOM](SIM-PLM-2150-B.md) → concerns → This node · `SIM-PLM-2150-B`
+- [STACK-L · Bracket 597](STACK-L.md) → includes → This node · `STACK-L`
+- [Load receiver · CUSTOM](SIM-STRESS-2150-B.md) → concerns → This node · `SIM-STRESS-2150-B`
