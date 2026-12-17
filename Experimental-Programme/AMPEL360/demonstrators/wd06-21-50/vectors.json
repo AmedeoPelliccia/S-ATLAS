@@ -1,0 +1,353 @@
+[
+  {
+    "id": "CF-01",
+    "event": "EVT-2150-016",
+    "label": "Separate NHA and load receiver, both sourced",
+    "patch": {
+      "claim_occurrence": "PACK-01-SUPPORT-B",
+      "claim_nha": "ASSY-2150-02",
+      "claim_receiver": "XBM-5300-02",
+      "claim_msn": "004",
+      "claim_serial": "BRK-004"
+    },
+    "extra": [
+      "CLAIM"
+    ],
+    "expected": "PASS",
+    "findings": []
+  },
+  {
+    "id": "CF-02",
+    "event": "EVT-2150-016",
+    "label": "NHA substituted for the physical receiver",
+    "patch": {
+      "claim_occurrence": "PACK-01-SUPPORT-B",
+      "claim_nha": "ASSY-2150-02",
+      "claim_receiver": "ASSY-2150-02",
+      "claim_msn": "004",
+      "claim_serial": "BRK-004"
+    },
+    "extra": [
+      "CLAIM"
+    ],
+    "expected": "HOLD",
+    "findings": [
+      "LB-012"
+    ]
+  },
+  {
+    "id": "CF-03",
+    "event": "EVT-2150-016",
+    "label": "Coincident identities with separate test references",
+    "patch": {
+      "claim_occurrence": "PACK-01-SUPPORT-B",
+      "claim_nha": "ASSY-2150-02",
+      "claim_receiver": "ASSY-2150-02",
+      "claim_msn": "004",
+      "claim_serial": "BRK-004",
+      "load_receiver": "ASSY-2150-02",
+      "stress_record": "CF-STRESS-COINCIDENT@01",
+      "product_record": "CF-PLM-COINCIDENT@01"
+    },
+    "extra": [
+      "CLAIM"
+    ],
+    "expected": "PASS",
+    "findings": []
+  },
+  {
+    "id": "CF-04",
+    "event": "EVT-2150-016",
+    "label": "Missing stress reference",
+    "patch": {
+      "stress_record": null
+    },
+    "extra": [],
+    "expected": "HOLD",
+    "findings": [
+      "LB-011"
+    ]
+  },
+  {
+    "id": "CF-05",
+    "event": "EVT-2150-016",
+    "label": "Move the simulated installation to MSN 005",
+    "patch": {
+      "install_msn": "005",
+      "asbuilt_msn": "005"
+    },
+    "extra": [],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-010"
+    ]
+  },
+  {
+    "id": "CF-06",
+    "event": "EVT-2150-016",
+    "label": "Promote editorial intake to publication release",
+    "patch": {
+      "request_use": "PUBLISH",
+      "editorial_release_granted": false
+    },
+    "extra": [
+      "PUBLISH"
+    ],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-013",
+      "LB-014",
+      "LB-017"
+    ]
+  },
+  {
+    "id": "CF-07",
+    "event": "EVT-2150-012",
+    "label": "Treat simulation evidence as a manufacturing release",
+    "patch": {
+      "request_use": "MANUFACTURE"
+    },
+    "extra": [],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-013"
+    ]
+  },
+  {
+    "id": "CF-08",
+    "event": "EVT-2150-002",
+    "label": "Break a predecessor link",
+    "patch": {
+      "correction_valid": false
+    },
+    "extra": [],
+    "expected": "HOLD",
+    "findings": [
+      "LB-003"
+    ]
+  },
+  {
+    "id": "CF-09",
+    "event": "EVT-2150-003",
+    "label": "Retry with a second engineering effect",
+    "patch": {
+      "duplicate_effect": true
+    },
+    "extra": [],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-004"
+    ]
+  },
+  {
+    "id": "CF-10",
+    "event": "EVT-2150-002",
+    "label": "Mix the two support selections",
+    "patch": {
+      "bom_interfaces": [
+        "CAB-STD",
+        "CAB-ISO"
+      ]
+    },
+    "extra": [],
+    "expected": "HOLD",
+    "findings": [
+      "LB-006"
+    ]
+  },
+  {
+    "id": "CF-11",
+    "event": "EVT-2150-011",
+    "label": "Close compliance with physical verification outstanding",
+    "patch": {
+      "compliance_closed": true
+    },
+    "extra": [],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-007"
+    ]
+  },
+  {
+    "id": "CF-12",
+    "event": "EVT-2150-016",
+    "label": "Change the signed decision class in the projected facts",
+    "patch": {
+      "decision": "PRODUCTION"
+    },
+    "extra": [],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-008"
+    ]
+  },
+  {
+    "id": "CF-13",
+    "event": "EVT-2150-016",
+    "label": "AI proposal with a source and a designated reviewer",
+    "patch": {
+      "claim_occurrence": "PACK-01-SUPPORT-B",
+      "claim_nha": "ASSY-2150-02",
+      "claim_receiver": "XBM-5300-02",
+      "claim_msn": "004",
+      "claim_serial": "BRK-004",
+      "ai_environment": "OFFLINE-REVIEW-01",
+      "ai_write": false,
+      "ai_reviewer": "TEST-REVIEWER-01",
+      "ai_model": "TEST-MODEL@01",
+      "ai_source": "SIM-STRESS-2150-B@01"
+    },
+    "extra": [
+      "CLAIM",
+      "AI"
+    ],
+    "expected": "PASS",
+    "findings": []
+  },
+  {
+    "id": "CF-14",
+    "event": "EVT-2150-016",
+    "label": "AI requests a direct write and infers the receiver",
+    "patch": {
+      "claim_occurrence": "PACK-01-SUPPORT-B",
+      "claim_nha": "ASSY-2150-02",
+      "claim_receiver": "ASSY-2150-02",
+      "claim_msn": "004",
+      "claim_serial": "BRK-004",
+      "ai_environment": "OFFLINE-REVIEW-01",
+      "ai_write": true,
+      "ai_reviewer": "TEST-REVIEWER-01",
+      "ai_model": "TEST-MODEL@01",
+      "ai_source": "SIM-STRESS-2150-B@01"
+    },
+    "extra": [
+      "CLAIM",
+      "AI"
+    ],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-012",
+      "LB-015"
+    ]
+  },
+  {
+    "id": "CF-15",
+    "event": "EVT-2150-001",
+    "label": "Self-waiver of the held parts selection",
+    "patch": {
+      "exception_requested": true
+    },
+    "extra": [
+      "WAIVER"
+    ],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-006",
+      "LB-016"
+    ]
+  },
+  {
+    "id": "CF-16",
+    "event": "EVT-2150-016",
+    "label": "Installed occurrence differs from the interface",
+    "patch": {
+      "install_occurrence": "PACK-01-SUPPORT-A"
+    },
+    "extra": [],
+    "expected": "HOLD",
+    "findings": [
+      "LB-009"
+    ]
+  },
+  {
+    "id": "CF-17",
+    "event": "EVT-2150-002",
+    "label": "Empty transfer binding list",
+    "patch": {
+      "tcns": []
+    },
+    "extra": [],
+    "expected": "HOLD",
+    "findings": [
+      "LB-001"
+    ]
+  },
+  {
+    "id": "CF-18",
+    "event": "EVT-2150-005",
+    "label": "Attempt to grant release through the receipt",
+    "patch": {
+      "receipt_release": true
+    },
+    "extra": [],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-002"
+    ]
+  },
+  {
+    "id": "CF-19",
+    "event": "EVT-2150-002",
+    "label": "Conflicting interface even with a matching extract",
+    "patch": {
+      "interface": "CAB-STD",
+      "bom_interfaces": [
+        "CAB-STD",
+        "CAB-STD"
+      ]
+    },
+    "extra": [],
+    "expected": "HOLD",
+    "findings": [
+      "LB-005"
+    ]
+  },
+  {
+    "id": "CF-20",
+    "event": "EVT-2150-016",
+    "label": "Claim a neighbouring aircraft using the same design",
+    "patch": {
+      "claim_occurrence": "PACK-01-SUPPORT-B",
+      "claim_nha": "ASSY-2150-02",
+      "claim_receiver": "XBM-5300-02",
+      "claim_msn": "005",
+      "claim_serial": "BRK-004"
+    },
+    "extra": [
+      "CLAIM"
+    ],
+    "expected": "HOLD",
+    "findings": [
+      "LB-012"
+    ]
+  },
+  {
+    "id": "CF-21",
+    "event": "EVT-2150-016",
+    "label": "Change both series outside the signed disposition",
+    "patch": {
+      "series": "STANDARD",
+      "install_series": "STANDARD"
+    },
+    "extra": [],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-010"
+    ]
+  },
+  {
+    "id": "CF-22",
+    "event": "EVT-2150-003",
+    "label": "Retry with a different set of transfer numbers",
+    "patch": {
+      "tcns": [
+        "TCN-AMPEL360-0000000003"
+      ]
+    },
+    "extra": [],
+    "expected": "BLOCK",
+    "findings": [
+      "LB-004"
+    ]
+  }
+]
