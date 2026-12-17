@@ -1,0 +1,31 @@
+{
+  "baseline": "PACK-REF-00",
+  "bracket_mass_g": 162.63107090312144,
+  "id": "STACK-I",
+  "layout_id": 682,
+  "modifications": [
+    {
+      "change": "bracket",
+      "from_id": "SIM-2150-BASE",
+      "layout": 682,
+      "mod": "MOD-2150-I1",
+      "order": 1,
+      "to_id": "SIM-2150-682"
+    },
+    {
+      "change": "support",
+      "from_id": "SUP-BASE",
+      "mod": "MOD-2150-I2",
+      "order": 2,
+      "requires": "MOD-2150-I1",
+      "to_id": "SUP-I"
+    }
+  ],
+  "part_number": "SIM-2150-682",
+  "revision": "01",
+  "support_c_Ns_m": 700.0,
+  "support_id": "SUP-I",
+  "support_k_N_m": 400000.0,
+  "support_revision": "01",
+  "topic": "21-50"
+}

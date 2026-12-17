@@ -1,0 +1,34 @@
+{
+  "id": "SIM-CAT-A",
+  "nodes": [
+    {
+      "id": "SUP-I",
+      "name": "cooling pack support",
+      "occurrence": "PACK-01-SUPPORT-A",
+      "revision": "01"
+    },
+    {
+      "id": "FRM-2150-01",
+      "name": "cooling pack mounting frame",
+      "occurrence": "PACK-01-FRAME-A",
+      "revision": "01"
+    }
+  ],
+  "owner": "CM",
+  "revision": "01",
+  "scope": {
+    "baseline": "PACK-REF-00",
+    "baseline_revision": "00",
+    "cabin": "CAB-STD",
+    "msns": [
+      "001",
+      "002",
+      "003"
+    ],
+    "series": "STD",
+    "stack": "STACK-I",
+    "stack_revision": "01",
+    "station": "PACK-01"
+  },
+  "status": "SIMULATED_ACCEPTED"
+}

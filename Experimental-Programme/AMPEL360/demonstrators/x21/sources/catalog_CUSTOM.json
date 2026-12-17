@@ -1,0 +1,39 @@
+{
+  "id": "SIM-CAT-B",
+  "nodes": [
+    {
+      "id": "SUP-L",
+      "name": "cooling pack support",
+      "occurrence": "PACK-01-SUPPORT-B",
+      "revision": "01"
+    },
+    {
+      "id": "ASSY-2150-02",
+      "name": "cooling pack installation assembly",
+      "occurrence": "PACK-01-INSTALL-B",
+      "revision": "01"
+    },
+    {
+      "id": "XBM-5300-02",
+      "name": "cabin floor crossbeam",
+      "occurrence": "FLOOR-01-XBEAM-B",
+      "revision": "01"
+    }
+  ],
+  "owner": "CM",
+  "revision": "01",
+  "scope": {
+    "baseline": "PACK-REF-00",
+    "baseline_revision": "00",
+    "cabin": "CAB-ISO",
+    "msns": [
+      "004",
+      "005"
+    ],
+    "series": "CUSTOM",
+    "stack": "STACK-L",
+    "stack_revision": "01",
+    "station": "PACK-01"
+  },
+  "status": "SIMULATED_ACCEPTED"
+}

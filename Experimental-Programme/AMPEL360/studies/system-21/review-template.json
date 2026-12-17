@@ -1,0 +1,70 @@
+{
+  "gap_id": "G50-V",
+  "status": "Da verificare su scambio reale",
+  "owner_role": "Responsabile pack ECS",
+  "date": null,
+  "inputs": {
+    "baseline": null,
+    "requirement_id": null,
+    "requirement_revision": null,
+    "source_tool_version": null,
+    "target_tool_version": null,
+    "exchange_profile": null,
+    "source_file_sha256": null,
+    "export_sha256": null,
+    "reimport_sha256": null
+  },
+  "criteria": {
+    "expected_fields": [],
+    "rules": [],
+    "units": [],
+    "tolerances": [],
+    "authority": null
+  },
+  "cases": [
+    {
+      "case": "positivo",
+      "expected_result": null,
+      "actual_result": null,
+      "evidence_ref": null
+    },
+    {
+      "case": "ID modificato",
+      "expected_result": null,
+      "actual_result": null,
+      "evidence_ref": null
+    },
+    {
+      "case": "condizioni mutate a ID invariato",
+      "expected_result": null,
+      "actual_result": null,
+      "evidence_ref": null
+    },
+    {
+      "case": "campo mancante",
+      "expected_result": null,
+      "actual_result": null,
+      "evidence_ref": null
+    },
+    {
+      "case": "controllo indipendente",
+      "expected_result": null,
+      "actual_result": null,
+      "evidence_ref": null
+    }
+  ],
+  "impact": {
+    "expected": [],
+    "detected": [],
+    "false_positives": [],
+    "false_negatives": []
+  },
+  "review": {
+    "root_cause": null,
+    "disposition": null,
+    "reviewer": null,
+    "signature_ref": null,
+    "decision_ref": null,
+    "reevaluation_trigger": null
+  }
+}

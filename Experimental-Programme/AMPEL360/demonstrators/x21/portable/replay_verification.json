@@ -1,0 +1,39 @@
+{
+  "archive": "S-ATLAS_X21_NHA_replay.zip",
+  "archive_sha256": "b0f4a7a1f787caa40194da57cd233e861a06a8f9e2f317615ed6aaaddfddbcee",
+  "authoritative_records_verified": 6,
+  "current_xml": 7,
+  "historical_xml": 3,
+  "jsonschema": "4.25.1",
+  "load_path_schemas_verified": 2,
+  "manifest_verified": 19,
+  "member_count": 20,
+  "python": "3.13.2",
+  "refuses_overwrite": true,
+  "result": "PASS",
+  "scope": "X21/0.2.0 portable XML replay. Evidence comparison with the saved XSD and applicability reports. No new validation of the engineering assumptions.",
+  "script": "replay_x21.py",
+  "script_sha256": "fdcf815f697e2400ddeb7d043b77caf62f7afffa36b50976169586ea19735872",
+  "second_build_identical_members": true,
+  "source_sha256": {
+    "sources/catalog_CUSTOM.json": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474",
+    "sources/catalog_STD.json": "c527448e386ca3e4774abe8870401c5cccc6ccc505f7d81e04ffad396dc6a6ac",
+    "sources/plm_CUSTOM.json": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf",
+    "sources/plm_STD.json": "4cde5a05effa817216c6b8ee073ab6c61507a06dd00953867e4d50ae554cd0ad",
+    "sources/stress_CUSTOM.json": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e",
+    "sources/stress_STD.json": "c72ef87504da9ccfb3f2bf609b02a053b084710744987ffc0bb9f212c6a234b1"
+  },
+  "traceable_decisions": 2,
+  "xml_sha256": {
+    "current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML": "666ab5f9e0cf325b8ca959c265374e5e0b01375ebfd17bead8b891a1d0451bba",
+    "current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML": "9e3c093767803ca90b1cbd69daf0afa71bd1aa8b8e133ac60007649e7ffbf90a",
+    "current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML": "ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98",
+    "current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML": "b02ef85d8af31e64dd6733a1ac79f0e924c4e5035475a6b302941ab6c6167cfe",
+    "current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML": "e0ca0c33c89cbc7536eec36862ec22dfe67f9cf9e28bb6a7a4ad8b27740f59c5",
+    "current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML": "f0254806bfda324b7f4c6e6ea4aeef026e158af068edf20984496074136f89e7",
+    "current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML": "bf2b6c09dd06f4f9bfca8fcf6109e935e55544a7691a8b1040a7ab4c8730d82b",
+    "history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML": "904934a97a820247f12da202a86b564664797fe003b20a79d1f4f62466bdac9e",
+    "history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML": "6ef5d0554767bbc54283ec9548ad3dd8dbbeb92515c6be83da0ad5d696682157",
+    "history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML": "42fbc2b6d0fe79b1a4e6ce6ce59506499970c9d40c6930d2adcb23f3eb5113bb"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "direct": true,
+  "id": "SIM-STRESS-2150-A",
+  "owner": "STRESS",
+  "purpose": "COOLING_PACK_SUPPORT_LOADS",
+  "relation": "TRANSFERS_LOAD_TO",
+  "revision": "01",
+  "scope": {
+    "baseline": "PACK-REF-00",
+    "baseline_revision": "00",
+    "cabin": "CAB-STD",
+    "msns": [
+      "001",
+      "002",
+      "003"
+    ],
+    "series": "STD",
+    "stack": "STACK-I",
+    "stack_revision": "01",
+    "station": "PACK-01"
+  },
+  "status": "SIMULATED_ACCEPTED",
+  "subject": {
+    "id": "SUP-I",
+    "occurrence": "PACK-01-SUPPORT-A",
+    "revision": "01"
+  },
+  "targets": [
+    {
+      "id": "FRM-2150-01",
+      "occurrence": "PACK-01-FRAME-A",
+      "revision": "01"
+    }
+  ]
+}

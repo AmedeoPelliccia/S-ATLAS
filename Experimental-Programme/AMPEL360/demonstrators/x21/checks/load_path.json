@@ -1,0 +1,155 @@
+{
+  "result": "PASS",
+  "rule": "SAT-X21-NHA-001",
+  "tests": [
+    {
+      "observed": "AS_EXPECTED",
+      "test": "STD relationship and text selection"
+    },
+    {
+      "observed": "AS_EXPECTED",
+      "test": "STD source bindings through request to actual XML"
+    },
+    {
+      "observed": "AS_EXPECTED",
+      "test": "CUSTOM relationship and text selection"
+    },
+    {
+      "observed": "AS_EXPECTED",
+      "test": "CUSTOM source bindings through request to actual XML"
+    },
+    {
+      "observed": "HOLD_SOURCE_SHAPE",
+      "test": "Missing stress_CUSTOM"
+    },
+    {
+      "observed": "HOLD_SOURCE_SHAPE",
+      "test": "Missing plm_CUSTOM"
+    },
+    {
+      "observed": "HOLD_SOURCE_SHAPE",
+      "test": "Missing catalog_CUSTOM"
+    },
+    {
+      "observed": "HOLD_SOURCE_SHAPE",
+      "test": "No receiver"
+    },
+    {
+      "observed": "HOLD_SOURCE_SHAPE",
+      "test": "Two first receivers"
+    },
+    {
+      "observed": "HOLD_SCOPE",
+      "test": "Another MSN"
+    },
+    {
+      "observed": "HOLD_SCOPE",
+      "test": "Wrong cabin"
+    },
+    {
+      "observed": "HOLD_SCOPE",
+      "test": "Different station"
+    },
+    {
+      "observed": "HOLD_SCOPE",
+      "test": "Stale baseline"
+    },
+    {
+      "observed": "HOLD_SCOPE",
+      "test": "Stale stack"
+    },
+    {
+      "observed": "HOLD_UNRESOLVED_OCCURRENCE",
+      "test": "Stale receiver revision"
+    },
+    {
+      "observed": "HOLD_UNRESOLVED_OCCURRENCE",
+      "test": "Unresolved instance"
+    },
+    {
+      "observed": "HOLD_DIFFERENT_SUPPORTS",
+      "test": "Wrong support instance"
+    },
+    {
+      "observed": "HOLD_SOURCE_SHAPE",
+      "test": "Unaccepted structural record"
+    },
+    {
+      "observed": "HOLD_SOURCE_SHAPE",
+      "test": "Indirect mechanical path"
+    },
+    {
+      "observed": "HOLD_STRESS",
+      "test": "PLM cannot assert mechanical receiver"
+    },
+    {
+      "observed": "HOLD_STRESS",
+      "test": "Reusing the hierarchy predicate"
+    },
+    {
+      "observed": "HOLD_DUPLICATE_OCCURRENCE",
+      "test": "Duplicate occurrence under second identity"
+    },
+    {
+      "observed": "HOLD_SELF_REFERENCE",
+      "test": "Receiver is the support itself"
+    },
+    {
+      "observed": "HOLD_AMBIGUOUS_TERM",
+      "test": "Unclear nomenclature"
+    },
+    {
+      "observed": "HOLD_UNSUPPORTED_TERM",
+      "test": "Forbidden receiver label primary structure"
+    },
+    {
+      "observed": "HOLD_UNSUPPORTED_TERM",
+      "test": "Forbidden receiver label secondary-structure"
+    },
+    {
+      "observed": "HOLD_UNSUPPORTED_TERM",
+      "test": "Forbidden receiver label nha"
+    },
+    {
+      "observed": "HOLD_UNSUPPORTED_TERM",
+      "test": "Forbidden receiver label next-higher assembly"
+    },
+    {
+      "observed": "AS_EXPECTED",
+      "test": "Same CUSTOM scope can select NHA if target really changes"
+    },
+    {
+      "observed": "AS_EXPECTED",
+      "test": "Shared item ID and revision across distinct occurrences do not license NHA"
+    },
+    {
+      "observed": "HOLD_SEMANTIC_MISMATCH",
+      "test": "Rehashed false NHA in a schema-valid request"
+    },
+    {
+      "observed": "HOLD_RELATION_REFERENCES",
+      "test": "Request drops stress reference"
+    },
+    {
+      "observed": "HOLD_MSNS",
+      "test": "Partial serial range in a new draft"
+    },
+    {
+      "observed": "HOLD_DRAFT_PARENTS",
+      "test": "Old failed assessment reused"
+    },
+    {
+      "observed": "AS_EXPECTED",
+      "test": "Held requests did not enter the journal"
+    },
+    {
+      "observed": "AS_EXPECTED",
+      "test": "CLDB projection resolves all serials and DM digests"
+    },
+    {
+      "observed": "AS_EXPECTED",
+      "test": "Missing receiver halts the full build even with renewed hashes and leaves no partial output"
+    }
+  ],
+  "tests_passed": 37
+}

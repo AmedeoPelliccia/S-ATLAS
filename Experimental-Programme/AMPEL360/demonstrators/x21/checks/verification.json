@@ -1,0 +1,45 @@
+{
+  "false_control_sha256": "e382b3955ef0d46d050fb80b940b560e9a45611391264cdfa4a91b67ac9e07d1",
+  "groups": {
+    "exchange": 50,
+    "relations": 37,
+    "xml_mutations": 15
+  },
+  "msn": 5,
+  "profile": "S-ATLAS/X21/0.2.0",
+  "readback": {
+    "CUSTOM": {
+      "expected": [
+        "The support transfers the cooling pack loads to the cabin floor crossbeam."
+      ],
+      "received": [
+        "The support transfers the cooling pack loads to the cabin floor crossbeam."
+      ],
+      "semantic_verdict": "ACCEPT"
+    },
+    "FALSE_NHA": {
+      "expected": [
+        "The support transfers the cooling pack loads to the cabin floor crossbeam."
+      ],
+      "received": [
+        "The support transfers the cooling pack loads to the next higher assembly (NHA)."
+      ],
+      "semantic_verdict": "REJECT"
+    },
+    "STD": {
+      "expected": [
+        "The cooling pack mounting frame is the next higher assembly (NHA) of the support.",
+        "The support transfers the cooling pack loads to the NHA."
+      ],
+      "received": [
+        "The cooling pack mounting frame is the next higher assembly (NHA) of the support.",
+        "The support transfers the cooling pack loads to the NHA."
+      ],
+      "semantic_verdict": "ACCEPT"
+    }
+  },
+  "result": "PASS",
+  "structural_evidence": "Saved Issue 6 reports matched by SHA-256. No XSD or BREX rerun in this command.",
+  "total": 102,
+  "xml_checked_by_hash": 10
+}

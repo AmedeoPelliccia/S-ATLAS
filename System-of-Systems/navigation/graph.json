@@ -1,0 +1,603 @@
+{
+  "namespace": "core",
+  "nodes": [
+    {
+      "id": "S-ATLAS",
+      "title": "S-ATLAS",
+      "sub": "Sustainable Aviation Top-Level Architecture Schema",
+      "summary": "Un’architettura indipendente dal programma per seguire le decisioni di ingegneria dalle fonti alle pubblicazioni e risalire da ogni affermazione alle sue prove.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/S-ATLAS"
+    },
+    {
+      "id": "THREAD",
+      "title": "Filo digitale",
+      "sub": "Tracciabilità nelle due direzioni",
+      "summary": "Una modifica si segue verso gli effetti. Un’affermazione si segue all’indietro verso la fonte.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/THREAD"
+    },
+    {
+      "id": "IDENTITY",
+      "title": "Identità e configurazione",
+      "sub": "Oggetto, revisione e applicabilità",
+      "summary": "La storia del sistema collega le configurazioni ratificate. La storia delle valutazioni conserva anche le alternative scartate.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/IDENTITY"
+    },
+    {
+      "id": "SSOT",
+      "title": "Fonti autorevoli",
+      "sub": "Single Source of Truth",
+      "summary": "Per ogni fatto occorre poter indicare la fonte responsabile e la sua revisione.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/SSOT"
+    },
+    {
+      "id": "REQ",
+      "title": "Requisito",
+      "sub": "Esigenza e criterio di verifica",
+      "summary": "Una soglia ha significato se sono definiti unità, condizione di misura e ambito.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/REQ"
+    },
+    {
+      "id": "DESIGN",
+      "title": "Definizione del prodotto",
+      "sub": "Geometria, funzioni e interfacce",
+      "summary": "Il modello di progetto identifica componenti, occorrenze installate e relazioni di assemblaggio.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/DESIGN"
+    },
+    {
+      "id": "ANALYSIS",
+      "title": "Calcolo",
+      "sub": "Modello, ipotesi e risposta fisica",
+      "summary": "La risposta dipende dalla definizione del candidato e dal contesto fisico.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/ANALYSIS"
+    },
+    {
+      "id": "PRODUCTION",
+      "title": "Produzione",
+      "sub": "Dalla definizione all’articolo",
+      "summary": "Il record di produzione identifica cosa è stato effettivamente costruito e sottoposto a prova.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/PRODUCTION"
+    },
+    {
+      "id": "VV",
+      "title": "Verifica e validazione",
+      "sub": "Criterio, metodo e risultato",
+      "summary": "Per ripetere una verifica occorrono il requisito, il modello o l’articolo, le condizioni, le misure e l’esito.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/VV"
+    },
+    {
+      "id": "EVIDENCE",
+      "title": "Evidenze",
+      "sub": "Provenienza e limiti di validità",
+      "summary": "Ogni conclusione deve indicare quali prove la sostengono, per quali configurazioni e con quale incertezza.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/EVIDENCE"
+    },
+    {
+      "id": "COMPLIANCE",
+      "title": "Conformità",
+      "sub": "Evidenza e responsabilità",
+      "summary": "Il dossier di conformità collega le prescrizioni applicabili alle dimostrazioni e alle disposizioni autorizzate.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/COMPLIANCE"
+    },
+    {
+      "id": "DECISION",
+      "title": "Decisione autorizzata",
+      "sub": "Disposizione e transizione",
+      "summary": "Soltanto l’autorità competente può ratificare una configurazione o autorizzare il rilascio.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/DECISION"
+    },
+    {
+      "id": "PUB",
+      "title": "Pubblicazioni e formazione",
+      "sub": "Dal fatto tecnico al contenuto",
+      "summary": "Una frase tecnica deve restare riconducibile alla configurazione, all’evidenza e al destinatario per cui è valida.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/PUB"
+    },
+    {
+      "id": "CONTRACT",
+      "title": "Contratto di scambio",
+      "sub": "Dati, significato e criteri",
+      "summary": "Fonte e destinatario concordano quali identità, unità, condizioni e relazioni devono essere preservate.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/CONTRACT"
+    },
+    {
+      "id": "AGES",
+      "title": "AGES",
+      "sub": "Artificial General Evolutive System",
+      "summary": "L’esperienza ingegneristica può restare utile anche dopo che una decisione ha perso validità.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/AGES"
+    },
+    {
+      "id": "CLDB",
+      "title": "CLDB",
+      "sub": "Common Latent Database",
+      "summary": "Un indice ricostruibile collega alternative, risposte, criteri, confronti e motivi dello scarto.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/CLDB"
+    },
+    {
+      "id": "REVIEW",
+      "title": "Riattivazione",
+      "sub": "Il cambiamento che giustifica un riesame",
+      "summary": "Un’alternativa può tornare rilevante se cambia una soglia, la fisica o anche soltanto un concorrente.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/REVIEW"
+    },
+    {
+      "id": "S1000D",
+      "title": "S1000D",
+      "sub": "Profilo per le pubblicazioni tecniche",
+      "summary": "La modularità permette di identificare le unità informative, riutilizzarle e controllarne l’applicabilità.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/S1000D"
+    },
+    {
+      "id": "SNS",
+      "title": "SNS",
+      "sub": "Standard Numbering System",
+      "summary": "L’SNS offre una classificazione di sistemi e funzioni. L’installazione richiede un’identità separata.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/SNS"
+    },
+    {
+      "id": "DMC",
+      "title": "Data Module Code",
+      "sub": "Identità del Data Module",
+      "summary": "Il DMC identifica un modulo informativo S1000D. La revisione e la lingua selezionano una sua istanza.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/DMC"
+    },
+    {
+      "id": "CSDB",
+      "title": "CSDB",
+      "sub": "Common Source Data Base",
+      "summary": "La CSDB governa i moduli e gli altri oggetti editoriali, con versioni, riferimenti e applicabilità.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/CSDB"
+    },
+    {
+      "id": "SUSTAIN",
+      "title": "Sostenibilità",
+      "sub": "Benefici misurati sul ciclo di vita",
+      "summary": "Un’informazione recuperata può cambiare una scelta. Il beneficio va dimostrato rispetto a un riferimento comparabile.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/SUSTAIN"
+    },
+    {
+      "id": "PROFILE",
+      "title": "Profilo di programma",
+      "sub": "Separazione fra architettura e applicazione",
+      "summary": "Ogni implementazione porta i propri identificativi, strumenti, standard, regole, responsabilità e dati.",
+      "type": "core",
+      "source": "navigation/core.json",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/PROFILE"
+    },
+    {
+      "id": "GUIDE",
+      "title": "System of Systems",
+      "type": "doc",
+      "source": "readme.md",
+      "article": true,
+      "summary": "Documento di riferimento · Inglese",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/GUIDE"
+    },
+    {
+      "id": "GLOSSARY",
+      "title": "Glossario",
+      "type": "doc",
+      "source": "docs/GLOSSARY.md",
+      "article": true,
+      "summary": "Documento di riferimento · Inglese",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/GLOSSARY"
+    },
+    {
+      "id": "ARCHITECTURE",
+      "title": "Architettura di riferimento",
+      "type": "doc",
+      "source": "docs/ARCHITECTURE.md",
+      "article": true,
+      "summary": "Documento di riferimento · Inglese",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/ARCHITECTURE"
+    },
+    {
+      "id": "ONTOLOGY",
+      "title": "Ontologia evolutiva",
+      "type": "doc",
+      "source": "docs/AGES_Evolution_Ontology.md",
+      "article": true,
+      "summary": "Documento di riferimento · Inglese",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/ONTOLOGY"
+    },
+    {
+      "id": "INTERFACE",
+      "title": "Contratto di navigazione",
+      "type": "doc",
+      "source": "navigation/CONTRACT.md",
+      "article": true,
+      "summary": "Documento di riferimento · Inglese",
+      "sns": "",
+      "msns": [],
+      "space": "core",
+      "uri": "core/INTERFACE"
+    }
+  ],
+  "edges": [
+    {
+      "source": "core/S-ATLAS",
+      "predicate": "collega",
+      "target": "core/THREAD"
+    },
+    {
+      "source": "core/S-ATLAS",
+      "predicate": "conserva esperienza",
+      "target": "core/AGES"
+    },
+    {
+      "source": "core/S-ATLAS",
+      "predicate": "definisce scambi",
+      "target": "core/CONTRACT"
+    },
+    {
+      "source": "core/PROFILE",
+      "predicate": "applica",
+      "target": "core/S-ATLAS"
+    },
+    {
+      "source": "core/SSOT",
+      "predicate": "fornisce i fatti",
+      "target": "core/S-ATLAS"
+    },
+    {
+      "source": "core/SUSTAIN",
+      "predicate": "misura gli esiti",
+      "target": "core/S-ATLAS"
+    },
+    {
+      "source": "core/THREAD",
+      "predicate": "parte dal requisito",
+      "target": "core/REQ"
+    },
+    {
+      "source": "core/THREAD",
+      "predicate": "raggiunge",
+      "target": "core/PUB"
+    },
+    {
+      "source": "core/THREAD",
+      "predicate": "mantiene",
+      "target": "core/IDENTITY"
+    },
+    {
+      "source": "core/SSOT",
+      "predicate": "governa",
+      "target": "core/REQ"
+    },
+    {
+      "source": "core/SSOT",
+      "predicate": "identifica",
+      "target": "core/DESIGN"
+    },
+    {
+      "source": "core/REQ",
+      "predicate": "orienta",
+      "target": "core/DESIGN"
+    },
+    {
+      "source": "core/DESIGN",
+      "predicate": "alimenta",
+      "target": "core/ANALYSIS"
+    },
+    {
+      "source": "core/DESIGN",
+      "predicate": "specifica",
+      "target": "core/PRODUCTION"
+    },
+    {
+      "source": "core/PRODUCTION",
+      "predicate": "fornisce l’articolo",
+      "target": "core/VV"
+    },
+    {
+      "source": "core/REQ",
+      "predicate": "definisce il criterio",
+      "target": "core/VV"
+    },
+    {
+      "source": "core/ANALYSIS",
+      "predicate": "fornisce risposte",
+      "target": "core/VV"
+    },
+    {
+      "source": "core/VV",
+      "predicate": "documenta",
+      "target": "core/EVIDENCE"
+    },
+    {
+      "source": "core/EVIDENCE",
+      "predicate": "sostiene",
+      "target": "core/COMPLIANCE"
+    },
+    {
+      "source": "core/COMPLIANCE",
+      "predicate": "sottopone a revisione",
+      "target": "core/DECISION"
+    },
+    {
+      "source": "core/DECISION",
+      "predicate": "attiva il riesame",
+      "target": "core/PUB"
+    },
+    {
+      "source": "core/DECISION",
+      "predicate": "registra la transizione",
+      "target": "core/IDENTITY"
+    },
+    {
+      "source": "core/IDENTITY",
+      "predicate": "preserva la storia",
+      "target": "core/AGES"
+    },
+    {
+      "source": "core/AGES",
+      "predicate": "consulta",
+      "target": "core/CLDB"
+    },
+    {
+      "source": "core/CLDB",
+      "predicate": "riapre il confronto",
+      "target": "core/REVIEW"
+    },
+    {
+      "source": "core/REVIEW",
+      "predicate": "propone",
+      "target": "core/DECISION"
+    },
+    {
+      "source": "core/EVIDENCE",
+      "predicate": "è indicizzata in",
+      "target": "core/CLDB"
+    },
+    {
+      "source": "core/ANALYSIS",
+      "predicate": "rende tracciabile",
+      "target": "core/CLDB"
+    },
+    {
+      "source": "core/CONTRACT",
+      "predicate": "richiede",
+      "target": "core/EVIDENCE"
+    },
+    {
+      "source": "core/CONTRACT",
+      "predicate": "verifica",
+      "target": "core/THREAD"
+    },
+    {
+      "source": "core/PROFILE",
+      "predicate": "specializza",
+      "target": "core/CONTRACT"
+    },
+    {
+      "source": "core/PUB",
+      "predicate": "può adottare",
+      "target": "core/S1000D"
+    },
+    {
+      "source": "core/S1000D",
+      "predicate": "classifica",
+      "target": "core/SNS"
+    },
+    {
+      "source": "core/S1000D",
+      "predicate": "identifica i moduli",
+      "target": "core/DMC"
+    },
+    {
+      "source": "core/S1000D",
+      "predicate": "organizza i contenuti",
+      "target": "core/CSDB"
+    },
+    {
+      "source": "core/DMC",
+      "predicate": "identifica nella",
+      "target": "core/CSDB"
+    },
+    {
+      "source": "core/SNS",
+      "predicate": "contribuisce al codice",
+      "target": "core/DMC"
+    },
+    {
+      "source": "core/DECISION",
+      "predicate": "richiede confronto",
+      "target": "core/SUSTAIN"
+    },
+    {
+      "source": "core/PROFILE",
+      "predicate": "designa le fonti",
+      "target": "core/SSOT"
+    },
+    {
+      "source": "core/GUIDE",
+      "predicate": "descrive",
+      "target": "core/S-ATLAS"
+    },
+    {
+      "source": "core/GLOSSARY",
+      "predicate": "descrive",
+      "target": "core/S-ATLAS"
+    },
+    {
+      "source": "core/ARCHITECTURE",
+      "predicate": "descrive",
+      "target": "core/THREAD"
+    },
+    {
+      "source": "core/ONTOLOGY",
+      "predicate": "descrive",
+      "target": "core/AGES"
+    },
+    {
+      "source": "core/INTERFACE",
+      "predicate": "descrive",
+      "target": "core/CONTRACT"
+    }
+  ],
+  "routes": [
+    {
+      "space": "core",
+      "title": "Dal requisito alla pubblicazione",
+      "path": [
+        "REQ",
+        "DESIGN",
+        "ANALYSIS",
+        "VV",
+        "EVIDENCE",
+        "COMPLIANCE",
+        "DECISION",
+        "PUB",
+        "S1000D",
+        "DMC"
+      ]
+    },
+    {
+      "space": "core",
+      "title": "Dall’esperienza al riesame",
+      "path": [
+        "AGES",
+        "CLDB",
+        "REVIEW",
+        "DECISION",
+        "IDENTITY"
+      ]
+    },
+    {
+      "space": "core",
+      "title": "Dall’articolo alle evidenze",
+      "path": [
+        "DESIGN",
+        "PRODUCTION",
+        "VV",
+        "EVIDENCE",
+        "CLDB"
+      ]
+    }
+  ]
+}

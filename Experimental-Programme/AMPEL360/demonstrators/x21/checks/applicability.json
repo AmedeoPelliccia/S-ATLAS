@@ -1,0 +1,132 @@
+{
+  "added_msn": [
+    "004",
+    "005"
+  ],
+  "applicability_by_msn": {
+    "001": {
+      "cabinConfig": "CAB-STD",
+      "descriptive_dmc": [
+        "AMPEL360-A-21-20-0000-00A-042A-A",
+        "AMPEL360-A-21-50-0100-00A-040A-A",
+        "AMPEL360-A-21-90-0000-00A-042A-A"
+      ],
+      "load_path_mode": "NHA",
+      "load_receiver": "cooling pack mounting frame",
+      "mountCode": "SUP-I",
+      "part_number": "SIM-2150-682",
+      "series": "STD"
+    },
+    "002": {
+      "cabinConfig": "CAB-STD",
+      "descriptive_dmc": [
+        "AMPEL360-A-21-20-0000-00A-042A-A",
+        "AMPEL360-A-21-50-0100-00A-040A-A",
+        "AMPEL360-A-21-90-0000-00A-042A-A"
+      ],
+      "load_path_mode": "NHA",
+      "load_receiver": "cooling pack mounting frame",
+      "mountCode": "SUP-I",
+      "part_number": "SIM-2150-682",
+      "series": "STD"
+    },
+    "003": {
+      "cabinConfig": "CAB-STD",
+      "descriptive_dmc": [
+        "AMPEL360-A-21-20-0000-00A-042A-A",
+        "AMPEL360-A-21-50-0100-00A-040A-A",
+        "AMPEL360-A-21-90-0000-00A-042A-A"
+      ],
+      "load_path_mode": "NHA",
+      "load_receiver": "cooling pack mounting frame",
+      "mountCode": "SUP-I",
+      "part_number": "SIM-2150-682",
+      "series": "STD"
+    },
+    "004": {
+      "cabinConfig": "CAB-ISO",
+      "descriptive_dmc": [
+        "AMPEL360-A-21-20-0000-00A-042A-A",
+        "AMPEL360-B-21-50-0100-00A-040A-A",
+        "AMPEL360-B-21-90-0000-00A-042A-A"
+      ],
+      "load_path_mode": "NAMED_RECEIVER",
+      "load_receiver": "cabin floor crossbeam",
+      "mountCode": "SUP-L",
+      "part_number": "SIM-2150-597",
+      "series": "CUSTOM"
+    },
+    "005": {
+      "cabinConfig": "CAB-ISO",
+      "descriptive_dmc": [
+        "AMPEL360-A-21-20-0000-00A-042A-A",
+        "AMPEL360-B-21-50-0100-00A-040A-A",
+        "AMPEL360-B-21-90-0000-00A-042A-A"
+      ],
+      "load_path_mode": "NAMED_RECEIVER",
+      "load_receiver": "cabin floor crossbeam",
+      "mountCode": "SUP-L",
+      "part_number": "SIM-2150-597",
+      "series": "CUSTOM"
+    }
+  },
+  "baseline_xml_preserved": 8,
+  "cross_series_leaks": 0,
+  "current_xml": 7,
+  "external_brex_reference_only": "S1000D-H-04-10-0301-00A-022A-D",
+  "history_xml": 3,
+  "pct_000-01": [
+    "001",
+    "002",
+    "003"
+  ],
+  "pct_000-02": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "profile": "X21 0.2.0 simulation, unverified drafts only",
+  "result": "PASS",
+  "revised_21_50": {
+    "CUSTOM": {
+      "dmc": "AMPEL360-B-21-50-0100-00A-040A-A",
+      "from": "000-01",
+      "mode": "NAMED_RECEIVER",
+      "receiver": "cabin floor crossbeam",
+      "sentences": [
+        "The support transfers the cooling pack loads to the cabin floor crossbeam."
+      ],
+      "to": "000-02"
+    },
+    "STD": {
+      "dmc": "AMPEL360-A-21-50-0100-00A-040A-A",
+      "from": "000-01",
+      "mode": "NHA",
+      "receiver": "cooling pack mounting frame",
+      "sentences": [
+        "The cooling pack mounting frame is the next higher assembly (NHA) of the support.",
+        "The support transfers the cooling pack loads to the NHA."
+      ],
+      "to": "000-02"
+    }
+  },
+  "sha256": {
+    "current/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML": "666ab5f9e0cf325b8ca959c265374e5e0b01375ebfd17bead8b891a1d0451bba",
+    "current/DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML": "9e3c093767803ca90b1cbd69daf0afa71bd1aa8b8e133ac60007649e7ffbf90a",
+    "current/DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML": "ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98",
+    "current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML": "b02ef85d8af31e64dd6733a1ac79f0e924c4e5035475a6b302941ab6c6167cfe",
+    "current/DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML": "e0ca0c33c89cbc7536eec36862ec22dfe67f9cf9e28bb6a7a4ad8b27740f59c5",
+    "current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML": "f0254806bfda324b7f4c6e6ea4aeef026e158af068edf20984496074136f89e7",
+    "current/DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML": "bf2b6c09dd06f4f9bfca8fcf6109e935e55544a7691a8b1040a7ab4c8730d82b",
+    "history/DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-01_EN-US.XML": "904934a97a820247f12da202a86b564664797fe003b20a79d1f4f62466bdac9e",
+    "history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML": "6ef5d0554767bbc54283ec9548ad3dd8dbbeb92515c6be83da0ad5d696682157",
+    "history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML": "42fbc2b6d0fe79b1a4e6ce6ce59506499970c9d40c6930d2adcb23f3eb5113bb"
+  },
+  "unchanged_msn": [
+    "001",
+    "002",
+    "003"
+  ]
+}

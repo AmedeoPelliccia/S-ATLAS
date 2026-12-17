@@ -1,0 +1,27 @@
+{
+  "choice": "STACK-L",
+  "digest_set": {
+    "baseline": "6223de3b6df80e17cf194d82c77352d739965d7c864c7cf79bdeee0ca9fc58a0",
+    "cabin_CUSTOM": "d6e270ce995b744d61db79e9c4c7aeca21c4dc65448625d18e761e369b409e79",
+    "catalog_CUSTOM": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474",
+    "comfort_requirement": "548871d4c40ff922496d016c9efb2b5bc30344d31dccd0d858cc55051cef784b",
+    "dynamics": "32bf56bc47e395aea47cc406bf7af7aff7a7002795b6f84e91e278a00ff777ce",
+    "plm_CUSTOM": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf",
+    "stack_I": "f7633d7adefa67e49155620229f55d8551941c7482b39847c91b4d5b70c73744",
+    "stack_L": "7617f19ea1f1b1605e96b968c3ead32266a9a4b2052a7aacc9d2a8ee0d3271c1",
+    "static": "6f3525e0eea754128f8fd9f4dec7eadb684dc0bbcbbd1542b0d9a7635c9bdc99",
+    "stress_CUSTOM": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+  },
+  "id": "SIM-CM-CUSTOM",
+  "issuer": "SIMULATED_CONFIGURATION_AUTHORITY",
+  "msns": [
+    "004",
+    "005"
+  ],
+  "publish": false,
+  "purpose": "AUTHORISE_DRAFT_ONLY",
+  "rejected": [],
+  "revision": "02",
+  "scope": "CUSTOM",
+  "simulation": true
+}

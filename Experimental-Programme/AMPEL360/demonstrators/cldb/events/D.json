@@ -1,0 +1,27 @@
+{
+  "change": {
+    "applicability": "G1-family-only",
+    "exclude": [
+      597
+    ],
+    "load_factor": 1,
+    "model_revision": "G1",
+    "new_revision": "G1-D",
+    "old_revision": "G1-A",
+    "parent": "A",
+    "scenario": "D",
+    "scope": "21-50/G1",
+    "stress_MPa": 140,
+    "tip_mm": 0.55,
+    "units": {
+      "access": "count",
+      "cost": "index",
+      "factor": "ratio",
+      "loads": "N",
+      "mass": "g",
+      "stress": "MPa",
+      "tip": "mm"
+    }
+  },
+  "message_id": "G1-delivery-D"
+}

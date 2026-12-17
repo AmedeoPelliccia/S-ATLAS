@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/descript.xsd">
+  <identAndStatusSection>
+    <dmAddress>
+      <dmIdent>
+        <dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="21" subSystemCode="5" subSubSystemCode="0" assyCode="0100" disassyCode="00" disassyCodeVariant="A" infoCode="040" infoCodeVariant="A" itemLocationCode="A" />
+        <language languageIsoCode="en" countryIsoCode="US" />
+        <issueInfo issueNumber="000" inWork="01" />
+      </dmIdent>
+      <dmAddressItems>
+        <issueDate year="2026" month="12" day="16" />
+        <dmTitle>
+          <techName>Cooling pack support</techName>
+          <infoName>Description</infoName>
+        </dmTitle>
+      </dmAddressItems>
+    </dmAddress>
+    <dmStatus issueType="new">
+      <security securityClassification="01" />
+      <responsiblePartnerCompany enterpriseCode="ZZZZZ">
+        <enterpriseName>S-ATLAS simulation</enterpriseName>
+      </responsiblePartnerCompany>
+      <originator enterpriseCode="ZZZZZ">
+        <enterpriseName>S-ATLAS simulation</enterpriseName>
+      </originator>
+      <applicCrossRefTableRef>
+        <dmRef>
+          <dmRefIdent>
+            <dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" />
+          </dmRefIdent>
+        </dmRef>
+      </applicCrossRefTableRef>
+      <applic>
+        <displayText>
+          <simplePara>STD / SUP-I / CAB-STD</simplePara>
+        </displayText>
+        <evaluate andOr="and">
+          <assert applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValues="STD" />
+          <assert applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValues="SUP-I" />
+          <assert applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValues="CAB-STD" />
+        </evaluate>
+      </applic>
+      <brexDmRef>
+        <dmRef>
+          <dmRefIdent>
+            <dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" />
+          </dmRefIdent>
+        </dmRef>
+      </brexDmRef>
+      <qualityAssurance>
+        <unverified />
+      </qualityAssurance>
+    </dmStatus>
+  </identAndStatusSection>
+  <content>
+    <description>
+      <levelledPara>
+        <title>Support assembly</title>
+        <para>The cooling pack has bracket SIM-2150-682 and support SUP-I.</para>
+        <para>The bracket has 5 diagonal ribs in five bays.</para>
+        <para>The support transmits the pack loads to the supporting structure.</para>
+      </levelledPara>
+      <levelledPara>
+        <title>Applicable interface</title>
+        <para>The support connects the pack to the structure at interface CAB-STD.</para>
+        <para>This combination applies to the STD configuration.</para>
+      </levelledPara>
+    </description>
+  </content>
+</dmodule>

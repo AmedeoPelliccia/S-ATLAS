@@ -1,0 +1,74 @@
+{
+  "false_nha": {
+    "file": "DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+    "scope": "Well-formed XML. XSD and BREX checks run separately.",
+    "semantic_audit": "REJECTED",
+    "sentence": "The support transfers the cooling pack loads to the next higher assembly (NHA).",
+    "sha256": "e382b3955ef0d46d050fb80b940b560e9a45611391264cdfa4a91b67ac9e07d1"
+  },
+  "mutations_blocked": [
+    {
+      "rejected_by": "CUSTOM false NHA attribution",
+      "test": "CUSTOM false NHA attribution"
+    },
+    {
+      "rejected_by": "CUSTOM false NHA attribution",
+      "test": "CUSTOM unexplained acronym"
+    },
+    {
+      "rejected_by": "CUSTOM incorrect load-path wording",
+      "test": "CUSTOM incorrect receiver"
+    },
+    {
+      "rejected_by": "CUSTOM unsupported structural classification",
+      "test": "CUSTOM unsupported classification"
+    },
+    {
+      "rejected_by": "STD incorrect load-path wording",
+      "test": "STD receiver imported from CUSTOM"
+    },
+    {
+      "rejected_by": "STD incorrect load-path wording",
+      "test": "STD wrong parent assembly"
+    },
+    {
+      "rejected_by": "STD unsupported structural classification",
+      "test": "STD unsupported classification"
+    },
+    {
+      "rejected_by": "STD incorrect load-path wording",
+      "test": "STD stale generic wording"
+    },
+    {
+      "rejected_by": "CUSTOM unexpected 21-50 revision delta",
+      "test": "Out-of-scope change to bracket"
+    },
+    {
+      "rejected_by": "STD unexpected 21-50 revision delta",
+      "test": "Effectivity broadened"
+    },
+    {
+      "rejected_by": "AMPEL360-B-21-50-0100-00A-040A-A quality",
+      "test": "Unexpected QA status"
+    },
+    {
+      "rejected_by": "AMPEL360-B-21-50-0100-00A-040A-A issue",
+      "test": "Stale work version"
+    },
+    {
+      "rejected_by": "Baseline bytes changed in history AMPEL360-A-21-50-0100-00A-040A-A",
+      "test": "Archived support altered"
+    },
+    {
+      "rejected_by": "Baseline bytes changed in history AMPEL360-A-00-00-0000-00A-00PA-D",
+      "test": "Archived PCT altered"
+    },
+    {
+      "rejected_by": "Expected a baseline-relative reference to AMPEL360-B-21-50-0100-00A-040A-A in content/refs",
+      "test": "Wrong 21-90 reference"
+    }
+  ],
+  "profile": "X21 0.2.0 XML mutations",
+  "result": "PASS",
+  "tests_passed": 15
+}

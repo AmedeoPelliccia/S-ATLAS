@@ -1,0 +1,69 @@
+{
+  "payload": {
+    "scope_id": "21-50/G1",
+    "scenario": "B",
+    "proposal_id": "0f6fdada1cdf7a5cdb1c32a376fb9d6a5c92ce1a4a200f2852275fd57c61f96b",
+    "reviewer_role": "ECS_REVIEW",
+    "state": "PROPOSED",
+    "write_back": 0,
+    "parent": "A",
+    "delta": {
+      "tip_mm": [
+        0.55,
+        0.65
+      ]
+    },
+    "event_key": "9d7af3c408582f0e5748f4842cd42bb97dc15f2eb9069122d068675e1a253638",
+    "new_revision": "G1-B",
+    "old_revision": "G1-A",
+    "rationale": "Front gained 1, lost 0. Review required.",
+    "sources": {
+      "evaluator": "f52eb0dcb6ea72b96339c5c50037bb6363fdc010d615ebb4b55030c8c24d7606",
+      "model": "0305cb28b8680f0c47dad3cbe4aa70015cb943a3365ddeb7e1868a838016f042",
+      "plan": "635f3e58d91b98f1c17c3d578ab81d09404f7540c5d6310415eee9818bd5a39b",
+      "policy": "a8bdb5c4d9cb3d835c4158db9fc0d8e463a5adeccfa1d87a0b250751241f6b99",
+      "schema": "bcf508f4ebc9260b74194f4985f624952f6679ff29c83335755541d654c69610",
+      "solver": "e584f8f4128656b92f1aa9a31c066dee21056d7da171f926af63cf5bc4aa3df0"
+    },
+    "subjects": [
+      {
+        "candidate_id": 341,
+        "reason": "REACTIVATED",
+        "previous_front_dominators": [],
+        "before": {
+          "verdict": "reject",
+          "reasons": [
+            "displacement"
+          ],
+          "measures": {
+            "access": 0,
+            "cost": 199.15969322129996,
+            "mass": 154.2871016727679,
+            "stress": 103.0459499461102,
+            "tip": 0.5557893940883639
+          },
+          "digest": "119a7a88c7a68b0159952445bea21fe1bb11ec0a55f53ce37d73331afa6f04da",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        },
+        "after": {
+          "verdict": "pareto",
+          "reasons": [],
+          "measures": {
+            "access": 0,
+            "cost": 199.15969322129996,
+            "mass": 154.2871016727679,
+            "stress": 103.0459499461102,
+            "tip": 0.5557893940883639
+          },
+          "digest": "119a7a88c7a68b0159952445bea21fe1bb11ec0a55f53ce37d73331afa6f04da",
+          "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+          "rule_id": "99abb8ddd118d251b040ca79f92863ef891e85a08377de3c75599e0d6f77bfdd",
+          "pop": "fc62683cb885804aa761521dac50ca182266277dfd9a25d937c70969d3e37362"
+        }
+      }
+    ]
+  },
+  "sha256": "c5a19cf2b1de3074af2e45afc2892582a8a75e702a667b77e673198abe567974"
+}

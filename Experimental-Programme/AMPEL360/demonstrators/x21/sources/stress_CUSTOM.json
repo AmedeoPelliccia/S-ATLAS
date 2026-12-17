@@ -1,0 +1,34 @@
+{
+  "direct": true,
+  "id": "SIM-STRESS-2150-B",
+  "owner": "STRESS",
+  "purpose": "COOLING_PACK_SUPPORT_LOADS",
+  "relation": "TRANSFERS_LOAD_TO",
+  "revision": "01",
+  "scope": {
+    "baseline": "PACK-REF-00",
+    "baseline_revision": "00",
+    "cabin": "CAB-ISO",
+    "msns": [
+      "004",
+      "005"
+    ],
+    "series": "CUSTOM",
+    "stack": "STACK-L",
+    "stack_revision": "01",
+    "station": "PACK-01"
+  },
+  "status": "SIMULATED_ACCEPTED",
+  "subject": {
+    "id": "SUP-L",
+    "occurrence": "PACK-01-SUPPORT-B",
+    "revision": "01"
+  },
+  "targets": [
+    {
+      "id": "XBM-5300-02",
+      "occurrence": "FLOOR-01-XBEAM-B",
+      "revision": "01"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "validation": "PASS",
+  "protocol": "CLDB-0.1.0 / AGES-21-50-001",
+  "tests_passed": 50,
+  "checks": [
+    "01 / archive subset has expected checksums",
+    "02 / separate planar solver vs original responses and verdicts",
+    "03 / exactly two solves for three scenarios",
+    "04 / no overwrite of a previous build",
+    "05 / A and B share physics, A and C share criteria",
+    "06 / 1,024 layouts, 2,048 responses, 3,072 assessments",
+    "07 / all per-ID verdicts, reasons and ordered fronts match the frozen archive",
+    "08 / six recovered designs and all prior front witnesses match both proposals",
+    "09 / C flags 19 losses of support in addition to five entrants",
+    "10 / 869 has 11 dominators on front A and 21 among all feasible candidates",
+    "11 / proposal only and no configuration or authority records",
+    "12 / repeat execution of same message does not mutate any table",
+    "13 / clean rebuild matches packaged logical snapshot",
+    "14 / equivalent numeric notation replays the original event",
+    "15 / new delivery ID cannot duplicate a proposal",
+    "16 / delivery ID collision",
+    "17 / scope -> OUT_OF_SCOPE",
+    "18 / applicability -> APPLICABILITY",
+    "19 / units -> UNIT_MISMATCH",
+    "20 / old_revision -> STALE_PARENT",
+    "21 / load_factor -> OUTSIDE_DELEGATION",
+    "22 / model_revision -> UNKNOWN_MODEL",
+    "23 / exclude -> POPULATION",
+    "24 / stress_MPa -> OUTSIDE_DELEGATION",
+    "25 / access denied to an undelegated actor",
+    "26 / incomplete event",
+    "27 / ambiguous JSON and unreadable events are held",
+    "28 / failed gates have left no partial evaluations",
+    "29 / unregistered modulus change blocks stale reuse",
+    "30 / missing source blocks reassessment",
+    "31 / simultaneous duplicate D deliveries",
+    "32 / D removes 597 and recovers 405 with no solve",
+    "33 / E raises a proposal even with no feasible candidate or entrant",
+    "34 / F records NO_ACTION when the original front is unchanged",
+    "35 / repeated scan creates no further work",
+    "36 / no extra physics or release records in D E F",
+    "37 / objective ties do not dominate",
+    "38 / read-only interface refuses writes",
+    "39 / immutable assessments",
+    "40 / immutable responses",
+    "41 / external authority evidence mandatory",
+    "42 / cross-context response is rejected by foreign key",
+    "43 / incorrect activation reason blocked",
+    "44 / AGES writer cannot register an authority",
+    "45 / AGES writer cannot insert transitions",
+    "46 / tampered cached quantity blocked before reassessment",
+    "47 / event missing its delivery cannot be replayed as complete",
+    "48 / failed solve rolls back all derived records except the hold reason",
+    "49 / retry after hold recovers exactly once",
+    "50 / original frozen database still identical"
+  ],
+  "archive_files_checked": [
+    "frame.py",
+    "model.json",
+    "plan.json",
+    "proposal_B.json",
+    "proposal_C.json",
+    "results/response_1b52d1a96f.jsonl",
+    "results/response_9d7e95fc7c.jsonl",
+    "results/study.json",
+    "results/verdict_A.jsonl",
+    "results/verdict_B.jsonl",
+    "results/verdict_C.jsonl"
+  ],
+  "comparison": {
+    "scenarios": {
+      "A": {
+        "feasible": 107,
+        "front": [
+          597,
+          357,
+          345,
+          342,
+          661,
+          421,
+          598,
+          361,
+          346,
+          677,
+          662,
+          425,
+          602,
+          362,
+          681,
+          666,
+          618,
+          426,
+          682
+        ]
+      },
+      "B": {
+        "feasible": 108,
+        "front": [
+          341,
+          597,
+          357,
+          345,
+          342,
+          661,
+          421,
+          598,
+          361,
+          346,
+          677,
+          662,
+          425,
+          602,
+          362,
+          681,
+          666,
+          618,
+          426,
+          682
+        ]
+      },
+      "C": {
+        "feasible": 38,
+        "front": [
+          869,
+          921,
+          918,
+          937,
+          922
+        ]
+      }
+    },
+    "max_abs_error": {
+      "mass": 2.842170943040401e-14,
+      "cost": 5.684341886080802e-14,
+      "access": 0.0,
+      "tip": 8.313350008393172e-13,
+      "stress": 1.0584244591882452e-10
+    },
+    "abs_tolerance": {
+      "mass": 1e-09,
+      "cost": 1e-09,
+      "access": 0,
+      "tip": 1e-08,
+      "stress": 1e-06
+    },
+    "physical_responses": 2048,
+    "verdicts": 3072
+  },
+  "base": {
+    "scenarios": [
+      {
+        "scope_id": "21-50/G1",
+        "scenario": "A",
+        "execution": "SOLVE",
+        "outcome": "REFERENCE",
+        "assessed": 1024,
+        "feasible": 107,
+        "front": 19,
+        "dominated": 88,
+        "rejected": 917
+      },
+      {
+        "scope_id": "21-50/G1",
+        "scenario": "B",
+        "execution": "REUSE",
+        "outcome": "PROPOSED",
+        "assessed": 1024,
+        "feasible": 108,
+        "front": 20,
+        "dominated": 88,
+        "rejected": 916
+      },
+      {
+        "scope_id": "21-50/G1",
+        "scenario": "C",
+        "execution": "SOLVE",
+        "outcome": "PROPOSED",
+        "assessed": 1024,
+        "feasible": 38,
+        "front": 5,
+        "dominated": 33,
+        "rejected": 986
+      }
+    ],
+    "review": [
+      {
+        "scenario": "B",
+        "reason": "REACTIVATED",
+        "n": 1
+      },
+      {
+        "scenario": "C",
+        "reason": "LOST_SUPPORT",
+        "n": 19
+      },
+      {
+        "scenario": "C",
+        "reason": "REACTIVATED",
+        "n": 5
+      }
+    ],
+    "counts": {
+      "candidate": 1024,
+      "physical_context": 2,
+      "assessment_rule": 2,
+      "population": 1,
+      "response": 2048,
+      "assessment": 3072,
+      "dominance": 7672,
+      "proposal": 2,
+      "disposition_ref": 0,
+      "transition_ref": 0,
+      "gate_log": 0
+    }
+  },
+  "results": {
+    "A": {
+      "lightest": 597,
+      "mass_g": 155.68898968383712,
+      "tip_mm": 0.5487423596267672,
+      "front": [
+        597,
+        357,
+        345,
+        342,
+        661,
+        421,
+        598,
+        361,
+        346,
+        677,
+        662,
+        425,
+        602,
+        362,
+        681,
+        666,
+        618,
+        426,
+        682
+      ]
+    },
+    "B": {
+      "lightest": 341,
+      "mass_g": 154.2871016727679,
+      "tip_mm": 0.5557893940883639,
+      "front": [
+        341,
+        597,
+        357,
+        345,
+        342,
+        661,
+        421,
+        598,
+        361,
+        346,
+        677,
+        662,
+        425,
+        602,
+        362,
+        681,
+        666,
+        618,
+        426,
+        682
+      ]
+    },
+    "C": {
+      "lightest": 869,
+      "mass_g": 159.31755483326384,
+      "tip_mm": 0.5493995865349909,
+      "front": [
+        869,
+        921,
+        918,
+        937,
+        922
+      ]
+    }
+  },
+  "additional_scenarios": [
+    {
+      "scope_id": "21-50/G1",
+      "scenario": "D",
+      "execution": "REUSE",
+      "outcome": "PROPOSED",
+      "assessed": 1023,
+      "feasible": 106,
+      "front": 19,
+      "dominated": 87,
+      "rejected": 917
+    },
+    {
+      "scope_id": "21-50/G1",
+      "scenario": "E",
+      "execution": "REUSE",
+      "outcome": "PROPOSED",
+      "assessed": 1024,
+      "feasible": 0,
+      "front": 0,
+      "dominated": 0,
+      "rejected": 1024
+    },
+    {
+      "scope_id": "21-50/G1",
+      "scenario": "F",
+      "execution": "REUSE",
+      "outcome": "NO_ACTION",
+      "assessed": 1024,
+      "feasible": 107,
+      "front": 19,
+      "dominated": 88,
+      "rejected": 917
+    }
+  ],
+  "logical_digest": "48c8b38be097c8b6df2558fb4e90c00b710f19a57b2a661eb02fced70263db01"
+}

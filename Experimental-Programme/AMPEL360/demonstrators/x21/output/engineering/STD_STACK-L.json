@@ -1,0 +1,304 @@
+{
+  "context_sha256": "d19f05df53d712140f7e98f8426eec1d16d8eceab2790ba3330a5f4322b0a55d",
+  "failed_points": 16,
+  "force_rms_N": 5.0,
+  "governing_hz": 54,
+  "governing_point": "OP-54",
+  "interface_id": "CAB-STD",
+  "interface_revision": "01",
+  "layout_id": 597,
+  "limit_m_s2": 0.25,
+  "margin_m_s2": -0.13812316944739395,
+  "metric": "unweighted_acceleration_rms_m_s2",
+  "model_id": "VIB-2DOF-21-50",
+  "model_revision": "01",
+  "points": [
+    {
+      "accel_rms_m_s2": 0.2419206492449333,
+      "frequency_hz": 45,
+      "margin_m_s2": -0.016112714169426667,
+      "point_id": "OP-45",
+      "relative_residual": 1.25607396694702e-16,
+      "upper_m_s2": 0.26611271416942667,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.249405825243554,
+      "frequency_hz": 46,
+      "margin_m_s2": -0.024346407767909417,
+      "point_id": "OP-46",
+      "relative_residual": 4.4408920985006264e-17,
+      "upper_m_s2": 0.2743464077679094,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.25904688025300443,
+      "frequency_hz": 47,
+      "margin_m_s2": -0.03495156827830492,
+      "point_id": "OP-47",
+      "relative_residual": 1.831026719408895e-16,
+      "upper_m_s2": 0.2849515682783049,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.27085507951479193,
+      "frequency_hz": 48,
+      "margin_m_s2": -0.04794058746627117,
+      "point_id": "OP-48",
+      "relative_residual": 4.4408920985006264e-17,
+      "upper_m_s2": 0.29794058746627117,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.28474315656166205,
+      "frequency_hz": 49,
+      "margin_m_s2": -0.06321747221782825,
+      "point_id": "OP-49",
+      "relative_residual": 1.7763568394002506e-16,
+      "upper_m_s2": 0.31321747221782825,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.3003843774121927,
+      "frequency_hz": 50,
+      "margin_m_s2": -0.08042281515341199,
+      "point_id": "OP-50",
+      "relative_residual": 1.831026719408895e-16,
+      "upper_m_s2": 0.330422815153412,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.31699170747537614,
+      "frequency_hz": 51,
+      "margin_m_s2": -0.09869087822291378,
+      "point_id": "OP-51",
+      "relative_residual": 1.3322676295501878e-16,
+      "upper_m_s2": 0.3486908782229138,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.33303530895168054,
+      "frequency_hz": 52,
+      "margin_m_s2": -0.11633883984684862,
+      "point_id": "OP-52",
+      "relative_residual": 2.51214793389404e-16,
+      "upper_m_s2": 0.3663388398468486,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.3460434704764128,
+      "frequency_hz": 53,
+      "margin_m_s2": -0.13064781752405413,
+      "point_id": "OP-53",
+      "relative_residual": 4.4408920985006264e-17,
+      "upper_m_s2": 0.38064781752405413,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.3528392449521763,
+      "frequency_hz": 54,
+      "margin_m_s2": -0.13812316944739395,
+      "point_id": "OP-54",
+      "relative_residual": 1.7763568394002506e-16,
+      "upper_m_s2": 0.38812316944739395,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.35057757665487155,
+      "frequency_hz": 55,
+      "margin_m_s2": -0.13563533432035874,
+      "point_id": "OP-55",
+      "relative_residual": 1.831026719408895e-16,
+      "upper_m_s2": 0.38563533432035874,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.3382753723301722,
+      "frequency_hz": 56,
+      "margin_m_s2": -0.12210290956318942,
+      "point_id": "OP-56",
+      "relative_residual": 2.51214793389404e-16,
+      "upper_m_s2": 0.3721029095631894,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.3175642739888515,
+      "frequency_hz": 57,
+      "margin_m_s2": -0.09932070138773669,
+      "point_id": "OP-57",
+      "relative_residual": 1.9860273225978186e-16,
+      "upper_m_s2": 0.3493207013877367,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.2918136700413196,
+      "frequency_hz": 58,
+      "margin_m_s2": -0.07099503704545157,
+      "point_id": "OP-58",
+      "relative_residual": 2.51214793389404e-16,
+      "upper_m_s2": 0.32099503704545157,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.2644783528252454,
+      "frequency_hz": 59,
+      "margin_m_s2": -0.04092618810776999,
+      "point_id": "OP-59",
+      "relative_residual": 1.7763568394002506e-16,
+      "upper_m_s2": 0.29092618810777,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.23802851912345013,
+      "frequency_hz": 60,
+      "margin_m_s2": -0.01183137103579518,
+      "point_id": "OP-60",
+      "relative_residual": 2.51214793389404e-16,
+      "upper_m_s2": 0.2618313710357952,
+      "verdict": "FAIL"
+    },
+    {
+      "accel_rms_m_s2": 0.21378818069506234,
+      "frequency_hz": 61,
+      "margin_m_s2": 0.014833001235431409,
+      "point_id": "OP-61",
+      "relative_residual": 3.66205343881779e-16,
+      "upper_m_s2": 0.2351669987645686,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.19224091382377925,
+      "frequency_hz": 62,
+      "margin_m_s2": 0.038534994793842814,
+      "point_id": "OP-62",
+      "relative_residual": 1.7763568394002506e-16,
+      "upper_m_s2": 0.21146500520615719,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.17338899992164317,
+      "frequency_hz": 63,
+      "margin_m_s2": 0.05927210008619249,
+      "point_id": "OP-63",
+      "relative_residual": 2.8435583831733386e-16,
+      "upper_m_s2": 0.1907278999138075,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.15700947316285654,
+      "frequency_hz": 64,
+      "margin_m_s2": 0.0772895795208578,
+      "point_id": "OP-64",
+      "relative_residual": 2.51214793389404e-16,
+      "upper_m_s2": 0.1727104204791422,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.14280113679798648,
+      "frequency_hz": 65,
+      "margin_m_s2": 0.09291874952221485,
+      "point_id": "OP-65",
+      "relative_residual": 1.25607396694702e-16,
+      "upper_m_s2": 0.15708125047778515,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.13045776226906317,
+      "frequency_hz": 66,
+      "margin_m_s2": 0.1064964615040305,
+      "point_id": "OP-66",
+      "relative_residual": 1.25607396694702e-16,
+      "upper_m_s2": 0.1435035384959695,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.11969957003849847,
+      "frequency_hz": 67,
+      "margin_m_s2": 0.11833047295765167,
+      "point_id": "OP-67",
+      "relative_residual": 2.0947646133377082e-16,
+      "upper_m_s2": 0.13166952704234833,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.11028352871417504,
+      "frequency_hz": 68,
+      "margin_m_s2": 0.12868811841440744,
+      "point_id": "OP-68",
+      "relative_residual": 1.1102230246251565e-16,
+      "upper_m_s2": 0.12131188158559256,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.1020038434189412,
+      "frequency_hz": 69,
+      "margin_m_s2": 0.13779577223916467,
+      "point_id": "OP-69",
+      "relative_residual": 3.5596458096434965e-16,
+      "upper_m_s2": 0.11220422776083533,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.09468843616926502,
+      "frequency_hz": 70,
+      "margin_m_s2": 0.14584272021380845,
+      "point_id": "OP-70",
+      "relative_residual": 3.66205343881779e-16,
+      "upper_m_s2": 0.10415727978619153,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.08819419886858967,
+      "frequency_hz": 71,
+      "margin_m_s2": 0.15298638124455136,
+      "point_id": "OP-71",
+      "relative_residual": 1.8971499361070187e-16,
+      "upper_m_s2": 0.09701361875544864,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.08240225802786463,
+      "frequency_hz": 72,
+      "margin_m_s2": 0.1593575161693489,
+      "point_id": "OP-72",
+      "relative_residual": 1.7901808365247238e-16,
+      "upper_m_s2": 0.0906424838306511,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.07721373846204616,
+      "frequency_hz": 73,
+      "margin_m_s2": 0.1650648876917492,
+      "point_id": "OP-73",
+      "relative_residual": 1.7901808365247238e-16,
+      "upper_m_s2": 0.08493511230825078,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.07254616306673192,
+      "frequency_hz": 74,
+      "margin_m_s2": 0.17019922062659487,
+      "point_id": "OP-74",
+      "relative_residual": 1.25607396694702e-16,
+      "upper_m_s2": 0.07980077937340511,
+      "verdict": "PASS"
+    },
+    {
+      "accel_rms_m_s2": 0.06833047352763241,
+      "frequency_hz": 75,
+      "margin_m_s2": 0.17483647911960434,
+      "point_id": "OP-75",
+      "relative_residual": 1.9860273225978186e-16,
+      "upper_m_s2": 0.07516352088039566,
+      "verdict": "PASS"
+    }
+  ],
+  "requirement_id": "REQ-COMF-21-50-001",
+  "requirement_revision": "01",
+  "requirement_sha256": "2fe82c2b61480ea02fa2ac283aebf16f9790d67e5fdbcc1314eb730044a5cceb",
+  "sensor": "FLOOR-P01-Z",
+  "stack_id": "STACK-L",
+  "stack_revision": "01",
+  "verdict": "FAIL",
+  "worst_upper_m_s2": 0.38812316944739395
+}

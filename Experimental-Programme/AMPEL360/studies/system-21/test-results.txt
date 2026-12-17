@@ -1,0 +1,14 @@
+21-00 | G00-P | design_rev | coerente OK | alterato RESPINTO | assente RESPINTO
+21-10 | G10-C | flow_basis | coerente OK | alterato RESPINTO | assente RESPINTO
+21-20 | G20-P | outlet_id | coerente OK | alterato RESPINTO | assente RESPINTO
+21-30 | G30-V | pressure_kind | coerente OK | alterato RESPINTO | assente RESPINTO
+21-40 | G40-C | power_role | coerente OK | alterato RESPINTO | assente RESPINTO
+21-50 | G50-V | condition_id | coerente OK | alterato RESPINTO | assente RESPINTO
+21-60 | G60-D | channel_id | coerente OK | alterato RESPINTO | assente RESPINTO
+21-70 | G70-L | interval_basis | coerente OK | alterato RESPINTO | assente RESPINTO
+21-80 | G80-P | circuit_id | coerente OK | alterato RESPINTO | assente RESPINTO
+21-90 | G90-V | software_image | coerente OK | alterato RESPINTO | assente RESPINTO
+21-50 | riesame = EV-50, INT-90, P0-50, P0-90, RUN-50
+Invariati = P0-20
+OK | 10 SNS | 70 passaggi censiti | 30 controlli di record + 1 caso di propagazione
+Solo dati sintetici e regole locali. Nessuna validazione fisica, normativa o di interoperabilità.

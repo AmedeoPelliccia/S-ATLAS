@@ -1,0 +1,100 @@
+{
+  "cldb_sha256": "7e9f526dbc0866cf5f1a722b15fd9a7af23fdd9ab202ffdce91ea2da76287c0b",
+  "context": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da",
+  "id": "STATIC-G1-A",
+  "records": {
+    "597": {
+      "assessment": {
+        "bits": "1010101001",
+        "idx": 597,
+        "reasons": [],
+        "requirement": "dc187d404174299b7d1c7d2da6005dd2b600c374a633447185da515b8d30bfa4",
+        "response": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da:1010101001",
+        "scenario": "A",
+        "status": "pareto"
+      },
+      "cldb_anchor": {
+        "candidate_id": 597,
+        "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+        "design_key": "G1-1010101001",
+        "digest": "45359da55a03c28422b8b9685fe5eefafeae3e6d8834525ddf3009c50d8030bf",
+        "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+        "scenario": "A",
+        "scope_id": "21-50/G1",
+        "verdict": "pareto"
+      },
+      "evidence": {
+        "bits": "1010101001",
+        "hash": "b33bc9a889704a96b5e70428c57e0c7e9328bf35ec45f29bbb270190f5600bae",
+        "idx": 597,
+        "key": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da:1010101001",
+        "spec": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da",
+        "values": {
+          "access": 0.0,
+          "cost": 193.57092042849493,
+          "mass": 155.68898968383712,
+          "residual": 8.394059458147442e-12,
+          "s1": 95.40346575575666,
+          "s2": 54.947061955770245,
+          "s3": 65.95632105370771,
+          "stress": 95.40346575575666,
+          "tip": 0.5487423596267665,
+          "u1": 0.5487423596267665,
+          "u2": 0.31191826752122054,
+          "u3": 0.3917681999550503
+        }
+      }
+    },
+    "682": {
+      "assessment": {
+        "bits": "0101010101",
+        "idx": 682,
+        "reasons": [],
+        "requirement": "dc187d404174299b7d1c7d2da6005dd2b600c374a633447185da515b8d30bfa4",
+        "response": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da:0101010101",
+        "scenario": "A",
+        "status": "pareto"
+      },
+      "cldb_anchor": {
+        "candidate_id": 682,
+        "ctx": "ff8a5f11eece36caf4271ba2ab37037e3ebf9f2cd325e2011553a8732a8a82ef",
+        "design_key": "G1-0101010101",
+        "digest": "f65f64d95a4614b0d41b0a7fe8b9d22ceb773f968318f8098e90c742450b991b",
+        "rule_id": "69f949fee5cffcffefb83aaad59443bb7c291752978ff9776f5b7dfee2e4e12b",
+        "scenario": "A",
+        "scope_id": "21-50/G1",
+        "verdict": "pareto"
+      },
+      "evidence": {
+        "bits": "0101010101",
+        "hash": "292301e88c1bee29ff254fa5b68dafcd5a2a55df233c811a611e3386fbafb3e4",
+        "idx": 682,
+        "key": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da:0101010101",
+        "spec": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da",
+        "values": {
+          "access": 0.0,
+          "cost": 139.58327322102974,
+          "mass": 162.63107090312144,
+          "residual": 8.806803558491598e-12,
+          "s1": 90.50462411443458,
+          "s2": 55.950204832393084,
+          "s3": 68.02798536925195,
+          "stress": 90.50462411443458,
+          "tip": 0.5332191242312643,
+          "u1": 0.5332191242312643,
+          "u2": 0.29483912581451244,
+          "u3": 0.37442467168499816
+        }
+      }
+    }
+  },
+  "response_path": "results/response_1b52d1a96f.jsonl",
+  "revision": "01",
+  "rule": {
+    "load_factor": 1,
+    "stress_MPa": 140,
+    "tip_mm": 0.55
+  },
+  "source_study": "d6dd85ecfaf447ce660654307e918118ad9bf614d012b511047163ba172315f9",
+  "verdict_path": "results/verdict_A.jsonl"
+}

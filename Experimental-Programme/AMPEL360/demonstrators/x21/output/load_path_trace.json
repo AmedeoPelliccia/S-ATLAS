@@ -1,0 +1,143 @@
+{
+  "records": [
+    {
+      "assessment": "X21-003",
+      "bindings": [
+        {
+          "ref": "sources/catalog_STD.json",
+          "revision": "01",
+          "sha256": "c527448e386ca3e4774abe8870401c5cccc6ccc505f7d81e04ffad396dc6a6ac"
+        },
+        {
+          "ref": "sources/plm_STD.json",
+          "revision": "01",
+          "sha256": "4cde5a05effa817216c6b8ee073ab6c61507a06dd00953867e4d50ae554cd0ad"
+        },
+        {
+          "ref": "sources/stress_STD.json",
+          "revision": "01",
+          "sha256": "c72ef87504da9ccfb3f2bf609b02a053b084710744987ffc0bb9f212c6a234b1"
+        }
+      ],
+      "claim_xpath": "./content/description/levelledPara[1]/para[position() >= 3]",
+      "current_dm": {
+        "ref": "csdb/current/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+        "sha256": "b02ef85d8af31e64dd6733a1ac79f0e924c4e5035475a6b302941ab6c6167cfe"
+      },
+      "decision": {
+        "mode": "NHA",
+        "nha": {
+          "id": "FRM-2150-01",
+          "name": "cooling pack mounting frame",
+          "occurrence": "PACK-01-FRAME-A",
+          "revision": "01"
+        },
+        "part_of": "SIM-PLM-2150-A",
+        "receiver": {
+          "id": "FRM-2150-01",
+          "name": "cooling pack mounting frame",
+          "occurrence": "PACK-01-FRAME-A",
+          "revision": "01"
+        },
+        "rule": "SAT-X21-NHA-001",
+        "sentences": [
+          "The cooling pack mounting frame is the next higher assembly (NHA) of the support.",
+          "The support transfers the cooling pack loads to the NHA."
+        ],
+        "subject": {
+          "id": "SUP-I",
+          "name": "cooling pack support",
+          "occurrence": "PACK-01-SUPPORT-A",
+          "revision": "01"
+        },
+        "transfers_load_to": "SIM-STRESS-2150-A"
+      },
+      "disposition": "X21-005",
+      "draft_request": "X21-006",
+      "msns": [
+        "001",
+        "002",
+        "003"
+      ],
+      "prior_dm": {
+        "ref": "csdb/history/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-01_EN-US.XML",
+        "sha256": "6ef5d0554767bbc54283ec9548ad3dd8dbbeb92515c6be83da0ad5d696682157"
+      },
+      "profile": "S-ATLAS/X21/0.2.0",
+      "receipt": "X21-007",
+      "series": "STD"
+    },
+    {
+      "assessment": "X21-010",
+      "bindings": [
+        {
+          "ref": "sources/catalog_CUSTOM.json",
+          "revision": "01",
+          "sha256": "92df016dc1163da465bf092568612a452d07fd206dbaa6d7be35f3b0a68db474"
+        },
+        {
+          "ref": "sources/plm_CUSTOM.json",
+          "revision": "01",
+          "sha256": "df7b9850624e782919e94d5fbb02c5ac625d498bd89b18d2f91261edbadcc2cf"
+        },
+        {
+          "ref": "sources/stress_CUSTOM.json",
+          "revision": "01",
+          "sha256": "401a9affbe42933492b0ae1e44a3888b99e7766474653ed08fd2b5850de7eb9e"
+        }
+      ],
+      "claim_xpath": "./content/description/levelledPara[1]/para[position() >= 3]",
+      "current_dm": {
+        "ref": "csdb/current/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+        "sha256": "f0254806bfda324b7f4c6e6ea4aeef026e158af068edf20984496074136f89e7"
+      },
+      "decision": {
+        "mode": "NAMED_RECEIVER",
+        "nha": {
+          "id": "ASSY-2150-02",
+          "name": "cooling pack installation assembly",
+          "occurrence": "PACK-01-INSTALL-B",
+          "revision": "01"
+        },
+        "part_of": "SIM-PLM-2150-B",
+        "receiver": {
+          "id": "XBM-5300-02",
+          "name": "cabin floor crossbeam",
+          "occurrence": "FLOOR-01-XBEAM-B",
+          "revision": "01"
+        },
+        "rule": "SAT-X21-NHA-001",
+        "sentences": [
+          "The support transfers the cooling pack loads to the cabin floor crossbeam."
+        ],
+        "subject": {
+          "id": "SUP-L",
+          "name": "cooling pack support",
+          "occurrence": "PACK-01-SUPPORT-B",
+          "revision": "01"
+        },
+        "transfers_load_to": "SIM-STRESS-2150-B"
+      },
+      "disposition": "X21-013",
+      "draft_request": "X21-014",
+      "msns": [
+        "004",
+        "005"
+      ],
+      "prior_dm": {
+        "ref": "csdb/history/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-01_EN-US.XML",
+        "sha256": "42fbc2b6d0fe79b1a4e6ce6ce59506499970c9d40c6930d2adcb23f3eb5113bb"
+      },
+      "profile": "S-ATLAS/X21/0.2.0",
+      "receipt": "X21-015",
+      "series": "CUSTOM"
+    }
+  ],
+  "unchanged": {
+    "DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML": "666ab5f9e0cf325b8ca959c265374e5e0b01375ebfd17bead8b891a1d0451bba",
+    "DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML": "9e3c093767803ca90b1cbd69daf0afa71bd1aa8b8e133ac60007649e7ffbf90a",
+    "DMC-AMPEL360-A-21-20-0000-00A-042A-A_000-01_EN-US.XML": "ddd0bccf9487bdbae20f2882835b4341f0d65eed3cbdbcd39055d50f378e3b98",
+    "DMC-AMPEL360-A-21-90-0000-00A-042A-A_000-01_EN-US.XML": "e0ca0c33c89cbc7536eec36862ec22dfe67f9cf9e28bb6a7a4ad8b27740f59c5",
+    "DMC-AMPEL360-B-21-90-0000-00A-042A-A_000-01_EN-US.XML": "bf2b6c09dd06f4f9bfca8fcf6109e935e55544a7691a8b1040a7ab4c8730d82b"
+  }
+}

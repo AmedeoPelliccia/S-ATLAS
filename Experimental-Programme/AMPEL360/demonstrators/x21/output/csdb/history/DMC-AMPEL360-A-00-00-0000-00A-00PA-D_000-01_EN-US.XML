@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.s1000d.org/S1000D_6/xml_schema_flat/prdcrossreftable.xsd">
+  <identAndStatusSection>
+    <dmAddress>
+      <dmIdent>
+        <dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00P" infoCodeVariant="A" itemLocationCode="D" />
+        <language languageIsoCode="en" countryIsoCode="US" />
+        <issueInfo issueNumber="000" inWork="01" />
+      </dmIdent>
+      <dmAddressItems>
+        <issueDate year="2026" month="12" day="16" />
+        <dmTitle>
+          <techName>AMPEL360</techName>
+          <infoName>Products cross-reference table</infoName>
+        </dmTitle>
+      </dmAddressItems>
+    </dmAddress>
+    <dmStatus issueType="new">
+      <security securityClassification="01" />
+      <responsiblePartnerCompany enterpriseCode="ZZZZZ">
+        <enterpriseName>S-ATLAS simulation</enterpriseName>
+      </responsiblePartnerCompany>
+      <originator enterpriseCode="ZZZZZ">
+        <enterpriseName>S-ATLAS simulation</enterpriseName>
+      </originator>
+      <applicCrossRefTableRef>
+        <dmRef>
+          <dmRefIdent>
+            <dmCode modelIdentCode="AMPEL360" systemDiffCode="A" systemCode="00" subSystemCode="0" subSubSystemCode="0" assyCode="0000" disassyCode="00" disassyCodeVariant="A" infoCode="00W" infoCodeVariant="A" itemLocationCode="D" />
+          </dmRefIdent>
+        </dmRef>
+      </applicCrossRefTableRef>
+      <applic>
+        <displayText>
+          <simplePara>All</simplePara>
+        </displayText>
+      </applic>
+      <brexDmRef>
+        <dmRef>
+          <dmRefIdent>
+            <dmCode modelIdentCode="S1000D" systemDiffCode="H" systemCode="04" subSystemCode="1" subSubSystemCode="0" assyCode="0301" disassyCode="00" disassyCodeVariant="A" infoCode="022" infoCodeVariant="A" itemLocationCode="D" />
+          </dmRefIdent>
+        </dmRef>
+      </brexDmRef>
+      <qualityAssurance>
+        <unverified />
+      </qualityAssurance>
+    </dmStatus>
+  </identAndStatusSection>
+  <content>
+    <productCrossRefTable>
+      <product>
+        <assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="001" />
+        <assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="STD" />
+        <assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-I" />
+        <assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-STD" />
+      </product>
+      <product>
+        <assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="002" />
+        <assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="STD" />
+        <assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-I" />
+        <assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-STD" />
+      </product>
+      <product>
+        <assign applicPropertyIdent="SerialNo" applicPropertyType="prodattr" applicPropertyValue="003" />
+        <assign applicPropertyIdent="series" applicPropertyType="prodattr" applicPropertyValue="STD" />
+        <assign applicPropertyIdent="mountCode" applicPropertyType="prodattr" applicPropertyValue="SUP-I" />
+        <assign applicPropertyIdent="cabinConfig" applicPropertyType="prodattr" applicPropertyValue="CAB-STD" />
+      </product>
+    </productCrossRefTable>
+  </content>
+</dmodule>

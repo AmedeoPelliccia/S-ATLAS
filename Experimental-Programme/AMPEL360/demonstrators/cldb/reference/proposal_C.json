@@ -1,0 +1,642 @@
+{
+  "proposal_sha256": "d6031def5c3e8b98f9433e24a3c6a0d9860e4adbeeb8efbb76ca82ca8bcea4eb",
+  "payload": {
+    "study": "AGES-21-50-001",
+    "scope": "synthetic screening only",
+    "state": "PROPOSED",
+    "action": "review_reactivated_designs",
+    "review_required": true,
+    "write_back": false,
+    "ratified_transition": null,
+    "provenance_digest": "ea380e57d3f80e5b839c5e94b039186b68433a5f5b60ffe3195ff25e2eaac83b",
+    "parent_scenario": "A",
+    "scenario": "C",
+    "physics": "response_recomputed",
+    "pareto_ids": [
+      869,
+      921,
+      918,
+      937,
+      922
+    ],
+    "reactivated": [
+      {
+        "id": 869,
+        "before": {
+          "scenario": "A",
+          "id": 869,
+          "ribs": "1010011011",
+          "status": "dominated",
+          "reasons": "[]",
+          "mass_g": 159.31755483326384,
+          "cost_index": 203.92948777562228,
+          "tip_mm": 0.4777387708999869,
+          "nominal_mpa": 97.02007227073425,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.0,
+          "policy_sha": "dc187d404174299b7d1c7d2da6005dd2b600c374a633447185da515b8d30bfa4",
+          "physics_key": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da",
+          "raw_hash": "bed08552c7335624cefac405a74deb947d287a28cdd17076c9523aa59f5d225a",
+          "response_file": "results/response_1b52d1a96f.jsonl",
+          "response_line": 870,
+          "assessment_file": "results/verdict_A.jsonl",
+          "assessment_line": 870
+        },
+        "after": {
+          "scenario": "C",
+          "id": 869,
+          "ribs": "1010011011",
+          "status": "pareto",
+          "reasons": "[]",
+          "mass_g": 159.31755483326384,
+          "cost_index": 203.92948777562228,
+          "tip_mm": 0.5493995865349848,
+          "nominal_mpa": 111.57308311134439,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.15,
+          "policy_sha": "653a242af4d5909de26e5ba3a7a09b5d65e656e38748e19ee2262b9f0632477f",
+          "physics_key": "9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c",
+          "raw_hash": "8a44c9d916f134dcab9a4526668a81a8456bc8fb0f11dcbebee605f297881deb",
+          "response_file": "results/response_9d7e95fc7c.jsonl",
+          "response_line": 870,
+          "assessment_file": "results/verdict_C.jsonl",
+          "assessment_line": 870
+        },
+        "previous_dominators_on_front": [
+          {
+            "id": 597,
+            "mass_g": 155.68898968383712,
+            "cost_index": 193.57092042849493,
+            "new_status": "reject"
+          },
+          {
+            "id": 357,
+            "mass_g": 155.98638503873218,
+            "cost_index": 192.26422740917673,
+            "new_status": "reject"
+          },
+          {
+            "id": 345,
+            "mass_g": 156.13205431680802,
+            "cost_index": 190.35891243992603,
+            "new_status": "reject"
+          },
+          {
+            "id": 342,
+            "mass_g": 156.17380680192113,
+            "cost_index": 185.88605155524954,
+            "new_status": "reject"
+          },
+          {
+            "id": 661,
+            "mass_g": 157.20012976396384,
+            "cost_index": 183.55316148057733,
+            "new_status": "reject"
+          },
+          {
+            "id": 421,
+            "mass_g": 157.4975251188589,
+            "cost_index": 182.2464684612591,
+            "new_status": "reject"
+          },
+          {
+            "id": 598,
+            "mass_g": 157.57569481299032,
+            "cost_index": 180.29727876244453,
+            "new_status": "reject"
+          },
+          {
+            "id": 361,
+            "mass_g": 157.8313376827723,
+            "cost_index": 178.4634466278028,
+            "new_status": "reject"
+          },
+          {
+            "id": 346,
+            "mass_g": 158.01875944596125,
+            "cost_index": 172.08527077387564,
+            "new_status": "reject"
+          },
+          {
+            "id": 677,
+            "mass_g": 158.89941312992812,
+            "cost_index": 171.6576956684541,
+            "new_status": "reject"
+          },
+          {
+            "id": 662,
+            "mass_g": 159.08683489311704,
+            "cost_index": 170.2795198145269,
+            "new_status": "reject"
+          }
+        ]
+      },
+      {
+        "id": 921,
+        "before": {
+          "scenario": "A",
+          "id": 921,
+          "ribs": "1001100111",
+          "status": "dominated",
+          "reasons": "[]",
+          "mass_g": 160.9743641914664,
+          "cost_index": 194.50641385845398,
+          "tip_mm": 0.4583635267727429,
+          "nominal_mpa": 90.52885213089004,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.0,
+          "policy_sha": "dc187d404174299b7d1c7d2da6005dd2b600c374a633447185da515b8d30bfa4",
+          "physics_key": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da",
+          "raw_hash": "ae7446f58cb57808f729343bee0acab00d42cba33d3c6cba2d312303134e7392",
+          "response_file": "results/response_1b52d1a96f.jsonl",
+          "response_line": 922,
+          "assessment_file": "results/verdict_A.jsonl",
+          "assessment_line": 922
+        },
+        "after": {
+          "scenario": "C",
+          "id": 921,
+          "ribs": "1001100111",
+          "status": "pareto",
+          "reasons": "[]",
+          "mass_g": 160.9743641914664,
+          "cost_index": 194.50641385845398,
+          "tip_mm": 0.5271180557886543,
+          "nominal_mpa": 104.10817995052358,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.15,
+          "policy_sha": "653a242af4d5909de26e5ba3a7a09b5d65e656e38748e19ee2262b9f0632477f",
+          "physics_key": "9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c",
+          "raw_hash": "09bfe2ce42b21067e43ed200b8ccf5952713a496b37808f05f151c6867e365ba",
+          "response_file": "results/response_9d7e95fc7c.jsonl",
+          "response_line": 922,
+          "assessment_file": "results/verdict_C.jsonl",
+          "assessment_line": 922
+        },
+        "previous_dominators_on_front": [
+          {
+            "id": 597,
+            "mass_g": 155.68898968383712,
+            "cost_index": 193.57092042849493,
+            "new_status": "reject"
+          },
+          {
+            "id": 357,
+            "mass_g": 155.98638503873218,
+            "cost_index": 192.26422740917673,
+            "new_status": "reject"
+          },
+          {
+            "id": 345,
+            "mass_g": 156.13205431680802,
+            "cost_index": 190.35891243992603,
+            "new_status": "reject"
+          },
+          {
+            "id": 342,
+            "mass_g": 156.17380680192113,
+            "cost_index": 185.88605155524954,
+            "new_status": "reject"
+          },
+          {
+            "id": 661,
+            "mass_g": 157.20012976396384,
+            "cost_index": 183.55316148057733,
+            "new_status": "reject"
+          },
+          {
+            "id": 421,
+            "mass_g": 157.4975251188589,
+            "cost_index": 182.2464684612591,
+            "new_status": "reject"
+          },
+          {
+            "id": 598,
+            "mass_g": 157.57569481299032,
+            "cost_index": 180.29727876244453,
+            "new_status": "reject"
+          },
+          {
+            "id": 361,
+            "mass_g": 157.8313376827723,
+            "cost_index": 178.4634466278028,
+            "new_status": "reject"
+          },
+          {
+            "id": 346,
+            "mass_g": 158.01875944596125,
+            "cost_index": 172.08527077387564,
+            "new_status": "reject"
+          },
+          {
+            "id": 677,
+            "mass_g": 158.89941312992812,
+            "cost_index": 171.6576956684541,
+            "new_status": "reject"
+          },
+          {
+            "id": 662,
+            "mass_g": 159.08683489311704,
+            "cost_index": 170.2795198145269,
+            "new_status": "reject"
+          },
+          {
+            "id": 425,
+            "mass_g": 159.34247776289905,
+            "cost_index": 168.44568767988517,
+            "new_status": "reject"
+          },
+          {
+            "id": 602,
+            "mass_g": 159.42064745703044,
+            "cost_index": 166.4964979810706,
+            "new_status": "reject"
+          },
+          {
+            "id": 362,
+            "mass_g": 159.71804281192553,
+            "cost_index": 160.1898049617524,
+            "new_status": "reject"
+          },
+          {
+            "id": 681,
+            "mass_g": 160.74436577396824,
+            "cost_index": 157.85691488708017,
+            "new_status": "reject"
+          },
+          {
+            "id": 666,
+            "mass_g": 160.9317875371572,
+            "cost_index": 156.47873903315298,
+            "new_status": "reject"
+          }
+        ]
+      },
+      {
+        "id": 918,
+        "before": {
+          "scenario": "A",
+          "id": 918,
+          "ribs": "0110100111",
+          "status": "dominated",
+          "reasons": "[]",
+          "mass_g": 161.0161166765795,
+          "cost_index": 190.0335529737775,
+          "tip_mm": 0.4719823886395947,
+          "nominal_mpa": 85.11229008899406,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.0,
+          "policy_sha": "dc187d404174299b7d1c7d2da6005dd2b600c374a633447185da515b8d30bfa4",
+          "physics_key": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da",
+          "raw_hash": "36025b0fd5fcb7d1e201d70c005671fbba36fa1dd28a3c344da0073e4b8b12fc",
+          "response_file": "results/response_1b52d1a96f.jsonl",
+          "response_line": 919,
+          "assessment_file": "results/verdict_A.jsonl",
+          "assessment_line": 919
+        },
+        "after": {
+          "scenario": "C",
+          "id": 918,
+          "ribs": "0110100111",
+          "status": "pareto",
+          "reasons": "[]",
+          "mass_g": 161.0161166765795,
+          "cost_index": 190.0335529737775,
+          "tip_mm": 0.542779746935534,
+          "nominal_mpa": 97.87913360234313,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.15,
+          "policy_sha": "653a242af4d5909de26e5ba3a7a09b5d65e656e38748e19ee2262b9f0632477f",
+          "physics_key": "9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c",
+          "raw_hash": "3bb0ec35cf5cb16b7f852005f25b4c67ee0d4c6bb7cbeb8425a71e3c446c667e",
+          "response_file": "results/response_9d7e95fc7c.jsonl",
+          "response_line": 919,
+          "assessment_file": "results/verdict_C.jsonl",
+          "assessment_line": 919
+        },
+        "previous_dominators_on_front": [
+          {
+            "id": 342,
+            "mass_g": 156.17380680192113,
+            "cost_index": 185.88605155524954,
+            "new_status": "reject"
+          },
+          {
+            "id": 661,
+            "mass_g": 157.20012976396384,
+            "cost_index": 183.55316148057733,
+            "new_status": "reject"
+          },
+          {
+            "id": 421,
+            "mass_g": 157.4975251188589,
+            "cost_index": 182.2464684612591,
+            "new_status": "reject"
+          },
+          {
+            "id": 598,
+            "mass_g": 157.57569481299032,
+            "cost_index": 180.29727876244453,
+            "new_status": "reject"
+          },
+          {
+            "id": 361,
+            "mass_g": 157.8313376827723,
+            "cost_index": 178.4634466278028,
+            "new_status": "reject"
+          },
+          {
+            "id": 346,
+            "mass_g": 158.01875944596125,
+            "cost_index": 172.08527077387564,
+            "new_status": "reject"
+          },
+          {
+            "id": 677,
+            "mass_g": 158.89941312992812,
+            "cost_index": 171.6576956684541,
+            "new_status": "reject"
+          },
+          {
+            "id": 662,
+            "mass_g": 159.08683489311704,
+            "cost_index": 170.2795198145269,
+            "new_status": "reject"
+          },
+          {
+            "id": 425,
+            "mass_g": 159.34247776289905,
+            "cost_index": 168.44568767988517,
+            "new_status": "reject"
+          },
+          {
+            "id": 602,
+            "mass_g": 159.42064745703044,
+            "cost_index": 166.4964979810706,
+            "new_status": "reject"
+          },
+          {
+            "id": 362,
+            "mass_g": 159.71804281192553,
+            "cost_index": 160.1898049617524,
+            "new_status": "reject"
+          },
+          {
+            "id": 681,
+            "mass_g": 160.74436577396824,
+            "cost_index": 157.85691488708017,
+            "new_status": "reject"
+          },
+          {
+            "id": 666,
+            "mass_g": 160.9317875371572,
+            "cost_index": 156.47873903315298,
+            "new_status": "reject"
+          }
+        ]
+      },
+      {
+        "id": 937,
+        "before": {
+          "scenario": "A",
+          "id": 937,
+          "ribs": "1001010111",
+          "status": "dominated",
+          "reasons": "[]",
+          "mass_g": 162.67364755743068,
+          "cost_index": 177.61094804633075,
+          "tip_mm": 0.4761141688888218,
+          "nominal_mpa": 88.45861503964345,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.0,
+          "policy_sha": "dc187d404174299b7d1c7d2da6005dd2b600c374a633447185da515b8d30bfa4",
+          "physics_key": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da",
+          "raw_hash": "3c7e6f6f8c7692f62243eeee1fa33129df7627c01830efd9ba73c330963c348c",
+          "response_file": "results/response_1b52d1a96f.jsonl",
+          "response_line": 938,
+          "assessment_file": "results/verdict_A.jsonl",
+          "assessment_line": 938
+        },
+        "after": {
+          "scenario": "C",
+          "id": 937,
+          "ribs": "1001010111",
+          "status": "pareto",
+          "reasons": "[]",
+          "mass_g": 162.67364755743068,
+          "cost_index": 177.61094804633075,
+          "tip_mm": 0.5475312942221451,
+          "nominal_mpa": 101.72740729559003,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.15,
+          "policy_sha": "653a242af4d5909de26e5ba3a7a09b5d65e656e38748e19ee2262b9f0632477f",
+          "physics_key": "9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c",
+          "raw_hash": "2fbe6ab97582c4e42300d93a5f43d9954fa7fa9ce600129e3e250df26057ec1c",
+          "response_file": "results/response_9d7e95fc7c.jsonl",
+          "response_line": 938,
+          "assessment_file": "results/verdict_C.jsonl",
+          "assessment_line": 938
+        },
+        "previous_dominators_on_front": [
+          {
+            "id": 346,
+            "mass_g": 158.01875944596125,
+            "cost_index": 172.08527077387564,
+            "new_status": "reject"
+          },
+          {
+            "id": 677,
+            "mass_g": 158.89941312992812,
+            "cost_index": 171.6576956684541,
+            "new_status": "reject"
+          },
+          {
+            "id": 662,
+            "mass_g": 159.08683489311704,
+            "cost_index": 170.2795198145269,
+            "new_status": "reject"
+          },
+          {
+            "id": 425,
+            "mass_g": 159.34247776289905,
+            "cost_index": 168.44568767988517,
+            "new_status": "reject"
+          },
+          {
+            "id": 602,
+            "mass_g": 159.42064745703044,
+            "cost_index": 166.4964979810706,
+            "new_status": "reject"
+          },
+          {
+            "id": 362,
+            "mass_g": 159.71804281192553,
+            "cost_index": 160.1898049617524,
+            "new_status": "reject"
+          },
+          {
+            "id": 681,
+            "mass_g": 160.74436577396824,
+            "cost_index": 157.85691488708017,
+            "new_status": "reject"
+          },
+          {
+            "id": 666,
+            "mass_g": 160.9317875371572,
+            "cost_index": 156.47873903315298,
+            "new_status": "reject"
+          },
+          {
+            "id": 618,
+            "mass_g": 161.11993082299472,
+            "cost_index": 154.60103216894737,
+            "new_status": "reject"
+          },
+          {
+            "id": 426,
+            "mass_g": 161.22918289205225,
+            "cost_index": 150.17204601383477,
+            "new_status": "reject"
+          },
+          {
+            "id": 682,
+            "mass_g": 162.63107090312144,
+            "cost_index": 139.58327322102974,
+            "new_status": "reject"
+          }
+        ]
+      },
+      {
+        "id": 922,
+        "before": {
+          "scenario": "A",
+          "id": 922,
+          "ribs": "0101100111",
+          "status": "dominated",
+          "reasons": "[]",
+          "mass_g": 162.8610693206196,
+          "cost_index": 176.23277219240356,
+          "tip_mm": 0.464418978639674,
+          "nominal_mpa": 92.51870111165061,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.0,
+          "policy_sha": "dc187d404174299b7d1c7d2da6005dd2b600c374a633447185da515b8d30bfa4",
+          "physics_key": "1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da",
+          "raw_hash": "7e8b615df8bde872dedbd17cd72d3bca7860b3b614b23d4b7af85ae5c70df809",
+          "response_file": "results/response_1b52d1a96f.jsonl",
+          "response_line": 923,
+          "assessment_file": "results/verdict_A.jsonl",
+          "assessment_line": 923
+        },
+        "after": {
+          "scenario": "C",
+          "id": 922,
+          "ribs": "0101100111",
+          "status": "pareto",
+          "reasons": "[]",
+          "mass_g": 162.8610693206196,
+          "cost_index": 176.23277219240356,
+          "tip_mm": 0.534081825435625,
+          "nominal_mpa": 106.39650627839826,
+          "access_violations": 0,
+          "max_mm": 0.55,
+          "max_mpa": 140.0,
+          "factor": 1.15,
+          "policy_sha": "653a242af4d5909de26e5ba3a7a09b5d65e656e38748e19ee2262b9f0632477f",
+          "physics_key": "9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c",
+          "raw_hash": "2bc520afbb20db6e06b3ed5566cb81a1472e26fe11a7fd29b8765ff5e6292430",
+          "response_file": "results/response_9d7e95fc7c.jsonl",
+          "response_line": 923,
+          "assessment_file": "results/verdict_C.jsonl",
+          "assessment_line": 923
+        },
+        "previous_dominators_on_front": [
+          {
+            "id": 346,
+            "mass_g": 158.01875944596125,
+            "cost_index": 172.08527077387564,
+            "new_status": "reject"
+          },
+          {
+            "id": 677,
+            "mass_g": 158.89941312992812,
+            "cost_index": 171.6576956684541,
+            "new_status": "reject"
+          },
+          {
+            "id": 662,
+            "mass_g": 159.08683489311704,
+            "cost_index": 170.2795198145269,
+            "new_status": "reject"
+          },
+          {
+            "id": 425,
+            "mass_g": 159.34247776289905,
+            "cost_index": 168.44568767988517,
+            "new_status": "reject"
+          },
+          {
+            "id": 602,
+            "mass_g": 159.42064745703044,
+            "cost_index": 166.4964979810706,
+            "new_status": "reject"
+          },
+          {
+            "id": 362,
+            "mass_g": 159.71804281192553,
+            "cost_index": 160.1898049617524,
+            "new_status": "reject"
+          },
+          {
+            "id": 681,
+            "mass_g": 160.74436577396824,
+            "cost_index": 157.85691488708017,
+            "new_status": "reject"
+          },
+          {
+            "id": 666,
+            "mass_g": 160.9317875371572,
+            "cost_index": 156.47873903315298,
+            "new_status": "reject"
+          },
+          {
+            "id": 618,
+            "mass_g": 161.11993082299472,
+            "cost_index": 154.60103216894737,
+            "new_status": "reject"
+          },
+          {
+            "id": 426,
+            "mass_g": 161.22918289205225,
+            "cost_index": 150.17204601383477,
+            "new_status": "reject"
+          },
+          {
+            "id": 682,
+            "mass_g": 162.63107090312144,
+            "cost_index": 139.58327322102974,
+            "new_status": "reject"
+          }
+        ]
+      }
+    ]
+  }
+}
