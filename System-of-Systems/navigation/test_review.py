@@ -1,11 +1,37 @@
 """Check the draft review routes independently of the HTML build."""
 import csv
+import json
 import unittest
 
 from build import BASE, ROOT, build
 
 
 class ReviewRoutes(unittest.TestCase):
+    def test_receiving_tasks_and_preview_sources(self):
+        profile = ROOT / "Experimental-Programme" / "AMPEL360"
+        if not profile.exists():
+            self.skipTest("Programme profile absent")
+        _, nodes, _, routes = build(profile)
+        schema = json.loads((ROOT / nodes["WD08-PREVIEW"]["path"]).read_bytes())
+        skill = json.loads((ROOT / nodes["FREECAD-PROFILE"]["path"]).read_bytes())
+        self.assertEqual(skill["format"], schema["properties"]["format"]["const"])
+        paths = {node["source"] for node in nodes.values()
+                 if node["space"] != "core" and (node.get("article") or node.get("detailFirst"))}
+        for folder, files in [
+            ("wd08-21-50", ("RECEIVER.md", "QUANTITIES.md", "receiver_contracts.json",
+                            "receiver08.py", "quantity_review.py", "compare_archive.py")),
+            ("freecad-21-50", ("skill-profile.json", "validator.py", "observations.py",
+                               "observations.json", "test_document.py", "test_mesh.py",
+                               "test_observations.py")),
+        ]:
+            for name in files:
+                self.assertIn(f"demonstrators/{folder}/{name}", paths)
+        tours = [r["path"] for r in routes if r["space"] != "core"]
+        for start, end in [("EVT-2150-009", "WD08-RECEIVER"), ("WD07-STATIC", "ENGINE07"),
+                           ("WD08-PREVIEW", "FREECAD-OBSERVATIONS")]:
+            self.assertTrue(any(t[0] == start and t[-1] == end for t in tours))
+
+
     def test_skill_proposal_with_and_without_programme(self):
         _, core, _, tours = build()
         skill = core["WD08-SKILLS"]

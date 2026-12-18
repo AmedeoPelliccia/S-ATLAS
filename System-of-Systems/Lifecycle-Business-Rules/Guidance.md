@@ -8,22 +8,46 @@
 
 ## 1. Stage map
 
-The Aircraft Products Lifecycle Model (APLM) names a decision context. An activity code identifies the work a sender or recipient performs. The table shows possible combinations for planning. It assigns no approval privileges and prescribes no sequence.
+The Aircraft Products Lifecycle Model (APLM) groups work by the intended result. Each organisation maps its own phases to those results. An activity code identifies the work a sender or recipient performs. The examples below grant no approval privileges and prescribe no sequence.
 
-| APLM stage | Relevant activities | Question for the receiving team |
+| Epoch and intended result | Relevant activities | Question for the receiving team |
 | --- | --- | --- |
-| LC-A · Concept definition | CPT, REQ, ANA | Do competing concepts use the same mission, service unit and environmental boundary? |
-| LC-B · Preliminary design | REQ, ARC, ANA, CMP | Can we trace the allocation, interface assumptions and proposed compliance method to the same concept? |
-| LC-C · Detailed design and digital mock-up | ARC, DES, ANA, VER | Which occurrences and source revisions define the model to verify? |
-| LC-D · Virtual and rig verification | DES, ANA, VER | Can we distinguish a modelling discrepancy from a measured failure on the rig? |
-| LC-E · Prototype and test assembly | REL, MFG, PRD, VER | Which test definition was authorised, what was built and where does the prototype differ from the production candidate? |
-| LC-F · Ground and flight tests | VER, ANA, CMP | Which test conditions, permissions and instrument records apply to this run? |
-| LC-G · Type certification | VER, CMP, REL | Which claims remain open and which design revision does each recorded decision cover? |
-| LC-H · Manufacturing engineering and tooling | DES, REL, MFG | Does the planned process correspond to the applicable released design? |
-| LC-I · Supply chain and first article | MFG, PRD, VER, REL | Which part, revision, supplier and process does the inspection cover? |
-| LC-J · Serial production and delivery | PRD, FAL, PUB | Which installed facts and restrictions may enter editorial review for this aircraft? |
+| E1 / Concept comparison | CPT, REQ, ANA | Do competing concepts use the same mission, service unit and environmental boundary? |
+| E1 / Preliminary design | REQ, ARC, ANA, CMP | Can we trace the allocation, interface assumptions and proposed compliance method to the same concept? |
+| E1 / Detailed design and digital mock-up | ARC, DES, ANA, VER | Which occurrences and source revisions define the model to verify? |
+| E1 / Early maintenance engineering and technical publications | REQ, DES, VER | Can the maintainer reach, inspect and remove the item? Which source revisions support the proposed task, illustration and applicability? |
+| E1 / Virtual and rig verification of the definition | DES, ANA, VER | Can we distinguish a modelling discrepancy from a measured failure on the rig? |
+| E2 / Prototype and test assembly | REL, MFG, PRD, VER | Which test definition was authorised, what was built and where does the prototype differ from the production candidate? |
+| E2 / Before first flight | DES, VER, REL, PUB | Is Configuration Zero documented? Have all differences on the planned flight aircraft been assessed against the applicable instructions and limitations? |
+| E2 / Ground and flight test evidence | VER, ANA, CMP | Which test conditions, permissions and instrument records apply to this run? |
+| E2 / Type certification evidence | VER, CMP, REL | Which claims remain open and which design revision does each recorded decision cover? |
+| E2 / Manufacturing process and tooling | DES, REL, MFG | Does the planned process correspond to the applicable released design? |
+| E2 / Supply chain and first article records | MFG, PRD, VER, REL | Which part, revision, supplier and process does the inspection cover? |
+| E2 / Before each aircraft delivery | PRD, FAL, PUB, REL | Does the complete released set match the actual aircraft and can the intended recipient retrieve each required issue? |
+| E3 / Aircraft in service and its digital twin | Service context only | Which installation records support the twin at the specified time? Which observations are stale or missing? |
+| E4 / Retirement and material recovery | Retirement context only | Can each removed item or material lot be traced to its disposition, including any unresolved quantity? |
 
-Use the WD07 activity catalogue for code definitions. `PUB` covers publication intake. Teams can identify publication impacts earlier. LC-K through LC-Q provide context for service, change and retirement. Their operational rules fall outside this profile. Configuration control still applies from LC-A.
+Use the WD07 activity catalogue for code definitions. `PUB` covers publication intake. The [WD08 documentation checks](../Lifecycle-Architecture/Documentation_Readiness.md) use separate evidence of release and availability. Operational rules for E3 and E4 remain outside this profile.
+
+Configuration control applies throughout. An E1 analysis can support an E2 build while the wider digital mock-up remains open. Check the applicable revision, interfaces and authorised scope for the item being built. An E3 service finding can reopen E1 design work. Preserve the recorded installation until the actual change is evidenced.
+
+### Documentation completeness for a specific use
+
+> An aircraft configuration is incomplete until its applicable technical documentation is complete, verified and available for its intended use.
+
+The [WD08 documentation profile](documentation_rules.json) uses the [L-BREX 0.7 interpreter](engine07.py). Each invocation selects one gate. A programme must specify the required issues independently of the files received. Retain the exact source revisions, evidence and findings for each attempt. A later correction creates a new assessment.
+
+| Rules | Receiving task | What the reviewer must recover |
+| --- | --- | --- |
+| LB-910 | Restrict the run to a documentation assessment. Block a request to authorise an event. | Requested use, mode and attempted action |
+| LB-911–913 | Check the scope of every record, the exact set of required issues and the time of the assessment. | Event ID, aircraft, configuration, recipient, requirement revision, issue lists and observation window |
+| LB-914–916 | Check identity, payload integrity, applicability, access, engineering meaning and verification for the intended use. | Evidence tied to the exact source bytes, expected and observed statements, verification and disposition records |
+| LB-917–918 · `FIRST_FLIGHT` | Document Configuration Zero and reconcile the test installation. Check the controlled flight and ground instructions. | Comparison endpoints, disposition of differences and the test issue list |
+| LB-919–920 · `DELIVERY` | Reconcile the complete, released set for the individual as-delivered aircraft. Repeat on each delivery. | MSN or equivalent identifier, final configuration, issue status and access for the intended recipient |
+
+The [adapter](documentation_gate.py) derives exact set comparisons, timestamps and bindings. The interpreter retains rule IDs, observed facts, failed predicates and missing fields. Missing evidence holds the check. A prohibited use returns `BLOCK`. Only `PASS` maps to `DOCUMENTED` for the assessed scope. A CSDB receipt establishes intake alone.
+
+This is a test-only profile. The host must authenticate sources, identify the authorised reviewer, resolve the complete applicable list and substantiate each verification claim. The profile does not sign a release or change the 34 open WD07 decisions.
 
 ## 2. Guide catalogue
 

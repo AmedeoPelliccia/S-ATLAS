@@ -13,6 +13,7 @@ WD08 proposal · Specify what an assistant may propose, which tool performs the 
 - This node → scopes permitted actions through → [Lifecycle modules and APIs](WD08-API.md) · `WD08-API`
 - This node → separates proposed actions from checks in → [Lifecycle rules checker](WD08-CHECKER.md) · `WD08-CHECKER`
 - This node → can draw on experience retained through → [AGES](../core/AGES.md) · `AGES`
+- This node → proposes a profile defined by → [Preview skill profile schema · 0.2](../core/WD08-PREVIEW.md) · `WD08-PREVIEW`
 
 ## Incoming relationships
 

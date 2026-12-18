@@ -397,7 +397,7 @@
       "title": "Aircraft Products Lifecycle Model",
       "type": "doc",
       "source": "Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md",
-      "summary": "Trace decisions, required evidence and responsible roles from concept through retirement.",
+      "summary": "Trace the digital mock-up, early maintenance and publications, first flight, individual deliveries, service and retirement.",
       "space": "core",
       "uri": "core/APLM",
       "article": true,
@@ -409,7 +409,7 @@
       "title": "Lifecycle Database List",
       "type": "doc",
       "source": "Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md",
-      "summary": "Locate the owner of each fact and follow a transfer from final assembly to publication review.",
+      "summary": "Locate evidence owners for maintenance planning, flight-test instructions and the documentation of each aircraft delivered.",
       "space": "core",
       "uri": "core/LDBL",
       "article": true,
@@ -549,6 +549,18 @@
       "msns": []
     },
     {
+      "id": "WD08-PREVIEW",
+      "title": "Preview skill profile schema · 0.2",
+      "type": "core",
+      "source": "Lifecycle-Architecture/preview-skill-0.2.schema.json",
+      "summary": "Check the permitted role, activity, component identities and limits on a proposed edit.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true,
+      "space": "core",
+      "uri": "core/WD08-PREVIEW"
+    },
+    {
       "id": "AGES-OWL",
       "title": "AGES · OWL ontology",
       "type": "doc",
@@ -571,6 +583,42 @@
       "article": true,
       "sns": "",
       "msns": []
+    },
+    {
+      "id": "WD08-DOCS",
+      "title": "Aircraft documentation before first flight and each delivery",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/Documentation_Readiness.md",
+      "summary": "Start maintenance engineering and technical publications in E1. Distinguish the Configuration Zero check from the complete set required before every delivery.",
+      "space": "core",
+      "uri": "core/WD08-DOCS",
+      "article": true,
+      "sns": "",
+      "msns": []
+    },
+    {
+      "id": "WD08-DOCS-TEST",
+      "title": "First flight and delivery documentation tests",
+      "type": "core",
+      "source": "Lifecycle-Architecture/test_documentation.py",
+      "summary": "Check the planned flight configuration, required issues, recipient access and the time of each review.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true,
+      "space": "core",
+      "uri": "core/WD08-DOCS-TEST"
+    },
+    {
+      "id": "WD08-DOC-RULES",
+      "type": "core",
+      "title": "Documentation · FIRST_FLIGHT and DELIVERY",
+      "source": "Lifecycle-Business-Rules/documentation_rules.json",
+      "summary": "Eleven L-BREX rules check readiness for one event, aircraft, configuration and recipient.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true,
+      "space": "core",
+      "uri": "core/WD08-DOC-RULES"
     }
   ],
   "edges": [
@@ -1003,6 +1051,51 @@
       "source": "core/AGES-OWL",
       "predicate": "describes retained experience in",
       "target": "core/CLDB"
+    },
+    {
+      "source": "core/WD08-SKILLS",
+      "predicate": "proposes a profile defined by",
+      "target": "core/WD08-PREVIEW"
+    },
+    {
+      "source": "core/DESIGN",
+      "predicate": "provides E1 task and illustration sources for",
+      "target": "core/PUB"
+    },
+    {
+      "source": "core/PUB",
+      "predicate": "supplies controlled issues for",
+      "target": "core/WD08-DOCS"
+    },
+    {
+      "source": "core/WD08-API",
+      "predicate": "defines the event scope for",
+      "target": "core/WD08-DOCS"
+    },
+    {
+      "source": "core/WD08-DOCS",
+      "predicate": "retrieves evidence from",
+      "target": "core/LDBL"
+    },
+    {
+      "source": "core/WD08-DOCS",
+      "predicate": "is illustrated by",
+      "target": "core/WD08-DOCS-TEST"
+    },
+    {
+      "source": "core/WD08-DOCS",
+      "predicate": "defines the two events checked by",
+      "target": "core/WD08-DOC-RULES"
+    },
+    {
+      "source": "core/WD08-DOC-RULES",
+      "predicate": "is evaluated by",
+      "target": "core/ENGINE07"
+    },
+    {
+      "source": "core/L-BREX",
+      "predicate": "describes the evidence required by",
+      "target": "core/WD08-DOC-RULES"
     }
   ],
   "routes": [
@@ -1020,6 +1113,25 @@
         "PUB",
         "S1000D",
         "DMC"
+      ]
+    },
+    {
+      "space": "core",
+      "title": "Early maintenance, first flight and each delivery",
+      "path": [
+        "DESIGN",
+        "PUB",
+        "WD08-DOCS",
+        "WD08-DOCS-TEST"
+      ]
+    },
+    {
+      "space": "core",
+      "title": "L-BREX · Before first flight and every delivery",
+      "path": [
+        "WD08-DOCS",
+        "WD08-DOC-RULES",
+        "ENGINE07"
       ]
     },
     {

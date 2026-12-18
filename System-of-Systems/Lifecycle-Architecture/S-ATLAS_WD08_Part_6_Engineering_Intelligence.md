@@ -2,11 +2,13 @@
 
 **S-ATLAS · Proposed text for WD08 · 17 December 2026 · Open for review**
 
-[Lifecycle architecture](README.md) · [Modules and APIs](S-ATLAS_WD08_Lifecycle_Modules_and_APIs.md) · [Checker](S-ATLAS_WD08_Lifecycle_Checker_Proposal.md) · [Preview profile schema](preview-skill-0.1.schema.json) · [WD07 decision register](../Lifecycle-Business-Rules/S-ATLAS_Lifecycle_Decision_Points_WD07.csv)
+[Lifecycle architecture](README.md) · [Modules and APIs](S-ATLAS_WD08_Lifecycle_Modules_and_APIs.md) · [Checker](S-ATLAS_WD08_Lifecycle_Checker_Proposal.md) · [Preview profile schema](preview-skill-0.2.schema.json) · [WD07 decision register](../Lifecycle-Business-Rules/S-ATLAS_Lifecycle_Decision_Points_WD07.csv)
 
 An engineer selects one of two identical features. A design assistant changes the other. The volume change, outside dimensions and hole pattern all agree with the request. **Which check establishes that the assistant acted on the selected feature?** The host has to preserve the engineer's selection, and a validator has to measure the result at that location.
 
 Part 6 extends the lifecycle business rules in WD07 Part 5 to tools that help people **produce engineering work**. A programme can start with one operation in one working environment. The requirements below are proposed for adoption. WD07 and its 34 open decisions remain unchanged.
+
+**Safety First · proposed for review.** Safety takes priority over speed, cost, resource savings and model performance. Where a task depends on an unresolved safety claim, the host shall withhold that use, preserve the evidence and refer the question to the accountable authority. Explicitly prohibited operations remain blocked. An isolated preview can inform that review only within its permitted scope. Its success cannot establish safety or authorise release.
 
 ## 1. What a programme specifies
 
@@ -42,9 +44,15 @@ A **model adapter** changes learned behaviour. A **tool adapter** translates a p
 
 A test of one row supports that row only within the tested conditions. An evaluator shall record unsupported cases explicitly. A locally scripted example cannot establish model competence, user authentication or organisational authority.
 
+For ES-04, a parametric edit shall preserve the source identity and distinguish each output by its digest and target. Record the allowed parameter changes and any tool-specific serialisation changes. Reopen the result and check the protected properties. If a viewer presents the result, check the displayed representation against the measured geometry. A file name cannot establish which occurrence changed.
+
 ### 2.2 Preview profile
 
-The [JSON Schema](preview-skill-0.1.schema.json) describes the restricted **preview** subset of this proposal. Its closed fields bind one operation to an activity, caller role, tool version, source, tool definition, implementation and tests. The profile includes the allowed target vocabulary. A trusted host supplies the selection for each attempt. A list of valid targets cannot establish which one the user selected.
+The [JSON Schema](preview-skill-0.2.schema.json) describes the restricted **preview** subset of this proposal. Its closed fields bind one operation to an activity, caller role, tool version, source, tool definition, implementation and tests. The profile includes the allowed target vocabulary. A trusted host supplies the selection for each attempt. A list of valid targets cannot establish which one the user selected.
+
+Version 0.2 covers the `DES` activity and the `DESIGN_ENGINEER` role only. Further role and activity pairs require explicit review. Pin the dispatcher, tool adapter, validator and observation projection separately. Record the runtime shared by those components so reviewers can assess common failure modes. Check the dependency set before using a new component or restoring a previous one.
+
+Keep raw tool observations available for replay. A versioned projection shall express quantitative evidence as decimal strings with an explicit unit and shall document its precision. Only quantities accepted by the receiving profile may enter its rules. A unit outside that vocabulary requires a separate check or a reviewed extension. A syntactically valid message alone gives no authority to use its contents.
 
 The profile distinguishes a scripted demonstration from a model-backed proposal. A model-backed profile identifies its frozen base, instruction set and any learned adapter. A profile cannot authorise writes to a source, release, transfer or training. Its schema checks structure. An implementation still has to verify the referenced bytes, establish trust independently and check the actual work.
 
@@ -113,7 +121,7 @@ The SSOT retains the controlled source. The CLDB may index eligible experience a
 
 ### 5.2 How to compare models
 
-**Supervised fine-tuning (SFT)** uses curated target examples. **Low-rank adaptation (LoRA)** trains a limited set of weights. **QLoRA** trains adapters over a frozen quantised base. A programme may combine SFT with either technique. It can also use the operation directly without deploying a language model.
+**Supervised fine-tuning (SFT)** uses curated target examples. **Low-rank adaptation (LoRA)** trains low-rank adapter matrices while keeping the base weights fixed. **QLoRA** trains adapters over a frozen quantised base. A programme may combine SFT with either technique. It can also use the operation directly without deploying a language model.
 
 1. Establish a direct tool baseline and a shared model with the same authorised tools and retrieval. Compare a specialised adapter under the same test conditions. Include a matching quantised baseline when evaluating QLoRA.
 2. Keep part families, revisions, near duplicates, corrections and retries together when assigning datasets. Reserve independent families and subsequent changes for evaluation.

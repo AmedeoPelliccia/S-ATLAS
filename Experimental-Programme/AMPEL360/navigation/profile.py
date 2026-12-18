@@ -6,8 +6,8 @@ NAMESPACE="AMPEL360"
 OWNER="Amedeo Pelliccia"
 def build(root):
     ns=[];es=[]
-    def add(i,t,title,summary,body,src,sns='',**fields):
-        ns.append(dict(id=i,type=t,title=title,summary=summary,body=body,source=src,sns=sns,msns=[],**fields))
+    def add(i,t,title,summary,body,src,sns='',msns=(),**fields):
+        ns.append(dict(id=i,type=t,title=title,summary=summary,body=body,source=src,sns=sns,msns=list(msns),**fields))
     def link(a,b,l):
         es.append({'from':a,'to':b,'label':l})
     def article(i,title,summary,f,kind='doc',sns='',**fields):
@@ -32,6 +32,7 @@ def build(root):
         add(src['id'],'reference',src['title'],src['use'],'### External references\n\n'+'\n'.join(f'- [Source {j}]({u})' for j,u in enumerate(src['urls'],1)),dpath)
         link('REPORT-ECS',src['id'],'cites')
     routes=[]
+    lifecycle_epochs(root, add, link, article, routes)
     for name,s in zip(names,data['subsystems'], strict=True):
         sns=s['sns']; i='SNS-'+sns
         txt=f"### {s['title']}\n\n{s['scope']}\n\n**Proposed owner** · {s['owner']}\n\n**Information to retain** · {', '.join(s['exchange_keys'])}\n\n### References to assess\n\n{s['standards']}"
@@ -104,11 +105,56 @@ def build(root):
     routes.extend([['Bracket 597 · From rejection to draft','X21-002','X21-009','X21-010','X21-012','X21-013','X21-014','X21-015',dm],
                    ['Bracket 921 · Why it returns to the Pareto front','LAYOUT-933','REVIEW-921','LAYOUT-921','SCENARIO-C']])
     build_wd05.integrate(root,add,link,article,routes)
-    review_studies(article,link,routes)
+    review_studies(article,add,link,routes)
+    documentation_gates(add, link, article, routes)
     return ns,es,routes
 
 
-def review_studies(article, link, routes):
+def documentation_gates(add, link, article, routes):
+    """Keep the two serial-specific walks attached to the original X21 records."""
+    folder = 'demonstrators/documentation-21-50/'
+    serials = ('003', '004')
+    article('DOC-2150', '21-50 · Documentation before flight and delivery',
+            'Trace both L-BREX gates to the applicable cooling pack support description.',
+            folder + 'README.md', sns='21-50', msns=serials, shortcut='21-50 · Documentation gates',
+            registerPath=folder + 'documentation.html', registerLabel='Explorer')
+    add('DOC-2150-REPORT', 'evidence', '21-50 · Documentation replay',
+        'Compare the two aircraft and their applicable draft Data Modules.',
+        'Open **Source** to inspect the recorded findings. The checks are simulated. '
+        'No result releases a publication, authorises a flight or accepts a delivery.',
+        folder + 'report.json', '21-50', msns=serials, detailFirst=True)
+    link('STUDIES', 'DOC-2150', 'explains how to reproduce')
+    link('DOC-2150', 'WD08-DOCS', 'illustrates')
+    link('DOC-2150', 'WD08-DOC-RULES', 'applies')
+    link('DOC-2150', 'DOC-2150-REPORT', 'records the checks in')
+    link('LC-F', 'DOC-2150', 'uses the FIRST_FLIGHT example in')
+    link('LC-J', 'DOC-2150', 'uses the DELIVERY example in')
+    for msn, series, variant, bracket, support, load_path in [
+        ('003', 'STD', 'A', '682', 'SUP-I',
+         'The cooling pack mounting frame is both the NHA and the first load receiver.'),
+        ('004', 'CUSTOM', 'B', '597', 'SUP-L',
+         'The cooling pack installation assembly is the NHA. The cabin floor crossbeam receives the loads.'),
+    ]:
+        card = 'DOC-2150-' + msn
+        dm = f'DMC-AMPEL360-{variant}-21-50-0100-00A-040A-A_000-02_EN-US'
+        add(card, 'review', f'MSN {msn} · {series} documentation checks',
+            f'SIM-2150-{bracket} · {support} · {load_path}',
+            f'**FIRST_FLIGHT** · Compare Configuration Zero with the planned test installation. '
+            f'Check that the controlled flight and ground instructions cover {support} and every difference.\n\n'
+            f'**DELIVERY** · Reconcile the complete set of released issues and recipient access for MSN {msn}. '
+            f'Trace the load statement to the {series} engineering record, then inspect the XML of '
+            f'`{dm}`. This unverified draft alone cannot satisfy either check.',
+            folder + 'README.md', '21-50', msns=(msn,))
+        link('DOC-2150-REPORT', 'MSN-' + msn, 'includes checks for')
+        link('MSN-' + msn, card, 'is reviewed in')
+        link(card, 'PATH-' + series, 'checks the receiver against')
+        link(card, dm, 'examines the unverified draft')
+        routes.append([f'MSN {msn} · FIRST_FLIGHT and DELIVERY to DM {variant}',
+                       'WD08-DOC-RULES', 'DOC-2150', 'DOC-2150-REPORT', 'MSN-' + msn,
+                       card, 'PATH-' + series, dm])
+
+
+def review_studies(article, add, link, routes):
     """Keep replay results distinct from the original signed delivery events."""
     for key, title, summary, path, options in [
         ("STUDIES", "21-50 · Reproduction guide", "Choose a study and its verification procedure.",
@@ -127,8 +173,12 @@ def review_studies(article, link, routes):
          "demonstrators/wd07-21-50/SELECTORS.md", {}),
         ("WD07-STATIC", "WD07 · Deflection study", "Check the provenance and limits of the archived static calculations.",
          "demonstrators/wd07-21-50/legacy/README.md", {}),
-        ("WD08-CASE", "WD08 · Two receiving tasks", "Compare the criteria in events 004 and 009 and reproduce selective policy replay.",
+        ("WD08-CASE", "WD08 · Receiving tasks", "Compare the criteria in events 004 and 009 and reproduce selective policy replay.",
          "demonstrators/wd08-21-50/README.md", {"shortcut": "WD08 · Receiving tasks"}),
+        ("WD08-RECEIVER", "WD08 · Verification coverage", "Trace the task from a contract to the outstanding physical evidence for event 009.",
+         "demonstrators/wd08-21-50/RECEIVER.md", {}),
+        ("WD08-QUANTITIES", "WD08 · Deflection margin", "Review the effect of a missing or hypothetical guard on the margin of layout 597.",
+         "demonstrators/wd08-21-50/QUANTITIES.md", {}),
         ("FREECAD-CASE", "FreeCAD · Which rib changed?", "Compare two recorded previews with equal volume changes. Check the selected rib and both mounting interfaces.",
          "demonstrators/freecad-21-50/README.md",
          {"shortcut": "FreeCAD · Rib previews", "registerLabel": "Explorer",
@@ -137,6 +187,22 @@ def review_studies(article, link, routes):
          "demonstrators/ages-21-50/README.md", {"shortcut": "AGES · 21-50 ontology"}),
     ]:
         article(key, title, summary, path, sns="21-50", **options)
+    for key, title, folder, name in [
+        ("WD07-ARCHIVE", "WD07 · Compare the archive", "wd08", "compare_archive.py"),
+        ("WD08-CONTRACTS", "Receiver contracts", "wd08", "receiver_contracts.json"),
+        ("WD08-PLAN", "Verification planning", "wd08", "receiver08.py"),
+        ("WD08-GUARD", "Deflection guard", "wd08", "quantity_review.py"),
+        ("FREECAD-PROFILE", "Design preview profile", "freecad", "skill-profile.json"),
+        ("FREECAD-VALIDATOR", "Native model validator", "freecad", "validator.py"),
+        ("FREECAD-EXTRACT", "Observation projection", "freecad", "observations.py"),
+        ("FREECAD-OBSERVATIONS", "Recorded quantities", "freecad", "observations.json"),
+        ("FREECAD-DOCUMENT-TEST", "Native document tests", "freecad", "test_document.py"),
+        ("FREECAD-MESH-TEST", "Mesh integrity tests", "freecad", "test_mesh.py"),
+        ("FREECAD-QUANTITY-TEST", "Quantity projection tests", "freecad", "test_observations.py"),
+    ]:
+        kind = "test" if name.startswith("test_") else "evidence" if key == "FREECAD-OBSERVATIONS" else "reference"
+        add(key, kind, title, f"21-50 · {name}", "Open **Source** to inspect the recorded file. The reader executes no study code.",
+            f"demonstrators/{folder}-21-50/{name}", sns="21-50", detailFirst=True)
     link("AMPEL360", "STUDIES", "provides instructions in")
     link("SNS-21-50", "STUDIES", "is explored in")
     for case in ["WD05-CASE", "WD06-CASE", "WD07-CASE", "WD08-CASE", "FREECAD-CASE", "AGES-CASE"]:
@@ -158,6 +224,24 @@ def review_studies(article, link, routes):
         ("WD08-CASE", "EVT-2150-009", "reads the coverage criterion from"),
         ("FREECAD-CASE", "WD08-SKILLS", "tests a preview skill proposed in"),
         ("FREECAD-CASE", "DESIGN", "illustrates controlled edits in"),
+        ("WD07-CASE", "WD07-ARCHIVE", "can be compared with the earlier archive using"),
+        ("WD08-CASE", "WD08-RECEIVER", "examines coverage in"),
+        ("WD08-RECEIVER", "WD08-CONTRACTS", "uses"),
+        ("WD08-PLAN", "WD08-CONTRACTS", "checks"),
+        ("WD08-PLAN", "EVT-2150-009", "reads the plan from"),
+        ("WD08-PLAN", "EVT-2150-004", "compares with predictions from"),
+        ("WD08-CASE", "WD08-QUANTITIES", "examines uncertainty in"),
+        ("WD08-QUANTITIES", "WD07-STATIC", "reuses the recorded margin from"),
+        ("WD08-QUANTITIES", "WD08-GUARD", "runs illustrative guards with"),
+        ("WD08-GUARD", "ENGINE07", "evaluates predicates with"),
+        ("FREECAD-CASE", "FREECAD-PROFILE", "uses"),
+        ("FREECAD-PROFILE", "WD08-PREVIEW", "uses the profile schema in"),
+        ("FREECAD-PROFILE", "FREECAD-VALIDATOR", "identifies"),
+        ("FREECAD-CASE", "FREECAD-EXTRACT", "projects measurements with"),
+        ("FREECAD-EXTRACT", "FREECAD-OBSERVATIONS", "produces"),
+        ("FREECAD-DOCUMENT-TEST", "FREECAD-VALIDATOR", "tests"),
+        ("FREECAD-MESH-TEST", "FREECAD-CASE", "checks the viewer for"),
+        ("FREECAD-QUANTITY-TEST", "FREECAD-EXTRACT", "tests"),
         ("AGES-CASE", "AGES-OWL", "instantiates"),
         ("AGES-CASE", "REPORT-CLDB", "uses the study described in"),
         ("AGES-CASE", "LAYOUT-341", "illustrates reassessment of"),
@@ -167,6 +251,41 @@ def review_studies(article, link, routes):
         ["21-50 · From signed records to policy replay", "WD05-CASE", "WD06-CASE", "WD07-CASE", "WD08-CASE"],
         ["21-50 · Do the two criteria agree?", "EVT-2150-004", "WD08-CASE", "EVT-2150-009"],
         ["21-50 · Did the assistant edit the intended rib?", "STUDIES", "FREECAD-CASE", "WD08-SKILLS"],
+        ["21-50 · What remains to verify?", "EVT-2150-009", "WD08-PLAN", "WD08-CONTRACTS", "WD08-RECEIVER"],
+        ["21-50 · Does the deflection margin cover the guard?", "WD07-STATIC", "WD08-QUANTITIES", "WD08-GUARD", "ENGINE07"],
+        ["21-50 · From the preview profile to recorded quantities", "WD08-PREVIEW", "FREECAD-PROFILE", "FREECAD-CASE", "FREECAD-EXTRACT", "FREECAD-OBSERVATIONS"],
         ["21-50 · From a candidate to a review proposal", "LAYOUT-341", "AGES-CASE", "REPORT-CLDB"],
     ])
 
+
+
+def lifecycle_epochs(root, add, link, article, routes):
+    """Derive the programme graph from the phase register and its decision rows."""
+    import re
+    path = 'docs/Lifecycle_Epochs.md'
+    article('PHASES', 'AMPEL360 · Lifecycle phases by epoch',
+            'Trace early maintenance and publications through first flight, each delivery and subsequent service.',
+            path, shortcut='Lifecycle phases')
+    link('AMPEL360', 'PHASES', 'organises its work in')
+    link('PHASES', 'APLM', 'illustrates')
+    text = (root / path).read_text(encoding='utf-8')
+    headings, matrix = text.split('## Decisions and exchanges\n', 1)
+    epochs = re.split(r'^## (E[1-4]) · ([^\n]+)\n', headings, flags=re.M)
+    if epochs[1::3] != ['E1', 'E2', 'E3', 'E4']:
+        raise ValueError('Incomplete epoch register')
+    for epoch, title, section in zip(epochs[1::3], epochs[2::3], epochs[3::3], strict=True):
+        parts = re.split(r'^### (LC-[A-Z]) · ([^\n]+)\n', section, flags=re.M)
+        summary, body = parts[0].strip().split('\n\n', 1)
+        add(epoch, 'epoch', f'{epoch} · {title}', summary, body, path)
+        link('PHASES', epoch, 'groups work in')
+        if not parts[1:]:
+            raise ValueError('Empty epoch ' + epoch)
+        for phase, name, detail in zip(parts[1::3], parts[2::3], parts[3::3], strict=True):
+            add(phase, 'phase', f'{phase} · {name}', f'{epoch} · {title}', detail.strip(), path)
+            link(epoch, phase, 'includes')
+    for a, b in re.findall(r'^\| (LC-[A-Z]) → (LC-[A-Z]) \|', matrix, re.M):
+        link(a, b, 'provides evidence for')
+    routes.extend([
+        ['AMPEL360 · From definition to service', 'PHASES', 'E1', 'LC-C', 'LC-D', 'LC-E', 'LC-F', 'E2', 'LC-J', 'LC-K', 'E3'],
+        ['AMPEL360 · From retirement to a possible installation', 'PHASES', 'E4', 'LC-O', 'LC-P', 'LC-K', 'E3'],
+    ])

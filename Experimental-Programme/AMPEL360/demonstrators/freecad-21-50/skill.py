@@ -4,6 +4,8 @@ import argparse
 import json
 import tempfile
 import pilot as p
+from observations import project
+from hashlib import sha256
 
 # Local reproducibility pin. An operational host must independently authenticate its inputs.
 RESULTS_SHA256='8c640e0eff65a734cadb91921715e8577e56115c84ab2ec94ff0b8d9122051c6'
@@ -41,12 +43,14 @@ def dispatch(name, arguments, selected, digest):
     if proposal['rib']!=selected:
         return {'state':'HOLD_SELECTION_MISMATCH'}
     try:
+        p.check(digest==fixture_pin(), 'STALE_BASE')
+        p.check(p.HAS_FREECAD, 'FREECAD_UNAVAILABLE')
         with tempfile.TemporaryDirectory() as tmp:
-            dst=Path(tmp)/'study.FCStd'
+            dst=Path(tmp)/(selected+'.FCStd')
             before=p.preview(proposal,p.ROOT/'base.FCStd',digest,dst)
             obs,_=p.measurements(dst,dst.with_suffix('.step'),selected)
             return {'state':'PREVIEW_ONLY','revision':p.REV,'rib':selected,
-                    'width_mm':obs['width_mm'],'delta_mm3':round(obs['volume_mm3']-before['volume_mm3'],6),
+                    'source_sha256':digest, **project(before,obs,selected),
                     'bores':obs['bores'],'mounting_plates':obs['mounting_plates'],
                     'step_round_trip':obs['step_round_trip'],'structural_assessment':'OPEN',
                     'release':False}
@@ -64,7 +68,7 @@ def unique(pairs):
 
 def fixture_pin():
     raw=(p.ROOT/'results.json').read_bytes()
-    p.check(p.hashlib.sha256(raw).hexdigest()==RESULTS_SHA256,'STALE_REPORT')
+    p.check(sha256(raw).hexdigest()==RESULTS_SHA256,'STALE_REPORT')
     return json.loads(raw,object_pairs_hook=unique)['base']['fcstd_sha256']
 
 

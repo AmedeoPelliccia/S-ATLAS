@@ -6,6 +6,14 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 ## Guided routes
 
+**AMPEL360 · From definition to service**
+
+[PHASES](nodes/doc/PHASES.md) → [E1](nodes/epoch/E1.md) → [LC-C](nodes/phase/LC-C.md) → [LC-D](nodes/phase/LC-D.md) → [LC-E](nodes/phase/LC-E.md) → [LC-F](nodes/phase/LC-F.md) → [E2](nodes/epoch/E2.md) → [LC-J](nodes/phase/LC-J.md) → [LC-K](nodes/phase/LC-K.md) → [E3](nodes/epoch/E3.md)
+
+**AMPEL360 · From retirement to a possible installation**
+
+[PHASES](nodes/doc/PHASES.md) → [E4](nodes/epoch/E4.md) → [LC-O](nodes/phase/LC-O.md) → [LC-P](nodes/phase/LC-P.md) → [LC-K](nodes/phase/LC-K.md) → [E3](nodes/epoch/E3.md)
+
 **21-50 · From requirements to publication planning**
 
 [SNS-21-50](nodes/sns/SNS-21-50.md) → [G50-R](nodes/handoff/G50-R.md) → [G50-D](nodes/handoff/G50-D.md) → [G50-C](nodes/handoff/G50-C.md) → [G50-P](nodes/handoff/G50-P.md) → [G50-V](nodes/handoff/G50-V.md) → [G50-Q](nodes/handoff/G50-Q.md) → [G50-L](nodes/handoff/G50-L.md) → [P0-50](nodes/plan/P0-50.md)
@@ -46,9 +54,29 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 [STUDIES](nodes/doc/STUDIES.md) → [FREECAD-CASE](nodes/doc/FREECAD-CASE.md) → [WD08-SKILLS](../../../System-of-Systems/navigation/nodes/doc/WD08-SKILLS.md)
 
+**21-50 · What remains to verify?**
+
+[EVT-2150-009](nodes/event/EVT-2150-009.md) → [WD08-PLAN](nodes/reference/WD08-PLAN.md) → [WD08-CONTRACTS](nodes/reference/WD08-CONTRACTS.md) → [WD08-RECEIVER](nodes/doc/WD08-RECEIVER.md)
+
+**21-50 · Does the deflection margin cover the guard?**
+
+[WD07-STATIC](nodes/doc/WD07-STATIC.md) → [WD08-QUANTITIES](nodes/doc/WD08-QUANTITIES.md) → [WD08-GUARD](nodes/reference/WD08-GUARD.md) → [ENGINE07](../../../System-of-Systems/navigation/nodes/core/ENGINE07.md)
+
+**21-50 · From the preview profile to recorded quantities**
+
+[WD08-PREVIEW](../../../System-of-Systems/navigation/nodes/core/WD08-PREVIEW.md) → [FREECAD-PROFILE](nodes/reference/FREECAD-PROFILE.md) → [FREECAD-CASE](nodes/doc/FREECAD-CASE.md) → [FREECAD-EXTRACT](nodes/reference/FREECAD-EXTRACT.md) → [FREECAD-OBSERVATIONS](nodes/evidence/FREECAD-OBSERVATIONS.md)
+
 **21-50 · From a candidate to a review proposal**
 
 [LAYOUT-341](nodes/layout/LAYOUT-341.md) → [AGES-CASE](nodes/doc/AGES-CASE.md) → [REPORT-CLDB](nodes/report/REPORT-CLDB.md)
+
+**MSN 003 · FIRST_FLIGHT and DELIVERY to DM A**
+
+[WD08-DOC-RULES](../../../System-of-Systems/navigation/nodes/core/WD08-DOC-RULES.md) → [DOC-2150](nodes/doc/DOC-2150.md) → [DOC-2150-REPORT](nodes/evidence/DOC-2150-REPORT.md) → [MSN-003](nodes/msn/MSN-003.md) → [DOC-2150-003](nodes/review/DOC-2150-003.md) → [PATH-STD](nodes/evidence/PATH-STD.md) → [DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US](nodes/dm/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.md)
+
+**MSN 004 · FIRST_FLIGHT and DELIVERY to DM B**
+
+[WD08-DOC-RULES](../../../System-of-Systems/navigation/nodes/core/WD08-DOC-RULES.md) → [DOC-2150](nodes/doc/DOC-2150.md) → [DOC-2150-REPORT](nodes/evidence/DOC-2150-REPORT.md) → [MSN-004](nodes/msn/MSN-004.md) → [DOC-2150-004](nodes/review/DOC-2150-004.md) → [PATH-CUSTOM](nodes/evidence/PATH-CUSTOM.md) → [DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US](nodes/dm/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.md)
 
 ## Node index
 
@@ -160,11 +188,13 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 </details>
 
-### Review · 3
+### Review · 5
 
 - [341 · Revisiting a decision when the limit changes](nodes/review/REVIEW-341.md) · `REVIEW-341`
 - [597 → 405 · Change in Pareto front membership](nodes/review/REVIEW-405.md) · `REVIEW-405`
 - [933 → 921 · Change in Pareto front membership](nodes/review/REVIEW-921.md) · `REVIEW-921`
+- [MSN 003 · STD documentation checks](nodes/review/DOC-2150-003.md) · `DOC-2150-003`
+- [MSN 004 · CUSTOM documentation checks](nodes/review/DOC-2150-004.md) · `DOC-2150-004`
 
 ### Dm · 10
 
@@ -187,7 +217,7 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [MSN 004 · CUSTOM](nodes/msn/MSN-004.md) · `MSN-004`
 - [MSN 005 · CUSTOM](nodes/msn/MSN-005.md) · `MSN-005`
 
-### Evidence · 30
+### Evidence · 32
 
 - [Initial cooling pack configuration](nodes/evidence/PACK-REF-00.md) · `PACK-REF-00`
 - [CUSTOM · Interface CAB-ISO](nodes/evidence/OPT-CUSTOM.md) · `OPT-CUSTOM`
@@ -219,6 +249,8 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Frequency response · CUSTOM · STACK-I](nodes/evidence/VIB-CUSTOM-STACK-I.md) · `VIB-CUSTOM-STACK-I`
 - [BH0002 · Configuration disposition](nodes/evidence/WD05-BH0002.md) · `WD05-BH0002`
 - [WD05 · Journal checkpoint](nodes/evidence/WD05-CHECKPOINT.md) · `WD05-CHECKPOINT`
+- [Recorded quantities](nodes/evidence/FREECAD-OBSERVATIONS.md) · `FREECAD-OBSERVATIONS`
+- [21-50 · Documentation replay](nodes/evidence/DOC-2150-REPORT.md) · `DOC-2150-REPORT`
 
 ### Event · 31
 
@@ -258,9 +290,10 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 - [AMPEL360](nodes/programme/AMPEL360.md) · `AMPEL360`
 
-### Doc · 29
+### Doc · 33
 
 - [Profile and results](nodes/doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
+- [AMPEL360 · Lifecycle phases by epoch](nodes/doc/PHASES.md) · `PHASES`
 - [Technical reports](nodes/doc/REPORTS.md) · `REPORTS`
 - [Guide to the System 21 dossier](nodes/doc/ECS-GUIDE.md) · `ECS-GUIDE`
 - [Reproducing the CLDB study](nodes/doc/SQL-GUIDE.md) · `SQL-GUIDE`
@@ -286,15 +319,18 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [WD07 · Rule and quantity checks](nodes/doc/WD07-CASE.md) · `WD07-CASE`
 - [WD07 · Evidence selectors](nodes/doc/WD07-SELECTORS.md) · `WD07-SELECTORS`
 - [WD07 · Deflection study](nodes/doc/WD07-STATIC.md) · `WD07-STATIC`
-- [WD08 · Two receiving tasks](nodes/doc/WD08-CASE.md) · `WD08-CASE`
+- [WD08 · Receiving tasks](nodes/doc/WD08-CASE.md) · `WD08-CASE`
+- [WD08 · Verification coverage](nodes/doc/WD08-RECEIVER.md) · `WD08-RECEIVER`
+- [WD08 · Deflection margin](nodes/doc/WD08-QUANTITIES.md) · `WD08-QUANTITIES`
 - [FreeCAD · Which rib changed?](nodes/doc/FREECAD-CASE.md) · `FREECAD-CASE`
 - [AGES · Reassessing the support](nodes/doc/AGES-CASE.md) · `AGES-CASE`
+- [21-50 · Documentation before flight and delivery](nodes/doc/DOC-2150.md) · `DOC-2150`
 
 ### System · 1
 
 - [Environmental Control](nodes/system/SYSTEM-21.md) · `SYSTEM-21`
 
-### Reference · 28
+### Reference · 35
 
 - [EASA • CS-25 Amendment 28](nodes/reference/A01.md) · `A01`
 - [EASA • CS 25.831, .832, .833](nodes/reference/A02.md) · `A02`
@@ -324,6 +360,40 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [S1000D • Issue 6, official package](nodes/reference/B12.md) · `B12`
 - [IEC 81355-1:2024 • ICC](nodes/reference/B13.md) · `B13`
 - [ISO/IEC 18670:2025 • SWHID](nodes/reference/B14.md) · `B14`
+- [WD07 · Compare the archive](nodes/reference/WD07-ARCHIVE.md) · `WD07-ARCHIVE`
+- [Receiver contracts](nodes/reference/WD08-CONTRACTS.md) · `WD08-CONTRACTS`
+- [Verification planning](nodes/reference/WD08-PLAN.md) · `WD08-PLAN`
+- [Deflection guard](nodes/reference/WD08-GUARD.md) · `WD08-GUARD`
+- [Design preview profile](nodes/reference/FREECAD-PROFILE.md) · `FREECAD-PROFILE`
+- [Native model validator](nodes/reference/FREECAD-VALIDATOR.md) · `FREECAD-VALIDATOR`
+- [Observation projection](nodes/reference/FREECAD-EXTRACT.md) · `FREECAD-EXTRACT`
+
+### Epoch · 4
+
+- [E1 · Digital aircraft definition](nodes/epoch/E1.md) · `E1`
+- [E2 · Physical aircraft and demonstration](nodes/epoch/E2.md) · `E2`
+- [E3 · Aircraft in service and its digital twin](nodes/epoch/E3.md) · `E3`
+- [E4 · Retirement and material recovery](nodes/epoch/E4.md) · `E4`
+
+### Phase · 17
+
+- [LC-A · Concept definition](nodes/phase/LC-A.md) · `LC-A`
+- [LC-B · Preliminary design](nodes/phase/LC-B.md) · `LC-B`
+- [LC-C · Detailed design and digital mock-up](nodes/phase/LC-C.md) · `LC-C`
+- [LC-D · Virtual and rig verification](nodes/phase/LC-D.md) · `LC-D`
+- [LC-E · Prototype and test assembly](nodes/phase/LC-E.md) · `LC-E`
+- [LC-F · Ground and flight tests](nodes/phase/LC-F.md) · `LC-F`
+- [LC-G · Type certification](nodes/phase/LC-G.md) · `LC-G`
+- [LC-H · Manufacturing engineering and tooling](nodes/phase/LC-H.md) · `LC-H`
+- [LC-I · Supply chain and first article](nodes/phase/LC-I.md) · `LC-I`
+- [LC-J · Serial production and delivery](nodes/phase/LC-J.md) · `LC-J`
+- [LC-K · Fleet operations and maintenance](nodes/phase/LC-K.md) · `LC-K`
+- [LC-L · Continuing airworthiness](nodes/phase/LC-L.md) · `LC-L`
+- [LC-M · Configuration and change management](nodes/phase/LC-M.md) · `LC-M`
+- [LC-N · Product evolution](nodes/phase/LC-N.md) · `LC-N`
+- [LC-O · Phase-out and decommissioning](nodes/phase/LC-O.md) · `LC-O`
+- [LC-P · Component recovery and reuse](nodes/phase/LC-P.md) · `LC-P`
+- [LC-Q · Dismantling and recycling](nodes/phase/LC-Q.md) · `LC-Q`
 
 ### Sns · 10
 
@@ -424,7 +494,7 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Coolant supply to equipment](nodes/plan/P0-80.md) · `P0-80`
 - [Coordinated ECS operation](nodes/plan/P0-90.md) · `P0-90`
 
-### Test · 10
+### Test · 13
 
 - [Test · General](nodes/test/T00.md) · `T00`
 - [Test · Compression](nodes/test/T10.md) · `T10`
@@ -436,6 +506,9 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Test · Moisture and air contaminants](nodes/test/T70.md) · `T70`
 - [Test · Liquid or gas coolant](nodes/test/T80.md) · `T80`
 - [Test · Integrated ECS](nodes/test/T90.md) · `T90`
+- [Native document tests](nodes/test/FREECAD-DOCUMENT-TEST.md) · `FREECAD-DOCUMENT-TEST`
+- [Mesh integrity tests](nodes/test/FREECAD-MESH-TEST.md) · `FREECAD-MESH-TEST`
+- [Quantity projection tests](nodes/test/FREECAD-QUANTITY-TEST.md) · `FREECAD-QUANTITY-TEST`
 
 ### Report · 5
 

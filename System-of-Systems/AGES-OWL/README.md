@@ -6,6 +6,8 @@ An engineered system can keep its identity while successive definitions change. 
 
 “General” refers to applicability across lifecycle activities. The ontology defines how to describe engineering evidence, proposals and authorised transitions. It grants no decision rights.
 
+Version 0.1.0 identifies the S-ATLAS ontology. AGES preserves the history of the same subject across governed configurations. A change of epoch or local phase does not ratify a configuration. A candidate for reuse remains a proposal until a decision records the relevant scope, authority and evidence.
+
 [System of Systems](../readme.md) · [Lifecycle checker proposal](../Lifecycle-Architecture/S-ATLAS_WD08_Lifecycle_Checker_Proposal.md) · [Independent checks](#run-the-independent-checks)
 
 ## Read the vocabulary

@@ -11,6 +11,10 @@
 | **NHA** | **Next Higher Assembly**. The immediate parent of an installed item in the selected product structure. Its role in a load path needs separate evidence. |
 | **DM / DMC** | **Data Module / Data Module Code**. A technical information unit and its identifying code. |
 | **MSN** | **Manufacturer serial number**. Identifies an individual aircraft within the manufacturer’s numbering scheme. |
+| **DMU** | **Digital Mock-Up**. The controlled digital aircraft definition used to assess interfaces, access and maintenance tasks and to prepare technical publications. |
+| **Configuration Zero** | Named physical reference baseline for the first aircraft. Document it before first flight and reconcile any differences with the planned flight configuration. Preserve the configuration actually flown separately. |
+| **Documentation baseline** | A controlled list of the applicable document issues, evidence of their status and retrieval, and the aircraft configuration, event and recipient they cover. |
+| **EIS** | **Entry into service**. An operational event recorded separately from aircraft delivery. Each delivery requires its own prior documentation check. |
 | **XSD** | **XML Schema Definition**. Defines structural rules for XML documents. |
 | **SSOT** | **Single Source of Truth**. The designated authoritative source for a particular fact and revision. Different facts can have different owners. |
 | **Digital thread** | The versioned links that let a reviewer trace a requirement to its implementation, evidence and published information, in either direction. |

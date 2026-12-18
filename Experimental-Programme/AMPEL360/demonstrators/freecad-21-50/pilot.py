@@ -1,30 +1,31 @@
 """S-ATLAS | DES | isolated FreeCAD tool pilot, synthetic fixture only."""
 import argparse
-import hashlib
+import hashlib  # Exposed to the existing fixture pin reader.
 import json
-import math
 from pathlib import Path
 import shutil
 import tempfile
-import FreeCAD as App
-import Part
-import Sketcher
+try:
+    import FreeCAD as App
+except ModuleNotFoundError as exc:
+    if exc.name != 'FreeCAD':
+        raise
+    App = None
 
-V = App.Vector
+HAS_FREECAD = App is not None
+if HAS_FREECAD:
+    import Part
+    import Sketcher
+    V = App.Vector
+
+from validator import check, inspect_document, inspect_reopened, inspect_solid, sha
+
+
 ROOT = Path(__file__).resolve().parent
 REV = 'DEMO-2150-CAD-01@01'
 RIBS = {'A':16, 'B':44}
-TOL = 1e-5  # mm, numerical test only
-VOL_TOL = 1e-4  # mm^3, numerical test only
-
-
-def check(ok, label):
-    if not ok:
-        raise ValueError(label)
-
-
-def sha(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+# Pin for this edition's source document, including its native identity.
+BASE_SHA256 = '7562654708daa2a9f52cbe15ab5aab0aafd1c5148a3f0582797ae63e6f85c389'
 
 
 def write(path, obj):
@@ -32,6 +33,7 @@ def write(path, obj):
 
 
 def build_fixture(dest):
+    check(HAS_FREECAD, 'FREECAD_REQUIRED')
     d = App.newDocument('Demo2150')
     try:
         for name, length, height, z in [('Foot',90,5,0),('Wall',5,45,5)]:
@@ -71,53 +73,13 @@ def build_fixture(dest):
         App.closeDocument(d.Name)
 
 
-def inspect_solid(shape, selected):
-    """Measure the B-rep independently of the object names and CAD parameters."""
-    check(not shape.isNull() and shape.isValid() and len(shape.Solids)==1,'INVALID_SOLID')
-    box=shape.BoundBox
-    bounds=(box.XMin,box.YMin,box.ZMin,box.XMax,box.YMax,box.ZMax)
-    check(all(abs(x-y)<TOL for x,y in zip(bounds,(0,0,0,90,60,50))),'ENVELOPE')
-    # Test the cylindrical faces, not a feature ID or only their count.
-    expected=[(72,12,2.5,4,0,0,1),(72,48,2.5,4,0,0,1),
-              (2.5,8,35,3,1,0,0),(2.5,52,35,3,1,0,0)]
-    holes=[]
-    for f in shape.Faces:
-        if isinstance(f.Surface,Part.Cylinder):
-            a=f.Surface.Axis
-            x,y,z=f.CenterOfMass
-            holes.append((x,y,z,f.Surface.Radius,abs(a.x),abs(a.y),abs(a.z)))
-            check(abs(f.Area-2*math.pi*f.Surface.Radius*5)<TOL,'BORE_AREA')
-    check(len(holes)==4 and all(any(all(abs(i-j)<TOL for i,j in zip(h,e))
-          for h in holes) for e in expected),'INTERFACE')
-    # Compare both mounting plates, including their holes, by solid difference.
-    for block,axis,centres,rad in [
-        (Part.makeBox(90,60,5),V(0,0,1),[V(72,y,-1) for y in (12,48)],4),
-        (Part.makeBox(5,60,50),V(1,0,0),[V(-1,y,35) for y in (8,52)],3)]:
-        expected_plate=block
-        for center in centres:
-            expected_plate=expected_plate.cut(Part.makeCylinder(rad,7,center,axis))
-        measured=shape.common(block)
-        check(abs(expected_plate.cut(measured).Volume)+abs(measured.cut(expected_plate).Volume)
-              <VOL_TOL,'MOUNTING_PLATES')
-    widths={}
-    for key,y in RIBS.items():
-        w=2.7 if key==selected else 3.0
-        region=shape.common(Part.makeBox(85,10,45,V(5,y-5,5)))
-        verts=[V(5,y-w/2,5), V(55,y-w/2,5), V(5,y-w/2,40)]
-        ref=Part.Face(Part.makePolygon(verts+[verts[0]])).extrude(V(0,w,0))
-        check(abs(ref.cut(region).Volume)+abs(region.cut(ref).Volume)<VOL_TOL,'RIB_'+key)
-        widths[key]=round(region.BoundBox.YLength,6)
-    vol=90*60*5+5*60*45-5*math.pi*(2*4**2+2*3**2)+875*(6.0 if selected=='base' else 5.7)
-    check(abs(shape.Volume-vol)<VOL_TOL,'VOLUME')
-    return dict(volume_mm3=round(shape.Volume,6),width_mm=widths,bores=4,
-                mounting_plates='MATCH',solid='VALID')
-
-
-def measurements(fcstd, step, key):
+def measurements(fcstd, step, key, *, source=ROOT/'base.FCStd', source_digest=BASE_SHA256):
+    identity=inspect_document(source,source_digest,fcstd,key)
+    check(HAS_FREECAD,'FREECAD_REQUIRED')
     d=App.openDocument(str(fcstd))
     try:
         d.recompute()
-        check(all('Invalid' not in obj.State for obj in d.Objects),'RECOMPUTE')
+        inspect_reopened(d,identity)
         shape=d.Support.Shape
         report=inspect_solid(shape,key)
         shape.exportStep(str(step))
@@ -127,7 +89,8 @@ def measurements(fcstd, step, key):
         vertices,faces=shape.tessellate(0.10)
         for tri in faces:
             mesh.append([[round(t,6) for t in vertices[i]] for i in tri])
-        report.update(step_round_trip='MATCH',fcstd_sha256=sha(fcstd),step_sha256=sha(step))
+        check(sha(fcstd)==identity.output_sha256,'CHANGED_DOCUMENT')
+        report.update(step_round_trip='MATCH',fcstd_sha256=identity.output_sha256,step_sha256=sha(step))
         return report,mesh
     finally:
         App.closeDocument(d.Name)
@@ -155,18 +118,20 @@ def gate(request):
 def preview(request,baseline,trusted_digest,destination):
     check(gate(request)=='PREVIEW_ONLY','REQUEST_DENIED')
     check(not destination.exists() and not destination.is_symlink() and
-          destination.suffix=='.FCStd','NEW_COPY_REQUIRED')
+          destination.name==request['rib']+'.FCStd','NEW_COPY_REQUIRED')
     with tempfile.TemporaryDirectory() as tmp:
-        work=Path(tmp)/'working.FCStd'
+        work=Path(tmp)/'base.FCStd'
         shutil.copyfile(baseline,work)
-        check(sha(work)==trusted_digest,'STALE_BASE')
+        before_id=inspect_document(baseline,trusted_digest,work,'base')
+        check(HAS_FREECAD,'FREECAD_REQUIRED')
         d=App.openDocument(str(work))
         try:
             d.recompute()
+            inspect_reopened(d,before_id)
             before=inspect_solid(d.Support.Shape,'base')
             rib=d.getObject('Rib'+request['rib'])
             check(rib.TypeId=='Part::Extrusion' and rib.Symmetric and
-                  abs(rib.LengthFwd.Value-3)<TOL,'SOURCE_PARAMETER')
+                  rib.LengthFwd.Value==3,'SOURCE_PARAMETER')
             d.openTransaction('Synthetic rib preview')
             try:
                 rib.LengthFwd=request['to_mm']+' mm'
@@ -179,11 +144,12 @@ def preview(request,baseline,trusted_digest,destination):
             d.saveAs(str(destination))
         finally:
             App.closeDocument(d.Name)
-    check(sha(baseline)==trusted_digest,'SOURCE_CHANGED')
+    inspect_document(baseline,trusted_digest,destination,request['rib'])
     return before
 
 
 def run(out):
+    check(HAS_FREECAD,'FREECAD_REQUIRED')
     out.mkdir(exist_ok=False)
     base=out/'base.FCStd'
     build_fixture(base)
@@ -196,7 +162,7 @@ def run(out):
         if key!='base':
             request=dict(operation='preview_rib',revision=REV,rib=key,from_mm='3.00',to_mm='2.70')
             preview(request,base,ref,model)
-        report[key],meshes[key]=measurements(model,out/(key+'.step'),key)
+        report[key],meshes[key]=measurements(model,out/(key+'.step'),key,source=base,source_digest=ref)
         report[key]['delta_mm3']=round(report[key]['volume_mm3']-report['base']['volume_mm3'],6)
         if key!='base':
             report[key]['request']=request
@@ -210,7 +176,7 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out',required=True,type=Path,help='New folder outside the repository')
     target=parser.parse_args().out.resolve()
-    repo=next((x for x in ROOT.parents if (x/'.git').exists()),ROOT)
+    repo=next((x for x in ROOT.parents if (x/'.git').exists()),ROOT.parents[3])
     if target.is_relative_to(repo) or target.exists():
         parser.error('Choose a new folder outside the checkout.')
     run(target)

@@ -85,7 +85,7 @@ function side(n){
  const listing=(t)=>{let arr=byType(t).filter(k=>k.space===n.space);return arr.length?'<button data-list="'+t+'">'+(plural[t]||t)+'<span class="right">'+arr.length+'</span></button>':''};
  o+=a(isCore?root:profile,icon('node',17)+(isCore?'System of Systems':esc(profile.title)))+'<button data-act="routes">'+icon('trace',17)+' Guided routes<span class="right">'+data.routes.filter(t=>t.space===n.space).length+'</span></button>';
  if(isCore){
- const latest=['WD07','L-BREX','SAT-DP-07','ENGINE07','WD08','WD08-API','WD08-CHECKER','WD08-SKILLS','AGES-OWL','AGES-PLCS'];
+ const latest=['WD07','L-BREX','SAT-DP-07','ENGINE07','WD08','WD08-API','WD08-CHECKER','WD08-SKILLS','WD08-PREVIEW','AGES-OWL','AGES-PLCS'];
  const lifecycle=['APLM','LDBL','WD05','WD06','L-BREX-06',...latest];
  o+=group('Current review')+latest.map(i=>a(nodes.get(i))).join('');
  o+=group('Earlier drafts')+['WD06','L-BREX-06','WD05','SAT-DP'].map(i=>a(nodes.get(i))).join('');

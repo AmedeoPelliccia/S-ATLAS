@@ -4,7 +4,13 @@
 
 S-ATLAS is a programme-agnostic proposal for connecting engineering decisions to the aircraft configurations they affect. Drawing on S1000D’s neutrality and modularity, the project aims to publish **an exchange contract and a repeatable test for every handoff**.
 
+> **An aircraft configuration is incomplete until its applicable technical documentation is complete, verified and available for its intended use.**
+
+S-ATLAS applies this principle to readiness for a named event. A documentation hold leaves the physical configuration record intact.
+
 [Glossary](System-of-Systems/docs/GLOSSARY.md) · [Both branches offline](S-ATLAS_Navigator.html) · [Reference model only](System-of-Systems.html) · [Navigation contract](System-of-Systems/navigation/CONTRACT.md)
+
+[Response to PR 5 review](AUDIT-PR005.md) · [Programme phase example](Experimental-Programme/AMPEL360/docs/Lifecycle_Epochs.md)
 
 ## Two entry points
 
@@ -15,13 +21,30 @@ S-ATLAS is a programme-agnostic proposal for connecting engineering decisions to
 
 The reference architecture stands on its own. Each [programme profile](Experimental-Programme/README.md) owns its configurations, software choices, assumptions, tests and results. Any programme can adopt the reference model without adopting this example.
 
+## From the digital mock-up to aircraft delivery
+
+Maintenance engineers and technical authors start work in **E1** alongside the design team. They use the Digital Mock-Up to check access, plan maintenance tasks and prepare illustrated instructions. If a technician cannot reach a fastener, the finding goes back to design while the installation can still change.
+
+The [documentation checks](System-of-Systems/Lifecycle-Architecture/Documentation_Readiness.md) answer two different questions in **E2**.
+
+| Before | What the receiving team must be able to establish |
+| --- | --- |
+| **First flight** | Configuration Zero is documented. The flight-test team can identify every difference on the aircraft it plans to fly and retrieve the instructions and limitations for that configuration. |
+| **Each aircraft delivery** | The recipient can retrieve the complete, released set of applicable documents for that serial number and its actual delivery configuration. Repeat the check after a relevant change. |
+
+Entry into service is a separate event. In **E3** the delivery record provides the starting point for tracking changes to the aircraft and its documentation.
+
+The [L-BREX profile](System-of-Systems/Lifecycle-Business-Rules/documentation_rules.json) evaluates `FIRST_FLIGHT` and `DELIVERY` separately. In either Navigator, open **Routes → Early maintenance, first flight and each delivery** or search for `WD08-DOC-RULES`.
+
+**Try the [21-50 documentation replay](Experimental-Programme/AMPEL360/demonstrators/documentation-21-50/README.md)** or [open its offline explorer](Experimental-Programme/AMPEL360/demonstrators/documentation-21-50/documentation.html). Follow MSN 003 and 004 to their S1000D Data Modules. Both drafts remain on hold. An incorrect load receiver on MSN 004 passes the structural XML screen and fails the engineering check. The passing examples use hypothetical evidence and confer no authority.
+
 ## Start with the receiving task
 
 Can a verification engineer accept a simulation report that shows a limit was exceeded? In the [21-50 example](Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/README.md), the engineer accepts the report for review and keeps the failed criterion open. S-ATLAS records the receipt, the engineering assessment and the authority's disposition separately.
 
 | What to read | What to try |
 | --- | --- |
-| **[WD07 · Technical specification](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD07.md)** · Current working draft under review. Follow the [receiver tasks](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#53-what-the-recipient-does-next) and [34 open decisions](System-of-Systems/Lifecycle-Business-Rules/S-ATLAS_Lifecycle_Decision_Points_WD07.csv). | Compare a signed receipt with a [rule result](Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/case_index.csv). Inspect the [source selectors](Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/SELECTORS.md) behind the result. |
+| **[WD07 · Technical specification](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD07.md)** · Pre-freeze review. Follow the [receiver tasks](System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#53-what-the-recipient-does-next) and [34 open decisions](System-of-Systems/Lifecycle-Business-Rules/S-ATLAS_Lifecycle_Decision_Points_WD07.csv). | Compare a signed receipt with a [rule result](Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/case_index.csv). Inspect the [source selectors](Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/SELECTORS.md) behind the result. |
 | **[WD08 · Design proposals](System-of-Systems/Lifecycle-Architecture/README.md)** · Reusable information modules, stage profiles, subcycles, Lifecycle APIs and a checker that can repeat selected checks. | [Reconcile two inputs at verification](Experimental-Programme/AMPEL360/demonstrators/wd08-21-50/README.md) and compare selective rule evaluation with a full replay. The API is a proposed interface. |
 | **[WD08 · Part 6](System-of-Systems/Lifecycle-Architecture/S-ATLAS_WD08_Part_6_Engineering_Intelligence.md)** · Engineering Intelligence and Executable Skills. Define the operation, permitted effect and stop conditions for a specialist assistant. | [Preview a rib change in FreeCAD](Experimental-Programme/AMPEL360/demonstrators/freecad-21-50/README.md). Two edits remove exactly the same volume. Only one changes the selected feature. |
 | **[AGES · Ontology 0.1.0](System-of-Systems/AGES-OWL/README.md)** · Trace engineering experience independently of ratified configurations. | [Revisit a rejected design](Experimental-Programme/AMPEL360/demonstrators/ages-21-50/README.md) and check the evidence supporting a review proposal. |
@@ -69,9 +92,11 @@ python -B System-of-Systems/navigation/verify.py --profile Experimental-Programm
 python -B -m unittest discover -s System-of-Systems/navigation -q
 ```
 
+Run `python -B System-of-Systems/navigation/check_links.py` to count relative Markdown links in navigation files and in the full tree. Each occurrence counts once. External URLs are outside this check. Run `python -B System-of-Systems/navigation/check_neutrality.py` after rendering both readers to inspect the shared content, including compressed source files. For an isolated reference package, add `--core-only` to each command. The programme's own test is `python -B Experimental-Programme/AMPEL360/navigation/test_epochs.py`.
+
 The first command works with only the System-of-Systems directory present. The second includes the experimental profile. The builder checks source paths, node identities, reachability and consecutive steps in each route. Each build regenerates the Markdown index, node cards and graph in each selected namespace.
 
-The two verification commands check article coverage, the graph, routes, cards, embedded source bytes and invariance of the reference graph. The lifecycle tests compare the diagrams with the stage register, decision matrix and data catalogue. They also check that the verifier rejects an unregistered article. See the [reproduction notes](Experimental-Programme/README.md#reproduction-notes) for the separate engineering checks.
+The two verification commands check article coverage, the graph, routes, cards, embedded source bytes and invariance of the reference graph. The lifecycle tests check the four common epochs and the data catalogue. A separate programme test checks its own phase assignments and handoffs. They also check that the verifier rejects an unregistered article. See the [reproduction notes](Experimental-Programme/README.md#reproduction-notes) for the separate engineering checks.
 
 The navigation tests check the WD05 and WD07 decision catalogues, WD08 routes and AGES links. With the profile present they also check the signed case and explorer links. The [21-50 verification guide](Experimental-Programme/AMPEL360/demonstrators/README.md) lists the separate evidence checks and Python dependencies.
 

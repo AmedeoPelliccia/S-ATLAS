@@ -60,7 +60,7 @@
       "title": "Product definition",
       "sub": "Geometry, functions and interfaces",
       "summary": "The design model identifies components, installed occurrences and assembly relationships.",
-      "body": "The functional classification and the bill of materials may intersect at several points. Keep separate references for the function, drawing, occurrence and revision. An assembly relationship alone does not establish a load path.",
+      "body": "The functional classification and the bill of materials may intersect at several points. Keep separate references for the function, drawing, occurrence and revision. An assembly relationship alone does not establish a load path. Maintenance engineers and technical authors use the same occurrence in E1 to review tool access and draft the task and illustration.",
       "type": "core",
       "source": "navigation/core.json",
       "sns": "",
@@ -137,7 +137,7 @@
       "title": "Publications and training",
       "sub": "From engineering facts to content",
       "summary": "Each technical statement must remain traceable to the configuration, evidence and intended audience for which it is valid.",
-      "body": "The author uses controlled sources. Formal rules check structure, references and applicability. Technical review checks meaning. A qualified reviewer resolves the comments before release.",
+      "body": "Authoring begins in E1 from controlled design sources. Review draft tasks with maintenance engineers. Before first flight, verify the documented Configuration Zero and instructions for the planned aircraft. Before each delivery, check the full set of applicable released issues for that aircraft and recipient.",
       "type": "core",
       "source": "navigation/core.json",
       "sns": "",
@@ -343,14 +343,14 @@
       "title": "Aircraft Products Lifecycle Model",
       "type": "doc",
       "source": "Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md",
-      "summary": "Trace decisions, required evidence and responsible roles from concept through retirement."
+      "summary": "Trace the digital mock-up, early maintenance and publications, first flight, individual deliveries, service and retirement."
     },
     {
       "id": "LDBL",
       "title": "Lifecycle Database List",
       "type": "doc",
       "source": "Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md",
-      "summary": "Locate the owner of each fact and follow a transfer from final assembly to publication review."
+      "summary": "Locate evidence owners for maintenance planning, flight-test instructions and the documentation of each aircraft delivered."
     },
     {
       "id": "WD05",
@@ -438,6 +438,17 @@
       "summary": "WD08 proposal · Specify what an assistant may propose, which tool performs the work and how to check the result before reuse."
     },
     {
+      "id": "WD08-PREVIEW",
+      "title": "Preview skill profile schema · 0.2",
+      "type": "core",
+      "source": "Lifecycle-Architecture/preview-skill-0.2.schema.json",
+      "summary": "Check the permitted role, activity, component identities and limits on a proposed edit.",
+      "body": "Use **Source** to inspect the proposed JSON schema. A structurally valid profile still requires evidence that the specified components ran and that their outputs passed the required checks.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true
+    },
+    {
       "id": "AGES-OWL",
       "title": "AGES · OWL ontology",
       "type": "doc",
@@ -450,6 +461,35 @@
       "type": "doc",
       "source": "AGES-OWL/plcs/README.md",
       "summary": "Inspect the candidate mappings to OASIS templates and the optional import layer."
+    },
+    {
+      "id": "WD08-DOCS",
+      "title": "Aircraft documentation before first flight and each delivery",
+      "type": "doc",
+      "source": "Lifecycle-Architecture/Documentation_Readiness.md",
+      "summary": "Start maintenance engineering and technical publications in E1. Distinguish the Configuration Zero check from the complete set required before every delivery."
+    },
+    {
+      "id": "WD08-DOCS-TEST",
+      "title": "First flight and delivery documentation tests",
+      "type": "core",
+      "source": "Lifecycle-Architecture/test_documentation.py",
+      "summary": "Check the planned flight configuration, required issues, recipient access and the time of each review.",
+      "body": "Open **Source** for the synthetic Python example. A controlled test issue can support a first flight. Each delivery needs its own complete released set. Try a missing task, a late configuration change and an unaffected aircraft. The reader displays the tests without executing them.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true
+    },
+    {
+      "id": "WD08-DOC-RULES",
+      "type": "core",
+      "title": "Documentation · FIRST_FLIGHT and DELIVERY",
+      "source": "Lifecycle-Business-Rules/documentation_rules.json",
+      "summary": "Eleven L-BREX rules check readiness for one event, aircraft, configuration and recipient.",
+      "body": "**An aircraft configuration is incomplete until its applicable technical documentation is complete, verified and available for its intended use.**\n\nLB-910 to LB-916 check the scope, exact issues, timing, access, engineering meaning and disposition. FIRST_FLIGHT adds LB-917 and LB-918 for Configuration Zero and controlled test instructions. DELIVERY adds LB-919 and LB-920 for the individual aircraft and released set. Open **Source** for the test-only policy. No check authorises a flight or a delivery.",
+      "sns": "",
+      "msns": [],
+      "detailFirst": true
     }
   ],
   "edges": [
@@ -882,6 +922,51 @@
       "from": "AGES-OWL",
       "to": "CLDB",
       "label": "describes retained experience in"
+    },
+    {
+      "from": "WD08-SKILLS",
+      "to": "WD08-PREVIEW",
+      "label": "proposes a profile defined by"
+    },
+    {
+      "from": "DESIGN",
+      "to": "PUB",
+      "label": "provides E1 task and illustration sources for"
+    },
+    {
+      "from": "PUB",
+      "to": "WD08-DOCS",
+      "label": "supplies controlled issues for"
+    },
+    {
+      "from": "WD08-API",
+      "to": "WD08-DOCS",
+      "label": "defines the event scope for"
+    },
+    {
+      "from": "WD08-DOCS",
+      "to": "LDBL",
+      "label": "retrieves evidence from"
+    },
+    {
+      "from": "WD08-DOCS",
+      "to": "WD08-DOCS-TEST",
+      "label": "is illustrated by"
+    },
+    {
+      "from": "WD08-DOCS",
+      "to": "WD08-DOC-RULES",
+      "label": "defines the two events checked by"
+    },
+    {
+      "from": "WD08-DOC-RULES",
+      "to": "ENGINE07",
+      "label": "is evaluated by"
+    },
+    {
+      "from": "L-BREX",
+      "to": "WD08-DOC-RULES",
+      "label": "describes the evidence required by"
     }
   ],
   "routes": [
@@ -897,6 +982,19 @@
       "PUB",
       "S1000D",
       "DMC"
+    ],
+    [
+      "Early maintenance, first flight and each delivery",
+      "DESIGN",
+      "PUB",
+      "WD08-DOCS",
+      "WD08-DOCS-TEST"
+    ],
+    [
+      "L-BREX · Before first flight and every delivery",
+      "WD08-DOCS",
+      "WD08-DOC-RULES",
+      "ENGINE07"
     ],
     [
       "From experience to reassessment",

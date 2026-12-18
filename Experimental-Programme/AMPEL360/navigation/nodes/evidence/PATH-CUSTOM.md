@@ -32,3 +32,4 @@ XPath `./content/description/levelledPara[1]/para[position() >= 3]`
 
 - [CUSTOM · Draft request to the CSDB](../event/X21-014.md) → specifies → This node · `X21-014`
 - [Cooling pack support · CUSTOM · 000-02](../dm/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.md) → documents → This node · `DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US`
+- [MSN 004 · CUSTOM documentation checks](../review/DOC-2150-004.md) → checks the receiver against → This node · `DOC-2150-004`

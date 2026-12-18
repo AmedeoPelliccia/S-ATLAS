@@ -13,15 +13,17 @@ class Pilot(unittest.TestCase):
         self.args=dict(revision=p.REV,rib='A',from_mm='3.00',to_mm='2.70')
         self.pin=fixture_pin()
 
+    @unittest.skipUnless(p.HAS_FREECAD, 'Requires native FreeCAD')
     def test_baseline_and_both_previews(self):
         for k in ('A','B'):
             result=dispatch('preview_rib',dict(self.args,rib=k),k,self.pin)
             self.assertEqual(result['state'],'PREVIEW_ONLY')
-            self.assertEqual(result['delta_mm3'],-262.5)
-            self.assertEqual(result['width_mm'][k],2.7)
+            self.assertEqual(result['delta_volume'],{'value':'-262.500000','unit':'mm3'})
+            self.assertEqual(result['widths'][k],{'value':'2.70','unit':'mm'})
             self.assertFalse(result['release'])
         self.assertEqual(p.sha(p.ROOT/'base.FCStd'),self.pin)
 
+    @unittest.skipUnless(p.HAS_FREECAD, 'Requires native FreeCAD')
     def test_wrong_rib_same_volume(self):
         a,b=[p.Part.read(str(p.ROOT/(k+'.step'))) for k in ('A','B')]
         self.assertAlmostEqual(a.Volume,b.Volume,places=5)
@@ -55,12 +57,23 @@ class Pilot(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'DUPLICATE_KEY'):
             json.loads('{"rib":"B","rib":"A"}',object_pairs_hook=unique)
 
+    @unittest.skipUnless(p.HAS_FREECAD, 'Requires native FreeCAD')
     def test_examples(self):
         examples.verify()
+
+    def test_unavailable_runtime_cannot_grant_preview(self):
+        from unittest.mock import patch
+        with patch.object(p, 'HAS_FREECAD', False):
+            result=dispatch('preview_rib', self.args, 'A', self.pin)
+            self.assertEqual(result, {'state':'HOLD_TOOL','reason':'FREECAD_UNAVAILABLE'})
+
+    def test_dialogue_records(self):
+        examples.verify(recorded=True)
 
     def test_view(self):
         self.assertEqual((p.ROOT/'S-ATLAS_FreeCAD_21-50.html').read_bytes(),view.build())
 
+    @unittest.skipUnless(p.HAS_FREECAD, 'Requires native FreeCAD')
     def test_recorded_models(self):
         report=json.loads((p.ROOT/'results.json').read_bytes())
         self.assertFalse(report['release'])
@@ -80,6 +93,7 @@ class Pilot(unittest.TestCase):
                     delta=result['volume_mm3']-report['base']['volume_mm3']
                     self.assertAlmostEqual(delta,report[k]['delta_mm3'],places=6)
 
+    @unittest.skipUnless(p.HAS_FREECAD, 'Requires native FreeCAD')
     def test_wrong_bore(self):
         a=p.Part.read(str(p.ROOT/'A.step'))
         a=a.cut(p.Part.makeCylinder(4.5,7,p.V(72,12,-1)))

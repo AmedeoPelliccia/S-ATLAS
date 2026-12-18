@@ -12,6 +12,7 @@ WD08 proposal · Compose reusable information modules into stage profiles and tr
 
 - This node → scopes each operation through → [Exchange contract](../core/CONTRACT.md) · `CONTRACT`
 - This node → defines the receiving tasks examined by → [Lifecycle rules checker](WD08-CHECKER.md) · `WD08-CHECKER`
+- This node → defines the event scope for → [Aircraft documentation before first flight and each delivery](WD08-DOCS.md) · `WD08-DOCS`
 
 ## Incoming relationships
 

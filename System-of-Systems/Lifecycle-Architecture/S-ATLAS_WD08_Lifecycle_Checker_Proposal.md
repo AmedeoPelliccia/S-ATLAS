@@ -16,6 +16,8 @@ In S-ATLAS the same source revision can serve several tasks. A design engineer m
 
 The unit of specialisation is the **receiving task within a lifecycle activity**. A programme can implement the same contract with deterministic tools, learned specialists or a combination. A single shared model with task-specific tools and views is a reasonable starting point. Separate weights require evidence that they improve the intended task.
 
+Issue 7 is the informative source for this discussion. Each programme must identify its adopted issue and the decision register that applies to its deliverables. This reference leaves that choice open.
+
 ## 2. Configure the receiving task
 
 | Component | Task and boundary |

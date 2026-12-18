@@ -15,3 +15,4 @@ Check the provenance and limits of the archived static calculations.
 ## Incoming relationships
 
 - [WD07 · Rule and quantity checks](WD07-CASE.md) → compares quantities from → This node · `WD07-CASE`
+- [WD08 · Deflection margin](WD08-QUANTITIES.md) → reuses the recorded margin from → This node · `WD08-QUANTITIES`

@@ -16,3 +16,4 @@ Use the **Source** tab to inspect or download the interpreter. Review the profil
 
 - [WD07 · Decision points](SAT-DP-07.md) → includes decisions on checks exercised by → This node · `SAT-DP-07`
 - [Lifecycle rules checker](../doc/WD08-CHECKER.md) → builds on → This node · `WD08-CHECKER`
+- [Documentation · FIRST_FLIGHT and DELIVERY](WD08-DOC-RULES.md) → is evaluated by → This node · `WD08-DOC-RULES`

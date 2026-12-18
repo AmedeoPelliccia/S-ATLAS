@@ -8,22 +8,28 @@
 
 ## 1. Stage map
 
-The Aircraft Products Lifecycle Model (APLM) names a decision context. An activity code identifies the work a sender or recipient performs. The table shows possible combinations for planning. It assigns no approval privileges and prescribes no sequence.
+> **Editorial note.** This historical WD06 companion now groups the original planning questions by the proposed epochs for ease of comparison. The WD06 activity codes, executable profile and recorded evidence are unchanged.
 
-| APLM stage | Relevant activities | Question for the receiving team |
+The Aircraft Products Lifecycle Model (APLM) groups work by the intended result. Each organisation maps its own phases to those results. An activity code identifies the work a sender or recipient performs. The examples below grant no approval privileges and prescribe no sequence.
+
+| Epoch and intended result | Relevant activities | Question for the receiving team |
 | --- | --- | --- |
-| LC-A · Concept definition | CPT, REQ, ANA | Do competing concepts use the same mission, service unit and environmental boundary? |
-| LC-B · Preliminary design | REQ, ARC, ANA, CMP | Can we trace the allocation, interface assumptions and proposed compliance method to the same concept? |
-| LC-C · Detailed design and digital mock-up | ARC, DES, ANA, VER | Which occurrences and source revisions define the model to verify? |
-| LC-D · Virtual and rig verification | DES, ANA, VER | Can we distinguish a modelling discrepancy from a measured failure on the rig? |
-| LC-E · Prototype and test assembly | REL, MFG, PRD, VER | Which test definition was authorised, what was built and where does the prototype differ from the production candidate? |
-| LC-F · Ground and flight tests | VER, ANA, CMP | Which test conditions, permissions and instrument records apply to this run? |
-| LC-G · Type certification | VER, CMP, REL | Which claims remain open and which design revision does each recorded decision cover? |
-| LC-H · Manufacturing engineering and tooling | DES, REL, MFG | Does the planned process correspond to the applicable released design? |
-| LC-I · Supply chain and first article | MFG, PRD, VER, REL | Which part, revision, supplier and process does the inspection cover? |
-| LC-J · Serial production and delivery | PRD, FAL, PUB | Which installed facts and restrictions may enter editorial review for this aircraft? |
+| E1 / Concept comparison | CPT, REQ, ANA | Do competing concepts use the same mission, service unit and environmental boundary? |
+| E1 / Preliminary design | REQ, ARC, ANA, CMP | Can we trace the allocation, interface assumptions and proposed compliance method to the same concept? |
+| E1 / Detailed design and digital mock-up | ARC, DES, ANA, VER | Which occurrences and source revisions define the model to verify? |
+| E1 / Virtual and rig verification of the definition | DES, ANA, VER | Can we distinguish a modelling discrepancy from a measured failure on the rig? |
+| E2 / Prototype and test assembly | REL, MFG, PRD, VER | Which test definition was authorised, what was built and where does the prototype differ from the production candidate? |
+| E2 / Ground and flight test evidence | VER, ANA, CMP | Which test conditions, permissions and instrument records apply to this run? |
+| E2 / Type certification evidence | VER, CMP, REL | Which claims remain open and which design revision does each recorded decision cover? |
+| E2 / Manufacturing process and tooling | DES, REL, MFG | Does the planned process correspond to the applicable released design? |
+| E2 / Supply chain and first article records | MFG, PRD, VER, REL | Which part, revision, supplier and process does the inspection cover? |
+| E2 / Serial production and delivery | PRD, FAL, PUB | Which installed facts and restrictions may enter editorial review for this aircraft? |
+| E3 / Aircraft in service and its digital twin | Service context only | Which installation records support the twin at the specified time? Which observations are stale or missing? |
+| E4 / Retirement and material recovery | Retirement context only | Can each removed item or material lot be traced to its disposition, including any unresolved quantity? |
 
-Use the WD06 activity catalogue for code definitions. `PUB` covers publication intake. Teams can identify publication impacts earlier. LC-K through LC-Q provide context for service, change and retirement. Their operational rules fall outside this profile. Configuration control still applies from LC-A.
+Use the WD06 activity catalogue for code definitions. `PUB` covers publication intake. Teams can identify publication impacts earlier. Operational rules for E3 and E4 remain outside this profile.
+
+Configuration control applies throughout. An E1 analysis can support an E2 build while the wider digital mock-up remains open. Check the applicable revision, interfaces and authorised scope for the item being built. An E3 service finding can reopen E1 design work. Preserve the recorded installation until the actual change is evidenced.
 
 ## 2. Guide catalogue
 

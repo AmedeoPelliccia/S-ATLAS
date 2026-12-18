@@ -10,9 +10,24 @@ S-ATLAS is a proposed system-of-systems reference architecture for the aircraft 
 
 In our five-aircraft example, that sentence correctly identifies the next higher assembly as the load receiver on three aircraft. On the other two, the loads go to a cabin floor crossbeam. **The incorrect sentence still passes XML validation.** How can a technical author tell which wording applies?
 
+Follow [MSN 003 and 004 through FIRST_FLIGHT and DELIVERY](demonstrators/documentation-21-50/README.md) or [compare the attempts interactively](demonstrators/documentation-21-50/documentation.html). Both source Data Modules are unverified drafts. Only counterfactual checks use simulated dispositions. Their results are confined to the 21-50 support.
+
 Drawing on the neutrality and modularity of [S1000D](https://s1000d.org/), S-ATLAS aims to publish **an exchange contract and a repeatable test for every handoff**. AGES extends that traceability to decisions made earlier in the programme. When assumptions change, it can bring a discarded alternative back for review.
 
 [Navigate the implementation](navigation/README.md) · [Technical reports](docs/REPORTS.md) · [Glossary](#glossary) · [Results and maturity](#results-and-maturity) · [Architecture](#1-reference-architecture) · [AGES and CLDB](#2-ages-and-the-cldb) · [Exchange contracts](#3-exchange-contracts) · [Demonstrators](#4-demonstrators) · [Reproduce](#5-local-reproduction) · [Roadmap](#6-roadmap-and-contributions)
+
+## Lifecycle epochs
+
+[Explore the AMPEL360 phases and their handoffs](docs/Lifecycle_Epochs.md). These phase codes belong to this programme example. The organisation can choose its own sequence and allow work on several epochs at once.
+
+| Common epoch | Local phases | Result |
+| --- | --- | --- |
+| E1 | LC-A to LC-D | Digital Mock-Up, early maintenance planning, maintainability checks and draft technical publications |
+| E2 | LC-E to LC-J | First physical aircraft, test evidence, industrialisation and aircraft-specific documentation for first flight and delivery |
+| E3 | LC-K to LC-N | Aircraft in service, digital twin, configuration changes and revised publications |
+| E4 | LC-O to LC-Q | Retirement, reuse and material or waste disposition |
+
+**Before first flight**, document Configuration Zero and reconcile the test instructions with the aircraft prepared for flight. **Before each delivery**, verify that the recipient can access the complete released documentation for that individual aircraft, including any late changes. The [21-50 example](docs/Lifecycle_Epochs.md#follow-one-21-50-support) shows why the same text can be correct for MSN 003 and wrong for MSN 004.
 
 ## Glossary
 

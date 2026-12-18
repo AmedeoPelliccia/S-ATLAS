@@ -4,6 +4,12 @@
 
 [AMPEL360](../../README.md) · [WD07 evidence](../wd07-21-50/README.md) · [Lifecycle architecture](../../../../System-of-Systems/Lifecycle-Architecture/README.md)
 
+## From accepted inputs to a usable result
+
+- [Receiver tasks and verification coverage](RECEIVER.md) declares the receiving roles, inputs, gates and actions for all 14 contracts. It checks which parts of the verification plan events 004 and 009 can support.
+- [Deflection margin](QUANTITIES.md) tests how a proposed guard changes the use of a positive margin. It preserves the recorded WD07 comparison.
+- [Compare the earlier review archive](../README.md#why-the-wd07-digests-differ-from-the-review-archive) to distinguish a change of source location from a change of evidence.
+
 ## Criterion comparison
 
 The [modules and APIs proposal](../../../../System-of-Systems/Lifecycle-Architecture/S-ATLAS_WD08_Lifecycle_Modules_and_APIs.md) groups the [14 WD07 contracts](../wd07-21-50/contracts.json) into four local subcycles. The comparison tests one prerequisite for joint use in **S-ATLAS AP-02**.

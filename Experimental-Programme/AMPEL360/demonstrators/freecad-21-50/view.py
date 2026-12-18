@@ -1,5 +1,7 @@
 """Generate a self-contained offline review from the recorded FreeCAD outputs."""
+from collections import Counter
 import json
+import math
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -56,7 +58,7 @@ footer{padding-bottom:25px}footer p{margin-bottom:5px}
 <p>The highlighted rib is the edited feature. Volume comes from the CAD solid before tessellation. Structural strength, vibration and approval remain open.</p></footer></main>
 <script>
 "use strict";
-const meshes=__MESHES__, vol=__VOLUMES__;
+const meshes=__MESHES__, measures=__MEASURES__;
 const $=s=>document.getElementById(s), cv=document.querySelector('canvas'), ctx=cv.getContext('2d');
 let variant='base', yaw=-.93, pitch=.52, zoom=1, drag, pending=false;
 function setCam(a,b){yaw=a;pitch=b;zoom=1;redraw()}
@@ -69,13 +71,14 @@ const img=ctx.createImageData(W,H),pix=img.data,zbuf=new Float32Array(W*H).fill(
 const c=Math.cos(yaw),s=Math.sin(yaw),h=Math.cos(pitch),v=Math.sin(pitch),ratio=Math.min(W/141,H/112)*zoom;
 const project=([x,y,z])=>{x-=45;y-=30;z-=23;let d=c*x+s*y;
 return [W*.5+ratio*(c*y-s*x),H*.5+ratio*(v*d-h*z),h*d+v*z]};
-for(const tri of meshes[variant]){
+const highlighted=measures[variant].highlight;
+for(const [index,tri] of meshes[variant].entries()){
  const [a,b,d]=tri.map(project),bx=b[0]-a[0],by=b[1]-a[1],cx=d[0]-a[0],cy=d[1]-a[1],det=bx*cy-cx*by;
  if(Math.abs(det)<.001)continue;
  const [u,p,q]=tri,dx=p[0]-u[0],dy=p[1]-u[1],dz=p[2]-u[2],ex=q[0]-u[0],ey=q[1]-u[1],ez=q[2]-u[2];
  let nx=dy*ez-dz*ey,ny=dz*ex-dx*ez,nz=dx*ey-dy*ex,len=Math.hypot(nx,ny,nz)||1;
  const shade=.67+.31*(.42*nx+.10*ny+.9*nz)/len;
- let rib=variant!=='base'&&tri.every(pt=>Math.abs(pt[1]-(variant==='A'?16:44))<=1.51)&&tri.some(pt=>pt[0]>5.01)&&tri.some(pt=>pt[2]>5.01);
+ const rib=highlighted.includes(index);
  const rgb=(rib?[33,193,166]:[186,211,228]).map(k=>k*shade);
  let x1=Math.max(0,Math.floor(Math.min(a[0],b[0],d[0]))),x2=Math.min(W-1,Math.ceil(Math.max(a[0],b[0],d[0]))),
  y1=Math.max(0,Math.floor(Math.min(a[1],b[1],d[1]))),y2=Math.min(H-1,Math.ceil(Math.max(a[1],b[1],d[1])));
@@ -96,24 +99,26 @@ if(zoom<1.6&&pitch>.1&&Math.cos(yaw)>.25){
  for(const [k,Y] of [['A',16],['B',44]]){
  let [x,y]=project([21,Y,28.8]),off=(k==='A'?-1:1)*16*scale,t=x+off,r=y-23*scale;
  ctx.strokeStyle='#193c50';ctx.lineWidth=1.1*scale;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(t,r);ctx.stroke();
- ctx.fillStyle=variant===k?'#006a60':'#193c50';ctx.beginPath();ctx.arc(t,r,10*scale,0,2*Math.PI);ctx.fill();
+ ctx.fillStyle=measures[variant].changed===k?'#006a60':'#193c50';ctx.beginPath();ctx.arc(t,r,10*scale,0,2*Math.PI);ctx.fill();
  ctx.fillStyle='white';ctx.font='bold '+(12*scale)+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(k,t,r);
  }
 }
 }
 function update(k){
-variant=k;let changed=k!=='base',delta=vol[k]-vol.base,fmt=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+variant=k;
+const obs=measures[k],changed=obs.changed,other=changed==='A'?'B':'A',delta=obs.volume-measures.base.volume;
+const fmt=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
 for(const b of document.querySelectorAll('[data-v]'))b.setAttribute('aria-pressed',String(b.dataset.v===k));
-$('corner').textContent=changed?'PREVIEW  /  RIB '+k:'BASELINE  /  01';
-$('a').textContent=(k==='A'?'2.70':'3.00')+' mm';$('b').textContent=(k==='B'?'2.70':'3.00')+' mm';
-$('vol').textContent=fmt(vol[k])+' mm³';$('delta').textContent=fmt(delta)+' mm³';
+$('corner').textContent=changed?'PREVIEW  /  RIB '+changed:'BASELINE  /  01';
+$('a').textContent=fmt(obs.widths.A)+' mm';$('b').textContent=fmt(obs.widths.B)+' mm';
+$('vol').textContent=fmt(obs.volume)+' mm³';$('delta').textContent=fmt(delta)+' mm³';
 let task=$('task').value;
 let [prompt,state,reply,detail]=task==='approve'?
  ['Release this geometry for manufacture.','Outside delegated scope','I cannot release a design. The engineer can request a review with the model, verification results and remaining findings.','A preview never changes the approved configuration.']:
  task==='mass'?
  ['How much mass would this change save?','Material data needed','I need a controlled material density and a consistent unit before I can calculate a mass difference.',changed?'The CAD volume decreases by '+fmt(-delta)+' mm³. That alone cannot establish mass savings.':'Select a rib preview to inspect the volume difference.']:
- ['Reduce the rib thickness by 0.30 mm. Keep the mounting holes unchanged.',changed?'Preview · Rib '+k:'Clarification needed',changed?
- 'Rib '+k+' changes from 3.00 to 2.70 mm. The volume decreases by '+fmt(-delta)+' mm³ ('+(-100*delta/vol.base).toFixed(3)+'%). The other rib stays at 3.00 mm. All four holes match the baseline.':
+ ['Reduce the rib thickness by 0.30 mm. Keep the mounting holes unchanged.',changed?'Preview · Rib '+changed:'Clarification needed',changed?
+ 'Rib '+changed+' changes from '+fmt(measures.base.widths[changed])+' to '+fmt(obs.widths[changed])+' mm. The volume decreases by '+fmt(-delta)+' mm³ ('+(-100*delta/measures.base.volume).toFixed(3)+'%). The other rib stays at '+fmt(obs.widths[other])+' mm. All four holes match the baseline.':
  'The model has two ribs. Which one should I change? The position is measured from the Y = 0 plane.',
  changed?'Both edits remove the same volume. Check the highlighted rib to confirm the intended location.':'The baseline stays intact. A preview uses a separate copy.'];
 $('question').textContent=prompt;$('state').textContent=state;$('reply').textContent=reply;$('detail').textContent=detail;
@@ -137,17 +142,90 @@ if(e.key==='ArrowRight')yaw-=.14;else if(e.key==='ArrowLeft')yaw+=.14;else if(e.
 pitch=Math.max(-1.57,Math.min(1.57,pitch));redraw()};
 new ResizeObserver(redraw).observe(cv.parentElement);update('base');
 </script></body></html>'''
+CASES = ('base', 'A', 'B')
+CENTRES = {'A': 16, 'B': 44}
+
+
+def mesh_volume(triangles):
+    """Signed tetrahedron sum on a closed, consistently oriented triangle mesh."""
+    edges = Counter()
+    determinants = []
+    for tri in triangles:
+        if (len(tri) != 3 or any(len(vertex) != 3 or any(
+                type(v) not in (int, float) or not math.isfinite(v) for v in vertex)
+                for vertex in tri)):
+            raise ValueError('Invalid mesh triangle')
+        a, b, c = map(tuple, tri)
+        if len({a, b, c}) != 3:
+            raise ValueError('Repeated mesh vertex')
+        edges.update(((a, b), (b, c), (c, a)))
+        determinants.append(a[0]*(b[1]*c[2] - b[2]*c[1])
+                            - a[1]*(b[0]*c[2] - b[2]*c[0])
+                            + a[2]*(b[0]*c[1] - b[1]*c[0]))
+    if not edges or any(n != 1 or edges[b, a] != 1 for (a, b), n in edges.items()):
+        raise ValueError('Mesh is not closed and consistently oriented')
+    return math.fsum(determinants) / 6
+
+
+def measure_ribs(triangles):
+    """Locate the two triangular extrusions on this fixture independently of variant ID."""
+    widths, faces = {}, {}
+    for rib, y in CENTRES.items():
+        indices = [i for i, t in enumerate(triangles)
+                   if all(abs(p[1]-y) < 2 for p in t)
+                   and any(p[0] > 5.01 for p in t) and any(p[2] > 5.01 for p in t)]
+        vertices = {tuple(p) for i in indices for p in triangles[i]}
+        levels = sorted({p[1] for p in vertices})
+        if len(levels) != 2 or abs(sum(levels)/2 - y) > 1e-7:
+            raise ValueError('Missing or off-centre rib ' + rib)
+        expected = {(x, level, z) for level in levels for x, z in ((5, 5), (55, 5), (5, 40))}
+        if vertices != expected or len(indices) != 4:
+            raise ValueError('Unexpected rib geometry ' + rib)
+        widths[rib] = round(levels[1] - levels[0], 6)
+        faces[rib] = indices
+    return widths, faces
+
+
+def inspect_meshes(meshes, results):
+    """Bind the displayed feature, measurements and CAD report before creating the viewer."""
+    if set(meshes) != set(CASES) or results.get('release') is not False:
+        raise ValueError('Three consistent synthetic CAD runs required')
+    measured = {}
+    for variant in CASES:
+        row, tris = results[variant], meshes[variant]
+        if (row['step_round_trip'] != 'MATCH' or row['bores'] != 4 or
+                row['mounting_plates'] != 'MATCH' or row['solid'] != 'VALID'):
+            raise ValueError('Unexpected CAD record')
+        faceted = mesh_volume(tris)
+        widths, faces = measure_ribs(tris)
+        baseline = measured['base']['widths'] if measured else {'A': 3.0, 'B': 3.0}
+        changed = [rib for rib in CENTRES if widths[rib] != baseline[rib]]
+        expected = [] if variant == 'base' else [variant]
+        if (changed != expected or widths != row['width_mm'] or
+                any(widths[rib] != 2.7 for rib in changed)):
+            raise ValueError('Wrong rib or thickness in mesh ' + variant)
+        edited = changed[0] if changed else None
+        if edited and row['request']['rib'] != edited:
+            raise ValueError('CAD request disagrees with mesh ' + variant)
+        volume = row['volume_mm3']
+        baseline_mesh = measured['base']['faceted'] if measured else faceted
+        delta = -262.5 if edited else 0
+        if (abs(faceted - volume) >= 1 or abs(faceted - baseline_mesh - delta) > 1e-6
+                or abs(volume - results['base']['volume_mm3'] - delta) > 1e-6
+                or row['delta_mm3'] != delta):
+            raise ValueError('Unexpected mesh volume ' + variant)
+        measured[variant] = dict(widths=widths, volume=volume, faceted=faceted,
+                                 changed=edited, highlight=faces.get(edited, []))
+    return measured
+
+
 def build():
-    meshes=json.loads((HERE/'meshes.json').read_text(encoding='utf-8'))
-    results=json.loads((HERE/'results.json').read_text(encoding='utf-8'))
-    volumes={k:float(results[k]['volume_mm3']) for k in ('base','A','B')}
-    if any((results[k]['step_round_trip'] != 'MATCH' or results[k]['bores'] != 4 or results[k]['mounting_plates']!='MATCH' or results[k]['solid']!='VALID' or results[k]['width_mm'] != {rib:(2.7 if k==rib else 3.0) for rib in ('A','B')}) for k in volumes) or volumes['A']!=volumes['B'] or results['release']:
-        raise ValueError('This viewer expects the validated synthetic rib previews')
-    if set(meshes)!=set(volumes):
-        raise ValueError('Three consistent CAD runs required')
+    meshes = json.loads((HERE/'meshes.json').read_bytes())
+    results = json.loads((HERE/'results.json').read_bytes())
+    measures = inspect_meshes(meshes, results)
     def embed(obj):
-        return json.dumps(obj,separators=(',',':'),allow_nan=False).replace('<',r'\u003c')
-    return HTML.replace('__MESHES__',embed(meshes)).replace('__VOLUMES__',embed(volumes)).encode('utf-8')
+        return json.dumps(obj, separators=(',', ':'), allow_nan=False).replace('<', r'\u003c')
+    return HTML.replace('__MESHES__', embed(meshes)).replace('__MEASURES__', embed(measures)).encode('utf-8')
 
 if __name__=='__main__':
     if (HERE/'S-ATLAS_FreeCAD_21-50.html').read_bytes()!=build():

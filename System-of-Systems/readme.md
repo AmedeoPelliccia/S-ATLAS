@@ -10,6 +10,8 @@ S-ATLAS is a proposed, programme-agnostic reference architecture for the aircraf
 
 | Term | Meaning |
 | --- | --- |
+| **Epoch** | Work grouped by the result being produced for a defined subject. |
+| **Phase** | A local way of organising activities within an organisation. Its name, boundaries and code belong to that organisation. |
 | **Digital thread** | Versioned links between requirements, designs, analyses, decisions and publications. |
 | **KAM** | Knowledge Asset Module. The domain owner controls the asset and its revisions under a stable KAMC. |
 | **CEP** | Contract Exchange Package. The CEPC identifies a frozen delivery for a specific use. |
@@ -19,7 +21,7 @@ S-ATLAS is a proposed, programme-agnostic reference architecture for the aircraf
 | **CLDB** | Common Latent Database. A rebuildable index of alternatives, prior assessments and supporting evidence. |
 | **CSDB** | Common Source Data Base. The controlled repository for S1000D publication objects, revisions and applicability. |
 
-## Working draft 07 · Under review
+## Working draft 07 · Pre-freeze review
 
 Start with [the recipient's task](Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#53-what-the-recipient-does-next). For each handoff, specify the data an engineer, technician or delegated authority needs, the transformation they may perform and the evidence they must return. Use [the acceptance test](Technical-Specification/S-ATLAS_Technical_Specification_WD07.md#81-demonstrate-the-next-use) to show that the next task can proceed within its scope.
 
@@ -31,7 +33,11 @@ Start with [the recipient's task](Technical-Specification/S-ATLAS_Technical_Spec
 
 ### WD08 proposals
 
-The [architecture notes](Lifecycle-Architecture/README.md) describe how a stage profile selects reusable information modules, how subcycles organise the work and how a Lifecycle API could expose the permitted operations. The checker proposal separates deterministic rule evaluation from specialist assistance and offline learning. [Part 6 · Engineering Intelligence and Executable Skills](Lifecycle-Architecture/S-ATLAS_WD08_Part_6_Engineering_Intelligence.md) specifies how a specialist may propose a bounded change while the host preserves the intended target and checks the actual result. The [preview profile](Lifecycle-Architecture/preview-skill-0.1.schema.json) records the source, skill, tool and tests. All three proposals are open for review. WD07 remains the reference for the L-BREX profile.
+The [four lifecycle epochs](Lifecycle-Architecture/S-ATLAS_WD08_Lifecycle_Modules_and_APIs.md#11-four-lifecycle-epochs) identify what teams produce together. Each organisation chooses the phases, tools and division of work that fit its own processes.
+
+**Maintenance engineering and technical publications start in E1.** Review access and task feasibility in the digital mock-up, draft the instructions and link each task to its design sources. The [documentation checks](Lifecycle-Architecture/Documentation_Readiness.md) require a documented Configuration Zero and reconciliation with the planned aircraft before first flight. Before each delivery, check the complete, released set against that aircraft's actual configuration and confirm that the recipient can use it.
+
+The [architecture notes](Lifecycle-Architecture/README.md) describe how a stage profile selects reusable information modules, how subcycles organise the work and how a Lifecycle API could expose the permitted operations. The checker proposal separates deterministic rule evaluation from specialist assistance and offline learning. [Part 6 · Engineering Intelligence and Executable Skills](Lifecycle-Architecture/S-ATLAS_WD08_Part_6_Engineering_Intelligence.md) specifies how a specialist may propose a bounded change while the host preserves the intended target and checks the actual result. The [preview profile](Lifecycle-Architecture/preview-skill-0.2.schema.json) records the source, skill, tool and tests. All three proposals are open for review. WD07 remains the reference for the L-BREX profile.
 
 ### Earlier drafts
 
@@ -44,6 +50,10 @@ Start with the [repository roles](Technical-Specification/S-ATLAS_Technical_Spec
 The [programme decision template](Lifecycle-Data-Base-List/CLDB/BREX-SATLAS-TPL-A-00.csv) carries the 19 questions in [Section 6](Technical-Specification/S-ATLAS_Technical_Specification_WD05.md#6-business-rule-decision-points). Each adopting programme records its own decisions and evidence. Keep these questions separate from the [S1000D publication template](Lifecycle-Data-Base-List/CSDB/BREX-S1000D-TPL-A-00.csv).
 
 ## Founding principles
+
+> **An aircraft configuration is incomplete until its applicable technical documentation is complete, verified and available for its intended use.**
+
+Apply this principle before first flight and again before **each** delivery. The [documentation rules](Lifecycle-Business-Rules/documentation_rules.json) and [evidence adapter](Lifecycle-Business-Rules/documentation_gate.py) screen one event, aircraft, configuration, intended use and recipient at a time. A hold concerns readiness for that use. Preserve the engineering baseline, the findings and the actual configuration.
 
 Drawing on the neutrality and modularity of [S1000D](https://s1000d.org/), S-ATLAS proposes **an exchange contract and a repeatable test for each information handoff**. Each programme chooses its product structure, applicable standards, tools and decision authorities.
 
@@ -81,10 +91,10 @@ A decision about a lighter component can affect installation mass, production wa
 
 ## Follow a lifecycle decision
 
-1. Use the [Aircraft Products Lifecycle Model (APLM)](Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md) to identify the stage, the decision and the evidence needed to proceed.
+1. Use the [Aircraft Products Lifecycle Model (APLM)](Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md) to identify the epoch, the decision and the evidence needed to proceed.
 2. Use the [Lifecycle Database List (LDBL)](Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md) to locate the source owner and check what the recipient may do with that evidence.
 
-For example, at final assembly (LC-J), compare the installed configuration with the proposed publication scope. If the serial numbers disagree, hold the affected claim for review. Keep the receipt and reason for later reassessment. Publication release remains a separate decision.
+For example, at final assembly, compare the installed configuration with the proposed publication scope. If the serial numbers disagree, hold the affected claim for review. Keep the receipt and reason for later reassessment. Publication release remains a separate decision.
 
 ## Contribute an exchange
 

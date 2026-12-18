@@ -1,0 +1,416 @@
+{
+  "format": "WD08/receiver-1",
+  "revision": "01",
+  "mode": "REVIEW_ONLY",
+  "contracts_sha256": "539cccaa9b89fc1e565519c4d5bfac02e66cb45445ec394ff5787d374bbf0dc6",
+  "conditional_receipt": [
+    {
+      "when": "bound",
+      "keys": [
+        "corrects"
+      ],
+      "add": "CORRECTION"
+    },
+    {
+      "when": "bound",
+      "keys": [
+        "retry_of"
+      ],
+      "add": "RETRY"
+    },
+    {
+      "when": "changed_prefix",
+      "keys": [
+        "ai_",
+        "claim_"
+      ],
+      "requires": [
+        "INTAKE"
+      ],
+      "add": "CLAIM"
+    },
+    {
+      "when": "changed_prefix",
+      "keys": [
+        "ai_"
+      ],
+      "requires": [
+        "CLAIM"
+      ],
+      "add": "AI"
+    },
+    {
+      "when": "patched",
+      "keys": [
+        "exception_requested"
+      ],
+      "add": "WAIVER"
+    },
+    {
+      "when": "patched",
+      "keys": [
+        "editorial_release_granted"
+      ],
+      "add": "PUBLISH"
+    },
+    {
+      "when": "use",
+      "keys": [
+        "PUBLISH"
+      ],
+      "add": "PUBLISH"
+    }
+  ],
+  "allowed_queries": {
+    "REVIEW_ONLY": [],
+    "PUBLISH": [
+      "LIMITS"
+    ],
+    "MANUFACTURE": [
+      "LIMITS"
+    ]
+  },
+  "actions": {
+    "BLOCK": "Refuse the requested use and retain all findings for authority review.",
+    "HOLD": "Withhold this input and request evidence or a corrected issue.",
+    "RETRY": "Link to the earlier receipt. Do not duplicate the engineering effect.",
+    "COUNTERFACTUAL": "Hypothetical test only. The original signed event is unchanged.",
+    "WITHIN": "Retain the numerical comparison. This result grants no approval.",
+    "OUTSIDE": "Retain the adverse result. Hold the candidate for the stated criterion.",
+    "UNASSESSED": "Resolve units, context or missing evidence before using the comparison."
+  },
+  "separate_engineering": {
+    "CLDB 0.1.0 extract": [
+      "DEFLECTION"
+    ],
+    "Synthetic band test": [
+      "BAND_TEST"
+    ]
+  },
+  "PLAN_COVERAGE": {
+    "events": [
+      "EVT-2150-004",
+      "EVT-2150-009"
+    ],
+    "bindings": {
+      "BQ0001": "TCN-AMPEL360-0000000029",
+      "DB0002": "TCN-AMPEL360-0000000030",
+      "DB0001": "TCN-AMPEL360-0000000031"
+    },
+    "analysis": "Compare every upper response to limit",
+    "coverage": "31 single-frequency evaluations per option",
+    "criterion": "DB0001@01",
+    "requirement": "REQ-COMF-21-50-001",
+    "metric": "Unweighted vertical acceleration RMS at each tone",
+    "sensor": "FLOOR-P01-Z",
+    "force_N_rms": "5",
+    "amplitude_factor": "1.10",
+    "interfaces": ["CAB-STD", "CAB-ISO"],
+    "layouts": [597, 682],
+    "lower_Hz": 45,
+    "upper_Hz": 75,
+    "upper_limit": {
+      "value": "0.250",
+      "unit": "m/s2"
+    },
+    "pending": "Pending article, test plan approval and calibration",
+    "open_items": [
+      "Test article and applicable configuration",
+      "Approved physical test method and plan",
+      "Calibration evidence",
+      "Recorded physical results"
+    ],
+    "next_action": "Ask the verification planner for the per-tone evidence and refer the open physical items to the test authority. Keep the claim open."
+  },
+  "tasks": {
+    "CTR-CPT-REQ-01": {
+      "revision": "01",
+      "role": "Requirements engineer",
+      "extract": "Operating scenarios, function, envelope and unresolved needs",
+      "files": [
+        "FA0001.json",
+        "TA0001.json"
+      ],
+      "operation": "Translate the need into measurable behaviour. Identify the conditions and method for assessing it.",
+      "next_use": "Requirement and proposed verification method for ARC and VER. Return an undefined target for clarification.",
+      "receipt": [
+        "BASE"
+      ],
+      "on_pass": "Review the declared input. Only the common controls ran on this route.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-REQ-ARC-01": {
+      "revision": "01",
+      "role": "Systems architect",
+      "extract": "Requirement IDs and revisions, limits, load cases and verification constraints",
+      "files": [
+        "BQ0001.json",
+        "DB0001.json",
+        "DB0002.json"
+      ],
+      "operation": "Allocate functions and loads to interfaces. Record assumptions and unresolved allocations.",
+      "next_use": "Interface register and allocations for DES, traceable to each requirement.",
+      "receipt": [
+        "BASE"
+      ],
+      "on_pass": "Review the declared input. Only the common controls ran on this route.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-ARC-DES-01": {
+      "revision": "01",
+      "role": "Design engineer",
+      "extract": "Occurrence path, parent assembly, supporting interface, datums and applicable constraints",
+      "files": [
+        "DB0001.json",
+        "DB0002.json",
+        "LU0001.json",
+        "MB0001.json",
+        "RB0001.json"
+      ],
+      "operation": "Place the part in the product model. Resolve assembly membership and load transfer independently.",
+      "next_use": "Controlled model and interface view for ANA. Refer an unproven load path to ARC.",
+      "receipt": [
+        "BASE"
+      ],
+      "on_pass": "Review the declared input. Only the common controls ran on this route.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-DES-ANA-01": {
+      "revision": "01",
+      "role": "Structural analyst",
+      "extract": "Geometry export, occurrence, attachment points, load receiver, part list and model revision",
+      "files": [
+        "BH0001.json",
+        "DB0001.json",
+        "FT0001.json",
+        "MB0001.json",
+        "PB0001.csv",
+        "TB0001.json",
+        "TB0001.step",
+        "export_step.py"
+      ],
+      "operation": "Align the export to the declared frame. Map attachment points to model constraints and check the mapping.",
+      "next_use": "Geometry and boundary definition for the analysis run. Hold unresolved interfaces.",
+      "receipt": [
+        "BASE",
+        "SUPPORT"
+      ],
+      "on_pass": "Prepare the simulation input. No finding on physical performance.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-DES-ANA-02": {
+      "revision": "01",
+      "role": "Analysis engineer",
+      "extract": "Material properties, units, validity range, load vectors, axes and application points",
+      "files": [
+        "DA0001.json",
+        "DB0002.json"
+      ],
+      "operation": "Match the material and load cases to the model from use 01. Check units, frames and permitted assumptions.",
+      "next_use": "Versioned run inputs and stated limits. Send predictions, model identity and limitations to VER after the run.",
+      "receipt": [
+        "BASE"
+      ],
+      "on_pass": "Review the declared input. Only the common controls ran on this route.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-REQ-VER-01": {
+      "revision": "01",
+      "role": "Verification planner",
+      "extract": "Criteria, required cases, observation points, allowed methods and coverage targets",
+      "files": [
+        "BQ0001.json",
+        "DB0001.json",
+        "DB0002.json"
+      ],
+      "operation": "Build the expected case list and map each requirement to the required evidence type.",
+      "next_use": "Coverage matrix for VER. Identify missing cases before making a claim to CMP.",
+      "receipt": [
+        "BASE"
+      ],
+      "on_pass": "Review the declared input. Only the common controls ran on this route.",
+      "engineering": [],
+      "supplement": [
+        "PLAN_COVERAGE"
+      ]
+    },
+    "CTR-ANA-VER-01": {
+      "revision": "01",
+      "role": "Verification engineer",
+      "extract": "Run ID, model revision, prediction, unit, case, sensor location and criterion reference",
+      "files": [
+        "DB0001.json",
+        "DB0003.json",
+        "DD0001.json",
+        "DD0002.json"
+      ],
+      "operation": "Join each prediction to the applicable criterion and expected case. Compute the margin and mark any missing test evidence.",
+      "next_use": "Assessment and open evidence requests for CMP. Return a modelling discrepancy to ANA.",
+      "receipt": [
+        "BASE",
+        "PREDICTION"
+      ],
+      "on_pass": "Accept predictions for review. Retain every adverse result. No measurement is asserted.",
+      "engineering": [
+        "ACCELERATION"
+      ],
+      "supplement": []
+    },
+    "CTR-VER-CMP-01": {
+      "revision": "01",
+      "role": "Compliance engineer",
+      "extract": "Requirement coverage, methods, article identities, predictions, observations, deviations and limitations",
+      "files": [
+        "BQ0001.json",
+        "DB0001.json",
+        "DC0001.json",
+        "QC0001.json",
+        "WT0001.json"
+      ],
+      "operation": "Match each claim to the evidence permitted by the agreed method. Separate unsupported claims from adverse results.",
+      "next_use": "Claim and finding register for REL. Return unresolved evidence requests to VER.",
+      "receipt": [
+        "BASE"
+      ],
+      "on_pass": "Review the declared input. Only the common controls ran on this route.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-CMP-REL-01": {
+      "revision": "01",
+      "role": "Delegated decision authority",
+      "extract": "Proposed change, exact baseline, findings, exceptions, affected occurrences and limits of delegation",
+      "files": [
+        "BH0001.json",
+        "DD0002.json",
+        "QC0001.json",
+        "QC0002.json"
+      ],
+      "operation": "Check the mandate and evidence. Decide, restrict, defer or refer the request and record the rationale.",
+      "next_use": "Scoped disposition for MFG or a return to CMP. Identify any production or release authority still required.",
+      "receipt": [
+        "BASE",
+        "COMPLIANCE"
+      ],
+      "on_pass": "Retain the open physical finding for independent review.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-REL-MFG-01": {
+      "revision": "01",
+      "role": "Manufacturing engineer",
+      "extract": "Disposition, effective definition, bill of materials, process constraints and exclusions",
+      "files": [
+        "BH0001.json",
+        "BH0002.json",
+        "DA0001.json",
+        "MB0001.json",
+        "PB0001.csv",
+        "TB0001.json",
+        "TB0001.step"
+      ],
+      "operation": "Derive the manufacturing view, routing and controls. Keep study work separate from authorised build work.",
+      "next_use": "Controlled process and inspection plan for PRD and installation plan for FAL, each within the authorised scope.",
+      "receipt": [
+        "BASE",
+        "SUPPORT",
+        "LIMITS"
+      ],
+      "on_pass": "Review planning inputs within the synthetic simulation boundary only.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-MFG-PRD-01": {
+      "revision": "01",
+      "role": "Production technician and inspector",
+      "extract": "Applicable route, material, drawing issue, characteristics, tolerances, inspection plan and work authority",
+      "files": [
+        "BH0002.json",
+        "BQ0002.json",
+        "DC0002.json",
+        "PA0001.json",
+        "TC0001.json"
+      ],
+      "operation": "Confirm prerequisites. For authorised work, execute the instructions and record actual readings against the individual serial or lot.",
+      "next_use": "Build and inspection records for FAL. Refer deviations for disposition before affected work proceeds.",
+      "receipt": [
+        "BASE",
+        "LIMITS"
+      ],
+      "on_pass": "Review planning inputs within the synthetic simulation boundary only.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-MFG-FAL-01": {
+      "revision": "01",
+      "role": "Station planner",
+      "extract": "Installation view, station, effectivity, tools, prerequisites and required checks",
+      "files": [
+        "BH0002.json",
+        "DC0003.json",
+        "MB0001.json",
+        "PB0001.csv",
+        "TL0001.json"
+      ],
+      "operation": "Configure the station work package and list the expected item and inspection evidence.",
+      "next_use": "Planned installation and hold points for the assembly technician, pending reconciliation with PRD.",
+      "receipt": [
+        "BASE",
+        "SUPPORT",
+        "LIMITS"
+      ],
+      "on_pass": "Review planning inputs within the synthetic simulation boundary only.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-PRD-FAL-01": {
+      "revision": "01",
+      "role": "Assembly technician",
+      "extract": "Item serial, lot, route, inspection results, drawing issue and applicable concessions",
+      "files": [
+        "QC0003.json",
+        "QE0001.json",
+        "TC0001.json",
+        "WT0002.json"
+      ],
+      "operation": "Match the item to the station plan and aircraft. Confirm work authority separately. Record the actual installation and checks only when performed.",
+      "next_use": "Installed occurrence and check record for impact review, or a discrepancy to production quality. An identity match alone cannot establish conformity.",
+      "receipt": [
+        "BASE",
+        "STATION"
+      ],
+      "on_pass": "Review simulated identity against the previous plan. No production release or physical acceptance.",
+      "engineering": [],
+      "supplement": []
+    },
+    "CTR-FAL-PUB-01": {
+      "revision": "01",
+      "role": "Technical data engineer",
+      "extract": "Installed occurrence, effectivity, authorised changes, restrictions, work evidence and source TCNs",
+      "files": [
+        "BH0002.json",
+        "BH0003.json",
+        "MB0001.json",
+        "PB0002.csv",
+        "QC0004.json",
+        "QE0002.json",
+        "WT0003.json"
+      ],
+      "operation": "Compare changed claims with applicable editorial objects. Identify affected tasks and refer unsupported content to its source owner.",
+      "next_use": "CSDB intake receipt and publication impact list. Publication authorisation remains a separate decision.",
+      "receipt": [
+        "BASE",
+        "LIMITS",
+        "INTAKE"
+      ],
+      "on_pass": "Review sources in the CSDB intake queue only. Keep substantiation open.",
+      "engineering": [],
+      "supplement": []
+    }
+  }
+}

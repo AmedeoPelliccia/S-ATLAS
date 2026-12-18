@@ -1,0 +1,240 @@
+{
+  "scope": "SYNTHETIC_21_50_ONLY",
+  "revision": "01",
+  "events": [
+    {
+      "event": "FIRST_FLIGHT",
+      "event_id": "SIM-FF-003",
+      "aircraft": "003",
+      "configuration": "SIM-003-TEST-B",
+      "recipient": "Test team 003",
+      "plan_revision": "01",
+      "effective_at": 10,
+      "event_at": 50,
+      "required_status": "CONTROLLED",
+      "installation": {
+        "series": "STD",
+        "bracket": "SIM-2150-682",
+        "support": "SUP-I",
+        "cabin": "CAB-STD",
+        "receiver_id": "FRM-2150-01",
+        "occurrence": "PACK-01-SUPPORT-A"
+      },
+      "configuration_zero": "SIM-003-ZERO-A",
+      "required": [
+        {
+          "role": "configuration_zero",
+          "issue_key": "SIM-FF-003-CONFIGURATION_ZERO@01"
+        },
+        {
+          "role": "differences",
+          "issue_key": "SIM-FF-003-DIFFERENCES@01"
+        },
+        {
+          "role": "flight_instructions",
+          "issue_key": "SIM-FF-003-FLIGHT_INSTRUCTIONS@01"
+        },
+        {
+          "role": "ground_maintenance",
+          "issue_key": "SIM-FF-003-GROUND_MAINTENANCE@01"
+        },
+        {
+          "role": "act",
+          "issue_key": "DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML",
+          "source_payload": true
+        },
+        {
+          "role": "pct",
+          "issue_key": "DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML",
+          "source_payload": true
+        },
+        {
+          "role": "support_description",
+          "issue_key": "DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+          "source_payload": true
+        }
+      ]
+    },
+    {
+      "event": "DELIVERY",
+      "event_id": "SIM-DL-003",
+      "aircraft": "003",
+      "configuration": "SIM-003-AS-BUILT-C",
+      "recipient": "Operator 003",
+      "plan_revision": "01",
+      "effective_at": 60,
+      "event_at": 100,
+      "required_status": "RELEASED",
+      "installation": {
+        "series": "STD",
+        "bracket": "SIM-2150-682",
+        "support": "SUP-I",
+        "cabin": "CAB-STD",
+        "receiver_id": "FRM-2150-01",
+        "occurrence": "PACK-01-SUPPORT-A"
+      },
+      "required": [
+        {
+          "role": "aircraft_record",
+          "issue_key": "SIM-DL-003-AIRCRAFT_RECORD@01"
+        },
+        {
+          "role": "operations",
+          "issue_key": "SIM-DL-003-OPERATIONS@01"
+        },
+        {
+          "role": "maintenance",
+          "issue_key": "SIM-DL-003-MAINTENANCE@01"
+        },
+        {
+          "role": "parts",
+          "issue_key": "SIM-DL-003-PARTS@01"
+        },
+        {
+          "role": "wiring",
+          "issue_key": "SIM-DL-003-WIRING@01"
+        },
+        {
+          "role": "supplier_data",
+          "issue_key": "SIM-DL-003-SUPPLIER_DATA@01"
+        },
+        {
+          "role": "continuing_airworthiness",
+          "issue_key": "SIM-DL-003-CONTINUING_AIRWORTHINESS@01"
+        },
+        {
+          "role": "act",
+          "issue_key": "DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML",
+          "source_payload": true
+        },
+        {
+          "role": "pct",
+          "issue_key": "DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML",
+          "source_payload": true
+        },
+        {
+          "role": "support_description",
+          "issue_key": "DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+          "source_payload": true
+        }
+      ]
+    },
+    {
+      "event": "FIRST_FLIGHT",
+      "event_id": "SIM-FF-004",
+      "aircraft": "004",
+      "configuration": "SIM-004-TEST-B",
+      "recipient": "Test team 004",
+      "plan_revision": "01",
+      "effective_at": 10,
+      "event_at": 50,
+      "required_status": "CONTROLLED",
+      "installation": {
+        "series": "CUSTOM",
+        "bracket": "SIM-2150-597",
+        "support": "SUP-L",
+        "cabin": "CAB-ISO",
+        "receiver_id": "XBM-5300-02",
+        "occurrence": "PACK-01-SUPPORT-B"
+      },
+      "configuration_zero": "SIM-004-ZERO-A",
+      "required": [
+        {
+          "role": "configuration_zero",
+          "issue_key": "SIM-FF-004-CONFIGURATION_ZERO@01"
+        },
+        {
+          "role": "differences",
+          "issue_key": "SIM-FF-004-DIFFERENCES@01"
+        },
+        {
+          "role": "flight_instructions",
+          "issue_key": "SIM-FF-004-FLIGHT_INSTRUCTIONS@01"
+        },
+        {
+          "role": "ground_maintenance",
+          "issue_key": "SIM-FF-004-GROUND_MAINTENANCE@01"
+        },
+        {
+          "role": "act",
+          "issue_key": "DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML",
+          "source_payload": true
+        },
+        {
+          "role": "pct",
+          "issue_key": "DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML",
+          "source_payload": true
+        },
+        {
+          "role": "support_description",
+          "issue_key": "DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+          "source_payload": true
+        }
+      ]
+    },
+    {
+      "event": "DELIVERY",
+      "event_id": "SIM-DL-004",
+      "aircraft": "004",
+      "configuration": "SIM-004-AS-BUILT-C",
+      "recipient": "Operator 004",
+      "plan_revision": "01",
+      "effective_at": 60,
+      "event_at": 100,
+      "required_status": "RELEASED",
+      "installation": {
+        "series": "CUSTOM",
+        "bracket": "SIM-2150-597",
+        "support": "SUP-L",
+        "cabin": "CAB-ISO",
+        "receiver_id": "XBM-5300-02",
+        "occurrence": "PACK-01-SUPPORT-B"
+      },
+      "required": [
+        {
+          "role": "aircraft_record",
+          "issue_key": "SIM-DL-004-AIRCRAFT_RECORD@01"
+        },
+        {
+          "role": "operations",
+          "issue_key": "SIM-DL-004-OPERATIONS@01"
+        },
+        {
+          "role": "maintenance",
+          "issue_key": "SIM-DL-004-MAINTENANCE@01"
+        },
+        {
+          "role": "parts",
+          "issue_key": "SIM-DL-004-PARTS@01"
+        },
+        {
+          "role": "wiring",
+          "issue_key": "SIM-DL-004-WIRING@01"
+        },
+        {
+          "role": "supplier_data",
+          "issue_key": "SIM-DL-004-SUPPLIER_DATA@01"
+        },
+        {
+          "role": "continuing_airworthiness",
+          "issue_key": "SIM-DL-004-CONTINUING_AIRWORTHINESS@01"
+        },
+        {
+          "role": "act",
+          "issue_key": "DMC-AMPEL360-A-00-00-0000-00A-00WA-D_000-01_EN-US.XML",
+          "source_payload": true
+        },
+        {
+          "role": "pct",
+          "issue_key": "DMC-AMPEL360-A-00-00-0000-00A-00PA-D_000-02_EN-US.XML",
+          "source_payload": true
+        },
+        {
+          "role": "support_description",
+          "issue_key": "DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US.XML",
+          "source_payload": true
+        }
+      ]
+    }
+  ]
+}

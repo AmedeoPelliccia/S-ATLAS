@@ -4,7 +4,7 @@
 
 `core/LDBL`
 
-Locate the owner of each fact and follow a transfer from final assembly to publication review.
+Locate evidence owners for maintenance planning, flight-test instructions and the documentation of each aircraft delivered.
 
 [Open the full document](../../../Lifecycle-Data-Base-List/LDBL-SATLAS-A-00.md)
 
@@ -18,3 +18,4 @@ Locate the owner of each fact and follow a transfer from final assembly to publi
 
 - [Aircraft Products Lifecycle Model](APLM.md) → uses evidence from sources listed in → This node · `APLM`
 - [Technical specification · WD05](WD05.md) → assigns custody through → This node · `WD05`
+- [Aircraft documentation before first flight and each delivery](WD08-DOCS.md) → retrieves evidence from → This node · `WD08-DOCS`

@@ -10,6 +10,14 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 [REQ](nodes/core/REQ.md) → [DESIGN](nodes/core/DESIGN.md) → [ANALYSIS](nodes/core/ANALYSIS.md) → [VV](nodes/core/VV.md) → [EVIDENCE](nodes/core/EVIDENCE.md) → [COMPLIANCE](nodes/core/COMPLIANCE.md) → [DECISION](nodes/core/DECISION.md) → [PUB](nodes/core/PUB.md) → [S1000D](nodes/core/S1000D.md) → [DMC](nodes/core/DMC.md)
 
+**Early maintenance, first flight and each delivery**
+
+[DESIGN](nodes/core/DESIGN.md) → [PUB](nodes/core/PUB.md) → [WD08-DOCS](nodes/doc/WD08-DOCS.md) → [WD08-DOCS-TEST](nodes/core/WD08-DOCS-TEST.md)
+
+**L-BREX · Before first flight and every delivery**
+
+[WD08-DOCS](nodes/doc/WD08-DOCS.md) → [WD08-DOC-RULES](nodes/core/WD08-DOC-RULES.md) → [ENGINE07](nodes/core/ENGINE07.md)
+
 **From experience to reassessment**
 
 [AGES](nodes/core/AGES.md) → [CLDB](nodes/core/CLDB.md) → [REVIEW](nodes/core/REVIEW.md) → [DECISION](nodes/core/DECISION.md) → [IDENTITY](nodes/core/IDENTITY.md)
@@ -40,7 +48,7 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 ## Node index
 
-### Core · 30
+### Core · 33
 
 - [S-ATLAS](nodes/core/S-ATLAS.md) · `S-ATLAS`
 - [Digital thread](nodes/core/THREAD.md) · `THREAD`
@@ -72,8 +80,11 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Programme decision points](nodes/core/SAT-DP.md) · `SAT-DP`
 - [WD07 · Decision points](nodes/core/SAT-DP-07.md) · `SAT-DP-07`
 - [L-BREX 0.7 · Interpreter](nodes/core/ENGINE07.md) · `ENGINE07`
+- [Preview skill profile schema · 0.2](nodes/core/WD08-PREVIEW.md) · `WD08-PREVIEW`
+- [First flight and delivery documentation tests](nodes/core/WD08-DOCS-TEST.md) · `WD08-DOCS-TEST`
+- [Documentation · FIRST_FLIGHT and DELIVERY](nodes/core/WD08-DOC-RULES.md) · `WD08-DOC-RULES`
 
-### Doc · 18
+### Doc · 19
 
 - [System of Systems](nodes/doc/GUIDE.md) · `GUIDE`
 - [Glossary](nodes/doc/GLOSSARY.md) · `GLOSSARY`
@@ -93,3 +104,4 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 - [Part 6 · Engineering intelligence and executable skills](nodes/doc/WD08-SKILLS.md) · `WD08-SKILLS`
 - [AGES · OWL ontology](nodes/doc/AGES-OWL.md) · `AGES-OWL`
 - [AGES · PLCS mappings](nodes/doc/AGES-PLCS.md) · `AGES-PLCS`
+- [Aircraft documentation before first flight and each delivery](nodes/doc/WD08-DOCS.md) · `WD08-DOCS`
