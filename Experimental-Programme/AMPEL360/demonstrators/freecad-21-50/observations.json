@@ -1,0 +1,77 @@
+{
+  "format": "DES/preview-observations/1",
+  "revision": "DEMO-2150-CAD-01@01",
+  "source_sha256": "8c640e0eff65a734cadb91921715e8577e56115c84ab2ec94ff0b8d9122051c6",
+  "release": false,
+  "cases": {
+    "base": {
+      "fcstd_sha256": "7562654708daa2a9f52cbe15ab5aab0aafd1c5148a3f0582797ae63e6f85c389",
+      "step_sha256": "00720541d9856b5fd6d0acb3820dc3662ba9f6f2b5cda4320654c5e1c6a48006",
+      "widths": {
+        "A": {
+          "value": "3.00",
+          "unit": "mm"
+        },
+        "B": {
+          "value": "3.00",
+          "unit": "mm"
+        }
+      },
+      "volume": {
+        "value": "44964.601837",
+        "unit": "mm3"
+      },
+      "delta_volume": {
+        "value": "0.000000",
+        "unit": "mm3"
+      },
+      "volume_scope": "SKILL_ONLY"
+    },
+    "A": {
+      "fcstd_sha256": "d6e82c33b2774a4c3dad2f9353bb27d77fef98c4f861ff0b605ee61f770ffd13",
+      "step_sha256": "4407ea7fbf7f310c3e31cf55d3387f9e5d77043d6e6d2c8959d8dd3c061d5c02",
+      "widths": {
+        "A": {
+          "value": "2.70",
+          "unit": "mm"
+        },
+        "B": {
+          "value": "3.00",
+          "unit": "mm"
+        }
+      },
+      "volume": {
+        "value": "44702.101837",
+        "unit": "mm3"
+      },
+      "delta_volume": {
+        "value": "-262.500000",
+        "unit": "mm3"
+      },
+      "volume_scope": "SKILL_ONLY"
+    },
+    "B": {
+      "fcstd_sha256": "b0b5642a0ba368b16b0185a89230654dd6bfae2f6796273224f4a99a14f11194",
+      "step_sha256": "40401b0cf87745d187848c50c7125a8d92536843f719021328baea861ad5525e",
+      "widths": {
+        "A": {
+          "value": "3.00",
+          "unit": "mm"
+        },
+        "B": {
+          "value": "2.70",
+          "unit": "mm"
+        }
+      },
+      "volume": {
+        "value": "44702.101837",
+        "unit": "mm3"
+      },
+      "delta_volume": {
+        "value": "-262.500000",
+        "unit": "mm3"
+      },
+      "volume_scope": "SKILL_ONLY"
+    }
+  }
+}

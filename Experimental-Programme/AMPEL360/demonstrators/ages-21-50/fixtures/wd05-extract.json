@@ -1,0 +1,170 @@
+{
+  "DD0001": {
+    "tcn": "TCN-AMPEL360-0000000014",
+    "sha256": "c14211c710aaa8cbd075980574328b5dedd14a961c0c48c59f637dc23c93d901",
+    "payload": {
+      "fields": [
+        "interface",
+        "layout",
+        "governing_Hz",
+        "upper_m_s2",
+        "screen",
+        "rank"
+      ],
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DD0001",
+      "measured": false,
+      "model": "VIB-2DOF-21-50@01",
+      "observations": [
+        [
+          "CAB-STD",
+          597,
+          54,
+          "0.388123",
+          "FAIL",
+          "REJECTED"
+        ],
+        [
+          "CAB-STD",
+          682,
+          45,
+          "0.157451",
+          "PASS",
+          "SELECTED"
+        ],
+        [
+          "CAB-ISO",
+          597,
+          45,
+          "0.201951",
+          "PASS",
+          "SELECTED"
+        ],
+        [
+          "CAB-ISO",
+          682,
+          45,
+          "0.046106",
+          "PASS",
+          "RESERVE"
+        ]
+      ],
+      "requirement": "DB0001@01",
+      "rev": "01",
+      "sensor": "FLOOR-P01-Z",
+      "source": "X21 historical predictions",
+      "synthetic": true
+    }
+  },
+  "DB0001": {
+    "tcn": "TCN-AMPEL360-0000000015",
+    "sha256": "23473f11a3e34edb2db11b287f2a1c77314b384384bf9a6f7a61cb4838edccee",
+    "payload": {
+      "amplitude_factor": "1.10",
+      "criterion_rev": "01",
+      "force_N_rms": "5",
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DB0001",
+      "metric": "Unweighted vertical acceleration RMS at each tone",
+      "requirement": "REQ-COMF-21-50-001",
+      "rev": "01",
+      "sensor": "FLOOR-P01-Z",
+      "synthetic": true,
+      "tones_Hz": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "upper_limit_m_s2": "0.250"
+    }
+  },
+  "DD0002": {
+    "tcn": "TCN-AMPEL360-0000000016",
+    "sha256": "2570a7bff2dd7772d2ae7be65ac39e96d1af07f1c3e04575f84d1697718f6d1d",
+    "payload": {
+      "bracket_mass_g": {
+        "597": "155.689",
+        "682": "162.631"
+      },
+      "kamc": "KAM-AMPEL360-00-21-50-0100-DD0002",
+      "rejected": {
+        "CAB-STD": [
+          597
+        ]
+      },
+      "reserve": {
+        "CAB-ISO": [
+          682
+        ]
+      },
+      "results": "DD0001@01",
+      "rev": "01",
+      "rule": "Minimum bracket mass among feasible candidates",
+      "selected": {
+        "CAB-ISO": 597,
+        "CAB-STD": 682
+      },
+      "synthetic": true
+    }
+  },
+  "BH0002": {
+    "tcn": "TCN-AMPEL360-0000000041",
+    "sha256": "7bca5b567f539bed5ba37cf5962d2911e9b48e93b51c185888f8b9861136f169",
+    "payload": {
+      "bracket_serial": "BRK-004",
+      "decision": "SIMULATION_ONLY",
+      "evidence": [
+        "QC0002@01",
+        "BH0001@02",
+        "MB0001@02"
+      ],
+      "kamc": "KAM-AMPEL360-00-21-50-0100-BH0002",
+      "layout": 597,
+      "limitations": [
+        "One synthetic installation",
+        "Physical verification open"
+      ],
+      "manufacturing_release": false,
+      "msn": "004",
+      "publication_release": false,
+      "request": "CR-002",
+      "rev": "01",
+      "series": "CUSTOM",
+      "station": "PACK-01",
+      "support": "CAB-ISO",
+      "support_part": "SUP-L",
+      "synthetic": true
+    }
+  },
+  "disposition_source": {
+    "signer": "AUTH-01",
+    "timestamp": "2026-12-17T12:10:30Z",
+    "record_sha256": "7bca5b567f539bed5ba37cf5962d2911e9b48e93b51c185888f8b9861136f169"
+  }
+}

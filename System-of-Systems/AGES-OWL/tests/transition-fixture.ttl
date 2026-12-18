@@ -1,0 +1,38 @@
+@prefix ages: <https://s-atlas.example/ages#> .
+@prefix ex: <https://s-atlas.example/21-50/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix test: <https://s-atlas.example/test/> .
+# Independent fictitious bench system. Never include these records in the aircraft graph.
+test:bench a ages:EngineeredSystem ; ages:identifier "TEST-BENCH" .
+test:first a ages:RatifiedConfiguration ; ages:configurationOf test:bench ; ages:identifier "TEST-A" .
+test:second a ages:RatifiedConfiguration ; ages:configurationOf test:bench ; ages:identifier "TEST-B" .
+test:choice a ages:Candidate ; ages:candidateFor test:bench .
+test:requirement1 a ages:CriterionRevision .
+test:requirement2 a ages:CriterionRevision .
+test:context1 a ages:AssessmentContext ; ages:appliesCriterion test:requirement1 .
+test:context2 a ages:AssessmentContext ; ages:appliesCriterion test:requirement2 .
+test:change a ages:ChangeEvent ; ages:fromContext test:context1 ; ages:toContext test:context2 .
+test:evidence a ages:EvidenceRecord ; ages:identifier "TEST-ONLY" .
+test:a1 a ages:Assessment ; ages:assesses test:choice ; ages:outcome "DEFER" ;
+    ages:method "REVIEW" ; ages:reliesOn test:evidence ; ages:inContext test:context1 .
+test:a2 a ages:Assessment, ages:Reassessment ; ages:assesses test:choice ;
+    ages:outcome "ELIGIBLE" ; ages:inContext test:context2 ; ages:revisits test:a1 ;
+    ages:triggeredBy test:change ; ages:method "REVIEW" ; ages:reliesOn test:evidence .
+test:review a ages:ReviewProposal ; ages:requestsReviewOf test:a2 ;
+    ages:reviewRequired true ; ages:writeBack false ; ages:concernsSystem test:bench ; ages:reviewRole "BENCH" .
+test:person a ages:Authority ; ages:identifier "TEST-AUTHORITY" ; ages:mandate "TEST-DELEGATION" .
+test:source a ages:DomainSSOT .
+test:kam a ages:KnowledgeAsset ; ages:kamc "TEST-KAM" .
+test:record a ages:AssetRevision ; ages:revision "01" ; ages:revisionOf test:kam ; ages:heldBy test:source .
+test:decision a ages:Ratification, ages:Disposition ; ages:decidedBy test:person ;
+    ages:decidedAt "2026-01-01T10:00:00Z"^^xsd:dateTime ; ages:concernsSystem test:bench ;
+    ages:applicability "BENCH-ONLY" ; ages:rationale "Positive control for the test suite" ;
+    ages:recordedInRevision test:record ; ages:addressesProposal test:review ; ages:reliesOn test:evidence .
+test:move a ages:AuthorisedTransition ;
+    ages:predecessor test:first ; ages:successor test:second ; ages:authorisedBy test:decision ;
+    ages:applicability "BENCH-ONLY" ; ages:effectiveFrom "2026-01-02T00:00:00Z"^^xsd:dateTime ;
+    ages:reliesOn test:evidence .

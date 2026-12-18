@@ -1,0 +1,42 @@
+{
+  "archive": "CLDB 0.1.0",
+  "source": "https://github.com/AmedeoPelliccia/S-ATLAS/tree/f6791c4ddaf53d6ec09f4f2bde05f02e9a31fcbb/Experimental-Programme/AMPEL360/demonstrators/cldb",
+  "files": {
+    "events/A.json": {
+      "sha256": "f45bcf95d89d3a44745cc3ef6bc584c28851464aba0fb46de8c71315095e0323",
+      "whole": "{\r\n  \"change\": {\r\n    \"applicability\": \"G1-family-only\",\r\n    \"exclude\": [],\r\n    \"load_factor\": 1,\r\n    \"model_revision\": \"G1\",\r\n    \"new_revision\": \"G1-A\",\r\n    \"old_revision\": null,\r\n    \"parent\": null,\r\n    \"scenario\": \"A\",\r\n    \"scope\": \"21-50/G1\",\r\n    \"stress_MPa\": 140,\r\n    \"tip_mm\": 0.55,\r\n    \"units\": {\r\n      \"access\": \"count\",\r\n      \"cost\": \"index\",\r\n      \"factor\": \"ratio\",\r\n      \"loads\": \"N\",\r\n      \"mass\": \"g\",\r\n      \"stress\": \"MPa\",\r\n      \"tip\": \"mm\"\r\n    }\r\n  },\r\n  \"message_id\": \"G1-delivery-A\"\r\n}\r\n"
+    },
+    "events/C.json": {
+      "sha256": "207e1b04157eff3ea7faec81c4bbf5e38e1f37147f7050492c1b7cc5bf2341c7",
+      "whole": "{\r\n  \"change\": {\r\n    \"applicability\": \"G1-family-only\",\r\n    \"exclude\": [],\r\n    \"load_factor\": 1.15,\r\n    \"model_revision\": \"G1\",\r\n    \"new_revision\": \"G1-C\",\r\n    \"old_revision\": \"G1-A\",\r\n    \"parent\": \"A\",\r\n    \"scenario\": \"C\",\r\n    \"scope\": \"21-50/G1\",\r\n    \"stress_MPa\": 140,\r\n    \"tip_mm\": 0.55,\r\n    \"units\": {\r\n      \"access\": \"count\",\r\n      \"cost\": \"index\",\r\n      \"factor\": \"ratio\",\r\n      \"loads\": \"N\",\r\n      \"mass\": \"g\",\r\n      \"stress\": \"MPa\",\r\n      \"tip\": \"mm\"\r\n    }\r\n  },\r\n  \"message_id\": \"G1-delivery-C\"\r\n}\r\n"
+    },
+    "evidence/results/response_1b52d1a96f.jsonl": {
+      "sha256": "3493d247d99293ecdafe9c32b3c61ad64e76f96bbbbb828799ca6267438662fc",
+      "lines": {
+        "598": "{\"key\":\"1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da:1010101001\",\"idx\":597,\"bits\":\"1010101001\",\"spec\":\"1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da\",\"values\":{\"mass\":155.68898968383712,\"cost\":193.57092042849493,\"access\":0.0,\"tip\":0.5487423596267665,\"stress\":95.40346575575666,\"residual\":8.394059458147442e-12,\"u1\":0.5487423596267665,\"u2\":0.31191826752122054,\"u3\":0.3917681999550503,\"s1\":95.40346575575666,\"s2\":54.947061955770245,\"s3\":65.95632105370771},\"hash\":\"b33bc9a889704a96b5e70428c57e0c7e9328bf35ec45f29bbb270190f5600bae\"}\n",
+        "683": "{\"key\":\"1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da:0101010101\",\"idx\":682,\"bits\":\"0101010101\",\"spec\":\"1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da\",\"values\":{\"mass\":162.63107090312144,\"cost\":139.58327322102974,\"access\":0.0,\"tip\":0.5332191242312643,\"stress\":90.50462411443458,\"residual\":8.806803558491598e-12,\"u1\":0.5332191242312643,\"u2\":0.29483912581451244,\"u3\":0.37442467168499816,\"s1\":90.50462411443458,\"s2\":55.950204832393084,\"s3\":68.02798536925195},\"hash\":\"292301e88c1bee29ff254fa5b68dafcd5a2a55df233c811a611e3386fbafb3e4\"}\n"
+      }
+    },
+    "evidence/results/response_9d7e95fc7c.jsonl": {
+      "sha256": "4596c60881a577ba512f52472aa4ea180f2044d7d0858fafacdf985a3b852d3a",
+      "lines": {
+        "598": "{\"key\":\"9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c:1010101001\",\"idx\":597,\"bits\":\"1010101001\",\"spec\":\"9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c\",\"values\":{\"mass\":155.68898968383712,\"cost\":193.57092042849493,\"access\":0.0,\"tip\":0.6310537135707817,\"stress\":109.71398561912005,\"residual\":1.1872033651948848e-11,\"u1\":0.6310537135707817,\"u2\":0.3587060076494035,\"u3\":0.450533429948308,\"s1\":109.71398561912005,\"s2\":63.18912124913575,\"s3\":75.84976921176383},\"hash\":\"7d80599e2bad90fd2d04d49f880c2449cac072fc273166126923d884fa0f4af5\"}\n",
+        "683": "{\"key\":\"9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c:0101010101\",\"idx\":682,\"bits\":\"0101010101\",\"spec\":\"9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c\",\"values\":{\"mass\":162.63107090312144,\"cost\":139.58327322102974,\"access\":0.0,\"tip\":0.613201992865954,\"stress\":104.08031773159988,\"residual\":1.2050804798491299e-11,\"u1\":0.613201992865954,\"u2\":0.3390649946866892,\"u3\":0.4305883724377479,\"s1\":104.08031773159988,\"s2\":64.34273555725213,\"s3\":78.23218317463973},\"hash\":\"af2d6c484d3fa535f91e36298303e5392b0cd4e36e9849e19372a5187cfbae07\"}\n"
+      }
+    },
+    "evidence/results/verdict_A.jsonl": {
+      "sha256": "dc304413128c0e2730ec433967834b5417080036b4181ccc1bc215885f8b03a1",
+      "lines": {
+        "598": "{\"scenario\":\"A\",\"idx\":597,\"bits\":\"1010101001\",\"response\":\"1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da:1010101001\",\"requirement\":\"dc187d404174299b7d1c7d2da6005dd2b600c374a633447185da515b8d30bfa4\",\"reasons\":[],\"status\":\"pareto\"}\n",
+        "683": "{\"scenario\":\"A\",\"idx\":682,\"bits\":\"0101010101\",\"response\":\"1b52d1a96fb096ceeff549084bfacc4f255e77e7865e26f989c73450b80697da:0101010101\",\"requirement\":\"dc187d404174299b7d1c7d2da6005dd2b600c374a633447185da515b8d30bfa4\",\"reasons\":[],\"status\":\"pareto\"}\n"
+      }
+    },
+    "evidence/results/verdict_C.jsonl": {
+      "sha256": "595553345a3204f4c78f43969b13e3de6e217f3d67687d2ce00d15f9ac8d8232",
+      "lines": {
+        "598": "{\"scenario\":\"C\",\"idx\":597,\"bits\":\"1010101001\",\"response\":\"9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c:1010101001\",\"requirement\":\"653a242af4d5909de26e5ba3a7a09b5d65e656e38748e19ee2262b9f0632477f\",\"reasons\":[\"displacement\"],\"status\":\"reject\"}\n",
+        "683": "{\"scenario\":\"C\",\"idx\":682,\"bits\":\"0101010101\",\"response\":\"9d7e95fc7cae395bc417b327628151c7d733e9f7569ef2f55af3f5cef81d488c:0101010101\",\"requirement\":\"653a242af4d5909de26e5ba3a7a09b5d65e656e38748e19ee2262b9f0632477f\",\"reasons\":[\"displacement\"],\"status\":\"reject\"}\n"
+      }
+    }
+  }
+}

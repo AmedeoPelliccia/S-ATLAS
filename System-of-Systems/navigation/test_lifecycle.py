@@ -44,18 +44,32 @@ class LifecycleTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'unregistered core articles: .*' + key):
                 check_article_coverage(BASE, incomplete)
 
-    def test_stage_register_and_decisions_match_diagram(self):
+    def test_epochs_and_programme_independence(self):
         text = self.nodes['APLM']['body']
-        headings = re.findall(r'^### (LC-[A-Q] · .+)$', text, re.M)
-        self.assertCountEqual([h[3] for h in headings], list('ABCDEFGHIJKLMNOPQ'))
-        vertices = re.findall(r'\b(\w+)\["(LC-[A-Q] · [^"]+)"\]', text)
-        self.assertCountEqual(vertices, [(h[3], h) for h in headings])
-        transitions = re.findall(r'^\| LC-([A-Q]) → LC-([A-Q]) \|', text, re.M)
-        edges = list(diagram_edges(text))
-        self.assertCountEqual(edges, transitions)
-        self.assertTrue({('F', 'G'), ('G', 'H'), ('M', 'J')} <= set(edges))
-        self.assertNotIn(('F', 'H'), edges)
-        self.assertEqual({b for a, b in edges if a == 'N'}, {'M'})
+        epochs = re.findall(r'^### (E[1-4]) · (.+)$', text, re.M)
+        self.assertCountEqual([e for e, _ in epochs], ['E1', 'E2', 'E3', 'E4'])
+        self.assertCountEqual(re.findall(r'(E[1-4])\["([^"]+)"\]', text),
+                              [(e, e + ' · ' + title) for e, title in epochs])
+        edges = set(diagram_edges(text))
+        self.assertTrue({('E1', 'E2'), ('E2', 'E1'), ('E3', 'E4'), ('E4', 'E3')} <= edges)
+        for key, node in self.nodes.items():
+            with self.subTest(node=key):
+                self.assertNotRegex(node['body'], r'\bLC[-_][A-Z]\b')
+
+    def test_documentation_route_and_event_coverage(self):
+        self.assertIn(['DESIGN', 'PUB', 'WD08-DOCS', 'WD08-DOCS-TEST'],
+                      [route['path'] for route in self.routes])
+        self.assertEqual(self.nodes['WD08-DOCS-TEST']['source'],
+                         'Lifecycle-Architecture/test_documentation.py')
+        for key in ('APLM', 'LDBL', 'WD08-API', 'WD08-DOCS'):
+            text = self.nodes[key]['body'].lower()
+            with self.subTest(key=key):
+                for term in ('maintenance engineering', 'technical publications',
+                             'configuration zero', 'before first flight', 'before each delivery'):
+                    self.assertIn(term, text)
+        first = self.nodes['APLM']['body'].split('### E1 ·', 1)[1].split('### E2 ·', 1)[0]
+        self.assertIn('draft technical publications', first)
+        self.assertIn('maintenance engineering', first)
 
     def test_catalogue_and_publication_inputs(self):
         text = self.nodes['LDBL']['body']

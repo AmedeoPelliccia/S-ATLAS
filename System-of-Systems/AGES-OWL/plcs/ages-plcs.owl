@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:map="https://s-atlas.example/ages-plcs#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Approval">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Approval</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Approval/template.html"/>
+    <map:condition>Select a formal record showing which items met agreed criteria. Preserve its issuer, scope and evidence.</map:condition>
+    <map:limitation>A receipt or rule result cannot substitute for approval. Approval alone never creates a ratified transition.</map:limitation>
+    <map:status>candidate</map:status>
+    <map:term rdf:resource="https://s-atlas.example/ages#Disposition"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#decidedBy"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#scopeOfDecision"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#reliesOn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-SchemeEntry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>SchemeEntry</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/SchemeEntry/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Catalog">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Catalog</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Catalog/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-IndividualCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>IndividualCode</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/IndividualCode/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-SystemBreakdown">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>SystemBreakdown</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/SystemBreakdown/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-MeasuredProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>MeasuredProperty</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/MeasuredProperty/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://s-atlas.example/ages-plcs/0.1.0"/>
+    <rdfs:label xml:lang="en">AGES · PLCSlib template review</rdfs:label>
+    <rdfs:comment xml:lang="en">Optional integration draft. The two imports must be resolved from independently verified copies. Mapping notes do not instantiate PLCS entities or confer approval.</rdfs:comment>
+    <owl:imports rdf:resource="https://s-atlas.example/ages"/>
+    <owl:imports rdf:resource="http://docs.oasis-open.org/plcs/ns/plcslib/v1.0/data/contexts/OASIS/refdata/plcs-rdl/plcs-rdl-en.owl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-CatalogItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>CatalogItem</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/CatalogItem/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Baseline">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Baseline</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Baseline/template.html"/>
+    <map:condition>Resolve the baseline identity, version, status, view and each member with its revision.</map:condition>
+    <map:limitation>The core configuration identifier cannot supply the entire baseline structure. Preserve the missing information separately.</map:limitation>
+    <map:status>candidate</map:status>
+    <map:term rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#identifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Certification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Certification</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Certification/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Project</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Project/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-WorkDone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>WorkDone</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/WorkDone/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Scheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Scheme</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Scheme/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Observation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Observation</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Observation/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Applicability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Applicability</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Applicability/template.html"/>
+    <map:condition>Identify both the item and the item to which it applies. Preserve the branch and occurrence identifiers.</map:condition>
+    <map:limitation>A text scope alone cannot reconstruct the two item references or establish effectivity.</map:limitation>
+    <map:status>candidate</map:status>
+    <map:term rdf:resource="https://s-atlas.example/ages#applicability"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ResourceOrder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ResourceOrder</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ResourceOrder/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Justification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Justification</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Justification/template.html"/>
+    <map:condition>Identify the assertion and its recorded reasons. Retain the supporting documents or activities where present.</map:condition>
+    <map:limitation>A free text limitation or an unexplained score cannot establish the basis for the assertion.</map:limitation>
+    <map:status>candidate</map:status>
+    <map:term rdf:resource="https://s-atlas.example/ages#rationale"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#reliesOn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-BreakdownStructure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>BreakdownStructure</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/BreakdownStructure/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-DatedEffectivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>DatedEffectivity</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/DatedEffectivity/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-EffectivityAssertion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>EffectivityAssertion</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/EffectivityAssertion/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ActualMission">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ActualMission</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ActualMission/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Descriptor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Descriptor</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Descriptor/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-SystemElement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>SystemElement</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/SystemElement/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Classifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Classifier</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Classifier/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ClassCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ClassCode</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ClassCode/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ActualProductUsage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ActualProductUsage</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ActualProductUsage/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Document">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Document</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Document/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ActualActivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ActualActivity</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ActualActivity/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-PersonInOrganization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>PersonInOrganization</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/PersonInOrganization/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-RealizedPartAssembly">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>RealizedPartAssembly</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/RealizedPartAssembly/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ProductConfiguration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ProductConfiguration</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ProductConfiguration/template.html"/>
+    <map:condition>Map a configuration identifier only where the programme resolves its product family or variant and namespace.</map:condition>
+    <map:limitation>A product family identifier alone establishes neither an installed occurrence nor a ratified baseline.</map:limitation>
+    <map:status>candidate</map:status>
+    <map:term rdf:resource="https://s-atlas.example/ages#Configuration"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#identifier"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#configurationOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-EnvironmentObserved">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>EnvironmentObserved</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/EnvironmentObserved/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-EventReportItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>EventReportItem</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/EventReportItem/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-PhysicalBreakdownStructure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>PhysicalBreakdownStructure</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/PhysicalBreakdownStructure/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-CatalogItemStructure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>CatalogItemStructure</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/CatalogItemStructure/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Message">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Message</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Message/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-StateAssertion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>StateAssertion</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/StateAssertion/template.html"/>
+    <map:condition>Resolve the observed item, the state assigned to it and evidence confirming the observation. Retain the assignment role.</map:condition>
+    <map:limitation>A measurement can support a state assertion. It does not by itself identify or assert that state.</map:limitation>
+    <map:status>candidate</map:status>
+    <map:term rdf:resource="https://s-atlas.example/ages#Measurement"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#reliesOn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Warranty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Warranty</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Warranty/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ActualMissionItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ActualMissionItem</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ActualMissionItem/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-PropertyValueNumeric">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>PropertyValueNumeric</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/PropertyValueNumeric/template.html"/>
+    <map:condition>Preserve the individual quantity, property, unit and value context. Carry the measurement time when supplied.</map:condition>
+    <map:limitation>A number alone cannot determine its basis or whether it came from a measurement or prediction.</map:limitation>
+    <map:status>candidate</map:status>
+    <map:term rdf:resource="https://s-atlas.example/ages#EvidenceRecord"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#value"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#metric"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-EnvironmentDefinition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>EnvironmentDefinition</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/EnvironmentDefinition/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-StatePrediction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>StatePrediction</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/StatePrediction/template.html"/>
+    <map:condition>Identify a predicted state for a specified item and link the evidence supporting that prediction.</map:condition>
+    <map:limitation>A calculated response alone does not establish a state claim or a confirmed observation.</map:limitation>
+    <map:status>candidate</map:status>
+    <map:term rdf:resource="https://s-atlas.example/ages#Prediction"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#reliesOn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Part">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Part</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Part/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-PartAssembly">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>PartAssembly</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/PartAssembly/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Collection">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Collection</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Collection/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-FunctionalBreakdownStructure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>FunctionalBreakdownStructure</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/FunctionalBreakdownStructure/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Identification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Identification</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Identification/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-DirectedActivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>DirectedActivity</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/DirectedActivity/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ResourcePoolItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ResourcePoolItem</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ResourcePoolItem/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ResourceOrderAcknowledgment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ResourceOrderAcknowledgment</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ResourceOrderAcknowledgment/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#term">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">Associated AGES term to examine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-FunctionalElement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>FunctionalElement</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/FunctionalElement/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Task">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Task</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Task/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ViewDefinitionContext">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ViewDefinitionContext</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ViewDefinitionContext/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-PhysicalElement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>PhysicalElement</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/PhysicalElement/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-StateAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>StateAssessment</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/StateAssessment/template.html"/>
+    <map:condition>Locate an explicitly unconfirmed observation or hypothesis about the state of an identified item. Preserve its uncertainty.</map:condition>
+    <map:limitation>The anchors give context only. A generic AGES assessment or ranking cannot establish an unconfirmed state.</map:limitation>
+    <map:status>candidate</map:status>
+    <map:term rdf:resource="https://s-atlas.example/ages#AssessmentContext"/>
+    <map:term rdf:resource="https://s-atlas.example/ages#rationale"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ResourceOrderDeliveryReceipt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ResourceOrderDeliveryReceipt</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ResourceOrderDeliveryReceipt/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#status">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">Mapping review status</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-FleetItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>FleetItem</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/FleetItem/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-BreakdownElement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>BreakdownElement</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/BreakdownElement/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-CatalogItemRealization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>CatalogItemRealization</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/CatalogItemRealization/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Fleet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Fleet</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Fleet/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Name</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Name/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#condition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">Condition to check</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Requirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Requirement</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Requirement/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-RealizedPart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>RealizedPart</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/RealizedPart/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-BreakdownElementRealization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>BreakdownElementRealization</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/BreakdownElementRealization/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ResourceOrderDelivery">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ResourceOrderDelivery</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ResourceOrderDelivery/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-StockItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>StockItem</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/StockItem/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ResourcePool">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ResourcePool</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ResourcePool/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ProxyItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ProxyItem</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ProxyItem/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-PlannedActivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>PlannedActivity</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/PlannedActivity/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-PhysicalBreakdown">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>PhysicalBreakdown</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/PhysicalBreakdown/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Breakdown">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Breakdown</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Breakdown/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Envelope">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Envelope</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Envelope/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-SystemBreakdownStructure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>SystemBreakdownStructure</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/SystemBreakdownStructure/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ResourceOrderLineItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ResourceOrderLineItem</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ResourceOrderLineItem/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-WorkRequest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>WorkRequest</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/WorkRequest/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Person</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Person/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-EventReport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>EventReport</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/EventReport/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ProductConfigurationStructure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ProductConfigurationStructure</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ProductConfigurationStructure/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Organization</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Organization/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-WorkOrder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>WorkOrder</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/WorkOrder/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#limitation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label xml:lang="en">Boundary of the proposed use</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-PropertyValueText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>PropertyValueText</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/PropertyValueText/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#TemplateReview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Template review record</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-Contract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>Contract</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/Contract/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-ProductConfigurationOptionRelationship">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>ProductConfigurationOptionRelationship</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/ProductConfigurationOptionRelationship/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://s-atlas.example/ages-plcs#review-FunctionalBreakdown">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://s-atlas.example/ages-plcs#TemplateReview"/>
+    <rdfs:label>FunctionalBreakdown</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://docs.oasis-open.org/plcs/plcslib/v1.0/cs01/data/contexts/OASIS/templates/FunctionalBreakdown/template.html"/>
+    <map:limitation>Review the published semantics and define an exchange test before mapping.</map:limitation>
+    <map:status>pending</map:status>
+  </rdf:Description>
+</rdf:RDF>

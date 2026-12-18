@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "S-ATLAS WD08 proposed preview skill profile 0.1",
+  "description": "Configuration of one isolated preview operation. No operational authorisation is conveyed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format", "id", "revision", "activity", "role", "operation", "environment",
+    "targets", "selection", "effect", "training", "proposal", "source_revision",
+    "source_sha256", "tool_sha256", "adapter_sha256", "validator_sha256", "tests_sha256"
+  ],
+  "properties": {
+    "format": {"const": "S-ATLAS/preview-skill/0.1"},
+    "id": {"$ref": "#/$defs/text"},
+    "revision": {"$ref": "#/$defs/text"},
+    "activity": {"$ref": "#/$defs/text"},
+    "role": {"$ref": "#/$defs/text"},
+    "operation": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$", "not": {"pattern": "[^a-z0-9_]"}},
+    "environment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tool", "version"],
+      "properties": {
+        "tool": {"$ref": "#/$defs/text"},
+        "version": {"$ref": "#/$defs/text"}
+      }
+    },
+    "targets": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "selection": {"const": "HOST_REQUIRED"},
+    "effect": {"const": "PREVIEW_ONLY"},
+    "training": {"const": "NO_GRANT"},
+    "proposal": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mode"],
+          "properties": {"mode": {"const": "SCRIPTED"}}
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mode", "model_sha256", "instructions_sha256", "learned_adapter_sha256"],
+          "properties": {
+            "mode": {"const": "MODEL"},
+            "model_sha256": {"$ref": "#/$defs/digest"},
+            "instructions_sha256": {"$ref": "#/$defs/digest"},
+            "learned_adapter_sha256": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/digest"}]}
+          }
+        }
+      ]
+    },
+    "source_revision": {"$ref": "#/$defs/text"},
+    "source_sha256": {"$ref": "#/$defs/digest"},
+    "tool_sha256": {"$ref": "#/$defs/digest"},
+    "adapter_sha256": {"$ref": "#/$defs/digest"},
+    "validator_sha256": {"$ref": "#/$defs/digest"},
+    "tests_sha256": {"$ref": "#/$defs/digest"}
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "digest": {"type": "string", "minLength": 64, "maxLength": 64, "pattern": "^[a-f0-9]{64}$"}
+  }
+}

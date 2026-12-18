@@ -14,6 +14,9 @@ Each implementation has a dedicated directory and namespace. A programme owns it
 | Which systems exchange information about the cooling pack? | [SNS 21-50](AMPEL360/navigation/nodes/sns/SNS-21-50.md) |
 | When can a discarded design be reconsidered? | [Layout 597](AMPEL360/navigation/nodes/layout/LAYOUT-597.md) |
 | Can a correctly structured XML file still describe the wrong load path? | [Exchange rules](AMPEL360/demonstrators/x21/CONTRACT.md) |
+| How can a design assistant change the correct feature? | [FreeCAD preview and controls](AMPEL360/demonstrators/freecad-21-50/README.md) |
+| Can two accepted deliveries be used together? | [WD08 criterion comparison](AMPEL360/demonstrators/wd08-21-50/README.md#criterion-comparison) |
+| Can we reproduce the rule checks and the AGES history? | [21-50 verification guide](AMPEL360/demonstrators/README.md) |
 | Where are the complete studies and sources? | [Reports](AMPEL360/docs/REPORTS.md) · [Graph](AMPEL360/navigation/README.md) |
 
 ## Reproduction notes

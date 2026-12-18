@@ -1,0 +1,37 @@
+{
+  "format": "S-ATLAS/preview-skill/0.2",
+  "id": "DES-SUPPORT-RIB",
+  "revision": "02",
+  "activity": "DES",
+  "role": "DESIGN_ENGINEER",
+  "operation": "preview_rib",
+  "environment": {
+    "tool": "FreeCAD",
+    "version": "1.0.0"
+  },
+  "targets": [
+    "A",
+    "B"
+  ],
+  "selection": "HOST_REQUIRED",
+  "effect": "PREVIEW_ONLY",
+  "training": "NO_GRANT",
+  "proposal": {
+    "mode": "SCRIPTED"
+  },
+  "source_revision": "DEMO-2150-CAD-01@01",
+  "source_sha256": "7562654708daa2a9f52cbe15ab5aab0aafd1c5148a3f0582797ae63e6f85c389",
+  "tool_sha256": "8b4a9d711e3fd15e48e1523b98808bd39610a81b676f0abb3321171262c6ba5d",
+  "adapter_sha256": "d7d4101e196498ec13ed14e5f6f9c309f914a2c3b59075c6578e2c8dfb325027",
+  "validator_sha256": "5897df372fc666ad67e56fb33b3344d1bac45a70ded1dfb6cddf45e20783b0c4",
+  "dispatcher_sha256": "c71404afc723c06465069aa19772fa8bc484e828946896ff2ff8c4a2eb7d7498",
+  "projection_sha256": "2d54586b9d08aa1f6aaa6941e14de26310ff8d0f906b127986e461d2383380bf",
+  "meshes_sha256": "38f6ecf2a433c9102a496f838bee6e2b788a8d615d8112638029f580e63b4399",
+  "examples_sha256": "47c9749bd187f5714d2ebd680474ab7d1eaaaa42cc283a54111e6fee71a7e635",
+  "observations_sha256": "6d4ccf18994d218218ffb4a6635ed0c9b46b51c4849423b2a724661900524a97",
+  "results_sha256": "8c640e0eff65a734cadb91921715e8577e56115c84ab2ec94ff0b8d9122051c6",
+  "pilot_tests_sha256": "fc61fa573f913c1ec266f05d1f21d97002b8daa4b55cd4c3f79a406a1a1e7f5f",
+  "document_tests_sha256": "6556dd7f5c234d2ecde7414fc2d584b49ff2d029aae4b26a5ccc5eeff8084557",
+  "mesh_tests_sha256": "f86411eb89c5e68399104109d8643fddc9ef0218809709d1c23d3c1df38aa04d",
+  "observation_tests_sha256": "5a40f8456d5d8408d8c24d4e0995b4754bacda5e9f23f821e98624d20da27830"
+}

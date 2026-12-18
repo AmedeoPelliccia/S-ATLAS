@@ -1,0 +1,94 @@
+[
+  {
+    "expected": "PASS",
+    "id": "STATIC-A-597",
+    "layout": 597,
+    "line": 598,
+    "load_factor": "1",
+    "revision": "G1-A",
+    "row_sha256": "485dd1a735bba767d495d2fd5e011d30338284e349fd8922f08cab1b98bd0c74",
+    "rule_sha256": "f45bcf95d89d3a44745cc3ef6bc584c28851464aba0fb46de8c71315095e0323",
+    "scenario": "A",
+    "scope": "21-50/G1",
+    "source_path": "evidence/results/response_1b52d1a96f.jsonl",
+    "source_sha256": "3493d247d99293ecdafe9c32b3c61ad64e76f96bbbbb828799ca6267438662fc",
+    "tip_limit": {
+      "unit": "mm",
+      "value": "0.550"
+    },
+    "tip_qty": {
+      "unit": "mm",
+      "value": "0.5487423596267665"
+    },
+    "verdict_row_sha256": "cb0326c3afb4fbff927c60fcd59486b775b814dc3c5de360dfadd96a607cea32"
+  },
+  {
+    "expected": "PASS",
+    "id": "STATIC-A-682",
+    "layout": 682,
+    "line": 683,
+    "load_factor": "1",
+    "revision": "G1-A",
+    "row_sha256": "f3671aa83550abfe22e5c636ebc05ca0dcc85bd8a1540c09a85a3e26e9d85f23",
+    "rule_sha256": "f45bcf95d89d3a44745cc3ef6bc584c28851464aba0fb46de8c71315095e0323",
+    "scenario": "A",
+    "scope": "21-50/G1",
+    "source_path": "evidence/results/response_1b52d1a96f.jsonl",
+    "source_sha256": "3493d247d99293ecdafe9c32b3c61ad64e76f96bbbbb828799ca6267438662fc",
+    "tip_limit": {
+      "unit": "mm",
+      "value": "0.550"
+    },
+    "tip_qty": {
+      "unit": "mm",
+      "value": "0.5332191242312643"
+    },
+    "verdict_row_sha256": "288d71155e61edea25b8ff7e777f8d7139f01b04bed08ab74d1919212f751403"
+  },
+  {
+    "expected": "FAIL",
+    "id": "STATIC-C-597",
+    "layout": 597,
+    "line": 598,
+    "load_factor": "1.15",
+    "revision": "G1-C",
+    "row_sha256": "6e0bbc977901d130afd93df9980e3cde88e2f2249ece1759ecf5c9c20f733351",
+    "rule_sha256": "207e1b04157eff3ea7faec81c4bbf5e38e1f37147f7050492c1b7cc5bf2341c7",
+    "scenario": "C",
+    "scope": "21-50/G1",
+    "source_path": "evidence/results/response_9d7e95fc7c.jsonl",
+    "source_sha256": "4596c60881a577ba512f52472aa4ea180f2044d7d0858fafacdf985a3b852d3a",
+    "tip_limit": {
+      "unit": "mm",
+      "value": "0.550"
+    },
+    "tip_qty": {
+      "unit": "mm",
+      "value": "0.6310537135707817"
+    },
+    "verdict_row_sha256": "032ba63f7af0f464c53dcd3d312dcc20a7ff95e6d1e4e1c0c9e94565518f845e"
+  },
+  {
+    "expected": "FAIL",
+    "id": "STATIC-C-682",
+    "layout": 682,
+    "line": 683,
+    "load_factor": "1.15",
+    "revision": "G1-C",
+    "row_sha256": "1869259fdd5ba1716987a40f54a3e824dabc297b069d1f7d2e2f49665529c4d1",
+    "rule_sha256": "207e1b04157eff3ea7faec81c4bbf5e38e1f37147f7050492c1b7cc5bf2341c7",
+    "scenario": "C",
+    "scope": "21-50/G1",
+    "source_path": "evidence/results/response_9d7e95fc7c.jsonl",
+    "source_sha256": "4596c60881a577ba512f52472aa4ea180f2044d7d0858fafacdf985a3b852d3a",
+    "tip_limit": {
+      "unit": "mm",
+      "value": "0.550"
+    },
+    "tip_qty": {
+      "unit": "mm",
+      "value": "0.613201992865954"
+    },
+    "verdict_row_sha256": "a7016e163044f5d26f1ab5c111351b5b21995af591b8b2561853e3f52a51023a"
+  }
+]

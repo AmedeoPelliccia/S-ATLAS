@@ -12542,6 +12542,250 @@
       "uri": "AMPEL360/B14"
     },
     {
+      "id": "PHASES",
+      "type": "doc",
+      "title": "AMPEL360 · Lifecycle phases by epoch",
+      "summary": "Trace early maintenance and publications through first flight, each delivery and subsequent service.",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "article": true,
+      "shortcut": "Lifecycle phases",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/PHASES"
+    },
+    {
+      "id": "E1",
+      "type": "epoch",
+      "title": "E1 · Digital aircraft definition",
+      "summary": "An integrated Digital Mock-Up (DMU) with controlled interfaces, requirements, verification evidence, early maintenance planning and draft technical publications.",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/E1"
+    },
+    {
+      "id": "LC-A",
+      "type": "phase",
+      "title": "LC-A · Concept definition",
+      "summary": "E1 · Digital aircraft definition",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-A"
+    },
+    {
+      "id": "LC-B",
+      "type": "phase",
+      "title": "LC-B · Preliminary design",
+      "summary": "E1 · Digital aircraft definition",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-B"
+    },
+    {
+      "id": "LC-C",
+      "type": "phase",
+      "title": "LC-C · Detailed design and digital mock-up",
+      "summary": "E1 · Digital aircraft definition",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-C"
+    },
+    {
+      "id": "LC-D",
+      "type": "phase",
+      "title": "LC-D · Virtual and rig verification",
+      "summary": "E1 · Digital aircraft definition",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-D"
+    },
+    {
+      "id": "E2",
+      "type": "epoch",
+      "title": "E2 · Physical aircraft and demonstration",
+      "summary": "The first green aircraft, documented Configuration Zero before first flight, test and certification evidence and complete aircraft documentation before each delivery.",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/E2"
+    },
+    {
+      "id": "LC-E",
+      "type": "phase",
+      "title": "LC-E · Prototype and test assembly",
+      "summary": "E2 · Physical aircraft and demonstration",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-E"
+    },
+    {
+      "id": "LC-F",
+      "type": "phase",
+      "title": "LC-F · Ground and flight tests",
+      "summary": "E2 · Physical aircraft and demonstration",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-F"
+    },
+    {
+      "id": "LC-G",
+      "type": "phase",
+      "title": "LC-G · Type certification",
+      "summary": "E2 · Physical aircraft and demonstration",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-G"
+    },
+    {
+      "id": "LC-H",
+      "type": "phase",
+      "title": "LC-H · Manufacturing engineering and tooling",
+      "summary": "E2 · Physical aircraft and demonstration",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-H"
+    },
+    {
+      "id": "LC-I",
+      "type": "phase",
+      "title": "LC-I · Supply chain and first article",
+      "summary": "E2 · Physical aircraft and demonstration",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-I"
+    },
+    {
+      "id": "LC-J",
+      "type": "phase",
+      "title": "LC-J · Serial production and delivery",
+      "summary": "E2 · Physical aircraft and demonstration",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-J"
+    },
+    {
+      "id": "E3",
+      "type": "epoch",
+      "title": "E3 · Aircraft in service and its digital twin",
+      "summary": "A time-indexed record of each aircraft as operated, maintained and modified, reconciled with its digital twin.",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/E3"
+    },
+    {
+      "id": "LC-K",
+      "type": "phase",
+      "title": "LC-K · Fleet operations and maintenance",
+      "summary": "E3 · Aircraft in service and its digital twin",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-K"
+    },
+    {
+      "id": "LC-L",
+      "type": "phase",
+      "title": "LC-L · Continuing airworthiness",
+      "summary": "E3 · Aircraft in service and its digital twin",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-L"
+    },
+    {
+      "id": "LC-M",
+      "type": "phase",
+      "title": "LC-M · Configuration and change management",
+      "summary": "E3 · Aircraft in service and its digital twin",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-M"
+    },
+    {
+      "id": "LC-N",
+      "type": "phase",
+      "title": "LC-N · Product evolution",
+      "summary": "E3 · Aircraft in service and its digital twin",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-N"
+    },
+    {
+      "id": "E4",
+      "type": "epoch",
+      "title": "E4 · Retirement and material recovery",
+      "summary": "A documented disposition for the airframe, each removed item and the resulting material and waste streams.",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/E4"
+    },
+    {
+      "id": "LC-O",
+      "type": "phase",
+      "title": "LC-O · Phase-out and decommissioning",
+      "summary": "E4 · Retirement and material recovery",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-O"
+    },
+    {
+      "id": "LC-P",
+      "type": "phase",
+      "title": "LC-P · Component recovery and reuse",
+      "summary": "E4 · Retirement and material recovery",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-P"
+    },
+    {
+      "id": "LC-Q",
+      "type": "phase",
+      "title": "LC-Q · Dismantling and recycling",
+      "summary": "E4 · Retirement and material recovery",
+      "source": "docs/Lifecycle_Epochs.md",
+      "sns": "",
+      "msns": [],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/LC-Q"
+    },
+    {
       "id": "SNS-21-00",
       "type": "sns",
       "title": "General",
@@ -14158,6 +14402,341 @@
       "detailFirst": true,
       "space": "AMPEL360",
       "uri": "AMPEL360/WD05-CHECKPOINT"
+    },
+    {
+      "id": "STUDIES",
+      "type": "doc",
+      "title": "21-50 · Reproduction guide",
+      "summary": "Choose a study and its verification procedure.",
+      "source": "demonstrators/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "21-50 · Reproduce studies",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/STUDIES"
+    },
+    {
+      "id": "WD06-VISION",
+      "type": "doc",
+      "title": "WD06 · Programme vision",
+      "summary": "Historical programme proposal and terminology.",
+      "source": "AMPEL360_Squared_WD06.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD06-VISION"
+    },
+    {
+      "id": "WD06-CASE",
+      "type": "doc",
+      "title": "WD06 · Retrospective checks",
+      "summary": "Compare rule findings with the original WD05 receipts.",
+      "source": "demonstrators/wd06-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "WD06 · Historical checks",
+      "registerLabel": "Explorer",
+      "registerPath": "Experimental-Programme/AMPEL360/demonstrators/wd06-21-50/AMPEL360_21-50_PLCS2_WD06.html",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD06-CASE"
+    },
+    {
+      "id": "WD07-CASE",
+      "type": "doc",
+      "title": "WD07 · Rule and quantity checks",
+      "summary": "Compare signed receipts, rule findings and quantitative results in 70 cases.",
+      "source": "demonstrators/wd07-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "WD07 · 70 cases",
+      "registerLabel": "Explorer",
+      "registerPath": "Experimental-Programme/AMPEL360/demonstrators/wd07-21-50/AMPEL360_21-50_LBREX_WD07.html",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD07-CASE"
+    },
+    {
+      "id": "WD07-SELECTORS",
+      "type": "doc",
+      "title": "WD07 · Evidence selectors",
+      "summary": "Trace a projected fact back to the file and field that supplied it.",
+      "source": "demonstrators/wd07-21-50/SELECTORS.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD07-SELECTORS"
+    },
+    {
+      "id": "WD07-STATIC",
+      "type": "doc",
+      "title": "WD07 · Deflection study",
+      "summary": "Check the provenance and limits of the archived static calculations.",
+      "source": "demonstrators/wd07-21-50/legacy/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD07-STATIC"
+    },
+    {
+      "id": "WD08-CASE",
+      "type": "doc",
+      "title": "WD08 · Receiving tasks",
+      "summary": "Compare the criteria in events 004 and 009 and reproduce selective policy replay.",
+      "source": "demonstrators/wd08-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "WD08 · Receiving tasks",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD08-CASE"
+    },
+    {
+      "id": "WD08-RECEIVER",
+      "type": "doc",
+      "title": "WD08 · Verification coverage",
+      "summary": "Trace the task from a contract to the outstanding physical evidence for event 009.",
+      "source": "demonstrators/wd08-21-50/RECEIVER.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD08-RECEIVER"
+    },
+    {
+      "id": "WD08-QUANTITIES",
+      "type": "doc",
+      "title": "WD08 · Deflection margin",
+      "summary": "Review the effect of a missing or hypothetical guard on the margin of layout 597.",
+      "source": "demonstrators/wd08-21-50/QUANTITIES.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD08-QUANTITIES"
+    },
+    {
+      "id": "FREECAD-CASE",
+      "type": "doc",
+      "title": "FreeCAD · Which rib changed?",
+      "summary": "Compare two recorded previews with equal volume changes. Check the selected rib and both mounting interfaces.",
+      "source": "demonstrators/freecad-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "FreeCAD · Rib previews",
+      "registerLabel": "Explorer",
+      "registerPath": "Experimental-Programme/AMPEL360/demonstrators/freecad-21-50/S-ATLAS_FreeCAD_21-50.html",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/FREECAD-CASE"
+    },
+    {
+      "id": "AGES-CASE",
+      "type": "doc",
+      "title": "AGES · Reassessing the support",
+      "summary": "Follow a rejected candidate from the CLDB to a proposal for human review.",
+      "source": "demonstrators/ages-21-50/README.md",
+      "sns": "21-50",
+      "msns": [],
+      "article": true,
+      "shortcut": "AGES · 21-50 ontology",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/AGES-CASE"
+    },
+    {
+      "id": "WD07-ARCHIVE",
+      "type": "reference",
+      "title": "WD07 · Compare the archive",
+      "summary": "21-50 · compare_archive.py",
+      "source": "demonstrators/wd08-21-50/compare_archive.py",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD07-ARCHIVE"
+    },
+    {
+      "id": "WD08-CONTRACTS",
+      "type": "reference",
+      "title": "Receiver contracts",
+      "summary": "21-50 · receiver_contracts.json",
+      "source": "demonstrators/wd08-21-50/receiver_contracts.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD08-CONTRACTS"
+    },
+    {
+      "id": "WD08-PLAN",
+      "type": "reference",
+      "title": "Verification planning",
+      "summary": "21-50 · receiver08.py",
+      "source": "demonstrators/wd08-21-50/receiver08.py",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD08-PLAN"
+    },
+    {
+      "id": "WD08-GUARD",
+      "type": "reference",
+      "title": "Deflection guard",
+      "summary": "21-50 · quantity_review.py",
+      "source": "demonstrators/wd08-21-50/quantity_review.py",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/WD08-GUARD"
+    },
+    {
+      "id": "FREECAD-PROFILE",
+      "type": "reference",
+      "title": "Design preview profile",
+      "summary": "21-50 · skill-profile.json",
+      "source": "demonstrators/freecad-21-50/skill-profile.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/FREECAD-PROFILE"
+    },
+    {
+      "id": "FREECAD-VALIDATOR",
+      "type": "reference",
+      "title": "Native model validator",
+      "summary": "21-50 · validator.py",
+      "source": "demonstrators/freecad-21-50/validator.py",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/FREECAD-VALIDATOR"
+    },
+    {
+      "id": "FREECAD-EXTRACT",
+      "type": "reference",
+      "title": "Observation projection",
+      "summary": "21-50 · observations.py",
+      "source": "demonstrators/freecad-21-50/observations.py",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/FREECAD-EXTRACT"
+    },
+    {
+      "id": "FREECAD-OBSERVATIONS",
+      "type": "evidence",
+      "title": "Recorded quantities",
+      "summary": "21-50 · observations.json",
+      "source": "demonstrators/freecad-21-50/observations.json",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/FREECAD-OBSERVATIONS"
+    },
+    {
+      "id": "FREECAD-DOCUMENT-TEST",
+      "type": "test",
+      "title": "Native document tests",
+      "summary": "21-50 · test_document.py",
+      "source": "demonstrators/freecad-21-50/test_document.py",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/FREECAD-DOCUMENT-TEST"
+    },
+    {
+      "id": "FREECAD-MESH-TEST",
+      "type": "test",
+      "title": "Mesh integrity tests",
+      "summary": "21-50 · test_mesh.py",
+      "source": "demonstrators/freecad-21-50/test_mesh.py",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/FREECAD-MESH-TEST"
+    },
+    {
+      "id": "FREECAD-QUANTITY-TEST",
+      "type": "test",
+      "title": "Quantity projection tests",
+      "summary": "21-50 · test_observations.py",
+      "source": "demonstrators/freecad-21-50/test_observations.py",
+      "sns": "21-50",
+      "msns": [],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/FREECAD-QUANTITY-TEST"
+    },
+    {
+      "id": "DOC-2150",
+      "type": "doc",
+      "title": "21-50 · Documentation before flight and delivery",
+      "summary": "Trace both L-BREX gates to the applicable cooling pack support description.",
+      "source": "demonstrators/documentation-21-50/README.md",
+      "sns": "21-50",
+      "msns": [
+        "003",
+        "004"
+      ],
+      "article": true,
+      "shortcut": "21-50 · Documentation gates",
+      "registerPath": "Experimental-Programme/AMPEL360/demonstrators/documentation-21-50/documentation.html",
+      "registerLabel": "Explorer",
+      "space": "AMPEL360",
+      "uri": "AMPEL360/DOC-2150"
+    },
+    {
+      "id": "DOC-2150-REPORT",
+      "type": "evidence",
+      "title": "21-50 · Documentation replay",
+      "summary": "Compare the two aircraft and their applicable draft Data Modules.",
+      "source": "demonstrators/documentation-21-50/report.json",
+      "sns": "21-50",
+      "msns": [
+        "003",
+        "004"
+      ],
+      "detailFirst": true,
+      "space": "AMPEL360",
+      "uri": "AMPEL360/DOC-2150-REPORT"
+    },
+    {
+      "id": "DOC-2150-003",
+      "type": "review",
+      "title": "MSN 003 · STD documentation checks",
+      "summary": "SIM-2150-682 · SUP-I · The cooling pack mounting frame is both the NHA and the first load receiver.",
+      "source": "demonstrators/documentation-21-50/README.md",
+      "sns": "21-50",
+      "msns": [
+        "003"
+      ],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/DOC-2150-003"
+    },
+    {
+      "id": "DOC-2150-004",
+      "type": "review",
+      "title": "MSN 004 · CUSTOM documentation checks",
+      "summary": "SIM-2150-597 · SUP-L · The cooling pack installation assembly is the NHA. The cabin floor crossbeam receives the loads.",
+      "source": "demonstrators/documentation-21-50/README.md",
+      "sns": "21-50",
+      "msns": [
+        "004"
+      ],
+      "space": "AMPEL360",
+      "uri": "AMPEL360/DOC-2150-004"
     }
   ],
   "edges": [
@@ -21187,6 +21766,231 @@
       "target": "AMPEL360/B14"
     },
     {
+      "source": "AMPEL360/AMPEL360",
+      "predicate": "organises its work in",
+      "target": "AMPEL360/PHASES"
+    },
+    {
+      "source": "AMPEL360/PHASES",
+      "predicate": "illustrates",
+      "target": "core/APLM"
+    },
+    {
+      "source": "AMPEL360/PHASES",
+      "predicate": "groups work in",
+      "target": "AMPEL360/E1"
+    },
+    {
+      "source": "AMPEL360/E1",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-A"
+    },
+    {
+      "source": "AMPEL360/E1",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-B"
+    },
+    {
+      "source": "AMPEL360/E1",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-C"
+    },
+    {
+      "source": "AMPEL360/E1",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-D"
+    },
+    {
+      "source": "AMPEL360/PHASES",
+      "predicate": "groups work in",
+      "target": "AMPEL360/E2"
+    },
+    {
+      "source": "AMPEL360/E2",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-E"
+    },
+    {
+      "source": "AMPEL360/E2",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-F"
+    },
+    {
+      "source": "AMPEL360/E2",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-G"
+    },
+    {
+      "source": "AMPEL360/E2",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-H"
+    },
+    {
+      "source": "AMPEL360/E2",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-I"
+    },
+    {
+      "source": "AMPEL360/E2",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-J"
+    },
+    {
+      "source": "AMPEL360/PHASES",
+      "predicate": "groups work in",
+      "target": "AMPEL360/E3"
+    },
+    {
+      "source": "AMPEL360/E3",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-K"
+    },
+    {
+      "source": "AMPEL360/E3",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-L"
+    },
+    {
+      "source": "AMPEL360/E3",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-M"
+    },
+    {
+      "source": "AMPEL360/E3",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-N"
+    },
+    {
+      "source": "AMPEL360/PHASES",
+      "predicate": "groups work in",
+      "target": "AMPEL360/E4"
+    },
+    {
+      "source": "AMPEL360/E4",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-O"
+    },
+    {
+      "source": "AMPEL360/E4",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-P"
+    },
+    {
+      "source": "AMPEL360/E4",
+      "predicate": "includes",
+      "target": "AMPEL360/LC-Q"
+    },
+    {
+      "source": "AMPEL360/LC-A",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-B"
+    },
+    {
+      "source": "AMPEL360/LC-B",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-C"
+    },
+    {
+      "source": "AMPEL360/LC-C",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-D"
+    },
+    {
+      "source": "AMPEL360/LC-D",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-E"
+    },
+    {
+      "source": "AMPEL360/LC-E",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-F"
+    },
+    {
+      "source": "AMPEL360/LC-F",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-G"
+    },
+    {
+      "source": "AMPEL360/LC-G",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-H"
+    },
+    {
+      "source": "AMPEL360/LC-H",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-I"
+    },
+    {
+      "source": "AMPEL360/LC-I",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-J"
+    },
+    {
+      "source": "AMPEL360/LC-J",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-K"
+    },
+    {
+      "source": "AMPEL360/LC-K",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-L"
+    },
+    {
+      "source": "AMPEL360/LC-L",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-M"
+    },
+    {
+      "source": "AMPEL360/LC-M",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-N"
+    },
+    {
+      "source": "AMPEL360/LC-N",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-M"
+    },
+    {
+      "source": "AMPEL360/LC-M",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-B"
+    },
+    {
+      "source": "AMPEL360/LC-M",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-J"
+    },
+    {
+      "source": "AMPEL360/LC-M",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-K"
+    },
+    {
+      "source": "AMPEL360/LC-K",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-O"
+    },
+    {
+      "source": "AMPEL360/LC-O",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-P"
+    },
+    {
+      "source": "AMPEL360/LC-O",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-Q"
+    },
+    {
+      "source": "AMPEL360/LC-P",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-Q"
+    },
+    {
+      "source": "AMPEL360/LC-P",
+      "predicate": "provides evidence for",
+      "target": "AMPEL360/LC-K"
+    },
+    {
       "source": "AMPEL360/SYSTEM-21",
       "predicate": "covers",
       "target": "AMPEL360/SNS-21-00"
@@ -24410,9 +25214,332 @@
       "source": "AMPEL360/WD05-CHECKPOINT",
       "predicate": "ends its receipt history at",
       "target": "AMPEL360/EVT-2150-003"
+    },
+    {
+      "source": "AMPEL360/AMPEL360",
+      "predicate": "provides instructions in",
+      "target": "AMPEL360/STUDIES"
+    },
+    {
+      "source": "AMPEL360/SNS-21-50",
+      "predicate": "is explored in",
+      "target": "AMPEL360/STUDIES"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/WD05-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/WD06-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/WD07-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/WD08-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/FREECAD-CASE"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/AGES-CASE"
+    },
+    {
+      "source": "AMPEL360/WD06-CASE",
+      "predicate": "applies",
+      "target": "core/WD06"
+    },
+    {
+      "source": "AMPEL360/WD06-CASE",
+      "predicate": "replays the signed evidence from",
+      "target": "AMPEL360/WD05-CASE"
+    },
+    {
+      "source": "AMPEL360/WD06-CASE",
+      "predicate": "uses terminology from",
+      "target": "AMPEL360/WD06-VISION"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "extends the checks in",
+      "target": "AMPEL360/WD06-CASE"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "applies",
+      "target": "core/WD07"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "uses",
+      "target": "core/ENGINE07"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "derives facts through",
+      "target": "AMPEL360/WD07-SELECTORS"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "compares quantities from",
+      "target": "AMPEL360/WD07-STATIC"
+    },
+    {
+      "source": "AMPEL360/WD07-STATIC",
+      "predicate": "includes deflection predictions for",
+      "target": "AMPEL360/LAYOUT-597"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "uses the evidence from",
+      "target": "AMPEL360/WD07-CASE"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "tests a prerequisite from",
+      "target": "core/WD08-API"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "tests selective replay from",
+      "target": "core/WD08-CHECKER"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "reads the prediction criterion from",
+      "target": "AMPEL360/EVT-2150-004"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "reads the coverage criterion from",
+      "target": "AMPEL360/EVT-2150-009"
+    },
+    {
+      "source": "AMPEL360/FREECAD-CASE",
+      "predicate": "tests a preview skill proposed in",
+      "target": "core/WD08-SKILLS"
+    },
+    {
+      "source": "AMPEL360/FREECAD-CASE",
+      "predicate": "illustrates controlled edits in",
+      "target": "core/DESIGN"
+    },
+    {
+      "source": "AMPEL360/WD07-CASE",
+      "predicate": "can be compared with the earlier archive using",
+      "target": "AMPEL360/WD07-ARCHIVE"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "examines coverage in",
+      "target": "AMPEL360/WD08-RECEIVER"
+    },
+    {
+      "source": "AMPEL360/WD08-RECEIVER",
+      "predicate": "uses",
+      "target": "AMPEL360/WD08-CONTRACTS"
+    },
+    {
+      "source": "AMPEL360/WD08-PLAN",
+      "predicate": "checks",
+      "target": "AMPEL360/WD08-CONTRACTS"
+    },
+    {
+      "source": "AMPEL360/WD08-PLAN",
+      "predicate": "reads the plan from",
+      "target": "AMPEL360/EVT-2150-009"
+    },
+    {
+      "source": "AMPEL360/WD08-PLAN",
+      "predicate": "compares with predictions from",
+      "target": "AMPEL360/EVT-2150-004"
+    },
+    {
+      "source": "AMPEL360/WD08-CASE",
+      "predicate": "examines uncertainty in",
+      "target": "AMPEL360/WD08-QUANTITIES"
+    },
+    {
+      "source": "AMPEL360/WD08-QUANTITIES",
+      "predicate": "reuses the recorded margin from",
+      "target": "AMPEL360/WD07-STATIC"
+    },
+    {
+      "source": "AMPEL360/WD08-QUANTITIES",
+      "predicate": "runs illustrative guards with",
+      "target": "AMPEL360/WD08-GUARD"
+    },
+    {
+      "source": "AMPEL360/WD08-GUARD",
+      "predicate": "evaluates predicates with",
+      "target": "core/ENGINE07"
+    },
+    {
+      "source": "AMPEL360/FREECAD-CASE",
+      "predicate": "uses",
+      "target": "AMPEL360/FREECAD-PROFILE"
+    },
+    {
+      "source": "AMPEL360/FREECAD-PROFILE",
+      "predicate": "uses the profile schema in",
+      "target": "core/WD08-PREVIEW"
+    },
+    {
+      "source": "AMPEL360/FREECAD-PROFILE",
+      "predicate": "identifies",
+      "target": "AMPEL360/FREECAD-VALIDATOR"
+    },
+    {
+      "source": "AMPEL360/FREECAD-CASE",
+      "predicate": "projects measurements with",
+      "target": "AMPEL360/FREECAD-EXTRACT"
+    },
+    {
+      "source": "AMPEL360/FREECAD-EXTRACT",
+      "predicate": "produces",
+      "target": "AMPEL360/FREECAD-OBSERVATIONS"
+    },
+    {
+      "source": "AMPEL360/FREECAD-DOCUMENT-TEST",
+      "predicate": "tests",
+      "target": "AMPEL360/FREECAD-VALIDATOR"
+    },
+    {
+      "source": "AMPEL360/FREECAD-MESH-TEST",
+      "predicate": "checks the viewer for",
+      "target": "AMPEL360/FREECAD-CASE"
+    },
+    {
+      "source": "AMPEL360/FREECAD-QUANTITY-TEST",
+      "predicate": "tests",
+      "target": "AMPEL360/FREECAD-EXTRACT"
+    },
+    {
+      "source": "AMPEL360/AGES-CASE",
+      "predicate": "instantiates",
+      "target": "core/AGES-OWL"
+    },
+    {
+      "source": "AMPEL360/AGES-CASE",
+      "predicate": "uses the study described in",
+      "target": "AMPEL360/REPORT-CLDB"
+    },
+    {
+      "source": "AMPEL360/AGES-CASE",
+      "predicate": "illustrates reassessment of",
+      "target": "AMPEL360/LAYOUT-341"
+    },
+    {
+      "source": "AMPEL360/STUDIES",
+      "predicate": "explains how to reproduce",
+      "target": "AMPEL360/DOC-2150"
+    },
+    {
+      "source": "AMPEL360/DOC-2150",
+      "predicate": "illustrates",
+      "target": "core/WD08-DOCS"
+    },
+    {
+      "source": "AMPEL360/DOC-2150",
+      "predicate": "applies",
+      "target": "core/WD08-DOC-RULES"
+    },
+    {
+      "source": "AMPEL360/DOC-2150",
+      "predicate": "records the checks in",
+      "target": "AMPEL360/DOC-2150-REPORT"
+    },
+    {
+      "source": "AMPEL360/LC-F",
+      "predicate": "uses the FIRST_FLIGHT example in",
+      "target": "AMPEL360/DOC-2150"
+    },
+    {
+      "source": "AMPEL360/LC-J",
+      "predicate": "uses the DELIVERY example in",
+      "target": "AMPEL360/DOC-2150"
+    },
+    {
+      "source": "AMPEL360/DOC-2150-REPORT",
+      "predicate": "includes checks for",
+      "target": "AMPEL360/MSN-003"
+    },
+    {
+      "source": "AMPEL360/MSN-003",
+      "predicate": "is reviewed in",
+      "target": "AMPEL360/DOC-2150-003"
+    },
+    {
+      "source": "AMPEL360/DOC-2150-003",
+      "predicate": "checks the receiver against",
+      "target": "AMPEL360/PATH-STD"
+    },
+    {
+      "source": "AMPEL360/DOC-2150-003",
+      "predicate": "examines the unverified draft",
+      "target": "AMPEL360/DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US"
+    },
+    {
+      "source": "AMPEL360/DOC-2150-REPORT",
+      "predicate": "includes checks for",
+      "target": "AMPEL360/MSN-004"
+    },
+    {
+      "source": "AMPEL360/MSN-004",
+      "predicate": "is reviewed in",
+      "target": "AMPEL360/DOC-2150-004"
+    },
+    {
+      "source": "AMPEL360/DOC-2150-004",
+      "predicate": "checks the receiver against",
+      "target": "AMPEL360/PATH-CUSTOM"
+    },
+    {
+      "source": "AMPEL360/DOC-2150-004",
+      "predicate": "examines the unverified draft",
+      "target": "AMPEL360/DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US"
     }
   ],
   "routes": [
+    {
+      "space": "AMPEL360",
+      "title": "AMPEL360 · From definition to service",
+      "path": [
+        "PHASES",
+        "E1",
+        "LC-C",
+        "LC-D",
+        "LC-E",
+        "LC-F",
+        "E2",
+        "LC-J",
+        "LC-K",
+        "E3"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "AMPEL360 · From retirement to a possible installation",
+      "path": [
+        "PHASES",
+        "E4",
+        "LC-O",
+        "LC-P",
+        "LC-K",
+        "E3"
+      ]
+    },
     {
       "space": "AMPEL360",
       "title": "21-50 · From requirements to publication planning",
@@ -24490,6 +25617,100 @@
         "WD05-BH0002",
         "EVT-2150-016",
         "CSDB"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · From signed records to policy replay",
+      "path": [
+        "WD05-CASE",
+        "WD06-CASE",
+        "WD07-CASE",
+        "WD08-CASE"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · Do the two criteria agree?",
+      "path": [
+        "EVT-2150-004",
+        "WD08-CASE",
+        "EVT-2150-009"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · Did the assistant edit the intended rib?",
+      "path": [
+        "STUDIES",
+        "FREECAD-CASE",
+        "WD08-SKILLS"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · What remains to verify?",
+      "path": [
+        "EVT-2150-009",
+        "WD08-PLAN",
+        "WD08-CONTRACTS",
+        "WD08-RECEIVER"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · Does the deflection margin cover the guard?",
+      "path": [
+        "WD07-STATIC",
+        "WD08-QUANTITIES",
+        "WD08-GUARD",
+        "ENGINE07"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · From the preview profile to recorded quantities",
+      "path": [
+        "WD08-PREVIEW",
+        "FREECAD-PROFILE",
+        "FREECAD-CASE",
+        "FREECAD-EXTRACT",
+        "FREECAD-OBSERVATIONS"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "21-50 · From a candidate to a review proposal",
+      "path": [
+        "LAYOUT-341",
+        "AGES-CASE",
+        "REPORT-CLDB"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "MSN 003 · FIRST_FLIGHT and DELIVERY to DM A",
+      "path": [
+        "WD08-DOC-RULES",
+        "DOC-2150",
+        "DOC-2150-REPORT",
+        "MSN-003",
+        "DOC-2150-003",
+        "PATH-STD",
+        "DMC-AMPEL360-A-21-50-0100-00A-040A-A_000-02_EN-US"
+      ]
+    },
+    {
+      "space": "AMPEL360",
+      "title": "MSN 004 · FIRST_FLIGHT and DELIVERY to DM B",
+      "path": [
+        "WD08-DOC-RULES",
+        "DOC-2150",
+        "DOC-2150-REPORT",
+        "MSN-004",
+        "DOC-2150-004",
+        "PATH-CUSTOM",
+        "DMC-AMPEL360-B-21-50-0100-00A-040A-A_000-02_EN-US"
       ]
     }
   ]

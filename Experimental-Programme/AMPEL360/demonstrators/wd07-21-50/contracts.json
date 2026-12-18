@@ -1,0 +1,153 @@
+{
+  "CTR-CPT-REQ-01": {
+    "contract_revision": "01",
+    "src": "CPT",
+    "dst": "REQ",
+    "purpose": "Validate the mounting need",
+    "scope": "Shared family · planning only",
+    "gates": [
+      "BASE"
+    ]
+  },
+  "CTR-REQ-ARC-01": {
+    "contract_revision": "01",
+    "src": "REQ",
+    "dst": "ARC",
+    "purpose": "Allocate constraints",
+    "scope": "Shared family · planning only",
+    "gates": [
+      "BASE"
+    ]
+  },
+  "CTR-ARC-DES-01": {
+    "contract_revision": "01",
+    "src": "ARC",
+    "dst": "DES",
+    "purpose": "Start bracket design",
+    "scope": "Shared family · planning only",
+    "gates": [
+      "BASE"
+    ]
+  },
+  "CTR-DES-ANA-01": {
+    "contract_revision": "01",
+    "src": "DES",
+    "dst": "ANA",
+    "purpose": "Prepare structural simulation",
+    "scope": "CUSTOM · MSNs 004–005 · study only",
+    "gates": [
+      "BASE",
+      "SUPPORT"
+    ]
+  },
+  "CTR-DES-ANA-02": {
+    "contract_revision": "01",
+    "src": "DES",
+    "dst": "ANA",
+    "purpose": "Complete analysis inputs",
+    "scope": "CUSTOM · MSNs 004–005 · study only",
+    "gates": [
+      "BASE"
+    ]
+  },
+  "CTR-ANA-VER-01": {
+    "contract_revision": "01",
+    "src": "ANA",
+    "dst": "VER",
+    "purpose": "Review predictions",
+    "scope": "CUSTOM · MSNs 004–005 · study only",
+    "gates": [
+      "BASE",
+      "PREDICTION"
+    ]
+  },
+  "CTR-REQ-VER-01": {
+    "contract_revision": "01",
+    "src": "REQ",
+    "dst": "VER",
+    "purpose": "Check verification coverage",
+    "scope": "CUSTOM · MSNs 004–005 · study only",
+    "gates": [
+      "BASE"
+    ]
+  },
+  "CTR-VER-CMP-01": {
+    "contract_revision": "01",
+    "src": "VER",
+    "dst": "CMP",
+    "purpose": "Review the evidence set",
+    "scope": "CUSTOM · MSNs 004–005 · study only",
+    "gates": [
+      "BASE"
+    ]
+  },
+  "CTR-CMP-REL-01": {
+    "contract_revision": "01",
+    "src": "CMP",
+    "dst": "REL",
+    "purpose": "Review selection and limitations",
+    "scope": "CUSTOM · MSNs 004–005 · study only",
+    "gates": [
+      "BASE",
+      "COMPLIANCE"
+    ]
+  },
+  "CTR-REL-MFG-01": {
+    "contract_revision": "01",
+    "src": "REL",
+    "dst": "MFG",
+    "purpose": "Prepare the industrial plan",
+    "scope": "CUSTOM · MSNs 004–005 · study only",
+    "gates": [
+      "BASE",
+      "SUPPORT",
+      "LIMITS"
+    ]
+  },
+  "CTR-MFG-PRD-01": {
+    "contract_revision": "01",
+    "src": "MFG",
+    "dst": "PRD",
+    "purpose": "Plan part manufacture",
+    "scope": "CUSTOM · MSNs 004–005 · study only",
+    "gates": [
+      "BASE",
+      "LIMITS"
+    ]
+  },
+  "CTR-MFG-FAL-01": {
+    "contract_revision": "01",
+    "src": "MFG",
+    "dst": "FAL",
+    "purpose": "Plan station installation",
+    "scope": "CUSTOM · MSNs 004–005 · study only",
+    "gates": [
+      "BASE",
+      "SUPPORT",
+      "LIMITS"
+    ]
+  },
+  "CTR-PRD-FAL-01": {
+    "contract_revision": "01",
+    "src": "PRD",
+    "dst": "FAL",
+    "purpose": "Accept the part at the station",
+    "scope": "CUSTOM · MSN 004 · synthetic",
+    "gates": [
+      "BASE",
+      "STATION"
+    ]
+  },
+  "CTR-FAL-PUB-01": {
+    "contract_revision": "01",
+    "src": "FAL",
+    "dst": "PUB",
+    "purpose": "Assess publication impact",
+    "scope": "CUSTOM · MSN 004 · synthetic",
+    "gates": [
+      "BASE",
+      "LIMITS",
+      "INTAKE"
+    ]
+  }
+}

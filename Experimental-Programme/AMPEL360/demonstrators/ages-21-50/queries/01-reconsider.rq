@@ -1,0 +1,17 @@
+PREFIX ages: <https://s-atlas.example/ages#>
+PREFIX ex: <https://s-atlas.example/21-50/>
+
+# A proposal cites a reassessment, never a global status on a candidate.
+SELECT ?option ?oldContext ?newContext ?was ?now ?method ?oldTipMM ?newTipMM ?newLimitMM ?role
+WHERE {
+  ?p a ages:ReviewProposal ; ages:requestsReviewOf ?current ;
+     ages:reviewRequired true ; ages:writeBack false ; ages:reviewRole ?role .
+  ?current ages:revisits ?prior ; ages:assesses ?option ; ages:outcome ?now ;
+           ages:method ?method ; ages:inContext ?newContext ; ages:reliesOn ?response .
+  ?prior ages:assesses ?option ; ages:inContext ?oldContext ; ages:outcome ?was ;
+         ages:reliesOn ?oldResponse .
+  ?oldResponse ages:value ?oldTipMM ; ages:unit "mm" .
+  ?response ages:value ?newTipMM ; ages:unit "mm" .
+  ?newContext ages:appliesCriterion ?criterion .
+  ?criterion ages:upperLimit ?newLimitMM ; ages:unit "mm" .
+} ORDER BY ?newContext ?option

@@ -42,3 +42,4 @@ The margin is the deflection limit minus the calculated tip deflection. B revise
 - [597 → 405 · Change in Pareto front membership](../review/REVIEW-405.md) → compares → This node · `REVIEW-405`
 - [STACK-L · Bracket 597](../evidence/STACK-L.md) → incorporates → This node · `STACK-L`
 - [Static check inherited from G1](../evidence/STATIC-G1-A.md) → assesses → This node · `STATIC-G1-A`
+- [WD07 · Deflection study](../doc/WD07-STATIC.md) → includes deflection predictions for → This node · `WD07-STATIC`

@@ -35,3 +35,5 @@ Replay the signed handoffs in the 21-50 study.
 
 - [AMPEL360](../programme/AMPEL360.md) → demonstrates → This node · `AMPEL360`
 - [Cooling](../sns/SNS-21-50.md) → includes → This node · `SNS-21-50`
+- [21-50 · Reproduction guide](STUDIES.md) → explains how to reproduce → This node · `STUDIES`
+- [WD06 · Retrospective checks](WD06-CASE.md) → replays the signed evidence from → This node · `WD06-CASE`

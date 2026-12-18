@@ -1,0 +1,16 @@
+PREFIX ages: <https://s-atlas.example/ages#>
+PREFIX ex: <https://s-atlas.example/21-50/>
+
+# The recorded analysis receipt and design judgement have different subjects.
+SELECT ?receipt ?context ?toneHz ?rms ?limit (?limit - ?rms AS ?margin) ?screen ?selection
+WHERE {
+  ?attempt ages:eventID "EVT-2150-004" ; ages:transfers ?package ;
+           ages:hasReceipt/ages:receiptVerdict ?receipt .
+  ?binding ages:inPackage ?package ; ages:bindsRevision ?revision .
+  ?e ages:recordedInRevision ?revision ; ages:value ?rms ; ages:frequencyHz ?toneHz ;
+     ages:metric ?metric ; ages:unit "m/s2" .
+  ?a ages:reliesOn ?e ; ages:assesses ex:layout-597 ; ages:inContext ?ctx ;
+     ages:outcome ?screen ; ages:ranking ?selection .
+  ?ctx ages:identifier ?context ; ages:appliesCriterion ?rule .
+  ?rule ages:metric ?metric ; ages:upperLimit ?limit ; ages:unit "m/s2" .
+} ORDER BY ?context

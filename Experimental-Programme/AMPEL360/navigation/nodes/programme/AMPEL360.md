@@ -17,6 +17,7 @@ Start at **21-50** to trace the handoffs between tools. Choose a **serial number
 - This node → implements → [Programme profile](../../../../../System-of-Systems/navigation/nodes/core/PROFILE.md) · `PROFILE`
 - This node → presents → [Profile and results](../doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
 - This node → examines → [Environmental Control](../system/SYSTEM-21.md) · `SYSTEM-21`
+- This node → organises its work in → [AMPEL360 · Lifecycle phases by epoch](../doc/PHASES.md) · `PHASES`
 - This node → collects → [Technical reports](../doc/REPORTS.md) · `REPORTS`
 - This node → compares → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
 - This node → demonstrates → [X21 contract · 0.2.0](../doc/X21.md) · `X21`
@@ -27,3 +28,4 @@ Start at **21-50** to trace the handoffs between tools. Choose a **serial number
 - This node → simulates → [MSN 004 · CUSTOM](../msn/MSN-004.md) · `MSN-004`
 - This node → simulates → [MSN 005 · CUSTOM](../msn/MSN-005.md) · `MSN-005`
 - This node → demonstrates → [WD05 · Cooling pack bracket](../doc/WD05-CASE.md) · `WD05-CASE`
+- This node → provides instructions in → [21-50 · Reproduction guide](../doc/STUDIES.md) · `STUDIES`

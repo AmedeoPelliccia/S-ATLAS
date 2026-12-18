@@ -1,0 +1,42 @@
+{
+  "format": "L-BREX/0.7",
+  "id": "WD08-STATIC-597-GUARD",
+  "revision": "01",
+  "mode": "REPLAY_ONLY",
+  "layers": ["DISCIPLINE"],
+  "gates": {"GUARD": ["LB-901", "LB-902"]},
+  "rules": [
+    {
+      "id": "LB-901",
+      "revision": "01",
+      "title": "Bind the trial allowance and check its admissible range",
+      "layer": "DISCIPLINE",
+      "owner": "Structures study",
+      "decisions": ["SAT-DP-004", "SAT-DP-024", "SAT-DP-033"],
+      "state": "TEST_ONLY",
+      "check": [
+        ["eq", "basis", "SYNTHETIC_ALLOWANCE_V1"],
+        ["same", "applies_to", "case_sha256"],
+        ["eq", "no_signed_zero", true],
+        ["gte_qty", "allowance", {"value": "0", "unit": "mm"}],
+        ["within_band", "guard", "allowance", "tip_limit"]
+      ],
+      "on_false": "BLOCK",
+      "on_missing": "BLOCK",
+      "reason": "The trial basis, source binding, decimal convention or guard range is inconsistent."
+    },
+    {
+      "id": "LB-902",
+      "revision": "01",
+      "title": "Compare the recorded deflection margin with the proposed guard",
+      "layer": "DISCIPLINE",
+      "owner": "Structures study",
+      "decisions": ["SAT-DP-004", "SAT-DP-033"],
+      "state": "TEST_ONLY",
+      "check": [["gte_qty", "margin", "guard"]],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "Available deflection margin falls below the proposed guard."
+    }
+  ]
+}

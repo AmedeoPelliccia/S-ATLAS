@@ -1,0 +1,14 @@
+PREFIX ages: <https://s-atlas.example/ages#>
+PREFIX ex: <https://s-atlas.example/21-50/>
+
+# An empty result means no transition is recorded in this projection.
+SELECT DISTINCT ?system ?previous ?next ?effectiveFrom ?scope ?decision ?authority ?record
+WHERE {
+ ?transition a ages:AuthorisedTransition ;
+    ages:predecessor ?previous ; ages:successor ?next ; ages:effectiveFrom ?effectiveFrom ;
+    ages:applicability ?scope ; ages:authorisedBy ?decision ; ages:reliesOn ?evidence .
+ ?previous a ages:RatifiedConfiguration ; ages:configurationOf ?system .
+ ?next a ages:RatifiedConfiguration ; ages:configurationOf ?system .
+ ?decision a ages:Ratification ; ages:concernsSystem ?system ; ages:decidedBy ?authority ;
+    ages:applicability ?scope ; ages:addressesProposal ?proposal ; ages:recordedInRevision ?record .
+} ORDER BY ?system ?effectiveFrom

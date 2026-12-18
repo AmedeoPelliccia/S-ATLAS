@@ -1,0 +1,9 @@
+PREFIX ages: <https://s-atlas.example/ages#>
+PREFIX ex: <https://s-atlas.example/21-50/>
+
+# Run with the OWL RL closure. These links are derived, not stored in the examples.
+SELECT ?candidate ?proposal (COUNT(DISTINCT ?context) AS ?contexts)
+WHERE {
+  ?candidate a ages:ReconsideredCandidate ; ages:evaluatedIn ?context .
+  ?proposal ages:concernsCandidate ?candidate .
+} GROUP BY ?candidate ?proposal ORDER BY ?candidate

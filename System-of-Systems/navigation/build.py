@@ -130,17 +130,20 @@ def render(roots,nodes,edges,routes,destination):
         for line in m[1].strip().splitlines()[1:]:
             for key,shape,caption in re.findall(r'(\w+)([\[{])"([^"]+)"[\]}]',line):
                 labels[key]=(shape,caption)
-            src,sep,target=re.sub(r'[\[{]"[^"]+"[\]}]','',line.strip()).partition('-->')
-            link=re.fullmatch(r'(?:\|([^|]+)\|)?\s*(\w+)',target.strip())
-            if not (sep and re.fullmatch(r'\w+',src.strip()) and link):return m[0]
-            conn.append((src.strip(),link[1] or '',link[2]))
-        if not conn or any(a not in labels or b not in labels for a,l,b in conn):return m[0]
+            edge=re.sub(r'[\[{]"[^"]+"[\]}]','',line.strip())
+            link=re.fullmatch(r'(\w+)\s*(-->|-\.->)\s*(?:\|([^|]+)\|)?\s*(\w+)',edge)
+            if not link:return m[0]
+            conn.append((link[1],(link[3] or '').strip('"'),link[4],link[2]=='-.->'))
+        if not conn or any(a not in labels or b not in labels for a,l,b,dashed in conn):return m[0]
         dot_executable=shutil.which('dot')
         if not dot_executable:
-            return '| From | Relation | To |\n| --- | --- | --- |\n'+'\n'.join('| '+labels[a][1]+' | '+(l or '→')+' | '+labels[b][1]+' |' for a,l,b in conn)
+            return '| From | Relation | To |\n| --- | --- | --- |\n'+'\n'.join(
+                '| '+labels[a][1]+' | '+(l or '→')+(' (dashed)' if dashed else '')+' | '+labels[b][1]+' |'
+                for a,l,b,dashed in conn)
         dot=['digraph { graph [pad=.15,ranksep=.42,bgcolor="white",nodesep=.22];node [shape=box,style="filled,rounded",fillcolor="#e2f2ef",color="#2b776d",fontcolor="#113648",fontname="Helvetica",fontsize=13,margin=".16,.10"];edge [color="#377875",fontname="Helvetica",fontsize=11,fontcolor="#1f5260",arrowsize=.7]']
         for k,(shape,caption) in labels.items():dot.append(k+' [label='+json.dumps(caption,ensure_ascii=False)+(',shape=diamond' if shape=='{' else '')+']')
-        for a,l,b in conn:dot.append(a+' -> '+b+' [label='+json.dumps(l,ensure_ascii=False)+']')
+        for a,l,b,dashed in conn:
+            dot.append(a+' -> '+b+' [label='+json.dumps(l,ensure_ascii=False)+(',style=dashed' if dashed else '')+']')
         svg=subprocess.check_output([dot_executable,'-Tsvg'],input=('\n'.join(dot)+'\n}').encode())
         token='NAVFIGURE'+str(len(diagrams))
         diagrams[token]='<img alt="'+html.escape(' · '.join(labels[k][1] for k in labels),quote=True)+'" src="data:image/svg+xml;base64,'+base64.b64encode(svg).decode()+'">'

@@ -1,0 +1,422 @@
+{
+  "format": "L-BREX/0.7",
+  "id": "WD08-DOCUMENTATION",
+  "revision": "01",
+  "mode": "REPLAY_ONLY",
+  "layers": [
+    "DOCUMENTATION"
+  ],
+  "gates": {
+    "FIRST_FLIGHT": [
+      "LB-910",
+      "LB-911",
+      "LB-912",
+      "LB-913",
+      "LB-914",
+      "LB-915",
+      "LB-916",
+      "LB-917",
+      "LB-918"
+    ],
+    "DELIVERY": [
+      "LB-910",
+      "LB-911",
+      "LB-912",
+      "LB-913",
+      "LB-914",
+      "LB-915",
+      "LB-916",
+      "LB-919",
+      "LB-920"
+    ]
+  },
+  "rules": [
+    {
+      "id": "LB-910",
+      "revision": "01",
+      "title": "Restrict the assessment to a replay",
+      "layer": "DOCUMENTATION",
+      "owner": "Configuration authority",
+      "decisions": [
+        "SAT-DP-006",
+        "SAT-DP-025",
+        "SAT-DP-031"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "mode",
+          "REPLAY_ONLY"
+        ],
+        [
+          "eq",
+          "requested_use",
+          "DOCUMENTATION_CHECK"
+        ],
+        [
+          "eq",
+          "authorise_event",
+          false
+        ]
+      ],
+      "on_false": "BLOCK",
+      "on_missing": "HOLD",
+      "reason": "The assessment cannot grant release or permission to operate."
+    },
+    {
+      "id": "LB-911",
+      "revision": "01",
+      "title": "Match each record to the requested event, configuration and recipient",
+      "layer": "DOCUMENTATION",
+      "owner": "Configuration management",
+      "decisions": [
+        "SAT-DP-002",
+        "SAT-DP-004",
+        "SAT-DP-005"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "all_same",
+          "record_event",
+          "event"
+        ],
+        [
+          "all_same",
+          "record_event_id",
+          "event_id"
+        ],
+        [
+          "all_same",
+          "record_aircraft",
+          "aircraft"
+        ],
+        [
+          "all_same",
+          "record_configuration",
+          "configuration"
+        ],
+        [
+          "all_same",
+          "record_recipient",
+          "recipient"
+        ],
+        [
+          "all_same",
+          "record_plan_revision",
+          "plan_revision"
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "Evidence is outside this event, aircraft, configuration, recipient or requirement revision."
+    },
+    {
+      "id": "LB-912",
+      "revision": "01",
+      "title": "Reconcile the independent list with the received issues",
+      "layer": "DOCUMENTATION",
+      "owner": "Document control",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-009",
+        "SAT-DP-016"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "unique",
+          "required_issues"
+        ],
+        [
+          "unique",
+          "received_issues"
+        ],
+        [
+          "same",
+          "required_digest",
+          "received_digest"
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "The manifest has a missing, duplicate, unexpected or obsolete document issue."
+    },
+    {
+      "id": "LB-913",
+      "revision": "01",
+      "title": "Require current evidence strictly before the milestone",
+      "layer": "DOCUMENTATION",
+      "owner": "Review lead",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-005",
+        "SAT-DP-024"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "observations_current",
+          true
+        ],
+        [
+          "eq",
+          "checked_before_event",
+          true
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "Evidence is stale, post-dated or the assessment occurred too late."
+    },
+    {
+      "id": "LB-914",
+      "revision": "01",
+      "title": "Check identity, integrity, applicability and retrieval",
+      "layer": "DOCUMENTATION",
+      "owner": "Technical publications",
+      "decisions": [
+        "SAT-DP-002",
+        "SAT-DP-009",
+        "SAT-DP-015",
+        "SAT-DP-016"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "identity_ok",
+          true
+        ],
+        [
+          "eq",
+          "digest_ok",
+          true
+        ],
+        [
+          "eq",
+          "structural_screen_ok",
+          true
+        ],
+        [
+          "eq",
+          "applicability_ok",
+          true
+        ],
+        [
+          "eq",
+          "accessible",
+          true
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "An identity, integrity, structural, applicability or access check failed."
+    },
+    {
+      "id": "LB-915",
+      "revision": "01",
+      "title": "Reconcile the technical statement with its engineering sources",
+      "layer": "DOCUMENTATION",
+      "owner": "Engineering reviewer",
+      "decisions": [
+        "SAT-DP-001",
+        "SAT-DP-020",
+        "SAT-DP-021",
+        "SAT-DP-024"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "evidence_ok",
+          true
+        ],
+        [
+          "same",
+          "published_statement",
+          "expected_statement"
+        ],
+        [
+          "eq",
+          "content_ok",
+          true
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "A source or affected statement is inconsistent with engineering evidence."
+    },
+    {
+      "id": "LB-916",
+      "revision": "01",
+      "title": "Require verification evidence for the intended use",
+      "layer": "DOCUMENTATION",
+      "owner": "Publication authority",
+      "decisions": [
+        "SAT-DP-006",
+        "SAT-DP-015",
+        "SAT-DP-026"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "verified_for_use",
+          true
+        ],
+        [
+          "eq",
+          "disposition_bound",
+          true
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "Intake or an unverified draft does not demonstrate verification and disposition for this use."
+    },
+    {
+      "id": "LB-917",
+      "revision": "01",
+      "title": "Document Configuration Zero and reconcile the flight article",
+      "layer": "DOCUMENTATION",
+      "owner": "Flight test lead",
+      "decisions": [
+        "SAT-DP-002",
+        "SAT-DP-004",
+        "SAT-DP-005"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "event",
+          "FIRST_FLIGHT"
+        ],
+        [
+          "present",
+          "configuration_zero"
+        ],
+        [
+          "same",
+          "comparison_from",
+          "configuration_zero"
+        ],
+        [
+          "same",
+          "comparison_to",
+          "configuration"
+        ],
+        [
+          "eq",
+          "differences_resolved",
+          true
+        ],
+        [
+          "eq",
+          "test_scope_complete",
+          true
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "The baseline, flight article, differences or required flight and ground instructions are unresolved."
+    },
+    {
+      "id": "LB-918",
+      "revision": "01",
+      "title": "Require controlled test issues for first flight",
+      "layer": "DOCUMENTATION",
+      "owner": "Flight test documentation lead",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-006",
+        "SAT-DP-026"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "required_status",
+          "CONTROLLED"
+        ],
+        [
+          "all_same",
+          "document_status",
+          "required_status"
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "The set lacks controlled documentation for the planned flight."
+    },
+    {
+      "id": "LB-919",
+      "revision": "01",
+      "title": "Reconcile every delivery with the individual aircraft",
+      "layer": "DOCUMENTATION",
+      "owner": "Delivery lead",
+      "decisions": [
+        "SAT-DP-002",
+        "SAT-DP-004",
+        "SAT-DP-005"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "event",
+          "DELIVERY"
+        ],
+        [
+          "same",
+          "as_delivered",
+          "configuration"
+        ],
+        [
+          "same",
+          "delivery_aircraft",
+          "aircraft"
+        ],
+        [
+          "eq",
+          "delivery_scope_complete",
+          true
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "The supplied scope or final installation differs from the planned delivery."
+    },
+    {
+      "id": "LB-920",
+      "revision": "01",
+      "title": "Require a released set for this delivery",
+      "layer": "DOCUMENTATION",
+      "owner": "Delivery documentation lead",
+      "decisions": [
+        "SAT-DP-004",
+        "SAT-DP-006",
+        "SAT-DP-015"
+      ],
+      "state": "TEST_ONLY",
+      "check": [
+        [
+          "eq",
+          "required_status",
+          "RELEASED"
+        ],
+        [
+          "all_same",
+          "document_status",
+          "required_status"
+        ]
+      ],
+      "on_false": "HOLD",
+      "on_missing": "HOLD",
+      "reason": "Every applicable document must be released for this delivery."
+    }
+  ]
+}

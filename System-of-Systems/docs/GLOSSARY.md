@@ -11,12 +11,29 @@
 | **NHA** | **Next Higher Assembly**. The immediate parent of an installed item in the selected product structure. Its role in a load path needs separate evidence. |
 | **DM / DMC** | **Data Module / Data Module Code**. A technical information unit and its identifying code. |
 | **MSN** | **Manufacturer serial number**. Identifies an individual aircraft within the manufacturer’s numbering scheme. |
+| **DMU** | **Digital Mock-Up**. The controlled digital aircraft definition used to assess interfaces, access and maintenance tasks and to prepare technical publications. |
+| **Configuration Zero** | Named physical reference baseline for the first aircraft. Document it before first flight and reconcile any differences with the planned flight configuration. Preserve the configuration actually flown separately. |
+| **Documentation baseline** | A controlled list of the applicable document issues, evidence of their status and retrieval, and the aircraft configuration, event and recipient they cover. |
+| **EIS** | **Entry into service**. An operational event recorded separately from aircraft delivery. Each delivery requires its own prior documentation check. |
 | **XSD** | **XML Schema Definition**. Defines structural rules for XML documents. |
 | **SSOT** | **Single Source of Truth**. The designated authoritative source for a particular fact and revision. Different facts can have different owners. |
 | **Digital thread** | The versioned links that let a reviewer trace a requirement to its implementation, evidence and published information, in either direction. |
 | **Latent knowledge** | Recorded experience that may regain relevance as requirements, resources, technologies or operating conditions change. |
 | **Autonomous reactivation** | The process by which AGES detects a relevant change, checks the evidence and brings an earlier alternative back for review within delegated limits. |
 | **Ratified transition** | An authorised change between configurations, with a recorded rationale, supporting evidence, approving authority, effective date and applicability. |
+
+## Lifecycle exchanges
+
+| Term | Meaning in S-ATLAS |
+| --- | --- |
+| **KAM / KAMC** | Knowledge Asset Module and its code. An accountable source manages the asset and its revisions. |
+| **CEP / CEPC** | Contract Exchange Package and its code. A frozen delivery for a stated use. A retry of that delivery has a new event identifier. |
+| **TCI / TCN** | Transference Configuration Item and its Transference Configuration Number. A TCI binds one KAMC and one CEPC with the selected revision and scope. |
+| **L-BREX** | Lifecycle Business Rules Exchange. The [WD07 profile](../Lifecycle-Business-Rules/Guidance.md) specifies how a programme can check lifecycle exchanges. S1000D BREX governs a separate publication concern. |
+| **AM / AP** | Application Module and Application Protocol in STEP. The [WD08 proposal](../Lifecycle-Architecture/README.md) borrows the composition model. Its local subcycle identifiers have no ISO standing. |
+| **Stage profile** | Proposed selection of reusable information modules, roles, tools and checks for a defined activity. |
+| **Lifecycle API** | Proposed application programming interface defining the permitted operations, preconditions and evidence returned at a handoff. |
+| **OWL / SHACL** | Web Ontology Language and Shapes Constraint Language. [AGES](../AGES-OWL/README.md) uses them to express relationships and check the records supplied for review. |
 
 ## Engineering terms and decision records
 
@@ -52,6 +69,11 @@
 | **CAD** | Computer-aided design. |
 | **ALM** | Additive Layer Manufacturing. |
 | **AI** | Artificial intelligence. |
+| **Executable skill** | A [versioned operation](../Lifecycle-Architecture/S-ATLAS_WD08_Part_6_Engineering_Intelligence.md) with a defined task, permitted inputs, observable effect, tests and stop conditions. |
+| **SFT** | Supervised fine-tuning. A model learns from selected examples and target responses. |
+| **LoRA** | Low-rank adaptation. Training updates small adapter matrices while keeping the base weights fixed. |
+| **QLoRA** | Quantised low-rank adaptation. A LoRA adapter is trained over a frozen quantised base model. |
+| **Tool adapter** | Software that translates an authorised operation into calls to a working environment and returns observations for validation. |
 | **MPC** | Model predictive control. |
 | **QAOA** | Quantum Approximate Optimization Algorithm. A hybrid method for exploring discrete optimisation problems. |
 | **QUBO** | Quadratic unconstrained binary optimisation. Represents an objective as a quadratic function of binary variables. |

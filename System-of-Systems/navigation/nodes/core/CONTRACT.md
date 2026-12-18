@@ -21,3 +21,4 @@ Use a valid reference case, a deliberate error and an independent control that m
 - [S-ATLAS](S-ATLAS.md) → defines handoffs through → This node · `S-ATLAS`
 - [Programme profile](PROFILE.md) → tailors → This node · `PROFILE`
 - [Navigation contract](../doc/INTERFACE.md) → describes → This node · `INTERFACE`
+- [Lifecycle modules and APIs](../doc/WD08-API.md) → scopes each operation through → This node · `WD08-API`

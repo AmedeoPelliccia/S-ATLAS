@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "S-ATLAS WD06 · L-BREX / 0.6 · Replay profile",
+  "description": "Structural checks only. Also run the reference interpreter to check uniqueness, references, gate composition and pinning. Parse raw JSON with duplicate key, real number and non-finite value rejection.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "id",
+    "revision",
+    "mode",
+    "layers",
+    "gates",
+    "rules"
+  ],
+  "properties": {
+    "format": {
+      "const": "L-BREX/0.6"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "mode": {
+      "const": "REPLAY_ONLY"
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "gates": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^LB-[0-9]{3}$"
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "revision",
+          "title",
+          "layer",
+          "owner",
+          "decisions",
+          "state",
+          "check",
+          "on_false",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^LB-[0-9]{3}$"
+          },
+          "revision": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "title": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "layer": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "owner": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "decisions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^SAT-DP-[0-9]{3}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "state": {
+            "const": "TEST_ONLY"
+          },
+          "check": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "oneOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "enum": [
+                        "eq"
+                      ]
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_]*$"
+                    },
+                    {
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "pattern": "\\S"
+                        },
+                        {
+                          "type": "integer"
+                        },
+                        {
+                          "type": "boolean"
+                        }
+                      ]
+                    }
+                  ],
+                  "minItems": 3,
+                  "items": false
+                },
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "enum": [
+                        "present",
+                        "unique"
+                      ]
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_]*$"
+                    }
+                  ],
+                  "minItems": 2,
+                  "items": false
+                },
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "enum": [
+                        "same",
+                        "all_same"
+                      ]
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_]*$"
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_]*$"
+                    }
+                  ],
+                  "minItems": 3,
+                  "items": false
+                }
+              ]
+            }
+          },
+          "on_false": {
+            "enum": [
+              "HOLD",
+              "BLOCK"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  }
+}

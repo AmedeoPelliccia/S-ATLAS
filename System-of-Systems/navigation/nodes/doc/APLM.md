@@ -4,7 +4,7 @@
 
 `core/APLM`
 
-Trace decisions, required evidence and responsible roles from concept through retirement.
+Trace the digital mock-up, early maintenance and publications, first flight, individual deliveries, service and retirement.
 
 [Open the full document](../../../Aircraft-Products-Lifecycle-Model/APLM-SATLAS-A-00.md)
 

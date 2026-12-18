@@ -1,0 +1,97 @@
+@prefix ages: <https://s-atlas.example/ages#> .
+@prefix ex: <https://s-atlas.example/21-50/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:CLDB ages:indexes ex:BH0002,
+        ex:study-597-CAB-ISO,
+        ex:study-597-CAB-STD .
+
+ex:AUTH-01 a ages:Authority ;
+    ages:identifier "AUTH-01" .
+
+ex:BH0002 a ages:Disposition,
+        ages:SimulationDisposition ;
+    ages:applicability "CUSTOM/MSN004/BRK-004/PACK-01/SUP-L/CAB-ISO/597/CR-002" ;
+    ages:concernsSystem ex:PackSupport ;
+    ages:decidedAt "2026-12-17T12:10:30+00:00"^^xsd:dateTime ;
+    ages:decidedBy ex:AUTH-01 ;
+    ages:identifier "BH0002@01" ;
+    ages:manufacturingRelease false ;
+    ages:publicationRelease false ;
+    ages:rationale "One synthetic installation · Physical verification open" ;
+    ages:reliesOn ex:basis-BH0001-02,
+        ex:basis-MB0001-02,
+        ex:basis-QC0002-01 ;
+    ages:scopeOfDecision ex:CAB-ISO .
+
+ex:CAB-STD a ages:AssessmentContext ;
+    ages:applicability "Study only, CAB-STD" ;
+    ages:appliesCriterion ex:rmsLimit ;
+    ages:identifier "CAB-STD" ;
+    ages:usesPhysics ex:vib-CAB-STD .
+
+ex:basis-BH0001-02 a ages:EvidenceRecord ;
+    ages:identifier "BH0001@02" .
+
+ex:basis-MB0001-02 a ages:EvidenceRecord ;
+    ages:identifier "MB0001@02" .
+
+ex:basis-QC0002-01 a ages:EvidenceRecord ;
+    ages:identifier "QC0002@01" .
+
+ex:rms-CAB-ISO a ages:Prediction ;
+    ages:frequencyHz 45.0 ;
+    ages:identifier "FLOOR-P01-Z" ;
+    ages:metric "Unweighted vertical acceleration RMS at each tone" ;
+    ages:recordedInRevision ex:DD0001-r01 ;
+    ages:unit "m/s2" ;
+    ages:value 0.201951 .
+
+ex:rms-CAB-STD a ages:Prediction ;
+    ages:frequencyHz 54.0 ;
+    ages:identifier "FLOOR-P01-Z" ;
+    ages:metric "Unweighted vertical acceleration RMS at each tone" ;
+    ages:recordedInRevision ex:DD0001-r01 ;
+    ages:unit "m/s2" ;
+    ages:value 0.388123 .
+
+ex:study-597-CAB-ISO a ages:Assessment ;
+    ages:assesses ex:layout-597 ;
+    ages:inContext ex:CAB-ISO ;
+    ages:method "PREDICTION_SCREEN" ;
+    ages:outcome "PASS" ;
+    ages:ranking "SELECTED" ;
+    ages:recordedInRevision ex:DD0002-r01 ;
+    ages:reliesOn ex:rms-CAB-ISO .
+
+ex:study-597-CAB-STD a ages:Assessment ;
+    ages:assesses ex:layout-597 ;
+    ages:inContext ex:CAB-STD ;
+    ages:method "PREDICTION_SCREEN" ;
+    ages:outcome "FAIL" ;
+    ages:ranking "REJECTED" ;
+    ages:recordedInRevision ex:DD0002-r01 ;
+    ages:reliesOn ex:rms-CAB-STD .
+
+ex:vib-CAB-ISO a ages:PhysicalContext ;
+    ages:identifier "VIB-2DOF-21-50@01/CAB-ISO" .
+
+ex:vib-CAB-STD a ages:PhysicalContext ;
+    ages:identifier "VIB-2DOF-21-50@01/CAB-STD" .
+
+ex:CAB-ISO a ages:AssessmentContext ;
+    ages:applicability "Study only, CAB-ISO" ;
+    ages:appliesCriterion ex:rmsLimit ;
+    ages:identifier "CAB-ISO" ;
+    ages:usesPhysics ex:vib-CAB-ISO .
+
+ex:layout-597 a ages:Candidate ;
+    ages:candidateFor ex:PackSupport ;
+    ages:identifier "Layout 597" .
+
+ex:rmsLimit a ages:CriterionRevision ;
+    ages:identifier "REQ-COMF-21-50-001" ;
+    ages:metric "Unweighted vertical acceleration RMS at each tone" ;
+    ages:recordedInRevision ex:DB0001-r01 ;
+    ages:unit "m/s2" ;
+    ages:upperLimit 0.250 .

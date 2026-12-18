@@ -1,0 +1,18 @@
+# Which deliveries use the same BH0002 revision? The transfer scopes and
+# permissions belong to the handoff. They cannot broaden the disposition.
+PREFIX ages: <https://s-atlas.example/ages#>
+PREFIX ex: <https://s-atlas.example/21-50/>
+
+SELECT ?event ?tcn ?cepc ?contract ?issue ?verdict ?permittedUse
+WHERE {
+  ex:BH0002 ages:recordedInRevision ?revision .
+  ?revision ages:revision "01" ; ages:revisionOf ?kam .
+  ?kam ages:kamc "KAM-AMPEL360-00-21-50-0100-BH0002" .
+  ?binding a ages:TCI ; ages:tcn ?tcn ; ages:bindsAsset ?kam ;
+           ages:bindsRevision ?revision ; ages:inPackage ?package .
+  ?package ages:cepc ?cepc ; ages:usesContract ?agreement .
+  ?agreement ages:contractID ?contract ; ages:contractRevision ?issue .
+  ?attempt ages:eventID ?event ; ages:transfers ?package ; ages:hasReceipt ?receipt .
+  ?receipt ages:receiptVerdict ?verdict ; ages:permittedUse ?permittedUse .
+}
+ORDER BY ?event ?tcn
