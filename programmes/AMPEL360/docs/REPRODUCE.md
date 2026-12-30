@@ -2,7 +2,7 @@
 
 [AMPEL360](../README.md) · [Test boundaries](CLDB.md) · [X21 profile](../demonstrators/x21/README.md)
 
-Run each block from the `Experimental-Programme/AMPEL360/` directory unless a different directory is specified. Use a fresh copy. The recorded core tests used CPython 3.13.2, SQLite 3.45.3 with JSON support and Windows. Python 3.10+ and SQLite 3.38+ with JSON support suffice for the core profiles. Keep assertions enabled, preserve original file bytes and create separate environments for optional dependencies.
+Run each block from the `programmes/AMPEL360/` directory unless a different directory is specified. Use a fresh copy. The recorded core tests used CPython 3.13.2, SQLite 3.45.3 with JSON support and Windows. Python 3.10+ and SQLite 3.38+ with JSON support suffice for the core profiles. Keep assertions enabled, preserve original file bytes and create separate environments for optional dependencies.
 
 ## CLDB 0.1.0
 
@@ -87,4 +87,4 @@ Expect ten SNS entries, 70 mapped handoffs, 30 local record tests and one propag
 
 The supplied Git attributes preserve bytes in the archived demonstrations. Keep the corresponding attributes when moving the studies into another repository. The CLDB file at `reference/SHA256.txt` records the original study inputs. Use the manifest inside the [English AGES archive](../S-ATLAS_21-50_AGES.zip) to verify this edition. The README, report generator and PDF were translated. All numerical data, model inputs and solver files retain their original bytes. The manifest at the top of the CLDB folder covers the actual CLDB distribution. These hashes detect differences from the packaged references. They do not authenticate an engineering authority.
 
-Use the [architecture guide](../../../System-of-Systems/docs/ARCHITECTURE.md) for role boundaries. The simulated replays do not model approval credentials or release any files into a live CSDB.
+Use the [architecture guide](../../../reference/docs/ARCHITECTURE.md) for role boundaries. The simulated replays do not model approval credentials or release any files into a live CSDB.

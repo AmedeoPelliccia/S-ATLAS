@@ -6,3 +6,11 @@ programmes/AMPEL360/studies/system-21/** -text
 *.zip binary
 *.pdf binary
 *.sqlite binary
+# Written by reference/navigation/build.py. Rebuilt, never edited by hand.
+reference/navigation/nodes/** linguist-generated
+reference/navigation/graph.json linguist-generated
+reference/navigation/README.md linguist-generated
+programmes/*/navigation/nodes/** linguist-generated
+programmes/*/navigation/graph.json linguist-generated
+programmes/*/navigation/README.md linguist-generated
+readers/*.html linguist-generated

@@ -3,3 +3,5 @@ __pycache__/
 .venv/
 trial.sqlite*
 trial_windows/
+# Local material that holds text of a standard. It is never published.
+private/

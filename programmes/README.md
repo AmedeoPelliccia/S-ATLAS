@@ -1,6 +1,6 @@
 # Experimental Programme
 
-[Start](../README.md) · [System of Systems](../System-of-Systems/readme.md) · [Navigation contract](../System-of-Systems/navigation/CONTRACT.md)
+[Start](../README.md) · [System of Systems](../reference/readme.md) · [Navigation contract](../reference/navigation/CONTRACT.md)
 
 Each implementation has a dedicated directory and namespace. A programme owns its mappings, engineering records, configuration identifiers, test results and publication examples. Dependencies point from the implementation to the common model.
 
@@ -25,7 +25,7 @@ A fresh build in a separate directory passed 102 checks. The simulated decisions
 To reproduce the fresh run, install the dependencies listed in [the profile guide](AMPEL360/demonstrators/x21/README.md), then run these commands from the repository root with a new output directory.
 
 ```sh
-cd Experimental-Programme/AMPEL360/demonstrators/x21
+cd programmes/AMPEL360/demonstrators/x21
 python -B exchange.py build trial
 python -B verify.py trial
 python -B portable/verify_replay.py .
@@ -35,4 +35,4 @@ The [CLDB](AMPEL360/demonstrators/cldb/README.md) and [conditional Pareto study]
 
 ## Adding another programme
 
-Supply a new directory with a README, source snapshots and a trusted `navigation/profile.py` adapter. Set a distinct `NAMESPACE`. Implement `build(root)` to return node records, typed edges and routes. Follow the [navigation contract](../System-of-Systems/navigation/CONTRACT.md). Build that profile separately and compare the core graph with a core-only build.
+Supply a new directory with a README, source snapshots and a trusted `navigation/profile.py` adapter. Set a distinct `NAMESPACE`. Implement `build(root)` to return node records, typed edges and routes. Follow the [navigation contract](../reference/navigation/CONTRACT.md). Build that profile separately and compare the core graph with a core-only build.

@@ -1,6 +1,6 @@
 # AMPEL360 · A personal implementation of S-ATLAS
 
-[Programme-agnostic architecture](../../System-of-Systems/readme.md) · [Reference architecture](../../System-of-Systems/docs/ARCHITECTURE.md)
+[Programme-agnostic architecture](../../reference/readme.md) · [Reference architecture](../../reference/docs/ARCHITECTURE.md)
 
 **AMPEL360 — Aircraft Master Programme for the Engineering Lifecycle** is Amedeo Pelliccia’s personal implementation of S-ATLAS. The eWTW study uses synthetic data for the cooling pack in **System 21, Environmental Control · SNS 21-50**. The design choices, software, identifiers and test results below belong to this example. Other programmes define their own profiles.
 
@@ -37,7 +37,7 @@ Drawing on the neutrality and modularity of [S1000D](https://s1000d.org/), S-ATL
 <details>
 <summary><strong>Full glossary of engineering, publication and research terms</strong></summary>
 
-[Open the S-ATLAS glossary](../../System-of-Systems/docs/GLOSSARY.md) for shared concepts and acronyms.
+[Open the S-ATLAS glossary](../../reference/docs/GLOSSARY.md) for shared concepts and acronyms.
 
 | Term | Working definition |
 | --- | --- |
@@ -76,7 +76,7 @@ For each subsystem, the [System 21 dossier](studies/system-21/S-ATLAS_21_ECS_v0.
 | CSDB | Which version of the description applies to this aircraft? |
 | CLDB, derived from the above | What did we previously consider, why was it set aside and which evidence should we revisit? |
 
-The [architecture guide](../../System-of-Systems/docs/ARCHITECTURE.md) maps standards, tools, ownership and the five publication functions. The [evolution ontology](../../System-of-Systems/docs/AGES_Evolution_Ontology.md) defines how authorised transitions connect successive configurations of the same system.
+The [architecture guide](../../reference/docs/ARCHITECTURE.md) maps standards, tools, ownership and the five publication functions. The [evolution ontology](../../reference/docs/AGES_Evolution_Ontology.md) defines how authorised transitions connect successive configurations of the same system.
 
 ## 2. AGES and the CLDB
 

@@ -21,7 +21,7 @@ class WorkingDraft(unittest.TestCase):
                             for node in nodes.values()))
 
 
-PROFILE = ROOT / "Experimental-Programme" / "AMPEL360"
+PROFILE = ROOT / "programmes" / "AMPEL360"
 
 
 @unittest.skipUnless(PROFILE.exists(), "Programme profile absent")

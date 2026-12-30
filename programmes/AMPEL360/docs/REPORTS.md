@@ -1,6 +1,6 @@
 # S-ATLAS · Technical reports
 
-[Programme README](../README.md) · [Glossary](../../../System-of-Systems/docs/GLOSSARY.md) · [Reproduction guide](REPRODUCE.md)
+[Programme README](../README.md) · [Glossary](../../../reference/docs/GLOSSARY.md) · [Reproduction guide](REPRODUCE.md)
 
 These reports document [AMPEL360](../README.md), Amedeo Pelliccia’s personal implementation of S-ATLAS.
 

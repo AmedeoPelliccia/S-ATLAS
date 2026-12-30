@@ -1,6 +1,6 @@
 # S-ATLAS WD05 · Verifiable handoffs for the 21-50 bracket
 
-[Technical specification](../../../../System-of-Systems/Technical-Specification/S-ATLAS_Technical_Specification_WD05.md) · [Application note](AMPEL360_21-50_Application_Note_WD05.md) · [Offline reader](AMPEL360_21-50_Register_WD05.html) · [Payload guide](PAYLOADS.md)
+[Technical specification](../../../../reference/Technical-Specification/S-ATLAS_Technical_Specification_WD05.md) · [Application note](AMPEL360_21-50_Application_Note_WD05.md) · [Offline reader](AMPEL360_21-50_Register_WD05.html) · [Payload guide](PAYLOADS.md)
 
 **Start with [event 001](../../navigation/nodes/event/EVT-2150-001.md).** A named receiver signs a hold because the delivered bill of materials selects CAB-STD for a CUSTOM study. [Event 002](../../navigation/nodes/event/EVT-2150-002.md) accepts a corrected package. [Event 003](../../navigation/nodes/event/EVT-2150-003.md) reuses that package in a later attempt. The original hold remains visible. A separate authority signs the [simulation-only configuration decision](../../navigation/nodes/evidence/WD05-BH0002.md). The [FAL evidence](../../navigation/nodes/event/EVT-2150-016.md) reaches editorial review without releasing any publication.
 
