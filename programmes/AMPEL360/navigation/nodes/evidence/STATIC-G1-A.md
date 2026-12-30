@@ -20,4 +20,4 @@ Static screening precedes the dynamic comparison.
 
 - [CUSTOM · Interface CAB-ISO](OPT-CUSTOM.md) → inherits → This node · `OPT-CUSTOM`
 - [STD · Interface CAB-STD](OPT-STD.md) → inherits → This node · `OPT-STD`
-- [CLDB](../../../../../System-of-Systems/navigation/nodes/core/CLDB.md) → retains → This node · `CLDB`
+- [CLDB](../../../../../reference/navigation/nodes/core/CLDB.md) → retains → This node · `CLDB`

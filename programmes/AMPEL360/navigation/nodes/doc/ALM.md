@@ -10,7 +10,7 @@ Experimental study · Technical documentation.
 
 ## Outgoing relationships
 
-- This node → relates to → [Production](../../../../../System-of-Systems/navigation/nodes/core/PRODUCTION.md) · `PRODUCTION`
+- This node → relates to → [Production](../../../../../reference/navigation/nodes/core/PRODUCTION.md) · `PRODUCTION`
 
 ## Incoming relationships
 

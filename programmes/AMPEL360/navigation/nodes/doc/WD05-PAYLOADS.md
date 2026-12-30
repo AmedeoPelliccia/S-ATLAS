@@ -10,8 +10,8 @@ Compare the geometry, exporter and parts selections.
 
 ## Outgoing relationships
 
-- This node → illustrates representations of → [Knowledge Asset Module](../../../../../System-of-Systems/navigation/nodes/core/KAM.md) · `KAM`
-- This node → describes content of → [Contract Exchange Package](../../../../../System-of-Systems/navigation/nodes/core/CEP.md) · `CEP`
+- This node → illustrates representations of → [Knowledge Asset Module](../../../../../reference/navigation/nodes/core/KAM.md) · `KAM`
+- This node → describes content of → [Contract Exchange Package](../../../../../reference/navigation/nodes/core/CEP.md) · `CEP`
 
 ## Incoming relationships
 

@@ -22,7 +22,7 @@ Synthetic snapshot. No production or publication release. Use `verify05.py` with
 
 ## Outgoing relationships
 
-- This node → illustrates commitments to → [Verifiable journals](../../../../../System-of-Systems/navigation/nodes/core/JOURNAL.md) · `JOURNAL`
+- This node → illustrates commitments to → [Verifiable journals](../../../../../reference/navigation/nodes/core/JOURNAL.md) · `JOURNAL`
 - This node → ends its receipt history at → [WD05 · 16 · DES → ANA · ACCEPTED](../event/EVT-2150-003.md) · `EVT-2150-003`
 
 ## Incoming relationships

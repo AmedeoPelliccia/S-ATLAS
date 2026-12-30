@@ -10,8 +10,8 @@ Trace the bracket from concept to editorial intake.
 
 ## Outgoing relationships
 
-- This node → traces bindings through → [Transference Configuration Item](../../../../../System-of-Systems/navigation/nodes/core/TCI.md) · `TCI`
-- This node → reconstructs the projection in → [CLDB](../../../../../System-of-Systems/navigation/nodes/core/CLDB.md) · `CLDB`
+- This node → traces bindings through → [Transference Configuration Item](../../../../../reference/navigation/nodes/core/TCI.md) · `TCI`
+- This node → reconstructs the projection in → [CLDB](../../../../../reference/navigation/nodes/core/CLDB.md) · `CLDB`
 
 ## Incoming relationships
 

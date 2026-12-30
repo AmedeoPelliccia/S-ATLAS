@@ -11,7 +11,7 @@ Experimental study · Technical documentation.
 ## Outgoing relationships
 
 - This node → explores → [Build orientation](ALM.md) · `ALM`
-- This node → measures → [Sustainability](../../../../../System-of-Systems/navigation/nodes/core/SUSTAIN.md) · `SUSTAIN`
+- This node → measures → [Sustainability](../../../../../reference/navigation/nodes/core/SUSTAIN.md) · `SUSTAIN`
 
 ## Incoming relationships
 

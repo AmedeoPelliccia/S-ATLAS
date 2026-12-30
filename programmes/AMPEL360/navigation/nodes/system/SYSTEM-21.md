@@ -10,7 +10,7 @@ The ten SNS entries cover general information and nine subsystems. Each entry de
 
 ## Outgoing relationships
 
-- This node → uses → [SNS](../../../../../System-of-Systems/navigation/nodes/core/SNS.md) · `SNS`
+- This node → uses → [SNS](../../../../../reference/navigation/nodes/core/SNS.md) · `SNS`
 - This node → covers → [General](../sns/SNS-21-00.md) · `SNS-21-00`
 - This node → covers → [Compression](../sns/SNS-21-10.md) · `SNS-21-10`
 - This node → covers → [Distribution](../sns/SNS-21-20.md) · `SNS-21-20`

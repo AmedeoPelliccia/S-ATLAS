@@ -10,7 +10,7 @@ Replay the signed handoffs in the 21-50 study.
 
 ## Outgoing relationships
 
-- This node → applies → [Technical specification · WD05](../../../../../System-of-Systems/navigation/nodes/doc/WD05.md) · `WD05`
+- This node → applies → [Technical specification · WD05](../../../../../reference/navigation/nodes/doc/WD05.md) · `WD05`
 - This node → is documented in → [WD05 · Application note](WD05-NOTE.md) · `WD05-NOTE`
 - This node → delivers files described in → [WD05 · Payload guide](WD05-PAYLOADS.md) · `WD05-PAYLOADS`
 - This node → records → [WD05 · 01 · CPT → REQ · ACCEPTED](../event/EVT-2150-005.md) · `EVT-2150-005`

@@ -32,7 +32,7 @@ Each card shows the direction of every relationship. Follow incoming links to tr
 
 **WD05 · From disposition to FAL intake**
 
-[EVT-2150-011](nodes/event/EVT-2150-011.md) → [WD05-BH0002](nodes/evidence/WD05-BH0002.md) → [EVT-2150-016](nodes/event/EVT-2150-016.md) → [CSDB](../../../System-of-Systems/navigation/nodes/core/CSDB.md)
+[EVT-2150-011](nodes/event/EVT-2150-011.md) → [WD05-BH0002](nodes/evidence/WD05-BH0002.md) → [EVT-2150-016](nodes/event/EVT-2150-016.md) → [CSDB](../../../reference/navigation/nodes/core/CSDB.md)
 
 ## Node index
 

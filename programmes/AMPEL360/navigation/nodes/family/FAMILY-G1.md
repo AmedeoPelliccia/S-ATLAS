@@ -38,8 +38,8 @@ Between A and C, 40 layouts reach the Pareto front. Of these, 16 appear only at 
 
 ## Incoming relationships
 
-- [CLDB](../../../../../System-of-Systems/navigation/nodes/core/CLDB.md) → retains → This node · `CLDB`
-- [AGES](../../../../../System-of-Systems/navigation/nodes/core/AGES.md) → reassesses → This node · `AGES`
+- [CLDB](../../../../../reference/navigation/nodes/core/CLDB.md) → retains → This node · `CLDB`
+- [AGES](../../../../../reference/navigation/nodes/core/AGES.md) → reassesses → This node · `AGES`
 - [Cooling](../sns/SNS-21-50.md) → includes → This node · `SNS-21-50`
 - [QAOA and classical optimisation](../doc/QAOA.md) → explores → This node · `QAOA`
 - [Bracket 0 · G1](../layout/LAYOUT-0.md) → belongs to → This node · `LAYOUT-0`

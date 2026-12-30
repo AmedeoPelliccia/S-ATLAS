@@ -14,13 +14,13 @@ Start at **21-50** to trace the handoffs between tools. Choose a **serial number
 
 ## Outgoing relationships
 
-- This node → implements → [Programme profile](../../../../../System-of-Systems/navigation/nodes/core/PROFILE.md) · `PROFILE`
+- This node → implements → [Programme profile](../../../../../reference/navigation/nodes/core/PROFILE.md) · `PROFILE`
 - This node → presents → [Profile and results](../doc/EXAMPLE-OVERVIEW.md) · `EXAMPLE-OVERVIEW`
 - This node → examines → [Environmental Control](../system/SYSTEM-21.md) · `SYSTEM-21`
 - This node → collects → [Technical reports](../doc/REPORTS.md) · `REPORTS`
 - This node → compares → [G1 · Cooling pack bracket](../family/FAMILY-G1.md) · `FAMILY-G1`
 - This node → demonstrates → [X21 contract · 0.2.0](../doc/X21.md) · `X21`
-- This node → simulates → [CSDB](../../../../../System-of-Systems/navigation/nodes/core/CSDB.md) · `CSDB`
+- This node → simulates → [CSDB](../../../../../reference/navigation/nodes/core/CSDB.md) · `CSDB`
 - This node → simulates → [MSN 001 · STD](../msn/MSN-001.md) · `MSN-001`
 - This node → simulates → [MSN 002 · STD](../msn/MSN-002.md) · `MSN-002`
 - This node → simulates → [MSN 003 · STD](../msn/MSN-003.md) · `MSN-003`
