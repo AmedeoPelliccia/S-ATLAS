@@ -1,0 +1,2528 @@
+{
+ "atlas": {
+  "id": "ATLAS",
+  "version": "0.4.1",
+  "date": "2026-12-30",
+  "status": "Proposed. Not ratified, not audited.",
+  "purpose_owner_words": "creare un'ontologia che a partire dai nodi SNS definiti in S1000D, rintracci tutti gli artefatti di ingegneria che riguardano quel nodo da produrre in tutto il suo ciclo di vita, ne descrivano l'evoluzione e le azioni da intraprendere per poterli creare",
+  "purpose": "Starting from the SNS nodes that S1000D defines, trace every engineering artifact that concerns a node over its whole life cycle, describe how each artifact evolves, and name the actions needed to create it.",
+  "standard_read": "S1000D Issue 6, owner's copy. Cited by chapter, code, element and attribute name only. Every information code of the families was checked against the owner's register of information codes, statuses included (check of 2026-12-28)."
+ },
+ "method_rules": [
+  {
+   "id": "R0",
+   "name": "Safety First",
+   "text": "Safety First stands above every other aim. Every family names a safety-relevant need or gate, or says why none applies. A plate can add to the common rules and cannot take anything away from them. A family is not publishable for a node while one of its safety-relevant needs or gates is missing."
+  },
+  {"id": "R1", "name": "Entry by node", "text": "A plate is entered by one SNS node as the standard lists it. The atlas adds no node of its own."},
+  {"id": "R2", "name": "Families before nodes", "text": "What a family of information codes needs is written once, for all nodes. A plate adds only what is specific to its node, and says why."},
+  {"id": "R3", "name": "Every link has a basis", "text": "Each need and each gate names its basis: S1000D, PROFILE or PRACTICE."},
+  {"id": "R4", "name": "Complete against a declared list", "text": "On each plate every family of this issue is applied, not applicable with a reason, or undecided with the question. 'All' means: all families of this issue."},
+  {"id": "R5", "name": "Types, not instances", "text": "The atlas holds types of artifacts. The artifacts of one aircraft or serial belong to a programme."},
+  {"id": "R6", "name": "One artifact, written once", "text": "An artifact that serves several nodes is one type. Each plate says with which nodes it is shared, and the other plate says the same."},
+  {"id": "R7", "name": "Programme-agnostic", "text": "Paragraphs of a certification basis are kept in a profile, outside the rules and the plates' needs."},
+  {"id": "R8", "name": "No text of the standard", "text": "Of S1000D the atlas carries codes, chapter references, element names and the short names of nodes. Definitions and descriptions are in the atlas's own words."}
+ ],
+ "bases": {
+  "S1000D": "The standard's text or schema asks for this input. The reference gives the chapter or the element, as read in the owner's copy of Issue 6.",
+  "PROFILE": "The certification basis of a programme asks for it. The paragraph is in a profile.",
+  "PRACTICE": "Engineering practice as stated by the author of this issue. No source has confirmed it yet. To be audited."
+ },
+ "kinds": {
+  "requirement": "What the node must do and what applies to it",
+  "definition": "What the node is: its design definition",
+  "analysis": "Studies that show or derive something by calculation or reasoning",
+  "test": "Evidence obtained by testing",
+  "production": "What is needed to build each unit and to show that it conforms",
+  "support": "What maintenance and supply need besides the instructions",
+  "approval": "Agreements and approvals of an authority or of an approved organisation"
+ },
+ "evolution_patterns": {
+  "EV-REQ": ["drafted", "agreed", "allocated", "shown as met", "amended by change"],
+  "EV-DEF": ["concept", "preliminary", "released", "reconciled with the as-built product", "changed in service"],
+  "EV-ANA": ["first estimate", "issue for approval", "confirmed by test", "kept current for changes and repairs"],
+  "EV-TST": ["planned", "article and set-up conformed", "performed", "report accepted"],
+  "EV-PRD": ["defined", "proven on the first article", "applied to each unit", "archived with the unit"],
+  "EV-SUP": ["drafted from the design", "validated on the product", "delivered", "revised from service experience"],
+  "EV-APP": ["proposed", "basis agreed", "approved or accepted", "kept valid through changes"]
+ },
+ "item_locations": {"A": "on the product", "C": "on the bench", "D": "on the product, on a removed assembly and on the bench alike"},
+ "artifact_types": [
+  {
+   "id": "REQ-AC",
+   "kind": "requirement",
+   "name": "Aircraft-level requirements allocated to the node",
+   "action": "Allocate the aircraft-level requirements and architecture decisions to the node",
+   "needs": [],
+   "needs_if_present": [],
+   "evolution": "EV-REQ",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "APP-BASIS",
+   "kind": "approval",
+   "name": "Certification basis and compliance plan",
+   "action": "Agree with the authority which requirements apply to the node and how compliance will be shown",
+   "needs": ["REQ-AC"],
+   "needs_if_present": [],
+   "evolution": "EV-APP",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "REQ-NODE",
+   "kind": "requirement",
+   "name": "Node requirements specification",
+   "action": "Derive the requirements of the node: function, performance, interfaces, maintainability, safety",
+   "needs": ["REQ-AC", "APP-BASIS"],
+   "needs_if_present": [],
+   "evolution": "EV-REQ",
+   "safety": false,
+   "note": ""
+  },
+  {"id": "DEF-ARCH", "kind": "definition", "name": "Functional description and architecture", "action": "Define what the node does and how it is arranged", "needs": ["REQ-NODE"], "needs_if_present": [], "evolution": "EV-DEF", "safety": false, "note": ""},
+  {
+   "id": "DEF-ICD",
+   "kind": "definition",
+   "name": "Interface definition with neighbouring nodes",
+   "action": "Agree the mechanical, electrical and functional interfaces with the neighbouring nodes",
+   "needs": ["DEF-ARCH"],
+   "needs_if_present": [],
+   "evolution": "EV-DEF",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "DEF-MATPROC",
+   "kind": "definition",
+   "name": "Material and process specifications",
+   "action": "Select and specify materials, protections and special processes",
+   "needs": ["REQ-NODE"],
+   "needs_if_present": [],
+   "evolution": "EV-DEF",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "DEF-GEOM",
+   "kind": "definition",
+   "name": "3D definition and drawings",
+   "action": "Model and draw the parts and their assembly",
+   "needs": ["DEF-ARCH", "DEF-ICD", "DEF-MATPROC"],
+   "needs_if_present": [],
+   "evolution": "EV-DEF",
+   "safety": false,
+   "note": ""
+  },
+  {"id": "DEF-EBOM", "kind": "definition", "name": "Engineering parts list", "action": "List the parts with their numbers, quantities and structure", "needs": ["DEF-GEOM"], "needs_if_present": [], "evolution": "EV-DEF", "safety": false, "note": ""},
+  {
+   "id": "DEF-SCHEM",
+   "kind": "definition",
+   "name": "Schematics and wiring definition",
+   "action": "Define the electrical, fluid and signal connections",
+   "needs": ["DEF-ARCH", "DEF-ICD"],
+   "needs_if_present": [],
+   "evolution": "EV-DEF",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "DEF-SW",
+   "kind": "definition",
+   "name": "Software and data configuration definition",
+   "action": "Define the software and loadable data, their versions and how they are loaded",
+   "needs": ["DEF-ARCH"],
+   "needs_if_present": [],
+   "evolution": "EV-DEF",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "DEF-INST",
+   "kind": "definition",
+   "name": "Installation and rigging definition",
+   "action": "Define how the node is installed, adjusted and rigged on the product",
+   "needs": ["DEF-GEOM", "DEF-ICD"],
+   "needs_if_present": [],
+   "evolution": "EV-DEF",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "DEF-CONFIG",
+   "kind": "definition",
+   "name": "Configuration and effectivity record",
+   "action": "Record which definition applies to which product standard and serial, and what is interchangeable",
+   "needs": ["DEF-EBOM"],
+   "needs_if_present": [],
+   "evolution": "EV-DEF",
+   "safety": true,
+   "note": "Safety-relevant because a publication applied to the wrong standard misleads the reader."
+  },
+  {
+   "id": "ANA-LOADS",
+   "kind": "analysis",
+   "name": "Loads analysis",
+   "action": "Derive the design loads of the node",
+   "needs": ["REQ-NODE", "DEF-ARCH"],
+   "needs_if_present": ["REQ-USAGE"],
+   "evolution": "EV-ANA",
+   "safety": false,
+   "note": "The spectrum of loads for fatigue follows from the assumed usage; the limit loads do not."
+  },
+  {
+   "id": "ANA-PERF",
+   "kind": "analysis",
+   "name": "Functional performance analysis",
+   "action": "Show by analysis that the node performs its function: sizing, authority, capacity",
+   "needs": ["REQ-NODE", "DEF-ARCH"],
+   "needs_if_present": [],
+   "evolution": "EV-ANA",
+   "safety": false,
+   "note": ""
+  },
+  {"id": "ANA-MASS", "kind": "analysis", "name": "Mass properties", "action": "Establish mass, centre of gravity and moments of the node", "needs": ["DEF-GEOM", "DEF-MATPROC"], "needs_if_present": [], "evolution": "EV-ANA", "safety": false, "note": ""},
+  {
+   "id": "ANA-STRESS",
+   "kind": "analysis",
+   "name": "Strength analysis",
+   "action": "Show static strength and stiffness under the design loads",
+   "needs": ["ANA-LOADS", "DEF-GEOM", "DEF-MATPROC"],
+   "needs_if_present": [],
+   "evolution": "EV-ANA",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "ANA-FDT",
+   "kind": "analysis",
+   "name": "Fatigue and damage tolerance evaluation",
+   "action": "Evaluate fatigue and damage tolerance and derive inspections and life limits",
+   "needs": ["ANA-LOADS", "ANA-STRESS", "REQ-USAGE"],
+   "needs_if_present": [],
+   "evolution": "EV-ANA",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "ANA-AEROEL",
+   "kind": "analysis",
+   "name": "Aeroelastic stability analysis",
+   "action": "Show freedom from flutter and related instabilities and derive stiffness, balance and free-play limits",
+   "needs": ["ANA-MASS", "ANA-STRESS", "DEF-GEOM"],
+   "needs_if_present": [],
+   "evolution": "EV-ANA",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "ANA-SAFETY",
+   "kind": "analysis",
+   "name": "Safety assessment",
+   "action": "Assess the hazards and failures of the node's functions and derive design and maintenance requirements",
+   "needs": ["REQ-NODE", "DEF-ARCH"],
+   "needs_if_present": [],
+   "evolution": "EV-ANA",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "ANA-ENV",
+   "kind": "analysis",
+   "name": "Environmental and electromagnetic protection analysis",
+   "action": "Analyse lightning, static electricity, corrosion and other environmental effects and define the protections",
+   "needs": ["DEF-GEOM", "DEF-MATPROC"],
+   "needs_if_present": [],
+   "evolution": "EV-ANA",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "DEF-LIMITS",
+   "kind": "definition",
+   "name": "Limits and settings record",
+   "action": "Record the values that maintenance must respect: travels, clearances, torques, pressures, wear and storage limits, masses",
+   "needs": ["DEF-INST"],
+   "needs_if_present": ["ANA-STRESS", "ANA-MASS", "ANA-PERF", "ANA-AEROEL", "ANA-FDT", "TST-QUAL"],
+   "evolution": "EV-DEF",
+   "safety": true,
+   "note": "Released only after the tests that confirm the values."
+  },
+  {
+   "id": "ANA-MAINT",
+   "kind": "analysis",
+   "name": "Maintainability and accessibility analysis",
+   "action": "Analyse access, handling, removal paths and human factors of maintenance",
+   "needs": ["DEF-GEOM", "DEF-INST"],
+   "needs_if_present": [],
+   "evolution": "EV-ANA",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "ANA-PM",
+   "kind": "analysis",
+   "name": "Preventive maintenance analysis",
+   "action": "Select the scheduled maintenance tasks and their intervals",
+   "needs": ["DEF-ARCH", "ANA-MAINT"],
+   "needs_if_present": ["ANA-FDT", "ANA-SAFETY", "ANA-ENV"],
+   "evolution": "EV-ANA",
+   "safety": false,
+   "note": "S1000D names MSG-3 and S4000P as examples of this analysis (Chap 3.9.5.2.5)."
+  },
+  {
+   "id": "ANA-MTA",
+   "kind": "analysis",
+   "name": "Maintenance task analysis",
+   "action": "Analyse each maintenance task: steps, persons, duration, tools, spares, supplies",
+   "needs": ["ANA-PM", "ANA-MAINT", "DEF-INST"],
+   "needs_if_present": [],
+   "evolution": "EV-ANA",
+   "safety": false,
+   "note": "S1000D names S3000L as an example source of these results (Chap 3.9.5.2.5)."
+  },
+  {
+   "id": "ANA-HAZ",
+   "kind": "analysis",
+   "name": "Task hazard analysis",
+   "action": "Identify the hazards of each maintenance task and write the warnings and cautions",
+   "needs": ["ANA-MAINT", "DEF-MATPROC"],
+   "needs_if_present": ["ANA-SAFETY"],
+   "evolution": "EV-ANA",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "ANA-FAULT",
+   "kind": "analysis",
+   "name": "Fault isolation analysis",
+   "action": "Derive fault symptoms, messages and isolation logic",
+   "needs": ["ANA-SAFETY", "DEF-ARCH", "DEF-SCHEM"],
+   "needs_if_present": ["DEF-SW"],
+   "evolution": "EV-ANA",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "ANA-REPAIR",
+   "kind": "analysis",
+   "name": "Damage and repair substantiation",
+   "action": "Define allowable damage and repair designs and substantiate them",
+   "needs": ["ANA-STRESS", "DEF-MATPROC"],
+   "needs_if_present": ["ANA-FDT", "ANA-MASS", "ANA-AEROEL"],
+   "evolution": "EV-ANA",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "TST-MAT",
+   "kind": "test",
+   "name": "Material and process tests",
+   "action": "Test coupons and elements to establish allowables and to qualify processes",
+   "needs": ["DEF-MATPROC"],
+   "needs_if_present": [],
+   "evolution": "EV-TST",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "PRD-MBOM",
+   "kind": "production",
+   "name": "Manufacturing parts list and assembly sequence",
+   "action": "Arrange the parts list for manufacture and fix the assembly sequence",
+   "needs": ["DEF-EBOM", "DEF-GEOM"],
+   "needs_if_present": [],
+   "evolution": "EV-PRD",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "PRD-TOOL",
+   "kind": "production",
+   "name": "Production tooling definition",
+   "action": "Define the jigs and tools of manufacture and assembly",
+   "needs": ["DEF-GEOM", "PRD-MBOM"],
+   "needs_if_present": [],
+   "evolution": "EV-PRD",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "PRD-WI",
+   "kind": "production",
+   "name": "Process plans and work instructions",
+   "action": "Write how each part is made and each assembly is built",
+   "needs": ["PRD-MBOM", "PRD-TOOL", "DEF-MATPROC"],
+   "needs_if_present": [],
+   "evolution": "EV-PRD",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "PRD-INSP",
+   "kind": "production",
+   "name": "Inspection plan and first article inspection",
+   "action": "Plan the inspections and prove the process on the first article",
+   "needs": ["PRD-WI", "DEF-GEOM"],
+   "needs_if_present": [],
+   "evolution": "EV-PRD",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "TST-STRUCT",
+   "kind": "test",
+   "name": "Structural tests",
+   "action": "Load the structure of the node to limit and, where required, to ultimate and fatigue conditions",
+   "needs": ["ANA-STRESS", "ANA-LOADS", "PRD-INSP"],
+   "needs_if_present": [],
+   "evolution": "EV-TST",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "TST-STIFF",
+   "kind": "test",
+   "name": "Stiffness and ground vibration tests",
+   "action": "Measure stiffness and vibration modes to correlate the dynamic model",
+   "needs": ["ANA-AEROEL", "PRD-INSP"],
+   "needs_if_present": [],
+   "evolution": "EV-TST",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "TST-RIG",
+   "kind": "test",
+   "name": "System integration tests on a rig",
+   "action": "Test the functions, the performance and the failure cases of the system on a rig",
+   "needs": ["DEF-ARCH", "DEF-SCHEM", "ANA-PERF"],
+   "needs_if_present": ["ANA-SAFETY", "DEF-SW"],
+   "evolution": "EV-TST",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "TST-QUAL",
+   "kind": "test",
+   "name": "Equipment qualification tests",
+   "action": "Qualify the equipment against its specification: performance, environment, endurance",
+   "needs": ["REQ-NODE", "PRD-INSP"],
+   "needs_if_present": [],
+   "evolution": "EV-TST",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "TST-ACCEPT",
+   "kind": "test",
+   "name": "Unit acceptance test",
+   "action": "Test each produced or repaired unit against its acceptance procedure",
+   "needs": ["DEF-LIMITS", "PRD-WI"],
+   "needs_if_present": [],
+   "evolution": "EV-TST",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "PRD-ASBUILT",
+   "kind": "production",
+   "name": "As-built record of each unit",
+   "action": "Record for each unit its parts, serials, deviations and measured values",
+   "needs": ["PRD-INSP", "TST-ACCEPT"],
+   "needs_if_present": [],
+   "evolution": "EV-PRD",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "APP-PROD",
+   "kind": "approval",
+   "name": "Production conformity arrangement",
+   "action": "Arrange the transfer of the approved design data to production and the conformity of each unit",
+   "needs": ["DEF-GEOM", "PRD-INSP"],
+   "needs_if_present": [],
+   "evolution": "EV-APP",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "PRD-REL",
+   "kind": "production",
+   "name": "Release certificate of each unit",
+   "action": "Release each unit as conforming to the approved design data",
+   "needs": ["PRD-ASBUILT", "APP-PROD"],
+   "needs_if_present": [],
+   "evolution": "EV-PRD",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "TST-GROUND",
+   "kind": "test",
+   "name": "On-product ground tests",
+   "action": "Test function, rigging and absence of interference on the product",
+   "needs": ["DEF-INST", "DEF-LIMITS", "PRD-REL"],
+   "needs_if_present": [],
+   "evolution": "EV-TST",
+   "safety": false,
+   "note": ""
+  },
+  {"id": "TST-FLIGHT", "kind": "test", "name": "Flight tests", "action": "Show in flight what cannot be shown on the ground", "needs": ["TST-GROUND", "APP-BASIS"], "needs_if_present": [], "evolution": "EV-TST", "safety": false, "note": ""},
+  {
+   "id": "TST-NDT",
+   "kind": "test",
+   "name": "Inspection method qualification",
+   "action": "Qualify each non-destructive inspection method on reference standards",
+   "needs": ["DEF-GEOM", "DEF-MATPROC"],
+   "needs_if_present": ["ANA-FDT"],
+   "evolution": "EV-TST",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "SUP-GSE",
+   "kind": "support",
+   "name": "Support equipment and tools definition",
+   "action": "Define the tools, test sets and ground equipment of maintenance",
+   "needs": ["ANA-MAINT", "DEF-INST"],
+   "needs_if_present": [],
+   "evolution": "EV-SUP",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "SUP-CONS",
+   "kind": "support",
+   "name": "Consumables and materials list",
+   "action": "List the consumables, materials and expendables of maintenance, with their hazards",
+   "needs": ["DEF-MATPROC"],
+   "needs_if_present": [],
+   "evolution": "EV-SUP",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "SUP-CMP",
+   "kind": "support",
+   "name": "Supplier component data",
+   "action": "Obtain from the equipment manufacturer its maintenance, test and parts data",
+   "needs": ["REQ-NODE"],
+   "needs_if_present": ["APP-EQUIP"],
+   "evolution": "EV-SUP",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "SUP-PROV",
+   "kind": "support",
+   "name": "Provisioning data",
+   "action": "Select the spares and build the parts data for supply",
+   "needs": ["DEF-EBOM", "DEF-CONFIG"],
+   "needs_if_present": ["ANA-MTA", "SUP-CMP"],
+   "evolution": "EV-SUP",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "SUP-ILLUS",
+   "kind": "support",
+   "name": "Illustrations derived from the definition",
+   "action": "Derive the illustrations of the publications from the 3D definition",
+   "needs": ["DEF-GEOM"],
+   "needs_if_present": [],
+   "evolution": "EV-SUP",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "SUP-EOL",
+   "kind": "support",
+   "name": "End-of-life treatment definition",
+   "action": "Define how the node is dismantled and neutralised and how its materials are recovered or disposed of",
+   "needs": ["DEF-MATPROC", "DEF-GEOM"],
+   "needs_if_present": [],
+   "evolution": "EV-SUP",
+   "safety": false,
+   "note": ""
+  },
+  {
+   "id": "TST-PROC",
+   "kind": "test",
+   "name": "First verification of the procedures",
+   "action": "Verify each drafted procedure, on the product, on the bench or by table-top review as the project's rules decide, and record the result",
+   "needs": ["ANA-MTA", "ANA-HAZ", "SUP-GSE", "PRD-REL"],
+   "needs_if_present": [],
+   "evolution": "EV-TST",
+   "safety": true,
+   "note": "S1000D calls it first verification (Chap 3.7). Which method applies to which data module is a decision of the project (BRDP-S1-00018); a conforming unit is needed where the verification is on the object."
+  },
+  {
+   "id": "APP-COMPL",
+   "kind": "approval",
+   "name": "Compliance record",
+   "action": "Show compliance with each applicable requirement through accepted analyses and test reports",
+   "needs": ["APP-BASIS"],
+   "needs_if_present": ["ANA-LOADS", "ANA-STRESS", "ANA-FDT", "ANA-AEROEL", "ANA-SAFETY", "ANA-PERF", "ANA-ENV", "TST-MAT", "TST-STRUCT", "TST-STIFF", "TST-RIG", "TST-QUAL", "TST-GROUND", "TST-FLIGHT", "DEF-SW"],
+   "evolution": "EV-APP",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "APP-AWL",
+   "kind": "approval",
+   "name": "Approved airworthiness limitations",
+   "action": "Obtain approval of the mandatory inspections, life limits and maintenance requirements",
+   "needs": ["APP-COMPL"],
+   "needs_if_present": ["ANA-FDT", "ANA-SAFETY"],
+   "evolution": "EV-APP",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "APP-EQUIP",
+   "kind": "approval",
+   "name": "Equipment authorisation",
+   "action": "Obtain the authorisation of the equipment against its minimum performance standard",
+   "needs": ["TST-QUAL", "APP-BASIS"],
+   "needs_if_present": [],
+   "evolution": "EV-APP",
+   "safety": true,
+   "note": ""
+  },
+  {"id": "APP-REPAIR", "kind": "approval", "name": "Repair design approval", "action": "Obtain approval of each repair design", "needs": ["ANA-REPAIR"], "needs_if_present": ["TST-MAT"], "evolution": "EV-APP", "safety": true, "note": ""},
+  {
+   "id": "APP-ICA",
+   "kind": "approval",
+   "name": "Release of the maintenance instructions as instructions for continued airworthiness",
+   "action": "Show that the maintenance instructions of the node are complete under the applicable rule and make them available",
+   "needs": ["APP-COMPL"],
+   "needs_if_present": ["APP-AWL", "TST-PROC"],
+   "evolution": "EV-APP",
+   "safety": true,
+   "note": "Who approves or accepts which part depends on the certification basis."
+  },
+  {
+   "id": "REQ-PUB",
+   "kind": "requirement",
+   "name": "Publication requirements and list of required data modules",
+   "action": "Agree which publications and information sets the product needs, and list the data modules to be written",
+   "needs": ["REQ-AC", "APP-BASIS"],
+   "needs_if_present": [],
+   "evolution": "EV-REQ",
+   "safety": false,
+   "note": "S1000D calls the list of required data modules the DMRL (Chap 4.5)."
+  },
+  {
+   "id": "REQ-BR",
+   "kind": "requirement",
+   "name": "Business rule decisions of the project",
+   "action": "Decide each business rule decision point of the standard that applies, and record the decision",
+   "needs": ["REQ-PUB"],
+   "needs_if_present": [],
+   "evolution": "EV-REQ",
+   "safety": false,
+   "note": "S1000D marks its decision points as BRDP."
+  },
+  {
+   "id": "REQ-TERM",
+   "kind": "requirement",
+   "name": "Approved names, terms, abbreviations and symbols",
+   "action": "Fix the names, terms, abbreviations and symbols that the information of the product uses",
+   "needs": ["REQ-BR"],
+   "needs_if_present": ["DEF-GEOM"],
+   "evolution": "EV-REQ",
+   "safety": false,
+   "note": "S1000D takes engineering drawings as the normal source of names (Chap 3.9.1)."
+  },
+  {
+   "id": "ANA-GHAZ",
+   "kind": "analysis",
+   "name": "Hazard areas and general precautions of the product",
+   "action": "Find the danger areas around the product and the hazards that are not apparent, and state the general precautions",
+   "needs": ["DEF-ARCH", "DEF-GEOM"],
+   "needs_if_present": ["ANA-SAFETY", "ANA-ENV", "ANA-PERF"],
+   "evolution": "EV-ANA",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "SUP-SDS",
+   "kind": "support",
+   "name": "Safety data of materials from their suppliers",
+   "action": "Obtain from each supplier the safety data of its material: hazards, precautions, storage and disposal",
+   "needs": ["SUP-CONS"],
+   "needs_if_present": [],
+   "evolution": "EV-SUP",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "REQ-USAGE",
+   "kind": "requirement",
+   "name": "Assumed usage of the product: missions, utilisation and operating spectrum",
+   "action": "State the missions, the utilisation and the spectrum of operation that the evaluations of life assume, and keep them under change control",
+   "needs": ["REQ-AC"],
+   "needs_if_present": [],
+   "evolution": "EV-REQ",
+   "safety": true,
+   "note": "The lives hold only while the product is used as assumed."
+  },
+  {
+   "id": "ANA-LIFE",
+   "kind": "analysis",
+   "name": "Method for following fatigue life in service",
+   "action": "Derive from the fatigue evaluation the steps and formulae that turn recorded usage into fatigue life used",
+   "needs": ["ANA-FDT", "REQ-USAGE"],
+   "needs_if_present": ["TST-STRUCT"],
+   "evolution": "EV-ANA",
+   "safety": true,
+   "note": ""
+  },
+  {
+   "id": "APP-SMR",
+   "kind": "approval",
+   "name": "Approved scheduled maintenance requirements",
+   "action": "Obtain the authority's approval of the minimum scheduled tasks and intervals that the preventive maintenance analysis proposes",
+   "needs": ["ANA-PM"],
+   "needs_if_present": [],
+   "evolution": "EV-APP",
+   "safety": true,
+   "note": "In civil certification this is the report of a maintenance review board or of a maintenance type board."
+  }
+ ],
+ "families": [
+  {
+   "id": "F-DESC",
+   "name": "Description: what the node is, how it is made, how it works",
+   "info_codes": ["040", "041", "042", "043", "044"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.2", "schema": "descript", "codes_named_there": ["040", "0YY", "1YY", "054"]},
+   "needs": [
+    {"artifact": "DEF-ARCH", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-GEOM", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-ICD", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-MATPROC", "basis": "PRACTICE", "ref": "", "note": "to describe how the node is made"},
+    {"artifact": "SUP-ILLUS", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [{"artifact": "DEF-GEOM", "state": "released", "basis": "PRACTICE", "ref": "", "note": ""}, {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: description", "note": ""}],
+   "safety_note": ""
+  },
+  {
+   "id": "F-DATA",
+   "name": "Technical data: limits, settings and values",
+   "info_codes": ["030", "033", "034"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.2", "schema": "descript", "codes_named_there": ["040", "0YY", "1YY", "054"]},
+   "needs": [{"artifact": "DEF-LIMITS", "basis": "PRACTICE", "ref": "", "note": ""}, {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}],
+   "gates": [
+    {"artifact": "DEF-LIMITS", "state": "released", "basis": "PRACTICE", "ref": "", "note": "after the tests that confirm the values"},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: data relevant to maintenance", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-PARTS",
+   "name": "Parts data: illustrated parts lists and their indexes",
+   "info_codes": ["941", "942"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.5; Chap 5.3.1.3", "schema": "ipd", "codes_named_there": ["941", "942"]},
+   "needs": [
+    {"artifact": "SUP-PROV", "basis": "S1000D", "ref": "Chap 3.9.5.2.7", "note": "parts information drawn from a provisioning database"},
+    {"artifact": "DEF-EBOM", "basis": "S1000D", "ref": "Chap 3.9.5.2.7", "note": "or from engineering data"},
+    {"artifact": "SUP-ILLUS", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [{"artifact": "DEF-CONFIG", "state": "released", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": ""
+  },
+  {
+   "id": "F-REMINST",
+   "name": "Removal, installation and assembly",
+   "info_codes": ["510", "520", "530", "540", "710", "711", "712", "720", "730", "740", "920", "921", "922", "923"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.3.1", "schema": "proced", "codes_named_there": ["2YY", "3YY", "5YY"], "anchor_note": "The chapter names the removal side (5YY). The installation codes are named in other chapters of the standard, not in this one."},
+   "needs": [
+    {"artifact": "DEF-INST", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "ANA-MAINT", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-LIMITS", "basis": "PRACTICE", "ref": "", "note": "torques and clearances"},
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqPersons, productionMaintData", "note": ""},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "SUP-CONS", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupplies", "note": ""},
+    {"artifact": "SUP-PROV", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSpares", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: removal and replacement", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-SERV",
+   "name": "Servicing: replenishment, lubrication, cleaning, surface protection",
+   "info_codes": ["210", "214", "215", "240", "241", "242", "243", "250", "251", "257", "258", "259"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.3.1; Chap 5.2.1.3.4", "schema": "proced", "codes_named_there": ["2YY", "3YY", "5YY", "010", "012", "040", "041", "060", "070", "250", "251", "257", "258", "259", "310", "350", "640"]},
+   "needs": [
+    {"artifact": "ANA-PM", "basis": "PRACTICE", "ref": "", "note": "which servicing and how often"},
+    {"artifact": "DEF-MATPROC", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-LIMITS", "basis": "PRACTICE", "ref": "", "note": "quantities and pressures"},
+    {"artifact": "SUP-CONS", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupplies", "note": ""},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqPersons, productionMaintData", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: servicing", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-ADJTEST",
+   "name": "Adjustment, rigging, tests and checks",
+   "info_codes": ["270", "271", "272", "273", "276", "320", "340", "341", "342", "343", "345", "360", "361", "362", "364", "365"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.3.1", "schema": "proced", "codes_named_there": ["2YY", "3YY", "5YY"]},
+   "needs": [
+    {"artifact": "DEF-INST", "basis": "PRACTICE", "ref": "", "note": "rigging data"},
+    {"artifact": "DEF-LIMITS", "basis": "PRACTICE", "ref": "", "note": "acceptance values"},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqPersons, productionMaintData", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: testing and adjustment", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-INSP",
+   "name": "Inspection: scheduled and special inspections, visual and non-destructive examination",
+   "info_codes": ["280", "281", "282", "283", "284", "310", "311", "312", "350", "351", "352", "353", "354", "355", "357", "358", "359"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.3.1; Chap 5.2.1.3.3", "schema": "proced", "codes_named_there": ["2YY", "3YY", "5YY", "350", "351", "352", "353", "354", "355", "357", "358", "359"]},
+   "needs": [
+    {"artifact": "ANA-PM", "basis": "PRACTICE", "ref": "", "note": "which inspections and how often"},
+    {"artifact": "DEF-GEOM", "basis": "PRACTICE", "ref": "", "note": "areas and access"},
+    {"artifact": "DEF-LIMITS", "basis": "PRACTICE", "ref": "", "note": "acceptance limits"},
+    {"artifact": "ANA-MAINT", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqPersons, productionMaintData", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "TST-NDT", "state": "report accepted", "basis": "PRACTICE", "ref": "", "note": "for the non-destructive examination codes"},
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-AWL", "state": "approved or accepted", "basis": "PROFILE", "ref": "airworthiness limitations", "note": "for the inspections that are airworthiness limitations"},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: inspection", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-PLAN",
+   "name": "Maintenance planning: time limits, scheduled tasks, mandatory limitations",
+   "info_codes": ["000"],
+   "home": "05",
+   "s1000d": {"information_set": "Chap 5.2.1.6", "schema": "schedul", "codes_named_there": ["000", "916", "921"]},
+   "needs": [
+    {"artifact": "ANA-PM", "basis": "S1000D", "ref": "Chap 3.9.5.2.5", "note": "preventive maintenance analysis behind the task data"},
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "Chap 3.9.5.2.5", "note": "task analysis results"},
+    {"artifact": "APP-SMR", "basis": "S1000D", "ref": "Chap 3.9.5.2.5, rqmtSource/@sourceOfRqmt", "note": "the standard's examples of where a requirement comes from name the review board"},
+    {"artifact": "APP-AWL", "basis": "PROFILE", "ref": "airworthiness limitations", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "APP-AWL", "state": "approved or accepted", "basis": "PROFILE", "ref": "airworthiness limitations", "note": ""},
+    {"artifact": "APP-SMR", "state": "approved or accepted", "basis": "PROFILE", "ref": "scheduled maintenance requirements: approval by the authority", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: scheduling information", "note": ""}
+   ],
+   "safety_note": "",
+   "note": "Published under generic system 05 of the standard (Chap 8.2.1). The data module code carries the system of the node, and its subsystem where the split is needed (Chap 5.2.1.6). On the plates of system 05 itself the data stands at the node."
+  },
+  {
+   "id": "F-FAULT",
+   "name": "Fault reporting and isolation",
+   "info_codes": ["410", "411", "412", "413", "414", "420", "429", "430", "440"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 5.2.1.3.2",
+    "schema": "fault",
+    "codes_named_there": ["411", "412", "413", "414", "420", "421", "422", "423", "424", "425", "426", "427", "428", "430", "441"],
+    "anchor_note": "The chapter gives the fault isolation procedures the range 420 to 428, written here code by code."
+   },
+   "needs": [
+    {"artifact": "ANA-FAULT", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "ANA-SAFETY", "basis": "PRACTICE", "ref": "", "note": "failure modes to be isolated"},
+    {"artifact": "DEF-ARCH", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-SCHEM", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "SUP-GSE", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "PRACTICE", "ref": "", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: troubleshooting", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-REPAIR",
+   "name": "Structure repair: damage limits and repairs",
+   "info_codes": ["285", "286", "661", "662", "663", "664", "665", "667"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.2.2", "schema": "proced", "codes_named_there": ["041", "072", "078", "259", "271", "272", "284", "361", "362", "600", "649", "661", "662", "663", "664", "665", "667", "670"]},
+   "needs": [
+    {"artifact": "ANA-REPAIR", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-MATPROC", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "TST-MAT", "basis": "PRACTICE", "ref": "", "note": "substantiation of repairs"},
+    {"artifact": "SUP-CONS", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupplies", "note": ""},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqPersons, productionMaintData", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "APP-REPAIR", "state": "approved or accepted", "basis": "PROFILE", "ref": "repair design", "note": ""},
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PRACTICE", "ref": "", "note": "Stated by the author. No paragraph of the example profile was read for this family."}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-STORE",
+   "name": "Storage: preservation, packing, handling and transport",
+   "info_codes": ["170", "810", "811", "812", "820", "830", "840", "850", "860", "870", "890"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 5.2.1.3.5",
+    "schema": "proced",
+    "codes_named_there": ["800", "810", "811", "820", "830", "831", "840", "841", "850", "860", "870", "871", "880", "890"],
+    "anchor_note": "The codes are those inside the data module codes that the chapter gives."
+   },
+   "needs": [
+    {"artifact": "DEF-MATPROC", "basis": "PRACTICE", "ref": "", "note": "preservation"},
+    {"artifact": "DEF-LIMITS", "basis": "PRACTICE", "ref": "", "note": "storage limits and life"},
+    {"artifact": "DEF-GEOM", "basis": "PRACTICE", "ref": "", "note": "handling and lifting points"},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: storage limits and handling", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-WIRING",
+   "name": "Wiring data and diagrams",
+   "info_codes": ["051", "052", "054", "056", "057", "058"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.4", "schema": "wrngdata, wrngflds", "codes_named_there": ["013", "014", "029", "031", "040", "042", "051", "052", "055", "056", "057", "058"]},
+   "needs": [{"artifact": "DEF-SCHEM", "basis": "PRACTICE", "ref": "", "note": ""}, {"artifact": "DEF-EBOM", "basis": "PRACTICE", "ref": "", "note": ""}, {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}],
+   "gates": [{"artifact": "DEF-SCHEM", "state": "released", "basis": "PRACTICE", "ref": "", "note": ""}, {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: wiring", "note": ""}],
+   "safety_note": ""
+  },
+  {
+   "id": "F-SW",
+   "name": "Software documentation and loading",
+   "info_codes": ["090", "550", "750", "752"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 5.2.1.9",
+    "schema": "proced",
+    "codes_named_there": ["023", "040", "042", "044", "051", "053", "054", "057", "058", "25Y", "28Y", "2YY", "306", "31Y", "320", "32Y", "33Y", "341", "342", "34Y", "351", "352", "353", "35Y", "36Y", "3YY", "4YY", "5YY", "661", "662", "663", "664", "670", "6YY", "915"],
+    "anchor_note": "The chapter has a paragraph on software data; of the family's codes it names only the unloading one, through the pattern 5YY. The others are in Chap 8.4.1."
+   },
+   "needs": [
+    {"artifact": "DEF-SW", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "APP-COMPL", "state": "approved or accepted", "basis": "PROFILE", "ref": "compliance of software", "note": ""},
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PRACTICE", "ref": "", "note": "Stated by the author. No paragraph of the example profile was read for this family."}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-COMP",
+   "name": "Maintenance of the equipment off the product",
+   "info_codes": ["320", "341", "342", "351", "352", "353", "361", "530", "710", "712", "915"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 5.2.1.9; Chap 5.3.1.4",
+    "schema": "proced",
+    "codes_named_there": [
+     "023",
+     "040",
+     "042",
+     "044",
+     "051",
+     "053",
+     "054",
+     "057",
+     "058",
+     "25Y",
+     "28Y",
+     "2YY",
+     "306",
+     "31Y",
+     "320",
+     "32Y",
+     "33Y",
+     "341",
+     "342",
+     "34Y",
+     "351",
+     "352",
+     "353",
+     "35Y",
+     "36Y",
+     "3YY",
+     "4YY",
+     "5YY",
+     "661",
+     "662",
+     "663",
+     "664",
+     "670",
+     "6YY",
+     "915",
+     "520",
+     "720",
+     "921"
+    ]
+   },
+   "needs": [
+    {"artifact": "SUP-CMP", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-GEOM", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-EBOM", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-LIMITS", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "TST-QUAL", "basis": "PRACTICE", "ref": "", "note": "test values come from qualification"},
+    {"artifact": "TST-ACCEPT", "basis": "PRACTICE", "ref": "", "note": "test before return to service"},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqPersons, productionMaintData", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": "verification on the bench"},
+    {
+     "artifact": "APP-ICA",
+     "state": "approved or accepted",
+     "basis": "PROFILE",
+     "ref": "instructions for continued airworthiness: instructions of required appliances",
+     "note": "Only where the aircraft instructions point to the component data as the place of the instruction."
+    }
+   ],
+   "safety_note": "",
+   "note": "The same information codes as on the product, at item location C (Chap 4.3.8)."
+  },
+  {
+   "id": "F-DISP",
+   "name": "Disposal: making safe, and disposing of the product and its substances",
+   "info_codes": ["990", "992", "997", "998"],
+   "home": "node",
+   "s1000d": {"information_set": "none found", "schema": "proced", "codes_named_there": [], "anchor_note": "Chap 5.2 and 5.3 were searched for the family's codes and name none of them; the codes are in Chap 8.4.1."},
+   "needs": [
+    {"artifact": "SUP-EOL", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-MATPROC", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "SUP-CONS", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "PRACTICE", "ref": "", "note": ""}
+   ],
+   "gates": [{"artifact": "SUP-EOL", "state": "validated on the product", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": ""
+  },
+  {
+   "id": "F-SB",
+   "name": "Service bulletins: changes after entry into service",
+   "info_codes": ["930", "933", "934"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.16", "schema": "sb", "codes_named_there": ["013", "520", "720", "930", "933", "934"]},
+   "needs": [
+    {"artifact": "DEF-GEOM", "basis": "PRACTICE", "ref": "", "note": "the changed definition"},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""},
+    {"artifact": "SUP-PROV", "basis": "PRACTICE", "ref": "", "note": "kits and parts"},
+    {"artifact": "ANA-MTA", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "PRACTICE", "ref": "", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "APP-COMPL", "state": "approved or accepted", "basis": "PROFILE", "ref": "approval of the change", "note": ""},
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-INTRO",
+   "name": "Introduction of an information set or of a publication",
+   "info_codes": ["018"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.3.1.2", "schema": "descript", "codes_named_there": ["018"]},
+   "needs": [
+    {"artifact": "REQ-PUB", "basis": "S1000D", "ref": "Chap 5.3.1.2: purpose, scope and structure of the publication", "note": ""},
+    {"artifact": "REQ-BR", "basis": "S1000D", "ref": "Chap 5.3.1.2: how warnings, cautions, notes and change marks are used; updating and comments", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [{"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: introduction", "note": ""}],
+   "safety_note": "",
+   "note": "The coding rules of the standard place an introduction at the node that heads its information set: 00-00 for the sets of the whole product."
+  },
+  {
+   "id": "F-CID",
+   "name": "Common lists: abbreviations, terms, symbols, and the specifications and documents that apply",
+   "info_codes": ["005", "006", "007", "00V"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.18", "schema": "descript", "codes_named_there": ["005", "006", "007", "00V", "017"]},
+   "needs": [
+    {"artifact": "REQ-TERM", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-GEOM", "basis": "S1000D", "ref": "Chap 3.9.1: engineering drawings as the source of names", "note": ""},
+    {"artifact": "DEF-MATPROC", "basis": "PRACTICE", "ref": "", "note": "for the specifications and documents that the reader must follow"},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [{"artifact": "REQ-TERM", "state": "agreed", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": "",
+   "note": "The standard compiles these lists from the introductions written for each set of information; see Chap 5.2.1.18. The links below name what stands behind both."
+  },
+  {
+   "id": "F-BR",
+   "name": "Business rules of the project",
+   "info_codes": ["022", "024"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 4.10.1; Chap 4.10.2.4",
+    "schema": "brdoc; brex",
+    "codes_named_there": ["022", "024"],
+    "anchor_note": "The standard codes both at 00-00 when they hold for the whole product: the business rules document under 024 (Chap 4.10.1) and the data module that exchanges the rules under 022 (Chap 4.10.2.4). Both can also be written for one system, at the node that heads it."
+   },
+   "needs": [
+    {"artifact": "REQ-BR", "basis": "S1000D", "ref": "Chap 4.10.1: the document that records the business rules; Chap 4.10.2.4: the same rules in the form that is exchanged", "note": ""},
+    {"artifact": "REQ-PUB", "basis": "PRACTICE", "ref": "", "note": "the rules follow from what has to be published"}
+   ],
+   "gates": [{"artifact": "REQ-BR", "state": "agreed", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": "The business rules decide how the publications handle safety, for instance how a procedure is first verified. The family itself carries no safety content."
+  },
+  {
+   "id": "F-FRONT",
+   "name": "Front matter of a publication",
+   "info_codes": ["001", "004", "008", "009", "00A", "00B", "00C", "00D", "00R", "00S", "00T", "00U"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 5.3.1.1; Chap 3.9.4",
+    "schema": "frontmatter; descript",
+    "codes_named_there": ["001", "002", "003", "004", "005", "006", "007", "008", "009", "00A", "00B", "00C", "00D", "00P", "00Q", "00R", "00S", "00T", "00U", "00V", "00W"],
+    "anchor_note": "The chapter gives these codes for the front matter of any publication; the node is the one that heads the publication."
+   },
+   "needs": [
+    {"artifact": "REQ-PUB", "basis": "S1000D", "ref": "Chap 3.9.4: the lists of data modules, of contents and of illustrations repeat what the publication holds", "note": ""},
+    {"artifact": "REQ-BR", "basis": "S1000D", "ref": "BRDP-S1-00460, BRDP-S1-00461: which front matter, and under which codes", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "Chap 3.9.4: technical standard record of the technical changes built in", "note": ""},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "Chap 3.9.4: list of the support equipment that the tasks of the publication require", "note": ""},
+    {"artifact": "SUP-CONS", "basis": "S1000D", "ref": "Chap 3.9.4: list of the supplies that the tasks of the publication require", "note": ""},
+    {"artifact": "SUP-PROV", "basis": "S1000D", "ref": "Chap 3.9.4: list of the spares that the tasks of the publication require", "note": ""}
+   ],
+   "gates": [{"artifact": "DEF-CONFIG", "state": "released", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": "",
+   "note": "The standard says that five kinds of front matter can be created automatically with its front matter schema (Chap 3.9.4) and that some front matter has to be authored (Chap 5.3.1.1). The lists of abbreviations, terms and symbols are in family F-CID. The applicability tables of the same table of the standard are not treated in this issue. Codes 00Y and 00Z, two further lists of the standard's list of codes, are named by neither chapter and stand in no family."
+  },
+  {
+   "id": "F-GENSAFE",
+   "name": "General warnings, cautions and safety data",
+   "info_codes": ["012"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.2.3", "schema": "descript", "codes_named_there": ["012"], "anchor_note": "Named there for the list of warnings, the safety charts and the danger areas of a cross-servicing guide."},
+   "needs": [
+    {"artifact": "ANA-GHAZ", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "PRACTICE", "ref": "", "note": "for the warnings that apply to many tasks"},
+    {"artifact": "SUP-ILLUS", "basis": "PRACTICE", "ref": "", "note": "charts and drawings of the danger areas"},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [{"artifact": "ANA-GHAZ", "state": "issue for approval", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": ""
+  },
+  {
+   "id": "F-GEN",
+   "name": "General data of a node",
+   "info_codes": ["010"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.2.3", "schema": "descript", "codes_named_there": ["010"], "anchor_note": "Named there for the methods of grounding and for the data that helps to fight a fire."},
+   "needs": [{"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}],
+   "gates": [{"artifact": "DEF-CONFIG", "state": "released", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": "",
+   "note": "Code 010 is a general code. What it needs depends on the node, so the common rule holds one need and each plate adds its own."
+  },
+  {
+   "id": "F-LIST",
+   "name": "Lists of support equipment and of consumables for the whole product",
+   "info_codes": ["060", "070"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.2.3", "schema": "descript", "codes_named_there": ["060", "070"]},
+   "needs": [
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "Chap 5.2.2.3: list of the handling equipment", "note": ""},
+    {"artifact": "SUP-CONS", "basis": "S1000D", "ref": "Chap 5.2.2.3: list of the consumables", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [{"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: list of special tools", "note": ""}],
+   "safety_note": ""
+  },
+  {
+   "id": "F-STD",
+   "name": "General maintenance procedures and standard practices",
+   "info_codes": ["913"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 5.2.1.3.1",
+    "schema": "proced",
+    "codes_named_there": ["2YY", "3YY", "5YY"],
+    "anchor_note": "The chapter leaves the information codes of general maintenance procedures to the definitions of the nodes. Code 913 stands in the standard's list of information codes; the chapter does not name it."
+   },
+   "needs": [
+    {"artifact": "DEF-MATPROC", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqPersons, productionMaintData", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "SUP-CONS", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupplies", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: other general procedures", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-SAFE",
+   "name": "Making safe for maintenance and return to service",
+   "info_codes": ["560", "561", "563", "760", "761"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 5.2.1.3.1",
+    "schema": "proced",
+    "codes_named_there": ["2YY", "3YY", "5YY"],
+    "anchor_note": "The chapter names the 5YY side. The codes that bring a system back into use stand in the standard's list of information codes; the chapter does not name them."
+   },
+   "needs": [
+    {"artifact": "DEF-ARCH", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-SCHEM", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "ANA-SAFETY", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqPersons, productionMaintData", "note": ""},
+    {"artifact": "ANA-HAZ", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSafety", "note": ""},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "proced.xsd, preliminaryRqmts/reqSupportEquips", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [
+    {"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""},
+    {"artifact": "APP-ICA", "state": "approved or accepted", "basis": "PROFILE", "ref": "instructions for continued airworthiness: other general procedures", "note": ""}
+   ],
+   "safety_note": ""
+  },
+  {
+   "id": "F-LOAP",
+   "name": "List of applicable publications",
+   "info_codes": ["014"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.20", "schema": "frontmatter; descript", "codes_named_there": ["014", "018"]},
+   "needs": [{"artifact": "REQ-PUB", "basis": "S1000D", "ref": "Chap 5.2.1.20: the publications and documents of the package", "note": ""}, {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}],
+   "gates": [{"artifact": "REQ-PUB", "state": "agreed", "basis": "S1000D", "ref": "Chap 5.2.1.20: the list is agreed with the customer", "note": ""}],
+   "safety_note": ""
+  },
+  {
+   "id": "F-MATSHEET",
+   "name": "Material data sheets",
+   "info_codes": ["074", "077"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.17", "schema": "descript", "codes_named_there": ["013", "014", "016", "018", "019", "074", "077"]},
+   "needs": [
+    {"artifact": "SUP-CONS", "basis": "S1000D", "ref": "Chap 5.2.1.17: one data sheet for each material or product", "note": ""},
+    {"artifact": "SUP-SDS", "basis": "PRACTICE", "ref": "", "note": ""},
+    {"artifact": "DEF-MATPROC", "basis": "S1000D", "ref": "Chap 5.2.1.17: specification references of a data sheet", "note": ""}
+   ],
+   "gates": [{"artifact": "SUP-SDS", "state": "delivered", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": ""
+  },
+  {
+   "id": "F-MATLIST",
+   "name": "Lists and indexes of materials: suppliers, hazardous materials",
+   "info_codes": ["013", "014", "016", "019"],
+   "home": "node",
+   "s1000d": {"information_set": "Chap 5.2.1.17", "schema": "descript", "codes_named_there": ["013", "014", "016", "018", "019", "074", "077"]},
+   "needs": [{"artifact": "SUP-CONS", "basis": "S1000D", "ref": "Chap 5.2.1.17: lists and indexes of the materials", "note": ""}, {"artifact": "SUP-SDS", "basis": "PRACTICE", "ref": "", "note": "for the list of hazardous material"}],
+   "gates": [{"artifact": "SUP-SDS", "state": "delivered", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": ""
+  },
+  {
+   "id": "F-LIFE",
+   "name": "Limitations of worthiness: lives, the usage they assume, the maintenance that safety relies on",
+   "info_codes": ["000"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 3.9.5.1; Chap 8.2.1, Table 4",
+    "schema": "not given in the chapters read",
+    "codes_named_there": ["000"],
+    "anchor_note": "The chapter on the data module code sets the information code to 000 when the node gives the function, and has the title of 04-10 among its examples (Chap 3.9.5.1). No coding rule of the standard names system 04."
+   },
+   "needs": [
+    {"artifact": "APP-AWL", "basis": "PROFILE", "ref": "airworthiness limitations", "note": "the approved limitations that this data states or rests on"},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [{"artifact": "APP-AWL", "state": "approved or accepted", "basis": "PROFILE", "ref": "airworthiness limitations", "note": ""}],
+   "safety_note": "",
+   "note": "Code 000 is also the code of maintenance planning (family F-PLAN), which is published under generic system 05. Here the data stands at its own node. What it draws on differs from node to node, so each plate adds its own sources."
+  },
+  {
+   "id": "F-CHECK",
+   "name": "Maintenance checklists and inspections",
+   "info_codes": ["200", "310", "320", "870"],
+   "home": "05",
+   "s1000d": {
+    "information_set": "Chap 5.2.1.21; Chap 3.9.5.2.14",
+    "schema": "checklist",
+    "codes_named_there": ["018", "200", "310", "320", "870"],
+    "anchor_note": "The chapter codes an introduction and five kinds of data module under system 05: checks and services at 05-10, the check of unpacked equipment at 05-20, preventive maintenance inspections and special inspections at 05-40, 05-50 and 05-60, and the operational checkout at 05-00."
+   },
+   "needs": [
+    {"artifact": "ANA-PM", "basis": "S1000D", "ref": "Chap 5.2.1.21", "note": "the checks rest on the analysis made for the scheduled maintenance programme"},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [{"artifact": "TST-PROC", "state": "report accepted", "basis": "S1000D", "ref": "Chap 3.7 (first verification); dmStatus/qualityAssurance", "note": ""}],
+   "safety_note": "",
+   "note": "Published under generic system 05; for three of the five kinds the data module code carries the system that the data is for. The chapter speaks of checks before, during and after use and of equipment kept ready for its mission. Whether a programme uses this information set is its own decision."
+  },
+  {
+   "id": "F-MALLOC",
+   "name": "Maintenance allocation",
+   "info_codes": ["916"],
+   "home": "node",
+   "s1000d": {
+    "information_set": "Chap 5.2.1.6; Chap 3.9.5.2.5",
+    "schema": "schedul",
+    "codes_named_there": ["916"],
+    "anchor_note": "The standard says that all that is needed to build the allocation is held in the record of the logistics support analysis (Chap 5.2.1.6)."
+   },
+   "needs": [
+    {"artifact": "ANA-MTA", "basis": "S1000D", "ref": "Chap 5.2.1.6", "note": "the record of the logistics support analysis is what the allocation is built from"},
+    {"artifact": "SUP-GSE", "basis": "S1000D", "ref": "Chap 3.9.5.2.5, maintAllocation: list of tools", "note": ""},
+    {"artifact": "DEF-CONFIG", "basis": "S1000D", "ref": "identAndStatusSection/dmStatus/applic", "note": ""}
+   ],
+   "gates": [{"artifact": "ANA-MTA", "state": "issue for approval", "basis": "PRACTICE", "ref": "", "note": ""}],
+   "safety_note": "",
+   "note": "One allocation for the product, at 05-80."
+  }
+ ],
+ "nodes": [
+  {
+   "code": "55-20",
+   "label": "Elevator (structure)",
+   "nature": "structure",
+   "sns": "Chap 8.2.5, Table 40",
+   "scope_note": "In the standard this node is the movable surface hinged on the horizontal stabilizer or canard, taken as a structure: its primary members and skins, its tabs and balance devices, its access covers and fittings.",
+   "families": [
+    {"family": "F-DESC", "where": "A", "info_codes": ["040", "041"]},
+    {"family": "F-DATA", "where": "A", "info_codes": ["030"]},
+    {"family": "F-PARTS", "where": "A", "info_codes": ["941"]},
+    {"family": "F-REMINST", "where": "A", "info_codes": ["520", "540", "711", "720", "740"]},
+    {"family": "F-SERV", "where": "A", "info_codes": ["242", "250", "257", "259"]},
+    {"family": "F-ADJTEST", "where": "A", "info_codes": ["276", "361"]},
+    {"family": "F-INSP", "where": "A", "info_codes": ["281", "283", "311", "353", "355"]},
+    {"family": "F-PLAN", "where": "A", "info_codes": ["000"]},
+    {"family": "F-REPAIR", "where": "A", "info_codes": ["285", "286", "661", "662", "663"]},
+    {"family": "F-STORE", "where": "A", "info_codes": ["170", "812", "850"]},
+    {"family": "F-DISP", "where": "A", "info_codes": ["997"]},
+    {"family": "F-SB", "where": "A", "info_codes": ["930", "933"]}
+   ],
+   "not_applicable": [
+    {"family": "F-FAULT", "why": "Faults of pitch control are isolated at system level, on plate 27-30."},
+    {"family": "F-SW", "why": "A structure holds no software."},
+    {"family": "F-INTRO", "why": "An introduction is written for a set of information or for a publication. The coding rules of the standard place it at the node that heads the set, not here."},
+    {"family": "F-CID", "why": "The common lists are kept once for the product, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Business rules are coded for the whole product at 00-00, or for a system at its node SS-00 (Chap 4.10.1, Chap 4.10.2.4), not at this node."},
+    {"family": "F-FRONT", "why": "Front matter belongs to a publication, at the node that heads it."},
+    {"family": "F-LIST", "why": "The chapter that names these lists writes them for the whole product (Chap 5.2.2.3). At a node the required items stand in each procedure."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once for the product, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once for the product, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-SAFE", "why": "A structure has nothing to deactivate."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [
+    {"family": "F-WIRING", "question": "Does the surface carry wiring of its own (sensors, heating, lighting)? It depends on the design."},
+    {"family": "F-COMP", "question": "Is the removed surface maintained off the product as a component, or only through the structure repair family?"},
+    {"family": "F-GENSAFE", "question": "Does the node need general warnings and cautions of its own (information code 012), besides those inside its procedures?"},
+    {"family": "F-GEN", "question": "Does the node need general data of its own (information code 010)?"},
+    {"family": "F-STD", "question": "Are there general maintenance practices that belong to this node alone (information code 913)?"},
+    {"family": "F-CHECK", "question": "Does the programme use the information set of maintenance checklists and inspections (Chap 5.2.1.21)? If it does, the checks of this system are published under system 05."}
+   ],
+   "adds": [
+    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST", "F-REPAIR"], "basis": "PRACTICE", "ref": "", "why": "Free-play, stiffness and balance limits of a control surface come from the aeroelastic analysis."},
+    {
+     "artifact": "ANA-FDT",
+     "for": ["F-INSP", "F-PLAN", "F-REPAIR"],
+     "basis": "PROFILE",
+     "ref": "fatigue and damage tolerance",
+     "why": "Structural inspections, their thresholds and intervals, and the assessment of repairs come from the fatigue and damage tolerance evaluation."
+    },
+    {"artifact": "ANA-ENV", "for": ["F-INSP", "F-SERV"], "basis": "PRACTICE", "ref": "", "why": "Bonding, lightning protection and corrosion protection set what is inspected and how the surface is protected."},
+    {"artifact": "ANA-MASS", "for": ["F-REPAIR", "F-SERV"], "basis": "PRACTICE", "ref": "", "why": "Repairs and repainting change the mass and the balance of the surface."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "installation of movable surfaces", "why": "Travel, rigging and absence of interference are confirmed on the product; the confirmed values enter the checks."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "proof of strength of control surfaces", "why": "Limit load test of the surface with the attachment of its control: compliance evidence."},
+    {"artifact": "TST-STIFF", "for": [], "basis": "PRACTICE", "ref": "", "why": "Stiffness and vibration tests with which the aeroelastic analysis is correlated."}
+   ],
+   "shared": [
+    {"artifact": "ANA-AEROEL", "with": "27-30", "why": "Actuator stiffness and free play of the control enter the same analysis."},
+    {"artifact": "ANA-AEROEL", "with": "55-10", "why": "The stabilizer and its elevator are analysed together."},
+    {"artifact": "DEF-ICD", "with": "27-30", "why": "Attachment of the actuators and of the control to the surface."},
+    {"artifact": "DEF-ICD", "with": "55-10", "why": "Hinge line and hinge fittings."},
+    {"artifact": "DEF-INST", "with": "27-30", "why": "Rigging the surface is rigging the control."},
+    {"artifact": "DEF-LIMITS", "with": "27-30", "why": "Travels and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "27-30", "why": "Travel and interference are tested on the installed surface with its control."}
+   ],
+   "open": [
+    "Tabs and balance devices are inside this node in the standard. Whether they get plates of their own, below the grain of the standard, is the owner's decision.",
+    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, and leaves the upkeep of their structure to the structure systems (Chap 8.2.5, Table 10). This issue follows that split: function, rigging and tests on plate 27-30; structure, its inspection and repair here. Under which of the two nodes the removal and installation of the surface is published is a business rule of the programme."
+   ]
+  },
+  {
+   "code": "27-30",
+   "label": "Pitch control (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "scope_note": "In the standard this node covers control about the pitch axis: the pilot's controls and tab controls, cables, linkages and boosters, the surfaces themselves, position indication, and the stall warning and recovery devices.",
+   "families": [
+    {"family": "F-DESC", "where": "A", "info_codes": ["040", "042", "043", "044"]},
+    {"family": "F-DATA", "where": "A", "info_codes": ["030", "033"]},
+    {"family": "F-PARTS", "where": "A", "info_codes": ["941"]},
+    {"family": "F-REMINST", "where": "A", "info_codes": ["510", "520", "720", "730"]},
+    {"family": "F-SERV", "where": "A", "info_codes": ["240", "242"]},
+    {"family": "F-ADJTEST", "where": "A", "info_codes": ["271", "276", "320", "340", "343", "345"]},
+    {"family": "F-INSP", "where": "A", "info_codes": ["281", "310", "311"]},
+    {"family": "F-PLAN", "where": "A", "info_codes": ["000"]},
+    {"family": "F-FAULT", "where": "A", "info_codes": ["410", "411", "412", "413", "420", "429", "430"]},
+    {"family": "F-WIRING", "where": "A", "info_codes": ["051", "054", "056", "057"]},
+    {"family": "F-COMP", "where": "C", "info_codes": ["341", "342", "530", "710"]},
+    {"family": "F-STORE", "where": "A", "info_codes": ["812", "850"]},
+    {"family": "F-DISP", "where": "A", "info_codes": ["997"]},
+    {"family": "F-SB", "where": "A", "info_codes": ["930", "933"]}
+   ],
+   "not_applicable": [
+    {"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the surface is repaired on plate 55-20."},
+    {"family": "F-INTRO", "why": "An introduction is written for a set of information or for a publication. The coding rules of the standard place it at the node that heads the set, not here."},
+    {"family": "F-CID", "why": "The common lists are kept once for the product, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Business rules are coded for the whole product at 00-00, or for a system at its node SS-00 (Chap 4.10.1, Chap 4.10.2.4), not at this node."},
+    {"family": "F-FRONT", "why": "Front matter belongs to a publication, at the node that heads it."},
+    {"family": "F-LIST", "why": "The chapter that names these lists writes them for the whole product (Chap 5.2.2.3). At a node the required items stand in each procedure."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once for the product, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once for the product, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [
+    {"family": "F-SW", "question": "Does the system hold loadable software or data? It does where control is computed; the standard's definition also covers mechanical controls."},
+    {"family": "F-GENSAFE", "question": "Does the node need general warnings and cautions of its own (information code 012), besides those inside its procedures?"},
+    {"family": "F-GEN", "question": "Does the node need general data of its own (information code 010)?"},
+    {"family": "F-STD", "question": "Are there general maintenance practices that belong to this node alone (information code 913)?"},
+    {"family": "F-SAFE", "question": "Does maintenance of this node need a deactivation and a reactivation procedure of its own (560, 760), or do the procedures of the product at 00-20 cover it?"},
+    {"family": "F-CHECK", "question": "Does the programme use the information set of maintenance checklists and inspections (Chap 5.2.1.21)? If it does, the checks of this system are published under system 05."}
+   ],
+   "adds": [
+    {"artifact": "ANA-SAFETY", "for": ["F-PLAN", "F-INSP"], "basis": "PROFILE", "ref": "system safety", "why": "Failure conditions of pitch control set the maintenance requirements that keep hidden failures from accumulating."},
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Control authority, forces and actuator sizing give the travels and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Free-play limits of the control come from the aeroelastic analysis made with the surface."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Handling and control are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "ANA-AEROEL", "with": "55-20", "why": "Actuator stiffness and free play of the control enter the same analysis."},
+    {"artifact": "DEF-ICD", "with": "55-20", "why": "Attachment of the actuators and of the control to the surface."},
+    {"artifact": "DEF-INST", "with": "55-20", "why": "Rigging the surface is rigging the control."},
+    {"artifact": "DEF-LIMITS", "with": "55-20", "why": "Travels and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "55-20", "why": "Travel and interference are tested on the installed surface with its control."},
+    {"artifact": "DEF-ICD", "with": "27-40", "why": "Pitch control and trim of the horizontal stabilizer act on the same axis."}
+   ],
+   "open": [
+    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, but not the upkeep of their structure (Chap 8.2.5, Table 10). This issue keeps the structure on plate 55-20 and the function here.",
+    "Stall warning and recovery devices are inside this node in the standard; the plate does not yet treat them apart.",
+    "Interfaces with the power supply and auto flight nodes are not drawn yet."
+   ]
+  },
+  {
+   "code": "32-40",
+   "label": "Wheels and brakes (equipment)",
+   "nature": "equipment",
+   "sns": "Chap 8.2.5, Table 15",
+   "scope_note": "In the standard this node covers what lets the vehicle roll and stop on the ground and stops the wheels after retraction; its list names bearings, tyres, valves, anti-skid devices, pressure indication and plumbing.",
+   "families": [
+    {"family": "F-DESC", "where": "A", "info_codes": ["040", "041", "042"]},
+    {"family": "F-DATA", "where": "A", "info_codes": ["030"]},
+    {"family": "F-PARTS", "where": "A", "info_codes": ["941"]},
+    {"family": "F-REMINST", "where": "A", "info_codes": ["520", "711", "720"]},
+    {"family": "F-SERV", "where": "A", "info_codes": ["214", "242"]},
+    {"family": "F-ADJTEST", "where": "A", "info_codes": ["340", "361", "362", "364"]},
+    {"family": "F-INSP", "where": "A", "info_codes": ["281", "310", "311", "353"]},
+    {"family": "F-PLAN", "where": "A", "info_codes": ["000"]},
+    {"family": "F-FAULT", "where": "A", "info_codes": ["410", "420"]},
+    {"family": "F-COMP", "where": "C", "info_codes": ["341", "353", "361", "530", "710", "712"]},
+    {"family": "F-STORE", "where": "A", "info_codes": ["812", "850", "890"]},
+    {"family": "F-DISP", "where": "A", "info_codes": ["997"]},
+    {"family": "F-SB", "where": "A", "info_codes": ["930", "933"]}
+   ],
+   "not_applicable": [
+    {"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; wheels and brakes are repaired off the product, in the component family."},
+    {"family": "F-INTRO", "why": "An introduction is written for a set of information or for a publication. The coding rules of the standard place it at the node that heads the set, not here."},
+    {"family": "F-CID", "why": "The common lists are kept once for the product, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Business rules are coded for the whole product at 00-00, or for a system at its node SS-00 (Chap 4.10.1, Chap 4.10.2.4), not at this node."},
+    {"family": "F-FRONT", "why": "Front matter belongs to a publication, at the node that heads it."},
+    {"family": "F-LIST", "why": "The chapter that names these lists writes them for the whole product (Chap 5.2.2.3). At a node the required items stand in each procedure."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once for the product, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once for the product, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [
+    {"family": "F-WIRING", "question": "Sensors on wheels and brakes have wiring. Is it drawn under this node or under the system that uses the signal?"},
+    {"family": "F-SW", "question": "Anti-skid devices are inside this node in the standard. Does their control software belong to this node or to a computing node? It depends on the architecture."},
+    {"family": "F-GENSAFE", "question": "Does the node need general warnings and cautions of its own (information code 012), besides those inside its procedures?"},
+    {"family": "F-GEN", "question": "Does the node need general data of its own (information code 010)?"},
+    {"family": "F-STD", "question": "Are there general maintenance practices that belong to this node alone (information code 913)?"},
+    {"family": "F-SAFE", "question": "Does maintenance of this node need a deactivation and a reactivation procedure of its own (560, 760), or do the procedures of the product at 00-20 cover it?"},
+    {"family": "F-CHECK", "question": "Does the programme use the information set of maintenance checklists and inspections (Chap 5.2.1.21)? If it does, the checks of this system are published under system 05."}
+   ],
+   "adds": [
+    {
+     "artifact": "APP-EQUIP",
+     "for": ["F-COMP", "F-DATA"],
+     "basis": "PROFILE",
+     "ref": "equipment authorisation of wheels and brakes",
+     "why": "Wheels and wheel-and-brake assemblies are authorised against a minimum performance standard. That authorisation is not an approval to install."
+    },
+    {"artifact": "TST-QUAL", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Qualification tests give the energy, wear and overload limits."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "The equipment manufacturer's parts and descriptive data are a source of the publications on the product."},
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Braking energy and stopping performance give the limits."},
+    {"artifact": "ANA-SAFETY", "for": ["F-PLAN"], "basis": "PROFILE", "ref": "brakes and braking systems; system safety", "why": "Failure conditions of braking set any mandatory maintenance task."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Function and leak tightness are confirmed on the product; the confirmed values enter the checks."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Braking performance is shown in flight test: compliance evidence."}
+   ],
+   "shared": [{"artifact": "DEF-ICD", "with": "32-10", "why": "Axle and brake attachment of the main gear."}, {"artifact": "DEF-ICD", "with": "32-20", "why": "Axle of the nose gear."}],
+   "open": ["Tyres, wheels and brakes are three kinds of equipment inside one node of the standard. Whether each gets a plate of its own, below the grain of the standard, is the owner's decision."]
+  },
+  {
+   "code": "00-00",
+   "label": "Product description (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 3",
+   "scope_note": "In the standard this node holds the general description of the whole product and of its systems: what kind of product it is, what it is used for, how it is arranged and what its main features are.",
+   "families": [
+    {"family": "F-DESC", "where": "A", "info_codes": ["040"]},
+    {"family": "F-INTRO", "where": "A", "info_codes": ["018"]},
+    {"family": "F-CID", "where": "D", "info_codes": ["005", "006", "007", "00V"]},
+    {"family": "F-BR", "where": "D", "info_codes": ["022", "024"]},
+    {"family": "F-GENSAFE", "where": "A", "info_codes": ["012"]},
+    {"family": "F-GEN", "where": "A", "info_codes": ["010"]},
+    {"family": "F-LIST", "where": "A", "info_codes": ["060", "070"]}
+   ],
+   "not_applicable": [
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [
+    {"family": "F-DATA", "question": "Are the leading particulars of the product given here (information code 030), or under the systems for dimensions and for weighing?"},
+    {"family": "F-DISP", "question": "Where is the disposal of the whole product published (information code 997): at this node, or elsewhere?"},
+    {"family": "F-FRONT", "question": "Which front matter do the publications of the whole product carry, and under which codes? These are business rules BRDP-S1-00460 and BRDP-S1-00461."}
+   ],
+   "adds": [
+    {
+     "artifact": "SUP-CONS",
+     "for": ["F-GEN"],
+     "basis": "S1000D",
+     "ref": "Chap 5.2.2.3: the data that helps to fight a fire shows where the combustible materials are",
+     "why": "The fire-fighting data names the combustible fluids and materials that the product carries."
+    },
+    {
+     "artifact": "SUP-ILLUS",
+     "for": ["F-GEN"],
+     "basis": "S1000D",
+     "ref": "Chap 5.2.2.3: the data that helps to fight a fire shows where the combustible materials are",
+     "why": "The fire-fighting data is a set of drawings that show where those fluids and materials are."
+    },
+    {"artifact": "ANA-GHAZ", "for": ["F-GEN"], "basis": "PRACTICE", "ref": "", "why": "Rescue and fire-fighting data rest on the same hazard areas as the general warnings."}
+   ],
+   "shared": [],
+   "open": [
+    "Information codes 010, 012, 060 and 070 are named at this node only by the chapter on cross servicing (Chap 5.2.2.3). That chapter says that it takes in a NATO standardization agreement on cross servicing (STANAG 3430). Whether the programme writes that information set, or publishes the same content elsewhere, is the owner's decision. Code 040 is named there too; the definition of the node gives the description without it.",
+    "The item location of the common lists is left open by the standard, which writes a placeholder (Chap 5.2.1.18, Chap 4.3.8). The chapter on cross servicing writes the value of the installed product for the same lists (Chap 5.2.2.3). This plate proposes the value for information that holds in every location, which the standard prescribes for the business rules.",
+    "The standard recommends node 00-00 for a repository of common information that serves the whole product (Chap 4.13.1), and an example of it puts an applicability table there. Whether the project uses repositories (sixteen information codes: 00E to 00N, 00X, 0A1, 0A2, 0A4 to 0A7) and applicability tables (four: 00P, 00Q, 00W, 0A3) is a business rule. This plate does not treat them yet.",
+    "For fire-fighting the chapter on cross servicing uses the general code 010. The list of information codes also has 989. Which one the programme uses is not decided here.",
+    "Information codes 020, 021, 023, 025 and 026 are general codes whose node the chapters read do not give.",
+    "Whether the business rules are recorded in one document or in several is BRDP-S1-00564 (Chap 4.10.1)."
+   ]
+  },
+  {
+   "code": "00-10",
+   "label": "General maintenance (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 3",
+   "scope_note": "In the standard this node holds the instructions on the condition in which the product is maintained and on its electrical grounding.",
+   "families": [{"family": "F-GEN", "where": "A", "info_codes": ["010"]}, {"family": "F-STD", "where": "A", "info_codes": ["913"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "No information set is headed by this node in the chapters read."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [
+    {"artifact": "DEF-SCHEM", "for": ["F-GEN"], "basis": "PRACTICE", "ref": "", "why": "Grounding points and bonding paths are part of the electrical definition."},
+    {"artifact": "ANA-ENV", "for": ["F-GEN"], "basis": "PRACTICE", "ref": "", "why": "The protection against static electricity sets how the product is grounded."}
+   ],
+   "shared": [],
+   "open": [
+    "The chapter on cross servicing names 010 at this node for the methods of grounding (Chap 5.2.2.3).",
+    "The chapter on maintenance procedures counts system 00 among the systems of general maintenance procedures and leaves their information codes to the definition of each node (Chap 5.2.1.3.1). Code 913 is this plate's proposal.",
+    "The standard's examples for information code 000 name the title of this node (Chap 3.9.5.1). The plate does not carry that code; whether it should is not decided."
+   ]
+  },
+  {
+   "code": "00-20",
+   "label": "Product safety (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 3",
+   "scope_note": "In the standard this node holds the instructions that make the product safe before maintenance and that bring it back into service afterwards, where they are peculiar to the product.",
+   "families": [{"family": "F-SAFE", "where": "A", "info_codes": ["560", "561", "760", "761"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "No information set is headed by this node in the chapters read."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GEN", "why": "The chapters read ask general data of this system at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [{"family": "F-GENSAFE", "question": "Do the general warnings of the product stand here, by the definition of the node, or at 00-00, where the chapter on cross servicing puts them?"}],
+   "adds": [{"artifact": "ANA-GHAZ", "for": ["F-SAFE"], "basis": "PRACTICE", "ref": "", "why": "The hazard areas of the product say what has to be made safe before work starts."}],
+   "shared": [],
+   "open": [
+    "The standard defines the node and names no information code for it. Codes 560, 561, 760 and 761 are this plate's proposal: deactivate and de-energize before maintenance, reactivate and energize after it. Codes 563 and 913 are other candidates.",
+    "The standard's examples for information code 000 name the title of this node (Chap 3.9.5.1). The plate does not carry that code; whether it should is not decided."
+   ]
+  },
+  {
+   "code": "00-30",
+   "label": "Safety and protective devices (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 3",
+   "scope_note": "In the standard this node holds the use of safety pins, locks, struts and similar devices, and the fitting and removal of protective covers and blanks.",
+   "families": [{"family": "F-REMINST", "where": "A", "info_codes": ["520", "720"]}],
+   "not_applicable": [
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "No information set is headed by this node in the chapters read."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read ask general data of this system at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [{"family": "F-DESC", "question": "Is the use of the safety devices described at this node (information code 040), or only inside the procedures?"}],
+   "adds": [],
+   "shared": [],
+   "open": [
+    "The chapter on cross servicing names 520 and 720 at this node, for gust locks and for safety devices and protective covers (Chap 5.2.2.3).",
+    "The standard's examples for information code 000 name the title of this node (Chap 3.9.5.1). The plate does not carry that code; whether it should is not decided."
+   ]
+  },
+  {
+   "code": "00-40",
+   "label": "Technical publication (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 3",
+   "scope_note": "In the standard this node holds information about the technical publications that support the product: the lists of applicable publications, a guide to them, how they are coded and how they are handled and updated.",
+   "families": [{"family": "F-INTRO", "where": "A", "info_codes": ["018"]}, {"family": "F-LOAP", "where": "A", "info_codes": ["014"]}],
+   "not_applicable": [
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read ask general data of this system at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [
+    {"family": "F-DESC", "question": "Is the guide to the publications a description coded at this node (information code 040), or a part of the introduction?"},
+    {"family": "F-FRONT", "question": "The information set of the list includes front matter (Chap 5.2.1.20). Which front matter, and under which codes, are business rules BRDP-S1-00460 and BRDP-S1-00461."}
+   ],
+   "adds": [],
+   "shared": [],
+   "open": [
+    "The standard lets the list be a publication module or several data modules, in one schema or another, as one list or several, with or without the publications not yet issued: BRDP-S1-00445, BRDP-S1-00446, BRDP-S1-00447, BRDP-S1-00448.",
+    "By its definition the node also holds a guide to the publications, their coding and their handling. The chapters read give no information code for these.",
+    "Nodes 00-41 (publications) and 00-42 (information sets) have no plate in this issue: the chapters read give them a definition and no information code."
+   ]
+  },
+  {
+   "code": "00-50",
+   "label": "Material data (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 3",
+   "scope_note": "In the standard this node holds the data on every material and product that is used to maintain the product as a whole and each of its systems.",
+   "families": [{"family": "F-INTRO", "where": "A", "info_codes": ["018"]}, {"family": "F-MATSHEET", "where": "C", "info_codes": ["074", "077"]}, {"family": "F-MATLIST", "where": "A", "info_codes": ["013", "014", "016", "019"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read ask general data of this system at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [],
+   "shared": [],
+   "open": [
+    "The chapter fixes the third element of the node code of a data sheet: 00 for the whole product, 20 for the product without its engine, 70 for the engine (Chap 5.2.1.17).",
+    "The chapter codes the data sheets with the item location of the bench and the lists with that of the product (Chap 5.2.1.17).",
+    "Code 015, the list of special materials, is not named by the chapter. Whether it stands here is not decided."
+   ]
+  },
+  {
+   "code": "04-00",
+   "label": "General (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 4",
+   "scope_note": "The standard gives this node a title and no definition. It describes the system as a whole as guidance for working out the lives of critical items, with the operating parameters that the working out uses.",
+   "families": [],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The data of this system is published under the code of its function (family F-LIFE)."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05. The tasks that follow from this system are planned there."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "No information set is headed by this node in the chapters read."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [{"family": "F-LIFE", "question": "Does the programme publish here a general part of the limitations (which kinds there are, who approved them, how they are changed), or nothing?"}],
+   "adds": [],
+   "shared": [],
+   "open": ["No coding rule of the standard names this node, and its table gives it no definition. Until the owner decides what stands here, the plate links no artifact."]
+  },
+  {
+   "code": "04-10",
+   "label": "Fatigue index calculations (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 4",
+   "scope_note": "In the standard this node holds how the fatigue index and the fatigue lives of the structure are worked out from the readings of fatigue meters: the steps and the formulae.",
+   "families": [{"family": "F-LIFE", "where": "A", "info_codes": ["000"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The data of this system is published under the code of its function (family F-LIFE)."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05. The tasks that follow from this system are planned there."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "No information set is headed by this node in the chapters read."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [
+    {"artifact": "ANA-LIFE", "for": ["F-LIFE"], "basis": "PRACTICE", "ref": "", "why": "The steps and formulae published here are this method."},
+    {"artifact": "ANA-FDT", "for": ["F-LIFE"], "basis": "PRACTICE", "ref": "", "why": "The lives and the rates of damage that the formulae use come out of this evaluation."}
+   ],
+   "shared": [],
+   "open": [
+    "The definition of the node speaks of fatigue meter readings. Whether the programme follows fatigue life from recorded usage at all is the owner's decision; without it this node stays empty.",
+    "The method presupposes that the product records its usage. The node that holds the recorder was not studied.",
+    "The fatigue evaluation named here is the one made at the nodes of the structure. This issue does not record with which of them it is shared.",
+    "The item location and the schema of this data module are not given in the chapters read. This plate proposes the item location of the installed product, which the rules for maintenance planning write (Chap 5.2.1.6)."
+   ]
+  },
+  {
+   "code": "04-20",
+   "label": "Operating spectrums (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 4",
+   "scope_note": "In the standard this node holds the usage that is assumed when the safe fatigue lives are worked out. The standard gives data from the report of the maintenance review board as an example.",
+   "families": [{"family": "F-LIFE", "where": "A", "info_codes": ["000"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The data of this system is published under the code of its function (family F-LIFE)."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05. The tasks that follow from this system are planned there."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "No information set is headed by this node in the chapters read."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [
+    {"artifact": "REQ-USAGE", "for": ["F-LIFE"], "basis": "PRACTICE", "ref": "", "why": "The assumed usage is what this node publishes."},
+    {"artifact": "ANA-LOADS", "for": ["F-LIFE"], "basis": "PRACTICE", "ref": "", "why": "The spectrum of loads that follows from the assumed usage comes out of this analysis."},
+    {"artifact": "APP-SMR", "for": ["F-LIFE"], "basis": "S1000D", "ref": "Chap 8.2.1, Table 4", "why": "The standard gives data from the report of the maintenance review board as an example of what stands here."}
+   ],
+   "shared": [],
+   "open": [
+    "Which of the two the programme publishes here, the usage assumed for the lives or the data of the maintenance review board, is not decided.",
+    "The item location and the schema of this data module are not given in the chapters read. This plate proposes the item location of the installed product, which the rules for maintenance planning write (Chap 5.2.1.6)."
+   ]
+  },
+  {
+   "code": "04-30",
+   "label": "Certification Maintenance Requirements (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 4",
+   "scope_note": "In the standard this node holds the maintenance that is assumed in order to reach the safety objectives, as the regulation of the authority asks. The node is new in Issue 6.",
+   "families": [{"family": "F-LIFE", "where": "A", "info_codes": ["000"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The data of this system is published under the code of its function (family F-LIFE)."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "Inspections are written at the nodes of the hardware and planned under system 05."},
+    {"family": "F-PLAN", "why": "Maintenance planning is published under generic system 05. The tasks that follow from this system are planned there."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "No information set is headed by this node in the chapters read."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-CHECK", "why": "Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [
+    {"artifact": "ANA-SAFETY", "for": ["F-LIFE"], "basis": "S1000D", "ref": "Chap 3.9.5.2.5", "why": "The standard says that these requirements come out of the safety analysis made for certification."},
+    {
+     "artifact": "ANA-PM",
+     "for": ["F-LIFE"],
+     "basis": "PROFILE",
+     "ref": "certification maintenance requirements: coordination with the scheduled tasks",
+     "why": "The candidates are set beside the scheduled tasks that this analysis selects, so that a task already selected can cover a candidate."
+    }
+   ],
+   "shared": [],
+   "open": [
+    "A task that carries such a requirement is scheduled under system 05, where the schema for maintenance planning can name the source of a task and how critical it is (Chap 3.9.5.2.5). What this node holds beside those tasks, the list itself or only what it assumes, is not said in the chapters read.",
+    "The standard's example of a source names star categories of these requirements (Chap 3.9.5.2.5). Whether the certification basis of the programme still uses them was not settled by the reading of the profile.",
+    "The item location and the schema of this data module are not given in the chapters read. This plate proposes the item location of the installed product, which the rules for maintenance planning write (Chap 5.2.1.6)."
+   ]
+  },
+  {
+   "code": "05-00",
+   "label": "General (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 5",
+   "scope_note": "The standard gives this node a title and no definition. Two information sets put their introduction here, and one of them its operational checkouts.",
+   "families": [{"family": "F-INTRO", "where": "A", "info_codes": ["018"]}, {"family": "F-CHECK", "where": "A", "info_codes": ["320"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "The inspections themselves are written at the nodes of the hardware. This system holds their planning."},
+    {"family": "F-PLAN", "why": "The planning data of this system stands at its nodes -10, -20, -40, -50 and -60 (Chap 5.2.1.6)."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [
+    {
+     "family": "F-FRONT",
+     "question": "Does the programme issue the planning data as a publication of its own? Its front matter would then take the first two elements of the SNS that the information set fixes (Chap 5.3.1.1). The planning chapter fixes several; that the front matter takes this one, where the introduction stands, is a reading of this atlas."
+    }
+   ],
+   "adds": [{"artifact": "REQ-TERM", "for": ["F-INTRO"], "basis": "S1000D", "ref": "Chap 5.2.1.6", "why": "The introduction to the planning data must define its terms: conditions, kinds of damage, types of inspection."}],
+   "shared": [],
+   "open": [
+    "The introduction points to the zoning of the product, which for air vehicles the standard keeps at 06-30. The type that holds the zoning is not in the atlas yet.",
+    "Each of the two information sets puts its introduction here under code 018. The standard tells the two apart by the variant of the information code (Chap 5.2.1.6; Chap 5.2.1.21).",
+    "The chapter on checklists gives one pattern and another example for the operational checkout: the pattern has 05-00, the example 05-20. This plate follows the pattern.",
+    "Whether the programme uses the information set of maintenance checklists and inspections is not decided (Chap 5.2.1.21)."
+   ]
+  },
+  {
+   "code": "05-10",
+   "label": "Time limits (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 5",
+   "scope_note": "In the standard this node holds the time limits that the maker recommends for maintaining and overhauling the product, its systems and their parts, and the lives of parts.",
+   "families": [{"family": "F-PLAN", "where": "A", "info_codes": ["000"]}, {"family": "F-CHECK", "where": "A", "info_codes": ["200"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "The inspections themselves are written at the nodes of the hardware. This system holds their planning."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "The introduction to the planning data stands at 05-00 (Chap 5.2.1.6)."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [
+    {"artifact": "ANA-FDT", "for": ["F-PLAN"], "basis": "PRACTICE", "ref": "", "why": "The lives of structural parts and the thresholds of structural inspections come out of this evaluation."},
+    {"artifact": "SUP-CMP", "for": ["F-PLAN"], "basis": "PRACTICE", "ref": "", "why": "The time limits of equipment come from its maker."}
+   ],
+   "shared": [],
+   "open": [
+    "The data module code carries the system that the limits belong to, or 00 for the product as a whole (Chap 5.2.1.6). The plates of the hardware say that their planning is published under system 05; this is where the time limits of each of them stand.",
+    "The list of information codes has a code of its own for time limits, 0B1. No chapter uses it; the planning chapter codes time limits with 000.",
+    "Whether the programme uses the information set of maintenance checklists and inspections is not decided (Chap 5.2.1.21)."
+   ]
+  },
+  {
+   "code": "05-20",
+   "label": "Scheduled maintenance checks lists (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 5",
+   "scope_note": "In the standard this node lists the checks and inspections that the maker recommends, scheduled and unscheduled, operating tests among them; the list has to take in the checks of 05-40, 05-50 and 05-60. The planning chapter puts the lists of tasks here, system by system.",
+   "families": [{"family": "F-PLAN", "where": "A", "info_codes": ["000"]}, {"family": "F-CHECK", "where": "A", "info_codes": ["870"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "The inspections themselves are written at the nodes of the hardware. This system holds their planning."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "The introduction to the planning data stands at 05-00 (Chap 5.2.1.6)."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [
+    {
+     "artifact": "ANA-ENV",
+     "for": ["F-PLAN"],
+     "basis": "PROFILE",
+     "ref": "scheduled maintenance requirements: zonal inspections, wiring, lightning and radiated fields",
+     "why": "The lists hold zonal inspections and the tasks that keep the protection of wiring and against lightning and radiated fields; these rest on this analysis."
+    }
+   ],
+   "shared": [],
+   "open": [
+    "The list of information codes has three codes for lists of tasks: 0B2 for systems, 0B3 for structure, 0B4 for zones. No chapter uses them; the planning chapter codes the lists with 000.",
+    "The rule of the chapter on checklists puts the check of unpacked equipment at this node, with code 870.",
+    "Whether the programme uses the information set of maintenance checklists and inspections is not decided (Chap 5.2.1.21)."
+   ]
+  },
+  {
+   "code": "05-40",
+   "label": "Scheduled maintenance checks (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 5",
+   "scope_note": "In the standard this node holds the checks that the time limits of 05-10 call for, in more detail than the job forms of the user, with references to the procedures. The planning chapter puts one data module for each scheduled check here.",
+   "families": [{"family": "F-PLAN", "where": "A", "info_codes": ["000"]}, {"family": "F-CHECK", "where": "A", "info_codes": ["310"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "The inspections themselves are written at the nodes of the hardware. This system holds their planning."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "The introduction to the planning data stands at 05-00 (Chap 5.2.1.6)."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [],
+   "shared": [],
+   "open": [
+    "The pairs of this plate rest on coding rules whose pattern leaves the node open and whose text names it (Chap 5.2.1.6 for code 000; Chap 5.2.1.21 for code 310). They are a reading of those rules, not a pair that a pattern gives.",
+    "How tasks are put into groups inside a check, and which types of inspection the project names, are decision points of the standard (BRDP-S1-00198, BRDP-S1-00197).",
+    "Whether the programme uses the information set of maintenance checklists and inspections is not decided (Chap 5.2.1.21)."
+   ]
+  },
+  {
+   "code": "05-50",
+   "label": "Unscheduled maintenance checks (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 5",
+   "scope_note": "In the standard this node holds the checks that special or unusual conditions call for, outside the time limits. The planning chapter gives the inspection after a hard landing as an example.",
+   "families": [{"family": "F-PLAN", "where": "A", "info_codes": ["000"]}, {"family": "F-CHECK", "where": "A", "info_codes": ["310"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "The inspections themselves are written at the nodes of the hardware. This system holds their planning."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "The introduction to the planning data stands at 05-00 (Chap 5.2.1.6)."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [
+    {"artifact": "ANA-LOADS", "for": ["F-PLAN"], "basis": "PRACTICE", "ref": "", "why": "What an event outside normal use can have loaded, and so what is to be inspected after it, comes out of this analysis."},
+    {"artifact": "ANA-ENV", "for": ["F-PLAN"], "basis": "PRACTICE", "ref": "", "why": "The inspections after a lightning strike rest on this analysis."}
+   ],
+   "shared": [],
+   "open": [
+    "The pairs of this plate rest on coding rules whose pattern leaves the node open and whose text names it (Chap 5.2.1.6 for code 000; Chap 5.2.1.21 for code 310). They are a reading of those rules, not a pair that a pattern gives.",
+    "Which events call for a check is a list that the programme has to fix. The values that tell a normal event from one that calls for a check are operating limits, which the atlas has not studied.",
+    "The list of information codes has a code of its own for the unscheduled check, 0B5. No chapter uses it.",
+    "Whether the programme uses the information set of maintenance checklists and inspections is not decided (Chap 5.2.1.21)."
+   ]
+  },
+  {
+   "code": "05-60",
+   "label": "Acceptance and functional check usage (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 5",
+   "scope_note": "In the standard this node holds the functional checks that show the product fit for use after delivery or after maintenance. The planning chapter puts the acceptance checks and the functional check flight here, and says that these data modules only point to the description of the check.",
+   "families": [{"family": "F-PLAN", "where": "A", "info_codes": ["000"]}, {"family": "F-CHECK", "where": "A", "info_codes": ["310"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "The inspections themselves are written at the nodes of the hardware. This system holds their planning."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "The introduction to the planning data stands at 05-00 (Chap 5.2.1.6)."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-MALLOC", "why": "The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6)."}
+   ],
+   "undecided": [],
+   "adds": [
+    {"artifact": "TST-GROUND", "for": ["F-PLAN"], "basis": "PRACTICE", "ref": "", "why": "What a functional check on the ground has to show after maintenance is taken from these tests."},
+    {"artifact": "TST-FLIGHT", "for": ["F-PLAN"], "basis": "PRACTICE", "ref": "", "why": "What a check flight has to show is taken from these tests."}
+   ],
+   "shared": [],
+   "open": [
+    "The pairs of this plate rest on coding rules whose pattern leaves the node open and whose text names it (Chap 5.2.1.6 for code 000; Chap 5.2.1.21 for code 310). They are a reading of those rules, not a pair that a pattern gives.",
+    "Where the description of a check flight stands was not studied. Crew information is generic system 15.",
+    "Whether the programme uses the information set of maintenance checklists and inspections is not decided (Chap 5.2.1.21)."
+   ]
+  },
+  {
+   "code": "05-80",
+   "label": "Maintenance allocation (product)",
+   "nature": "product",
+   "sns": "Chap 8.2.1, Table 5",
+   "scope_note": "In the standard this node holds who has the authority and the responsibility for each maintenance function on the product, with the levels of maintenance, the tools and remarks.",
+   "families": [{"family": "F-MALLOC", "where": "A", "info_codes": ["916"]}],
+   "not_applicable": [
+    {"family": "F-DESC", "why": "No description is asked of this node. The product is described at 00-00."},
+    {"family": "F-DATA", "why": "The node holds no limits or settings of its own."},
+    {"family": "F-PARTS", "why": "The node has no parts of its own. Parts are listed at the nodes of the hardware."},
+    {"family": "F-REMINST", "why": "Nothing is removed or installed at this node."},
+    {"family": "F-SERV", "why": "Servicing of the product is the subject of system 12."},
+    {"family": "F-ADJTEST", "why": "No adjustment or test belongs to this node."},
+    {"family": "F-INSP", "why": "The inspections themselves are written at the nodes of the hardware. This system holds their planning."},
+    {"family": "F-PLAN", "why": "The planning data of this system stands at its nodes -10, -20, -40, -50 and -60 (Chap 5.2.1.6)."},
+    {"family": "F-FAULT", "why": "Faults are isolated at the nodes of the systems."},
+    {"family": "F-REPAIR", "why": "Repairs are written at the nodes of the structure."},
+    {"family": "F-STORE", "why": "Storage of the product is the subject of system 10."},
+    {"family": "F-WIRING", "why": "Wiring data is kept under its own system."},
+    {"family": "F-SW", "why": "The node holds no software."},
+    {"family": "F-COMP", "why": "The node is no equipment."},
+    {"family": "F-DISP", "why": "Disposal is no subject of this node."},
+    {"family": "F-SB", "why": "A service bulletin is coded at the node that it changes."},
+    {"family": "F-INTRO", "why": "The introduction to the planning data stands at 05-00 (Chap 5.2.1.6)."},
+    {"family": "F-CID", "why": "The common lists are kept once, at 00-00 (Chap 5.2.1.18)."},
+    {"family": "F-BR", "why": "Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4)."},
+    {"family": "F-FRONT", "why": "No publication is headed by this node in the chapters read."},
+    {"family": "F-GENSAFE", "why": "The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3)."},
+    {"family": "F-GEN", "why": "The chapters read name general data at 00-00 and at 00-10 only."},
+    {"family": "F-LIST", "why": "The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3)."},
+    {"family": "F-STD", "why": "General maintenance procedures of the product belong to 00-10."},
+    {"family": "F-SAFE", "why": "Making the product safe is the subject of 00-20."},
+    {"family": "F-LOAP", "why": "The list of applicable publications is kept at 00-40 (Chap 5.2.1.20)."},
+    {"family": "F-MATSHEET", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-MATLIST", "why": "Material data is kept once, at 00-50 (Chap 5.2.1.17)."},
+    {"family": "F-LIFE", "why": "Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4)."},
+    {"family": "F-CHECK", "why": "No rule of the chapter on checklists names this node (Chap 5.2.1.21)."}
+   ],
+   "undecided": [],
+   "adds": [],
+   "shared": [],
+   "open": ["Whether the programme publishes a maintenance allocation is the owner's decision."]
+  }
+ ],
+ "profiles": [
+  {
+   "id": "CS-25",
+   "name": "Large aeroplanes, EASA",
+   "scope": "An example profile. The certification basis is a parameter of the programme.",
+   "editions": [
+    "CS-25: Easy Access Rules for Large Aeroplanes (CS-25), online publication of EASA, revision of January 2023, read 2026-12-27. Each paragraph there carries its own ED Decision (Appendix H: H25.1 2017/015/R, H25.3 2003/2/RM, H25.4 2020/024/R, H25.5 2009/017/R). EASA lists CS-25 Amendment 28 (19 December 2023) as the latest; whether the paragraphs below changed with it was not checked.",
+    "Part 21: Annex I to Regulation (EU) No 748/2012, read 2026-12-27 through EASA's AMC and GM (ED Decision 2021/007/R), EUR-Lex (Delegated Regulations (EU) 2021/699 and 2022/201), EASA's Easy Access Rules online and an EASA page of questions and answers.",
+    "CS-ETSO: ETSO-C135a as published by EASA (ED Decision 2010/010/R).",
+    "CS-25 Amendment 20: EASA's change information for that amendment, read 2026-12-28 for CS 25.1309(e), Appendix H H25.4(a)(5) and AMC 25-19. The document shows the amended text with its deletions struck through, and the page-reading tool does not show the strike-through. The consolidated text of AMC 25-19 was not read.",
+    "EASA Certification Memorandum CM-MRB-001, Issue 01 of 8 February 2019, read 2026-12-29 through the page-reading tool, which gives an account of a document and not its text, here from a copy stored on 2026-10-19. It is guidance that does not bind. Whether a later issue exists was not checked. Its table of references gives the process standard of the international policy board at issue 00 of 2016; EASA's site lists Issue 02 of 1 October 2022, which was not read."
+   ],
+   "urls": [
+    "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25",
+    "https://www.easa.europa.eu/certification-specifications/cs-25-large-aeroplanes",
+    "https://www.easa.europa.eu/system/files/dfu/certification-memoranda-import-'final' EASA CM-S-001 Issue 01_Compliance with CS-25 bird strike requirements_PUBL.pdf",
+    "https://www.easa.europa.eu/en/downloads/32286/en",
+    "https://www.easa.europa.eu/en/downloads/128185/en",
+    "https://eur-lex.europa.eu/eli/reg_del/2021/699/oj/eng",
+    "https://eur-lex.europa.eu/eli/reg_del/2022/201/oj/eng",
+    "https://easa.europa.eu/da/downloads/128342/en",
+    "https://www.easa.europa.eu/download/etso/ETSO-C135a_CS-ETSO_6.pdf",
+    "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=68",
+    "https://easa.europa.eu/en/the-agency/faqs/initial-airworthiness",
+    "https://easa.europa.eu/cs/downloads/32285/en",
+    "https://www.easa.europa.eu/en/downloads/44531/en",
+    "https://www.easa.europa.eu/fr/downloads/20998/en"
+   ],
+   "entries": [
+    {"artifact": "APP-BASIS", "node": "*", "ref": "Part 21, point 21.A.15", "title": "Application", "read": "content", "note": "The application carries a certification programme for the demonstration of compliance."},
+    {"artifact": "APP-COMPL", "node": "*", "ref": "Part 21, point 21.A.20", "title": "Demonstration of compliance with the type-certification basis", "read": "content", "note": "Compliance is recorded in compliance documents and declared at the end."},
+    {
+     "artifact": "APP-ICA",
+     "node": "*",
+     "ref": "Part 21, point 21.A.7",
+     "title": "Instructions for continued airworthiness",
+     "read": "indirect",
+     "note": "Known through the recitals of Delegated Regulation (EU) 2021/699, which made the instructions part of the type certificate, and through extracts of the AMC and GM (ED Decision 2021/007/R). The European text of the point itself was not read."
+    },
+    {"artifact": "APP-ICA", "node": "*", "ref": "CS 25.1529", "title": "Instructions for Continued Airworthiness", "read": "title", "note": "The paragraph points to Appendix H; its items are the entries below."},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-DESC", "ref": "CS-25 Appendix H, H25.3(a)(2), (a)(3)", "title": "Description of the aeroplane and its systems; basic control and operation", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-DATA", "ref": "CS-25 Appendix H, H25.3(a)(1), (b)(1), (f)", "title": "Data relevant to maintenance; wear limits; fastener data", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-SERV", "ref": "CS-25 Appendix H, H25.3(a)(4), (e)", "title": "Servicing; protective treatments after inspection", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-PLAN", "ref": "CS-25 Appendix H, H25.3(b)(1)", "title": "Scheduling information", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-ADJTEST", "ref": "CS-25 Appendix H, H25.3(b)(1), (b)(4)", "title": "Testing and adjustment; system tests and checks", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-INSP", "ref": "CS-25 Appendix H, H25.3(b)(1), (c), (d)", "title": "Inspection; access; special inspection techniques", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-FAULT", "ref": "CS-25 Appendix H, H25.3(b)(2)", "title": "Troubleshooting", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-REMINST", "ref": "CS-25 Appendix H, H25.3(b)(3)", "title": "Removal and replacement", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-STORE", "ref": "CS-25 Appendix H, H25.3(b)(4)", "title": "Other procedures, storage limits among them", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-WIRING", "ref": "CS-25 Appendix H, H25.5", "title": "Instructions for the electrical wiring interconnection system", "read": "content", "note": ""},
+    {
+     "artifact": "APP-ICA",
+     "node": "*",
+     "family": "F-COMP",
+     "ref": "CS-25 Appendix H, H25.1",
+     "title": "Instructions of engines, propellers and required appliances",
+     "read": "content",
+     "note": "The aeroplane's instructions include those of each required appliance, or the essential information where its maker supplies none."
+    },
+    {
+     "artifact": "APP-ICA",
+     "node": "*",
+     "family": "F-COMP",
+     "ref": "AMC and GM to Part 21, 21.A.7(a)",
+     "title": "Supplier data and the instructions",
+     "read": "indirect",
+     "note": "Seen in extracts and in an EASA page of questions and answers: supplier data count as instructions where the aircraft instructions point to them; supplier data not related to limitations or scheduled maintenance may stay outside."
+    },
+    {"artifact": "SUP-GSE", "node": "*", "ref": "CS-25 Appendix H, H25.3(g)", "title": "List of special tools", "read": "content", "note": ""},
+    {
+     "artifact": "APP-AWL",
+     "node": "*",
+     "ref": "CS-25 Appendix H, H25.4",
+     "title": "Airworthiness Limitations Section",
+     "read": "content",
+     "note": "The section is approved, and so are its variations. It holds the structural limitations, the limit of validity, each certification maintenance requirement, and the limitations of the fuel tank system, of wiring and of lightning protection."
+    },
+    {"artifact": "PRD-REL", "node": "*", "ref": "Part 21, point 21.A.307", "title": "Eligibility of parts for installation", "read": "content", "note": "Eligibility normally rests on an EASA Form 1; the point also lists the exceptions. Title in own words."},
+    {"artifact": "APP-REPAIR", "node": "*", "ref": "Part 21, point 21.A.433", "title": "Repair design", "read": "title", "note": ""},
+    {"artifact": "ANA-LOADS", "node": "55-20", "ref": "CS 25.391", "title": "Control surface loads: general", "read": "content", "note": ""},
+    {"artifact": "ANA-LOADS", "node": "55-20", "ref": "CS 25.393", "title": "Loads parallel to hinge line", "read": "title", "note": ""},
+    {"artifact": "ANA-FDT", "node": "55-20", "ref": "CS 25.571", "title": "Damage tolerance and fatigue evaluation of structure", "read": "content", "note": "Inspections derived from the evaluation go into the Airworthiness Limitations Section."},
+    {"artifact": "ANA-ENV", "node": "55-20", "ref": "CS 25.581", "title": "Lightning protection", "read": "title", "note": ""},
+    {"artifact": "ANA-ENV", "node": "55-20", "ref": "CS 25.899", "title": "Electrical bonding and protection against static electricity", "read": "title", "note": ""},
+    {
+     "artifact": "ANA-AEROEL",
+     "node": "55-20",
+     "ref": "CS 25.629",
+     "title": "Aeroelastic stability requirements",
+     "read": "indirect",
+     "note": "Known only through a mention in EASA certification memorandum CM-S-001, which is about bird strike; the paragraph itself was not read."
+    },
+    {"artifact": "TST-STRUCT", "node": "55-20", "ref": "CS 25.651", "title": "Proof of strength", "read": "content", "note": "Limit load tests of control surfaces, including the fitting to which the control is attached."},
+    {"artifact": "TST-GROUND", "node": "55-20", "ref": "CS 25.655", "title": "Installation", "read": "content", "note": "No interference between movable tail surfaces over their full travel."},
+    {"artifact": "ANA-STRESS", "node": "55-20", "ref": "CS 25.657", "title": "Hinges", "read": "content", "note": "Bearing ratings, and strength and rigidity for loads along the hinge line."},
+    {"artifact": "ANA-SAFETY", "node": "27-30", "ref": "CS 25.671", "title": "General (control systems)", "read": "title", "note": ""},
+    {"artifact": "ANA-SAFETY", "node": "27-30", "ref": "CS 25.1309", "title": "Equipment, systems and installations", "read": "content", "note": "Read in part: certification maintenance requirements are established under its point (e)."},
+    {
+     "artifact": "APP-AWL",
+     "node": "27-30",
+     "ref": "AMC 25-19",
+     "title": "Certification Maintenance Requirements",
+     "read": "indirect",
+     "note": "Known through EASA's change information for CS-25 Amendment 20, which shows the amended text with its deletions; the reading tool does not tell deleted text from new text. As read there: such a requirement is a scheduled task set at certification as a limitation; as a rule it comes from the safety analysis; a coordination committee sets the candidates beside the tasks of the maintenance review board; a change after certification needs approval. Whether the star categories remain in the current text was not settled."
+    },
+    {"artifact": "ANA-LOADS", "node": "27-30", "ref": "CS 25.395; CS 25.397", "title": "Control system; Control system loads", "read": "title", "note": ""},
+    {"artifact": "TST-STRUCT", "node": "27-30", "ref": "CS 25.681", "title": "Limit load static tests", "read": "title", "note": ""},
+    {"artifact": "TST-GROUND", "node": "27-30", "ref": "CS 25.683", "title": "Operation tests", "read": "title", "note": ""},
+    {"artifact": "APP-EQUIP", "node": "32-40", "ref": "ETSO-C135a", "title": "Large aeroplane wheels and wheel and brake assemblies", "read": "content", "note": "A minimum performance standard. Meeting it is not an approval to install on a large aeroplane."},
+    {"artifact": "ANA-PERF", "node": "32-40", "ref": "CS 25.731; CS 25.733", "title": "Wheels; Tyres", "read": "title", "note": ""},
+    {"artifact": "ANA-SAFETY", "node": "32-40", "ref": "CS 25.735", "title": "Brakes and braking systems", "read": "title", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-INTRO", "ref": "CS-25 Appendix H, H25.3(a)(1)", "title": "Introduction: features and data of the aeroplane, as far as maintenance needs them", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-LIST", "ref": "CS-25 Appendix H, H25.3(g)", "title": "List of special tools", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-STD", "ref": "CS-25 Appendix H, H25.3(b)(4)", "title": "Other general procedures", "read": "content", "note": ""},
+    {"artifact": "APP-ICA", "node": "*", "family": "F-SAFE", "ref": "CS-25 Appendix H, H25.3(b)(4)", "title": "Other general procedures", "read": "content", "note": "The paragraph speaks of general procedures. Making safe is not named in it."},
+    {
+     "artifact": "APP-AWL",
+     "node": "04-30",
+     "ref": "CS 25.1309(e); CS-25 Appendix H, H25.4(a)(5)",
+     "title": "Certification maintenance requirements: set against the failure conditions of CS 25.1309(b), listed in the airworthiness limitations section",
+     "read": "content",
+     "note": "Read 2026-12-28 in EASA's change information for CS-25 Amendment 20. Both paragraphs read the same in a search extract and in the account of the page."
+    },
+    {
+     "artifact": "ANA-PM",
+     "node": "04-30",
+     "ref": "AMC 25-19",
+     "title": "Certification Maintenance Requirements",
+     "read": "indirect",
+     "note": "Known through EASA's change information for CS-25 Amendment 20, which shows the amended text with its deletions; the reading tool does not tell deleted text from new text. As read there: such a requirement is a scheduled task set at certification as a limitation; as a rule it comes from the safety analysis; a coordination committee sets the candidates beside the tasks of the maintenance review board; a change after certification needs approval. Whether the star categories remain in the current text was not settled."
+    },
+    {
+     "artifact": "APP-SMR",
+     "node": "*",
+     "ref": "EASA CM-MRB-001 Issue 01",
+     "title": "Maintenance Review Board Report / Maintenance Type Board Report development process",
+     "read": "content",
+     "note": "A certification memorandum: guidance that does not bind. As read there: to meet the scheduling information of Appendix H, H25.3(b)(1), the maker may use the process of a maintenance review board or of a maintenance type board; the memorandum recommends the first for large aeroplanes above 15 000 kg of maximum take-off mass (6.1.1); the report holds the initial minimum scheduled requirements and EASA approves it (1.1, 7.1); parts with a life limit follow the data sheet of the type certificate or the airworthiness limitations section (7.4.8)."
+    },
+    {
+     "artifact": "ANA-ENV",
+     "node": "05-20",
+     "ref": "EASA CM-MRB-001 Issue 01, 7.4.8",
+     "title": "Sections of the report: systems and powerplant, structure, zonal inspections",
+     "read": "content",
+     "note": "As read there, the analyses for wiring and for lightning and radiated fields feed these sections; they are not sections of their own."
+    }
+   ],
+   "reading_note": "Read: content = the paragraph was read on the publisher's page through the page-reading tool, which returns an automatic account of the page and not a verbatim copy; title = only number and title were confirmed; indirect = known only through another document, named in the note."
+  }
+ ]
+}

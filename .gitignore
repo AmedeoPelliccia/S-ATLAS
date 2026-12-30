@@ -1,5 +1,5 @@
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
-trial.sqlite*
-trial_windows/
+# A local folder for working files that must not be published, such as tables that hold text of the standard.
+private/

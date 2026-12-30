@@ -1,0 +1,858 @@
+#!/usr/bin/env python3
+"""ATLAS build tool: checks the source file of the atlas and generates its plates.
+
+Standard library only. The source (atlas.json) is the single source of truth; the page
+of every node, the list of nodes, the catalogue and the flat table of links are generated
+from it.
+
+    python atlas_build.py check  atlas.json [--info-codes FILE]
+    python atlas_build.py plan   atlas.json [--codes REGISTER.csv]
+    python atlas_build.py apply  atlas.json [--codes REGISTER.csv] --out DIR [--replace]
+    python atlas_build.py verify atlas.json [--codes REGISTER.csv] --out DIR
+    python atlas_build.py query  atlas.json node CODE | artifact ID | family ID | order CODE | shared
+    python atlas_build.py stats  atlas.json
+    python atlas_build.py fmt    atlas.json [--write]
+
+check   validates the source; with --info-codes it also checks every information code
+        against a list (a text or CSV file whose first column holds the codes). When the
+        list has the columns code and status, a code whose status is not "defined" is a
+        finding too.
+plan    lists the files that apply would write, with size and SHA-256. Writes nothing.
+apply   writes those files into a directory that does not exist yet or is empty. With
+        --replace it writes over the files that it generated before; it deletes nothing,
+        a file that it does not generate is reported, and a file of another origin that
+        stands where a page would go stops the run before anything is written.
+verify  compares an existing directory with what apply would write.
+query   answers the questions the atlas is built for.
+stats   measures how much of each plate comes from the common rules.
+fmt     prints the source in its canonical layout; --write replaces the file.
+--codes names the register of artifact codes (ATLAS-ART-001). The generated files then
+        show the code of each artifact type beside its identifier.
+
+Exit status: 0 done and no finding; 1 a finding or a difference; 2 wrong call.
+Run on Linux with Python 3.11, 3.12 and 3.13; not tried on Windows or macOS.
+"""
+import argparse
+import csv
+import hashlib
+import io
+import json
+import os
+import re
+import sys
+
+TOOL_VERSION = "0.3.0"
+NATURES = ("structure", "system", "equipment", "product")
+READ_LEVELS = ("content", "title", "indirect")
+CODE = re.compile(r"^[0-9A-Z]{3}$")                       # three characters; the codes for software begin with a letter
+TOKEN = re.compile(r"^[0-9A-Z]{3}$")                      # a code, or a pattern in which X and Y stand for any character
+LITERAL = ("00X", "00Y")                                 # codes of the standard that end in a pattern letter: read as codes, never as patterns
+OPEN_STATUS = "defined"                                  # status of an information code that new work may use
+
+
+def named_by(code, tokens):
+    """True when a chapter's tokens name the code: the code itself, or a pattern such as 2YY or 25Y."""
+    return any(tok == code or (tok not in LITERAL and len(tok) == len(code) and all(t in "XY" or t == c for t, c in zip(tok, code)))
+               for tok in tokens)
+NODE = re.compile(r"^[0-9A-Z]?[0-9A-Z]{2}-[0-9A-Z]{2}$")     # system code of two characters, or three with a material item category code in front
+
+
+# ------------------------------------------------------------------ source
+def load(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def dumps(value, indent=0, width=260):
+    """Canonical layout: a value that fits on one line stays on one line."""
+    flat = json.dumps(value, ensure_ascii=False)
+    if not isinstance(value, (dict, list)) or len(flat) + indent <= width or not value:
+        return flat
+    pad, inner = " " * indent, " " * (indent + 1)
+    if isinstance(value, dict):
+        rows = [f"{inner}{json.dumps(k, ensure_ascii=False)}: {dumps(v, indent + 1, width)}" for k, v in value.items()]
+        return "{\n" + ",\n".join(rows) + "\n" + pad + "}"
+    return "[\n" + ",\n".join(inner + dumps(v, indent + 1, width) for v in value) + "\n" + pad + "]"
+
+
+def canonical(atlas):
+    return dumps(atlas) + "\n"
+
+
+def sha(data):
+    return hashlib.sha256(data if isinstance(data, bytes) else data.encode("utf-8")).hexdigest()
+
+
+# ------------------------------------------------------------------- model
+class Model:
+    """The source with its look-up tables. Holds no judgement of its own."""
+
+    def __init__(self, atlas):
+        self.a = atlas
+        self.types = {t["id"]: t for t in atlas.get("artifact_types", [])}
+        self.families = {f["id"]: f for f in atlas.get("families", [])}
+        self.nodes = {n["code"]: n for n in atlas.get("nodes", [])}
+        self.patterns = atlas.get("evolution_patterns", {})
+
+    def edges(self, ident, present=None):
+        """What an artifact type needs: always, plus the optional needs that are present."""
+        t = self.types[ident]
+        optional = [x for x in t.get("needs_if_present", []) if present is None or x in present]
+        return list(t.get("needs", [])) + optional
+
+    def closure(self, start):
+        """The start set with everything it needs; optional needs bring nothing new in."""
+        seen, todo = set(), sorted(start)
+        while todo:
+            x = todo.pop()
+            if x in seen or x not in self.types:
+                continue
+            seen.add(x)
+            todo.extend(self.types[x].get("needs", []))
+        return seen
+
+    def order(self, present):
+        """Order of creation: an artifact comes after everything it needs. Ties by identifier."""
+        depth = {}
+
+        def d(x, trail=()):
+            if x in depth:
+                return depth[x]
+            if x in trail:
+                raise ValueError("cycle: " + " > ".join(trail + (x,)))
+            depth[x] = 1 + max([d(y, trail + (x,)) for y in self.edges(x, present) if y in present], default=0)
+            return depth[x]
+        for x in sorted(present):
+            d(x)
+        return sorted(present, key=lambda x: (depth[x], x))
+
+    def plate(self, code):
+        """Everything a plate shows, computed from the rules and the node's own entries."""
+        node = self.nodes[code]
+        links = []                                    # (family, artifact, role, state, origin, basis, ref, note)
+        for row in node["families"]:
+            fam = self.families[row["family"]]
+            for n in fam["needs"]:
+                links.append((fam["id"], n["artifact"], "need", "", "rule", n["basis"], n.get("ref", ""), n.get("note", "")))
+            for g in fam["gates"]:
+                links.append((fam["id"], g["artifact"], "gate", g["state"], "rule", g["basis"], g.get("ref", ""), g.get("note", "")))
+        evidence = []
+        for add in node.get("adds", []):
+            if not add["for"]:
+                evidence.append(add["artifact"])
+            for fam in add["for"]:
+                links.append((fam, add["artifact"], "need", "", "plate", add["basis"], add.get("ref", ""), add["why"]))
+        from_rules = self.closure({l[1] for l in links if l[4] == "rule"})
+        present = self.closure({l[1] for l in links} | set(evidence))
+        return {"node": node, "links": links, "present": present, "order": self.order(present),
+                "from_rules": from_rules, "evidence": evidence}
+
+    def stats(self, code):
+        p = self.plate(code)
+        rule = sum(1 for l in p["links"] if l[4] == "rule")
+        own = sum(1 for l in p["links"] if l[4] == "plate")
+        return {"links_rule": rule, "links_plate": own, "evidence_only": len(p["evidence"]),
+                "share_links": rule / (rule + own + len(p["evidence"])) if rule + own else 0.0,
+                "artifacts": len(p["present"]), "artifacts_rule": len(p["present"] & p["from_rules"]),
+                "share_artifacts": len(p["present"] & p["from_rules"]) / len(p["present"]) if p["present"] else 0.0}
+
+
+# -------------------------------------------------------------- validation
+def validate(atlas, known_codes=None):
+    """Findings as text, in a fixed order. An empty list means the source holds together."""
+    out = []
+    m = Model(atlas)
+    for key in ("atlas", "method_rules", "bases", "kinds", "evolution_patterns", "item_locations", "artifact_types", "families", "nodes", "profiles"):
+        if key not in atlas:
+            out.append(f"V01 source: section '{key}' is missing")
+    if out:
+        return out
+    for label, items, key in (("artifact type", atlas["artifact_types"], "id"), ("family", atlas["families"], "id"),
+                              ("node", atlas["nodes"], "code"), ("rule", atlas["method_rules"], "id")):
+        seen = set()
+        for it in items:
+            if it[key] in seen:
+                out.append(f"V02 {label} {it[key]}: identifier used twice")
+            seen.add(it[key])
+    bases, kinds = atlas["bases"], atlas["kinds"]
+
+    def state_ok(artifact, state):
+        return artifact in m.types and state in m.patterns.get(m.types[artifact]["evolution"], [])
+
+    for t in atlas["artifact_types"]:
+        if t["kind"] not in kinds:
+            out.append(f"V03 artifact type {t['id']}: unknown kind '{t['kind']}'")
+        if t["evolution"] not in m.patterns:
+            out.append(f"V03 artifact type {t['id']}: unknown evolution pattern '{t['evolution']}'")
+        for x in t.get("needs", []) + t.get("needs_if_present", []):
+            if x not in m.types:
+                out.append(f"V03 artifact type {t['id']}: needs unknown '{x}'")
+        if set(t.get("needs", [])) & set(t.get("needs_if_present", [])):
+            out.append(f"V03 artifact type {t['id']}: the same need is listed as required and as optional")
+        if not t.get("name") or not t.get("action"):
+            out.append(f"V03 artifact type {t['id']}: name or action is empty")
+    if not any(f.startswith("V03") for f in out):
+        try:
+            m.order(set(m.types))
+        except ValueError as e:
+            out.append(f"V05 artifact types: {e}")
+    for f in atlas["families"]:
+        fid = f["id"]
+        if not f["needs"] or not f["gates"]:
+            out.append(f"V10 family {fid}: no need or no gate")
+        names = [n["artifact"] for n in f["needs"]]
+        if len(names) != len(set(names)):
+            out.append(f"V10 family {fid}: an artifact is listed twice among the needs")
+        for n in f["needs"] + f["gates"]:
+            if n["artifact"] not in m.types:
+                out.append(f"V03 family {fid}: unknown artifact '{n['artifact']}'")
+            if n["basis"] not in bases:
+                out.append(f"V03 family {fid}: unknown basis '{n['basis']}' on {n['artifact']}")
+            if n["basis"] != "PRACTICE" and not n.get("ref"):
+                out.append(f"V03 family {fid}: basis {n['basis']} on {n['artifact']} has no reference")
+        for g in f["gates"]:
+            if g["artifact"] in m.types and not state_ok(g["artifact"], g["state"]):
+                out.append(f"V03 family {fid}: gate state '{g['state']}' is not a state of {g['artifact']}")
+        if len(f["info_codes"]) != len(set(f["info_codes"])) or not f["info_codes"]:
+            out.append(f"V04 family {fid}: information codes empty or repeated")
+        for c in f["info_codes"]:
+            if not CODE.match(c):
+                out.append(f"V04 family {fid}: '{c}' is not an information code")
+            elif known_codes is not None and c not in known_codes:
+                out.append(f"V04 family {fid}: information code {c} is not in the list given")
+            elif isinstance(known_codes, dict) and known_codes[c] not in ("", OPEN_STATUS):
+                out.append(f"V13 family {fid}: information code {c} has the status '{known_codes[c]}' in the list given")
+        for tok in f["s1000d"]["codes_named_there"]:
+            if not TOKEN.match(tok):
+                out.append(f"V04 family {fid}: '{tok}' is neither an information code nor a pattern of one")
+        safe = [n["artifact"] for n in f["needs"] + f["gates"] if m.types.get(n["artifact"], {}).get("safety")]
+        if not safe and not f.get("safety_note"):
+            out.append(f"V06 family {fid}: Safety First: no safety-relevant need or gate, and no note that says why")
+    all_families = set(m.families)
+    for n in atlas["nodes"]:
+        code = n["code"]
+        if not NODE.match(code):
+            out.append(f"V12 node {code}: not an SNS code of the form SS-UU or MSS-UU")
+        if n.get("nature") not in NATURES or not n.get("label"):
+            out.append(f"V12 node {code}: nature or label missing")
+        applied = [r["family"] for r in n["families"]]
+        na = [r["family"] for r in n.get("not_applicable", [])]
+        und = [r["family"] for r in n.get("undecided", [])]
+        listed = applied + na + und
+        for fam in sorted(set(listed)):
+            if fam not in m.families:
+                out.append(f"V03 node {code}: unknown family '{fam}'")
+            if listed.count(fam) > 1:
+                out.append(f"V07 node {code}: family {fam} appears more than once")
+        for fam in sorted(all_families - set(listed)):
+            out.append(f"V07 node {code}: family {fam} is neither applied, nor not applicable, nor undecided")
+        for r in n.get("not_applicable", []):
+            if not r.get("why"):
+                out.append(f"V07 node {code}: {r['family']} is not applicable without a reason")
+        for r in n.get("undecided", []):
+            if not r.get("question"):
+                out.append(f"V07 node {code}: {r['family']} is undecided without a question")
+        for r in n["families"]:
+            fam = m.families.get(r["family"])
+            if r.get("where") not in atlas["item_locations"]:
+                out.append(f"V04 node {code}: {r['family']} has no known item location")
+            if not r["info_codes"]:
+                out.append(f"V04 node {code}: {r['family']} is applied with no information code")
+            for c in r["info_codes"]:
+                if fam and c not in fam["info_codes"]:
+                    out.append(f"V04 node {code}: information code {c} is not a code of {r['family']}")
+        for add in n.get("adds", []):
+            art = add["artifact"]
+            if art not in m.types:
+                out.append(f"V03 node {code}: adds unknown artifact '{art}'")
+                continue
+            if not add.get("why"):
+                out.append(f"V09 node {code}: {art} is added without a reason")
+            if add["basis"] not in bases:
+                out.append(f"V03 node {code}: unknown basis '{add['basis']}' on {art}")
+            elif add["basis"] != "PRACTICE" and not add.get("ref"):
+                out.append(f"V03 node {code}: basis {add['basis']} on {art} has no reference")
+            for fam in add["for"]:
+                if fam not in applied:
+                    out.append(f"V09 node {code}: {art} is added for {fam}, which is not applied on this plate")
+                elif art in [x["artifact"] for x in m.families[fam]["needs"]]:
+                    out.append(f"V09 node {code}: {art} is added for {fam}, which already needs it by rule")
+        if any(f.startswith(("V03", "V05")) for f in out):
+            continue
+        p = m.plate(code)
+        for art in p["evidence"]:
+            users = [x for x in p["present"] if art in m.edges(x, p["present"])]
+            if not users:
+                out.append(f"V09 node {code}: {art} is added as evidence but nothing on the plate uses it")
+        for s in n.get("shared", []):
+            if s["artifact"] not in p["present"]:
+                out.append(f"V08 node {code}: shares {s['artifact']}, which is not on this plate")
+            if not NODE.match(s["with"]) or s["with"] == code:
+                out.append(f"V08 node {code}: shares {s['artifact']} with '{s['with']}', which is not another node")
+            other = m.nodes.get(s["with"])
+            if other and not any(o["artifact"] == s["artifact"] and o["with"] == code for o in other.get("shared", [])):
+                out.append(f"V08 node {code}: shares {s['artifact']} with {s['with']}, but plate {s['with']} does not say the same")
+    profile_keys = set()
+    for prof in atlas["profiles"]:
+        for e in prof["entries"]:
+            where = f"V11 profile {prof['id']}: {e.get('ref')}"
+            if e["artifact"] not in m.types:
+                out.append(f"{where}: unknown artifact '{e['artifact']}'")
+            if e["node"] != "*" and e["node"] not in m.nodes:
+                out.append(f"{where}: node {e['node']} has no plate")
+            if e["read"] not in READ_LEVELS:
+                out.append(f"{where}: reading level '{e['read']}' unknown")
+            if not e.get("ref") or not e.get("title"):
+                out.append(f"{where}: reference or title missing")
+            if e.get("family"):
+                fam = m.families.get(e["family"])
+                if fam is None:
+                    out.append(f"{where}: unknown family '{e['family']}'")
+                elif not any(x["artifact"] == e["artifact"] and x["basis"] == "PROFILE" for x in fam["needs"] + fam["gates"]):
+                    out.append(f"{where}: family {e['family']} has no link to {e['artifact']} that rests on a profile")
+            profile_keys.add((e["artifact"], e["node"]))
+    if atlas["profiles"] and not any(f.startswith("V03") for f in out):
+        for n in atlas["nodes"]:
+            wanted = {(a["artifact"]) for a in n.get("adds", []) if a["basis"] == "PROFILE"}
+            for r in n["families"]:
+                fam = m.families[r["family"]]
+                wanted |= {x["artifact"] for x in fam["needs"] + fam["gates"] if x["basis"] == "PROFILE"}
+            for art in sorted(wanted):
+                if (art, n["code"]) not in profile_keys and (art, "*") not in profile_keys:
+                    out.append(f"V11 node {n['code']}: {art} rests on a profile, and no profile has an entry for it")
+    return out
+
+
+def notes(atlas):
+    """Remarks that are not findings."""
+    m = Model(atlas)
+    used = set()
+    for code in m.nodes:
+        used |= m.plate(code)["present"]
+    unused = sorted(set(m.types) - used)
+    return [f"artifact types on no plate of this issue: {', '.join(unused) or 'none'}"]
+
+
+def read_codes(path):
+    """Information codes of a list, each with its status. A plain list of codes gives no status."""
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        rows = [row for row in csv.reader(f) if row]
+    head = [h.strip().lower() for h in rows[0]] if rows else []
+    if "code" in head and "status" in head:
+        ci, si = head.index("code"), head.index("status")
+        return {r[ci].strip(): r[si].strip() for r in rows[1:] if len(r) > max(ci, si) and CODE.match(r[ci].strip())}
+    return {r[0].strip(): "" for r in rows if CODE.match(r[0].strip())}
+
+
+def read_artifact_codes(path):
+    """Artifact type -> code in use, from the register of artifact codes (ATLAS-ART-001)."""
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f)
+        if not reader.fieldnames or not {"code", "type_id", "status"} <= set(reader.fieldnames):
+            raise ValueError("a register of artifact codes has the columns code, type_id and status")
+        return {r["type_id"].strip(): r["code"].strip() for r in reader if r["status"].strip() in ("proposed", "defined")}
+
+
+def coded(codes, ident):
+    """The identifier of an artifact type, with its code in front when a register of codes was given."""
+    return f"{codes[ident]} {ident}" if codes else ident
+
+
+# --------------------------------------------------------------- rendering
+METHOD_FROM_PAGES = "../METHOD.md"   # the page of the method, seen from the folder of the pages; a node page stands one folder deeper
+
+
+def system_of(code):
+    """The system of a node: the part of its code before the hyphen."""
+    return code.split("-")[0]
+
+
+def page_of(code):
+    """Path of the page of a node, counted from the folder of the pages."""
+    return f"{system_of(code)}/{code}.md"
+
+
+def home_of(family, code):
+    """Where the data modules of a family stand for a node: "node", or the generic system that they are published under.
+    On a page of that system itself they stand at the node."""
+    home = family.get("home", "node")
+    return "node" if home == "node" or system_of(code) == home else home
+
+
+def esc(text):
+    return str(text).replace("|", "\\|").replace("\n", " ")
+
+
+def table(head, rows):
+    out = ["| " + " | ".join(head) + " |", "| " + " | ".join("---" for _ in head) + " |"]
+    out += ["| " + " | ".join(esc(c) for c in row) + " |" for row in rows]
+    return "\n".join(out)
+
+
+def heading(title, nav=""):
+    """Title of a page and its line of links. The content follows at once."""
+    return f"# {title}\n\n" + (nav + "\n" if nav else "")
+
+
+def control(doc_id, atlas, source_sha, extra=(), codes_sha=""):
+    """The table that identifies a generated document. It closes the page, so that a reader meets the content first."""
+    a = atlas["atlas"]
+    register = f" Artifact codes from the register of ATLAS-ART-001 (SHA-256 {codes_sha[:16]}…)." if codes_sha else ""
+    rows = [("Document ID", doc_id), ("Version", a["version"]), ("Date", a["date"]), ("Status", a["status"]),
+            ("Generated", f"by atlas_build.py {TOOL_VERSION} from atlas.json (SHA-256 {source_sha[:16]}…).{register} Do not edit by hand: change the source and build again.")]
+    return "## Document control\n\n" + table(("Field", "Value"), rows + list(extra)) + "\n"
+
+
+def count(k, one, many):
+    """A number with its noun: 1 family, 2 families."""
+    return f"{k} {one if k == 1 else many}"
+
+
+def basis_text(basis, ref):
+    return basis + (f": {ref}" if ref else "")
+
+
+def in_short(m, p, codes=None):
+    """The first lines of a page: what the node publishes, what that needs, what it waits for and what is open."""
+    n = p["node"]
+    info = []
+    for r in n["families"]:
+        info += [c for c in r["info_codes"] if c not in info]
+    gates = []
+    for _fam, art, role, state, *_rest in p["links"]:
+        if role == "gate" and (art, state) not in gates:
+            gates.append((art, state))
+    safety = sum(1 for x in p["present"] if m.types[x]["safety"])
+    lines = ["## In short\n"]
+    if info:
+        lines.append(f"- **Publishes** {count(len(info), 'information code', 'information codes')} in {count(len(n['families']), 'family', 'families')}: {', '.join(info)}.")
+        lines.append(f"- **Needs** {count(len(p['present']), 'artifact type', 'artifact types')}, {safety} of them safety-relevant (▲).")
+        lines.append(f"- **Waits for** {count(len(gates), 'gate', 'gates')}, the states that must be reached before publication:")   # a family without a gate is a finding (V10)
+        lines += [f"  - {'▲ ' if m.types[a]['safety'] else ''}{m.types[a]['name']} ({coded(codes, a)}): {s}" for a, s in gates]
+    else:
+        lines.append("- **Publishes** nothing in this issue: every family is not applicable or undecided here.")
+    lines.append(f"- **Open**: {count(len(n.get('open', [])), 'open point', 'open points')}, {count(len(n.get('undecided', [])), 'undecided family', 'undecided families')}.")
+    lines.append("- **Status**: proposed. Not ratified, not audited.\n")
+    return "\n".join(lines)
+
+
+def render_plate(atlas, code, source_sha, codes=None, codes_sha=""):
+    m = Model(atlas)
+    p = m.plate(code)
+    n, st = p["node"], m.stats(code)
+    a = atlas["atlas"]
+    nav = f"[All nodes](../README.md) · [Catalogue](../catalogue.md) · [Method](../{METHOD_FROM_PAGES})"
+    doc = [heading(f"{code} · {n['label']}", nav), in_short(m, p, codes)]
+    r0 = next(r for r in atlas["method_rules"] if r["id"] == "R0")
+    doc.append(f"**{r0['name']}.** {r0['text']} Safety-relevant artifacts carry the mark ▲ on this plate.\n")
+    doc.append("## 1. The node\n")
+    doc.append(f"{n['scope_note']} Nature for this atlas: {n['nature']}.\n")
+    if n.get("open"):
+        doc.append("Open points:\n\n" + "\n".join(f"- {x}" for x in n["open"]) + "\n")
+    doc.append("## 2. Publications of the node\n")
+    rows = []
+    for r in n["families"]:
+        f = m.families[r["family"]]
+        home = "the node" if home_of(f, code) == "node" else f"generic system {f['home']}"
+        marked = [c + ("" if named_by(c, f["s1000d"]["codes_named_there"]) else "†") for c in r["info_codes"]]
+        rows.append((f["id"], f["name"], ", ".join(marked), atlas["item_locations"][r["where"]], home, f["s1000d"]["information_set"]))
+    doc.append(table(("Family", "What it publishes", "Information codes", "Where", "Published under", "S1000D information set"), rows) + "\n")
+    doc.append("The information codes are a selection made for this plate; which data modules a programme really produces is fixed by its own list of required data modules. "
+               "† marks a code that the information-set chapter does not name; the code itself is in the standard's list of information codes.\n")
+    if n.get("not_applicable"):
+        doc.append("Not applicable:\n\n" + "\n".join(f"- {r['family']} ({m.families[r['family']]['name']}): {r['why']}" for r in n["not_applicable"]) + "\n")
+    if n.get("undecided"):
+        doc.append("Undecided:\n\n" + "\n".join(f"- {r['family']} ({m.families[r['family']]['name']}): {r['question']}" for r in n["undecided"]) + "\n")
+    doc.append("## 3. What each publication needs\n")
+    doc.append("N: needed for the content. G: must have reached a state before publication. A lower-case letter marks a need or a gate that this plate adds to the common rules. "
+               "The common rules, with the basis of each link, are in the [catalogue](../catalogue.md); every link of this plate is a row of [links.csv](../links.csv).\n")
+    fams = [r["family"] for r in n["families"]]
+    cell = {}
+    for fam, art, role, _state, origin, _b, _r, _n in p["links"]:
+        mark = ("N" if role == "need" else "G")
+        mark = mark.lower() if origin == "plate" else mark
+        cell.setdefault((art, fam), [])
+        if mark not in cell[(art, fam)]:
+            cell[(art, fam)].append(mark)
+    direct = [x for x in p["order"] if any((x, f) in cell for f in fams)]
+    rows = [[("▲ " if m.types[x]["safety"] else "") + coded(codes, x), m.types[x]["name"]] + ["".join(cell.get((x, f), [])) for f in fams] for x in direct]
+    doc.append(table(["Artifact", "Name"] + [f.replace("F-", "") for f in fams], rows) + "\n")
+    doc.append("## 4. Specific to this node\n")
+    rows = [(("▲ " if m.types[x["artifact"]]["safety"] else "") + coded(codes, x["artifact"]), m.types[x["artifact"]]["name"],
+             ", ".join(x["for"]) or "compliance evidence", x["why"], basis_text(x["basis"], x.get("ref", ""))) for x in n.get("adds", [])]
+    doc.append(table(("Artifact", "Name", "Added for", "Why", "Basis"), rows) + "\n")
+    doc.append("## 5. The artifacts, in order of creation\n")
+    doc.append("An artifact comes after everything it needs for its first issue. The action is what has to be done to create it. "
+               "A later state can wait for an artifact further down: a limit is released only after the tests that confirm it. "
+               "The evolution column names the pattern of states; the patterns are listed under the table and are not yet tied to a life cycle scale.\n")
+    shared = {}
+    for s in n.get("shared", []):
+        shared.setdefault(s["artifact"], []).append(s["with"])
+    rows = []
+    for i, x in enumerate(p["order"], 1):
+        t = m.types[x]
+        needs = [codes[y] if codes else y for y in m.edges(x, p["present"])]
+        rows.append((i, ("▲ " if t["safety"] else "") + coded(codes, x), t["name"], t["kind"], t["action"], ", ".join(needs) or "—",
+                     t["evolution"], ", ".join(shared.get(x, [])) or "—"))
+    doc.append(table(("#", "Artifact", "Name", "Kind", "Action", "Needs", "Evolution", "Shared with"), rows) + "\n")
+    used = sorted({m.types[x]["evolution"] for x in p["order"]})
+    doc.append(table(("Pattern", "States, in order"), [(k, " → ".join(m.patterns[k])) for k in used]) + "\n")
+    doc.append("## 6. Shared with other nodes\n")
+    rows = [(coded(codes, s["artifact"]), f"[{s['with']}](../{page_of(s['with'])})" if s["with"] in m.nodes else s["with"],
+             "yes" if s["with"] in m.nodes else "not yet", s["why"]) for s in n.get("shared", [])]
+    doc.append((table(("Artifact", "Node", "Plate exists", "Why"), rows) if rows else "None recorded.") + "\n")
+    doc.append("## 7. Certification profiles\n")
+    doc.append("The plate itself names no paragraph of a certification basis. The entries below belong to example profiles; the basis is a parameter of the programme.\n")
+    for prof in atlas["profiles"]:
+        rows = [(coded(codes, e["artifact"]), e["node"] if e["node"] != "*" else "any", e.get("family") or "any", e["ref"], e["title"], e["read"], e.get("note", ""))
+                for e in prof["entries"] if e["node"] in ("*", code) and e["artifact"] in p["present"] and (not e.get("family") or e["family"] in fams)]
+        doc.append(f"Profile {prof['id']} ({prof['name']}). {prof.get('reading_note', '')}\n")
+        doc.append(table(("Artifact", "Node", "Family", "Reference", "Title", "Read", "Note"), rows) + "\n")
+    doc.append("## 8. Measure\n")
+    doc.append(table(("Quantity", "Value"), [
+        ("Links from the common rules", st["links_rule"]), ("Links added by this plate", st["links_plate"]),
+        ("Artifacts added as compliance evidence only", st["evidence_only"]),
+        ("Share of the plate that comes from the common rules (links)", f"{st['share_links']:.0%}"),
+        ("Artifact types on the plate", st["artifacts"]), ("of which reached through the common rules alone", st["artifacts_rule"])]) + "\n")
+    doc.append("## 9. How the node's own artifacts connect\n")
+    doc.append("It shows the artifacts that this plate adds (marked *), what they need and what needs them.\n")
+    own = sorted({x["artifact"] for x in n.get("adds", [])})
+    edges = sorted({(y, x) for x in p["present"] for y in m.edges(x, p["present"]) if x in own or y in own})
+    shown = sorted({v for e in edges for v in e})
+    lines = ["```mermaid", "flowchart LR"]
+    lines += [f'  {v.replace("-", "_")}["{coded(codes, v)}{" *" if v in own else ""}"]' for v in shown]
+    lines += [f'  {s.replace("-", "_")} --> {t.replace("-", "_")}' for s, t in edges]
+    doc.append("\n".join(lines + ["```"]) + "\n")
+    doc.append(control(f"ATLAS-PLT-{code}", atlas, source_sha,
+                       [("Node", f"{code}, as S1000D Issue 6 lists it ({n['sns']}). The nature in brackets is the atlas's own classing.")], codes_sha))
+    doc.append(f"Generated for {a['id']} {a['version']}. Nothing on this plate is ratified.\n")
+    return "\n".join(doc)
+
+
+def render_nodes(atlas, source_sha, codes=None, codes_sha=""):
+    """The list of the nodes that have a page, system by system."""
+    m = Model(atlas)
+    a = atlas["atlas"]
+    nav = f"[Catalogue](catalogue.md) · [Method]({METHOD_FROM_PAGES})"
+    doc = [heading("Nodes", nav)]
+    doc.append("One page for each node of the S1000D Standard Numbering System studied so far. A page says which publications the node needs, "
+               "which engineering artifacts each of them needs, and what must have been approved before release.\n")
+    by_system = {}
+    for code in sorted(m.nodes):
+        by_system.setdefault(system_of(code), []).append(code)
+    for system in sorted(by_system):
+        doc.append(f"## System {system}\n")
+        rows = []
+        for code in by_system[system]:
+            n, present = m.nodes[code], m.plate(code)["present"]
+            info = {c for r in n["families"] for c in r["info_codes"]}
+            rows.append((f"[{code}]({page_of(code)})", n["label"],
+                         f"{count(len(info), 'information code', 'information codes')} in {count(len(n['families']), 'family', 'families')}" if info else "nothing yet",
+                         f"{count(len(present), 'artifact type', 'artifact types')}, {sum(1 for x in present if m.types[x]['safety'])} ▲" if present else "—",
+                         f"{count(len(n.get('open', [])), 'open point', 'open points')}, {count(len(n.get('undecided', [])), 'undecided family', 'undecided families')}"))
+        doc.append(table(("Node", "Name", "Publishes", "Needs", "Still open"), rows) + "\n")
+    sets = [m.plate(c)["present"] for c in sorted(m.nodes)]
+    if sets:
+        union, inter = set().union(*sets), set(sets[0]).intersection(*sets[1:])
+        doc.append(f"Nodes with a page: {len(m.nodes)}. Artifact types on at least one page: {len(union)} of {len(m.types)}. On every page: {len(inter)}.\n")
+    doc.append("▲ marks a safety-relevant artifact type. Every link of every page is a row of [links.csv](links.csv).\n")
+    doc.append(control("ATLAS-IDX", atlas, source_sha, [], codes_sha))
+    doc.append(f"Generated for {a['id']} {a['version']}. Nothing here is ratified.\n")
+    return "\n".join(doc)
+
+
+def render_catalogue(atlas, source_sha, codes=None, codes_sha=""):
+    m = Model(atlas)
+    a = atlas["atlas"]
+    nav = f"[All nodes](README.md) · [Method]({METHOD_FROM_PAGES})"
+    doc = [heading("Catalogue: rules, families and artifact types", nav)]
+    doc.append("## 1. Purpose\n")
+    doc.append(f"{a['purpose']}\n")
+    doc.append("## 2. Rules of the method (proposal)\n")
+    doc.append(table(("Rule", "Name", "Text"), [(r["id"], r["name"], r["text"]) for r in atlas["method_rules"]]) + "\n")
+    doc.append("Bases of a link:\n\n" + "\n".join(f"- **{k}**: {v}" for k, v in atlas["bases"].items()) + "\n")
+    doc.append("## 3. Families of information codes\n")
+    rows, total, hit = [], 0, 0
+    for f in atlas["families"]:
+        missing = [c for c in f["info_codes"] if not named_by(c, f["s1000d"]["codes_named_there"])]
+        total, hit = total + len(f["info_codes"]), hit + len(f["info_codes"]) - len(missing)
+        rows.append((f["id"], f["name"], ", ".join(f["info_codes"]), "the node" if f["home"] == "node" else f"generic system {f['home']}",
+                     f["s1000d"]["information_set"], f"{len(f['info_codes']) - len(missing)} of {len(f['info_codes'])}", ", ".join(missing) or "—", f["s1000d"]["schema"]))
+    doc.append(table(("Family", "What it publishes", "Information codes", "Published under", "S1000D information set", "Codes that chapter names", "Not named there", "Schema"), rows) + "\n")
+    doc.append(f"A code counts as named when the chapter writes it, alone or as a pattern such as 2YY, in its text or inside a data module code. "
+               f"Named: {hit} of {total} codes. The grouping into families is the atlas's own.\n")
+    remarks = [f"- {f['id']}: {f['s1000d']['anchor_note']}" for f in atlas["families"] if f["s1000d"].get("anchor_note")]
+    if remarks:
+        doc.append("\n".join(remarks) + "\n")
+    doc.append("## 4. Common rules: what each family needs\n")
+    doc.append("▲ marks a safety-relevant artifact (rule R0).\n")
+    for f in atlas["families"]:
+        rows = [(("▲ " if m.types[x["artifact"]]["safety"] else "") + coded(codes, x["artifact"]), m.types[x["artifact"]]["name"], "need", basis_text(x["basis"], x.get("ref", "")), x.get("note", "")) for x in f["needs"]]
+        rows += [(("▲ " if m.types[x["artifact"]]["safety"] else "") + coded(codes, x["artifact"]), m.types[x["artifact"]]["name"], f"gate: {x['state']}", basis_text(x["basis"], x.get("ref", "")), x.get("note", "")) for x in f["gates"]]
+        doc.append(f"### {f['id']} · {f['name']}\n")
+        if f.get("note"):
+            doc.append(f"{f['note']}\n")
+        doc.append(table(("Artifact", "Name", "Role", "Basis", "Note"), rows) + "\n")
+    doc.append("## 5. Artifact types\n")
+    doc.append(table(("Artifact", "Kind", "Name", "Action that creates it", "Needs", "Needs, if present", "Evolution", "Note"),
+                     [(("▲ " if t["safety"] else "") + coded(codes, t["id"]), t["kind"], t["name"], t["action"],
+                       ", ".join(codes[y] if codes else y for y in t["needs"]) or "—",
+                       ", ".join(codes[y] if codes else y for y in t.get("needs_if_present", [])) or "—", t["evolution"], t.get("note", "")) for t in atlas["artifact_types"]]) + "\n")
+    doc.append("The needs between artifact types carry no basis of their own in this issue: each one is a statement of the author, to be audited like a link marked PRACTICE.\n")
+    doc.append("Kinds:\n\n" + "\n".join(f"- **{k}**: {v}" for k, v in atlas["kinds"].items()) + "\n")
+    doc.append("## 6. Evolution patterns (proposal, not tied to a life cycle scale)\n")
+    doc.append(table(("Pattern", "States, in order"), [(k, " → ".join(v)) for k, v in atlas["evolution_patterns"].items()]) + "\n")
+    doc.append("## 7. On what the links rest\n")
+    counts = {}
+    for row in flat_rows(atlas):
+        counts[(row["origin"], row["basis"])] = counts.get((row["origin"], row["basis"]), 0) + 1
+    origins, bases = ("rule", "plate"), list(atlas["bases"])
+    doc.append(table(["Links of the plates"] + bases + ["Total"],
+                     [[o] + [counts.get((o, b), 0) for b in bases] + [sum(counts.get((o, b), 0) for b in bases)] for o in origins]
+                     + [["all"] + [sum(counts.get((o, b), 0) for o in origins) for b in bases] + [sum(counts.values())]]) + "\n")
+    doc.append("## 8. Certification profiles\n")
+    for prof in atlas["profiles"]:
+        doc.append(f"### {prof['id']} · {prof['name']}\n\n{prof['scope']}\n\nEditions read:\n\n" + "\n".join(f"- {e}" for e in prof["editions"]) + "\n")
+        doc.append("Pages read:\n\n" + "\n".join(f"- <{u.replace(' ', '%20')}>" for u in prof["urls"]) + "\n")
+        if prof.get("reading_note"):
+            doc.append(prof["reading_note"] + "\n")
+        doc.append(table(("Artifact", "Node", "Family", "Reference", "Title", "Read", "Note"),
+                         [(coded(codes, e["artifact"]), e["node"] if e["node"] != "*" else "any", e.get("family") or "any", e["ref"], e["title"], e["read"], e.get("note", "")) for e in prof["entries"]]) + "\n")
+    for line in notes(atlas):
+        doc.append(f"Note: {line}.\n")
+    doc.append(control("ATLAS-CAT", atlas, source_sha, [("Standard read", a["standard_read"])], codes_sha))
+    return "\n".join(doc)
+
+
+def flat_rows(atlas):
+    m = Model(atlas)
+    rows = []
+    for code in sorted(m.nodes):
+        p = m.plate(code)
+        codes = {r["family"]: (r["info_codes"], r["where"]) for r in p["node"]["families"]}
+        for fam, art, role, state, origin, basis, ref, note in p["links"]:
+            t = m.types[art]
+            rows.append({"node": code, "family": fam, "info_codes": " ".join(codes[fam][0]), "where": codes[fam][1], "artifact": art,
+                         "artifact_name": t["name"], "kind": t["kind"], "safety": "yes" if t["safety"] else "no", "role": role, "gate_state": state,
+                         "origin": origin, "basis": basis, "reference": ref, "note": note})
+        for art in p["evidence"]:
+            t = m.types[art]
+            add = next(x for x in p["node"]["adds"] if x["artifact"] == art and not x["for"])
+            rows.append({"node": code, "family": "", "info_codes": "", "where": "", "artifact": art, "artifact_name": t["name"], "kind": t["kind"],
+                         "safety": "yes" if t["safety"] else "no", "role": "evidence", "gate_state": "", "origin": "plate", "basis": add["basis"],
+                         "reference": add.get("ref", ""), "note": add["why"]})
+    return rows
+
+
+def render_csv(atlas, codes=None):
+    rows = flat_rows(atlas)
+    if codes:
+        rows = [{k: v for key, val in r.items() for k, v in ([(key, val), ("artifact_code", codes[val])] if key == "artifact" else [(key, val)])} for r in rows]
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=list(rows[0]) if rows else ["node"], lineterminator="\n")
+    w.writeheader()
+    w.writerows(rows)
+    return buf.getvalue()
+
+
+def outputs(atlas, source_sha, codes=None, codes_sha=""):
+    """path -> text of every generated file; the page of a node stands in the folder of its system."""
+    out = {"README.md": render_nodes(atlas, source_sha, codes, codes_sha), "catalogue.md": render_catalogue(atlas, source_sha, codes, codes_sha),
+           "links.csv": render_csv(atlas, codes)}
+    for code in sorted(Model(atlas).nodes):
+        out[page_of(code)] = render_plate(atlas, code, source_sha, codes, codes_sha)
+    return dict(sorted(out.items()))
+
+
+def existing(folder):
+    """Every file under a folder, as a path with forward slashes counted from the folder."""
+    found = []
+    for base, _dirs, names in os.walk(folder):
+        for name in names:
+            found.append(os.path.relpath(os.path.join(base, name), folder).replace(os.sep, "/"))
+    return sorted(found)
+
+
+def written_by_this_tool(path, name):
+    """True if an existing file looks like one that this tool wrote: a page carries the tool's line in its control table,
+    the table of links starts with its header. apply --replace writes over nothing else."""
+    try:
+        with open(path, "rb") as f:
+            text = f.read().decode("utf-8")
+    except (OSError, UnicodeDecodeError):
+        return False
+    if name.endswith(".csv"):
+        return text.startswith("node,family,info_codes,")
+    return "| Generated | by atlas_build.py " in text
+
+
+# ----------------------------------------------------------------- queries
+def query(atlas, what, arg):
+    m = Model(atlas)
+    lines = []
+    if what == "node":
+        p = m.plate(arg)
+        lines.append(f"{arg} {p['node']['label']}: {len(p['present'])} artifact types for {len(p['node']['families'])} families")
+        for x in p["order"]:
+            fams = sorted({l[0] for l in p["links"] if l[1] == x})
+            lines.append(f"  {x:11s} {m.types[x]['name']}" + (f"  <- {', '.join(fams)}" if fams else ""))
+    elif what == "order":
+        p = m.plate(arg)
+        for i, x in enumerate(p["order"], 1):
+            lines.append(f"  {i:2d}. {x:11s} {m.types[x]['action']}")
+    elif what == "artifact":
+        t = m.types[arg]
+        lines.append(f"{arg} {t['name']} ({t['kind']}{', safety-relevant' if t['safety'] else ''})")
+        lines.append(f"  action: {t['action']}")
+        lines.append(f"  needs: {', '.join(t['needs']) or '-'}; if present: {', '.join(t.get('needs_if_present', [])) or '-'}")
+        lines.append(f"  evolution: {' -> '.join(m.patterns[t['evolution']])}")
+        lines.append(f"  families that need it by rule: {', '.join(f['id'] for f in atlas['families'] if arg in [x['artifact'] for x in f['needs'] + f['gates']]) or '-'}")
+        lines.append(f"  plates: {', '.join(c for c in sorted(m.nodes) if arg in m.plate(c)['present']) or '-'}")
+    elif what == "family":
+        f = m.families[arg]
+        lines.append(f"{arg} {f['name']}: codes {', '.join(f['info_codes'])}")
+        lines += [f"  need {x['artifact']:11s} {x['basis']}" for x in f["needs"]] + [f"  gate {x['artifact']:11s} {x['state']} ({x['basis']})" for x in f["gates"]]
+        for c in sorted(m.nodes):
+            n = m.nodes[c]
+            state = "applied" if arg in [r["family"] for r in n["families"]] else "not applicable" if arg in [r["family"] for r in n.get("not_applicable", [])] else "undecided"
+            lines.append(f"  plate {c}: {state}")
+    elif what == "shared":
+        for c in sorted(m.nodes):
+            for s in m.nodes[c].get("shared", []):
+                lines.append(f"  {c} shares {s['artifact']} with {s['with']}: {s['why']}")
+    else:
+        raise KeyError(what)
+    return lines
+
+
+# -------------------------------------------------------------------- main
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("command", choices=("check", "plan", "apply", "verify", "query", "stats", "fmt"))
+    ap.add_argument("source")
+    ap.add_argument("rest", nargs="*")
+    ap.add_argument("--out")
+    ap.add_argument("--info-codes")
+    ap.add_argument("--codes")
+    ap.add_argument("--write", action="store_true")
+    ap.add_argument("--replace", action="store_true")
+    try:
+        a = ap.parse_args(argv)
+    except SystemExit:
+        return 2
+    try:
+        with open(a.source, "rb") as f:
+            raw = f.read()
+        atlas = json.loads(raw.decode("utf-8"))
+    except (OSError, ValueError) as e:
+        print(f"cannot read the source: {e}", file=sys.stderr)
+        return 2
+    source_sha = sha(raw)
+    if a.command == "fmt":
+        text = canonical(atlas)
+        if a.write and text.encode("utf-8") != raw:
+            tmp = a.source + ".tmp"
+            with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+                f.write(text)
+            os.replace(tmp, a.source)
+            print("source rewritten in canonical layout")
+            return 0
+        if a.write:
+            print("source already in canonical layout")
+            return 0
+        sys.stdout.write(text)
+        return 0
+    try:
+        known = read_codes(a.info_codes) if a.info_codes else None
+    except OSError as e:
+        print(f"cannot read the list of codes: {e}", file=sys.stderr)
+        return 2
+    findings = validate(atlas, known)
+    if a.command == "check" or findings:
+        for f in findings:
+            print(f)
+        if not findings:
+            m = Model(atlas)
+            print(f"check: no finding ({len(m.types)} artifact types, {len(m.families)} families, {len(m.nodes)} plates"
+                  + (f", information codes checked against {len(known)} codes" if known is not None else "") + ")")
+            for line in notes(atlas):
+                print("note: " + line)
+        return 1 if findings else 0
+    m = Model(atlas)
+    if a.command == "stats":
+        for code in sorted(m.nodes):
+            s = m.stats(code)
+            print(f"{code}: links from rules {s['links_rule']}, added by the plate {s['links_plate']}, evidence only {s['evidence_only']}, "
+                  f"share from rules {s['share_links']:.1%}; artifact types {s['artifacts']}, through the rules alone {s['artifacts_rule']}")
+        return 0
+    if a.command == "query":
+        if not a.rest or (a.rest[0] != "shared" and len(a.rest) != 2):
+            print("query needs: node CODE | artifact ID | family ID | order CODE | shared", file=sys.stderr)
+            return 2
+        try:
+            lines = query(atlas, a.rest[0], a.rest[1] if len(a.rest) > 1 else None)
+        except KeyError as e:
+            print(f"unknown: {e}", file=sys.stderr)
+            return 2
+        print("\n".join(lines))
+        return 0
+    codes, codes_sha = None, ""
+    if a.codes:
+        try:
+            with open(a.codes, "rb") as f:
+                codes_sha = sha(f.read())
+            codes = read_artifact_codes(a.codes)
+        except (OSError, ValueError) as e:
+            print(f"cannot read the register of artifact codes: {e}", file=sys.stderr)
+            return 2
+        missing = [t for t in m.types if t not in codes]
+        if missing:
+            print(f"artifact types without a code in the register given: {', '.join(missing)}")
+            return 1
+    files = outputs(atlas, source_sha, codes, codes_sha)
+    if a.command == "plan":
+        print(f"plan for {atlas['atlas']['id']} {atlas['atlas']['version']} (source SHA-256 {source_sha[:16]}…): {len(files)} files, nothing written")
+        for name, text in files.items():
+            data = text.encode("utf-8")
+            print(f"  {name:28s} {len(data):7d} bytes  {sha(data)[:16]}…")
+        return 0
+    if not a.out:
+        print("--out is required", file=sys.stderr)
+        return 2
+    if a.command == "apply":
+        if os.path.isdir(a.out) and os.listdir(a.out) and not a.replace:
+            print(f"{a.out} is not empty: nothing written (--replace writes over the generated files)", file=sys.stderr)
+            return 2
+        foreign = [name for name in files
+                   if os.path.exists(os.path.join(a.out, *name.split("/"))) and not written_by_this_tool(os.path.join(a.out, *name.split("/")), name)]
+        if foreign:
+            print(f"{', '.join(foreign)}: in the way and not written by this tool: nothing written", file=sys.stderr)
+            return 2
+        for name, text in files.items():
+            path = os.path.join(a.out, *name.split("/"))
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(text)
+        print(f"applied: {len(files)} files written to {a.out}")
+        for name in sorted(set(existing(a.out)) - set(files)):
+            print(name + ": not generated by this source, left in place")
+        return 0
+    different = []
+    for name, text in files.items():
+        path = os.path.join(a.out, *name.split("/"))
+        if not os.path.isfile(path):
+            different.append(name + ": missing")
+        else:
+            with open(path, "rb") as f:
+                if f.read() != text.encode("utf-8"):
+                    different.append(name + ": differs")
+    extra = sorted(set(existing(a.out)) - set(files)) if os.path.isdir(a.out) else []
+    for line in different + [x + ": not generated by this source" for x in extra]:
+        print(line)
+    if not different and not extra:
+        print(f"verify: {len(files)} files equal to what the source generates")
+    return 1 if different or extra else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
