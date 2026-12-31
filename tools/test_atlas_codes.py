@@ -189,6 +189,34 @@ class Assignment(unittest.TestCase):
                 first(date=bad)
 
 
+class Archetypes(unittest.TestCase):
+    def followed(self):
+        """The invented atlas with its first plate written through an archetype and a default of a family."""
+        data = source()
+        data["archetypes"] = [{"id": "ARC-ONE", "name": "Kind", "what": "A kind.", "families": [{"family": "F-ONE", "where": "A", "info_codes": ["040"]}]}]
+        data["families"][1]["default"] = {"not_applicable": "Elsewhere."}
+        data["nodes"][0]["archetype"] = "ARC-ONE"
+        del data["nodes"][0]["families"]
+        return data
+
+    def test_a_plate_that_follows_an_archetype_counts_like_one_written_in_full(self):
+        self.assertEqual(first(self.followed()), first())
+        atlas = ac.Atlas(self.followed())
+        self.assertEqual([(r["family"], r["info_codes"]) for r in atlas.nodes[0]["families"]], [("F-ONE", ["040"])])
+        self.assertEqual(ac.story(atlas, {t["id"]: t["id"] for t in atlas.types}), ac.story(ac.Atlas(source()), {t["id"]: t["id"] for t in atlas.types}))
+
+    def test_the_build_tool_has_to_stand_beside(self):
+        kept = ac.BUILD_TOOL
+        ac.BUILD_TOOL = os.path.join(os.path.dirname(kept), "no_such_tool.py")
+        try:
+            with self.assertRaises(ValueError) as caught:
+                ac.Atlas(source())
+        finally:
+            ac.BUILD_TOOL = kept
+        self.assertIn("atlas_build.py has to stand beside this tool", str(caught.exception))
+        self.assertEqual(first(), first())                                # and with the tool beside it the atlas is read again
+
+
 class Description(unittest.TestCase):
     def test_needs_are_written_as_codes(self):
         by = {r["type_id"]: r for r in first()[0]}

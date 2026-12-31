@@ -488,6 +488,13 @@ node,family,info_codes,where,artifact,artifact_code,artifact_name,kind,safety,ro
 27-30,F-FAULT,410 411 412 413 420 429 430,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
 27-30,F-FAULT,410 411 412 413 420 429 430,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
 27-30,F-FAULT,410 411 412 413 420 429 430,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: troubleshooting,
+27-30,F-STORE,812 850,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,preservation
+27-30,F-STORE,812 850,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,storage limits and life
+27-30,F-STORE,812 850,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,handling and lifting points
+27-30,F-STORE,812 850,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+27-30,F-STORE,812 850,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+27-30,F-STORE,812 850,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+27-30,F-STORE,812 850,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: storage limits and handling,
 27-30,F-WIRING,051 054 056 057,A,DEF-SCHEM,DF006,Schematics and wiring definition,definition,no,need,,rule,PRACTICE,,
 27-30,F-WIRING,051 054 056 057,A,DEF-EBOM,DF005,Engineering parts list,definition,no,need,,rule,PRACTICE,,
 27-30,F-WIRING,051 054 056 057,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
@@ -504,13 +511,6 @@ node,family,info_codes,where,artifact,artifact_code,artifact_name,kind,safety,ro
 27-30,F-COMP,341 342 530 710,C,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
 27-30,F-COMP,341 342 530 710,C,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,verification on the bench
 27-30,F-COMP,341 342 530 710,C,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: instructions of required appliances,Only where the aircraft instructions point to the component data as the place of the instruction.
-27-30,F-STORE,812 850,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,preservation
-27-30,F-STORE,812 850,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,storage limits and life
-27-30,F-STORE,812 850,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,handling and lifting points
-27-30,F-STORE,812 850,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
-27-30,F-STORE,812 850,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
-27-30,F-STORE,812 850,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
-27-30,F-STORE,812 850,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: storage limits and handling,
 27-30,F-DISP,997,A,SUP-EOL,SP006,End-of-life treatment definition,support,no,need,,rule,PRACTICE,,
 27-30,F-DISP,997,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
 27-30,F-DISP,997,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,PRACTICE,,
@@ -1274,6 +1274,13 @@ node,family,info_codes,where,artifact,artifact_code,artifact_name,kind,safety,ro
 32-40,F-FAULT,410 420,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
 32-40,F-FAULT,410 420,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
 32-40,F-FAULT,410 420,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: troubleshooting,
+32-40,F-STORE,812 850 890,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,preservation
+32-40,F-STORE,812 850 890,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,storage limits and life
+32-40,F-STORE,812 850 890,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,handling and lifting points
+32-40,F-STORE,812 850 890,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+32-40,F-STORE,812 850 890,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+32-40,F-STORE,812 850 890,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+32-40,F-STORE,812 850 890,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: storage limits and handling,
 32-40,F-COMP,341 353 361 530 710 712,C,SUP-CMP,SP003,Supplier component data,support,no,need,,rule,PRACTICE,,
 32-40,F-COMP,341 353 361 530 710 712,C,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,
 32-40,F-COMP,341 353 361 530 710 712,C,DEF-EBOM,DF005,Engineering parts list,definition,no,need,,rule,PRACTICE,,
@@ -1285,13 +1292,6 @@ node,family,info_codes,where,artifact,artifact_code,artifact_name,kind,safety,ro
 32-40,F-COMP,341 353 361 530 710 712,C,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
 32-40,F-COMP,341 353 361 530 710 712,C,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,verification on the bench
 32-40,F-COMP,341 353 361 530 710 712,C,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: instructions of required appliances,Only where the aircraft instructions point to the component data as the place of the instruction.
-32-40,F-STORE,812 850 890,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,preservation
-32-40,F-STORE,812 850 890,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,storage limits and life
-32-40,F-STORE,812 850 890,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,handling and lifting points
-32-40,F-STORE,812 850 890,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
-32-40,F-STORE,812 850 890,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
-32-40,F-STORE,812 850 890,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
-32-40,F-STORE,812 850 890,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: storage limits and handling,
 32-40,F-DISP,997,A,SUP-EOL,SP006,End-of-life treatment definition,support,no,need,,rule,PRACTICE,,
 32-40,F-DISP,997,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
 32-40,F-DISP,997,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,PRACTICE,,

@@ -16,23 +16,22 @@
 | 32-10 | *not studied yet* | — | — | — |
 | 32-20 | *not studied yet* | — | — | — |
 | 32-30 | *not studied yet* | — | — | — |
-| [32-40](32-40.md) | Wheels and brakes (equipment) | 31 information codes in 13 families | 43 artifact types, 11 ▲ | 1 open point, 7 undecided families |
+| [32-40](32-40.md) | Wheels and brakes (equipment) | 31 information codes in 13 families | 43 artifact types, 11 ▲ | 1 open point, 2 questions of its own |
 | 32-50 | *not studied yet* | — | — | — |
 | 32-60 | *not studied yet* | — | — | — |
 | 32-70 | *not studied yet* | — | — | — |
 | 32-80 | *not studied yet* | — | — | — |
 | 32-90 | *not studied yet* | — | — | — |
 
-The name of a section that is not studied yet is in the table of the standard. ▲ marks a safety-relevant artifact type.
+The name of a section that is not studied yet is in the table of the standard. ▲ marks a safety-relevant artifact type. A question that an archetype or a family asks once, for all plates, is not counted under Still open.
 
 ## Document control
 
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-SNS-32 |
-| Version | 0.6.0 |
-| Date | 2026-12-31 |
+| Version | content d110dd8e7e49474d: the first 16 characters of the SHA-256 of the text above this heading. The issue of the atlas and its date stand in the list of systems. |
 | Status | Proposed. Not ratified, not audited. |
-| Generated | by atlas_build.py 0.5.0 from atlas.json (SHA-256 c89a103364e09584…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 4ad1022289738d52…). Do not edit by hand: change the source and build again. |
+| Generated | by atlas_build.py from atlas.json. Do not edit by hand: change the source and build again. |
 
-Generated for ATLAS 0.6.0. Nothing here is ratified.
+Nothing here is ratified.

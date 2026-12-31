@@ -109,9 +109,9 @@ Every link of every page is a row of [links.csv](links.csv).
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-IDX |
-| Version | 0.6.0 |
+| Version | 0.7.0 |
 | Date | 2026-12-31 |
 | Status | Proposed. Not ratified, not audited. |
-| Generated | by atlas_build.py 0.5.0 from atlas.json (SHA-256 c89a103364e09584…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 4ad1022289738d52…). Do not edit by hand: change the source and build again. |
+| Generated | by atlas_build.py 0.6.0 from atlas.json (SHA-256 6a146c9ab8a3b6f9…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 4ad1022289738d52…). Do not edit by hand: change the source and build again. |
 
-Generated for ATLAS 0.6.0. Nothing here is ratified.
+Generated for ATLAS 0.7.0. Nothing here is ratified.

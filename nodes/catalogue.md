@@ -14,11 +14,12 @@ Starting from the SNS nodes that S1000D defines, trace every engineering artifac
 | R1 | Entry by node | A plate is entered by one SNS node as the standard lists it. The atlas adds no node of its own. |
 | R2 | Families before nodes | What a family of information codes needs is written once, for all nodes. A plate adds only what is specific to its node, and says why. |
 | R3 | Every link has a basis | Each need and each gate names its basis: S1000D, PROFILE or PRACTICE. |
-| R4 | Complete against a declared list | On each plate every family of this issue is applied, not applicable with a reason, or undecided with the question. 'All' means: all families of this issue. |
+| R4 | Complete against a declared list | On each plate every family of this issue is applied, not applicable with a reason, or undecided with the question. 'All' means: all families of this issue. The statement can be the plate's own, that of its archetype or that of the family (rule R9). |
 | R5 | Types, not instances | The atlas holds types of artifacts. The artifacts of one aircraft or serial belong to a programme. |
 | R6 | One artifact, written once | An artifact that serves several nodes is one type. Each plate says with which nodes it is shared, and the other plate says the same. |
 | R7 | Programme-agnostic | Paragraphs of a certification basis are kept in a profile, outside the rules and the plates' needs. |
 | R8 | No text of the standard | Of S1000D the atlas carries codes, chapter references, element names, the short names of the systems and the short names of the nodes that it has studied. A section that is not studied yet is carried by its code and by the table that lists it. Definitions and descriptions are in the atlas's own words. |
+| R9 | Written once | A kind of section that recurs has an archetype: which families such a section publishes and with which information codes, which it does not publish and why, and what is still to be decided. A plate that follows an archetype states only where it differs. A family can say once what holds for every node that states nothing else. A plate's own statement counts before that of its archetype, and the archetype's before that of the family. |
 
 Bases of a link:
 
@@ -78,6 +79,26 @@ A code counts as named when the chapter writes it, alone or as a pattern such as
 - F-LIFE: The chapter on the data module code sets the information code to 000 when the node gives the function, and has the title of 04-10 among its examples (Chap 3.9.5.1). No coding rule of the standard names system 04.
 - F-CHECK: The chapter codes an introduction and five kinds of data module under system 05: checks and services at 05-10, the check of unpacked equipment at 05-20, preventive maintenance inspections and special inspections at 05-40, 05-50 and 05-60, and the operational checkout at 05-00.
 - F-MALLOC: The standard says that all that is needed to build the allocation is held in the record of the logistics support analysis (Chap 5.2.1.6).
+
+What a family says for every node that states nothing else (rule R9):
+
+| Family | Says | Reason or question |
+| --- | --- | --- |
+| F-INTRO | not applicable | An introduction is written for a set of information or for a publication. The coding rules of the standard place it at the node that heads the set, not here. |
+| F-CID | not applicable | The common lists are kept once for the product, at 00-00 (Chap 5.2.1.18). |
+| F-BR | not applicable | Business rules are coded for the whole product at 00-00, or for a system at its node SS-00 (Chap 4.10.1, Chap 4.10.2.4), not at this node. |
+| F-FRONT | not applicable | Front matter belongs to a publication, at the node that heads it. |
+| F-GENSAFE | undecided | Does the node need general warnings and cautions of its own (information code 012), besides those inside its procedures? |
+| F-GEN | undecided | Does the node need general data of its own (information code 010)? |
+| F-LIST | not applicable | The chapter that names these lists writes them for the whole product (Chap 5.2.2.3). At a node the required items stand in each procedure. |
+| F-STD | undecided | Are there general maintenance practices that belong to this node alone (information code 913)? |
+| F-SAFE | undecided | Does maintenance of this node need a deactivation and a reactivation procedure of its own (560, 760), or do the procedures of the product at 00-20 cover it? |
+| F-LOAP | not applicable | The list of applicable publications is kept at 00-40 (Chap 5.2.1.20). |
+| F-MATSHEET | not applicable | Material data is kept once for the product, at 00-50 (Chap 5.2.1.17). |
+| F-MATLIST | not applicable | Material data is kept once for the product, at 00-50 (Chap 5.2.1.17). |
+| F-LIFE | not applicable | Lives, the usage they assume and the maintenance that safety relies on are published at the nodes of system 04 (Chap 8.2.1, Table 4). |
+| F-CHECK | undecided | Does the programme use the information set of maintenance checklists and inspections (Chap 5.2.1.21)? If it does, the checks of this system are published under system 05. |
+| F-MALLOC | not applicable | The maintenance allocation is kept once, at 05-80 (Chap 5.2.1.6). |
 
 ## 4. Common rules: what each family needs
 
@@ -446,7 +467,129 @@ One allocation for the product, at 05-80.
 | ▲ DF009 DEF-CONFIG | Configuration and effectivity record | need | S1000D: identAndStatusSection/dmStatus/applic |  |
 | AN011 ANA-MTA | Maintenance task analysis | gate: issue for approval | PRACTICE |  |
 
-## 5. Artifact types
+## 5. Archetypes
+
+An archetype is a pattern written once: which families a kind of section publishes and with which information codes, which families it does not publish and why, and what is still to be decided. A plate that follows an archetype states only where it differs (rule R9).
+
+### ARC-PRODUCT
+
+**Node of the whole product.** A section of the generic systems 00 to 18. It holds information about the product as a whole and no hardware of its own. Each such plate applies the family that is at home there; the archetype says why the families of the hardware do not apply.
+
+Followed by: [00-00](00/00-00.md), [00-10](00/00-10.md), [00-20](00/00-20.md), [00-30](00/00-30.md), [00-40](00/00-40.md), [00-50](00/00-50.md), [04-00](04/04-00.md), [04-10](04/04-10.md), [04-20](04/04-20.md), [04-30](04/04-30.md), [05-00](05/05-00.md), [05-10](05/05-10.md), [05-20](05/05-20.md), [05-40](05/05-40.md), [05-50](05/05-50.md), [05-60](05/05-60.md), [05-80](05/05-80.md).
+
+| Family | Says | Information codes, reason or question |
+| --- | --- | --- |
+| F-DESC | not applicable | No description is asked of this node. The product is described at 00-00. |
+| F-DATA | not applicable | The node holds no limits or settings of its own. |
+| F-PARTS | not applicable | The node has no parts of its own. Parts are listed at the nodes of the hardware. |
+| F-REMINST | not applicable | Nothing is removed or installed at this node. |
+| F-SERV | not applicable | Servicing of the product is the subject of system 12. |
+| F-ADJTEST | not applicable | No adjustment or test belongs to this node. |
+| F-INSP | not applicable | Inspections are written at the nodes of the hardware and planned under system 05. |
+| F-FAULT | not applicable | Faults are isolated at the nodes of the systems. |
+| F-REPAIR | not applicable | Repairs are written at the nodes of the structure. |
+| F-STORE | not applicable | Storage of the product is the subject of system 10. |
+| F-WIRING | not applicable | Wiring data is kept under its own system. |
+| F-SW | not applicable | The node holds no software. |
+| F-COMP | not applicable | The node is no equipment. |
+| F-DISP | not applicable | Disposal is no subject of this node. |
+| F-SB | not applicable | A service bulletin is coded at the node that it changes. |
+| F-CID | not applicable | The common lists are kept once, at 00-00 (Chap 5.2.1.18). |
+| F-BR | not applicable | Coded once for the whole product, at 00-00 (Chap 4.10.1, Chap 4.10.2.4). |
+| F-FRONT | not applicable | No publication is headed by this node in the chapters read. |
+| F-GENSAFE | not applicable | The chapter that names the general safety data puts it at 00-00 (Chap 5.2.2.3). |
+| F-GEN | not applicable | The chapters read name general data at 00-00 and at 00-10 only. |
+| F-LIST | not applicable | The lists for the whole product are at 00-00 in the chapter that names them (Chap 5.2.2.3). |
+| F-STD | not applicable | General maintenance procedures of the product belong to 00-10. |
+| F-SAFE | not applicable | Making the product safe is the subject of 00-20. |
+| F-MATSHEET | not applicable | Material data is kept once, at 00-50 (Chap 5.2.1.17). |
+| F-MATLIST | not applicable | Material data is kept once, at 00-50 (Chap 5.2.1.17). |
+| F-CHECK | not applicable | Checklists are written for the systems of the hardware and published under system 05 (Chap 5.2.1.21). |
+
+Left to the plate or to the family's own rule: F-PLAN, F-INTRO, F-LOAP, F-LIFE, F-MALLOC.
+
+### ARC-GENERAL
+
+**General node of a system.** The node SS-00 of a system of the air vehicle. The standard gives it no definition. The atlas reads it as the place of what concerns the system as a whole and belongs to no single section. It publishes the description of the system. Whether it also holds a test of the whole system, the start of fault isolation and business rules of the system are three questions, asked here once for all systems. Drawn from the plate [27-00](27/27-00.md).
+
+Followed by: [27-00](27/27-00.md).
+
+| Family | Says | Information codes, reason or question |
+| --- | --- | --- |
+| F-DESC | publishes | 040, 042 (on the product) |
+| F-DATA | not applicable | Data is published at the section that holds the item. A plate that keeps data of the whole system at this node says so. |
+| F-PARTS | not applicable | Published at the section that holds the item. |
+| F-REMINST | not applicable | Published at the section that holds the item. |
+| F-SERV | not applicable | Published at the section that holds the item. |
+| F-INSP | not applicable | Published at the section that holds the item. |
+| F-PLAN | not applicable | Scheduled tasks name the section that holds the item. |
+| F-REPAIR | not applicable | The structure repair information set covers airframe structure; this node holds none. |
+| F-STORE | not applicable | Published at the section that holds the item. |
+| F-WIRING | not applicable | Schematics and wiring data are published at the section that holds the item. A plate that draws the whole system at this node says so. |
+| F-SW | not applicable | Software belongs to the section that holds the computing means. |
+| F-COMP | not applicable | Published at the section that holds the item. |
+| F-DISP | not applicable | Published at the section that holds the item. |
+| F-SB | not applicable | A service bulletin is coded at the section that the change concerns. |
+| F-ADJTEST | undecided | Is there a test of the whole system (information code 345) that belongs to no single section? |
+| F-FAULT | undecided | Does fault isolation start at this node, with a general description and an index (410, 420, 440), or inside each section? |
+| F-BR | undecided | Does the project write business rules for this system alone? The standard allows it at the node SS-00 (Chap 4.10.2.4). |
+
+Left to the plate or to the family's own rule: F-INTRO, F-CID, F-FRONT, F-GENSAFE, F-GEN, F-LIST, F-STD, F-SAFE, F-LOAP, F-MATSHEET, F-MATLIST, F-LIFE, F-CHECK, F-MALLOC.
+
+### ARC-FUNCTION
+
+**Function of a system.** A section that performs one function of a system through mechanical, hydraulic or electrical means on the product: one axis of the flight controls, for example. The selection of information codes is that of pitch control. Drawn from the plate [27-30](27/27-30.md).
+
+Followed by: [27-10](27/27-10.md), [27-20](27/27-20.md), [27-30](27/27-30.md), [27-40](27/27-40.md), [27-50](27/27-50.md), [27-60](27/27-60.md), [27-70](27/27-70.md), [27-80](27/27-80.md), [27-90](27/27-90.md).
+
+| Family | Says | Information codes, reason or question |
+| --- | --- | --- |
+| F-DESC | publishes | 040, 042, 043, 044 (on the product) |
+| F-DATA | publishes | 030, 033 (on the product) |
+| F-PARTS | publishes | 941 (on the product) |
+| F-REMINST | publishes | 510, 520, 720, 730 (on the product) |
+| F-SERV | publishes | 240, 242 (on the product) |
+| F-ADJTEST | publishes | 271, 276, 320, 340, 343, 345 (on the product) |
+| F-INSP | publishes | 281, 310, 311 (on the product) |
+| F-PLAN | publishes | 000 (on the product) |
+| F-FAULT | publishes | 410, 411, 412, 413, 420, 429, 430 (on the product) |
+| F-STORE | publishes | 812, 850 (on the product) |
+| F-WIRING | publishes | 051, 054, 056, 057 (on the product) |
+| F-COMP | publishes | 341, 342, 530, 710 (on the bench) |
+| F-DISP | publishes | 997 (on the product) |
+| F-SB | publishes | 930, 933 (on the product) |
+| F-SW | undecided | Does the system hold loadable software or data? It does where control is computed; the standard's definition also covers mechanical controls. |
+
+Left to the plate or to the family's own rule: F-REPAIR, F-INTRO, F-CID, F-BR, F-FRONT, F-GENSAFE, F-GEN, F-LIST, F-STD, F-SAFE, F-LOAP, F-MATSHEET, F-MATLIST, F-LIFE, F-CHECK, F-MALLOC.
+
+### ARC-EQUIPMENT
+
+**Equipment.** A section made of equipment: assemblies that are fitted to the product, serviced and inspected on it, and overhauled on the bench. The selection of information codes is that of wheels and brakes. Drawn from the plate [32-40](32/32-40.md).
+
+Followed by: [32-40](32/32-40.md).
+
+| Family | Says | Information codes, reason or question |
+| --- | --- | --- |
+| F-DESC | publishes | 040, 041, 042 (on the product) |
+| F-DATA | publishes | 030 (on the product) |
+| F-PARTS | publishes | 941 (on the product) |
+| F-REMINST | publishes | 520, 711, 720 (on the product) |
+| F-SERV | publishes | 214, 242 (on the product) |
+| F-ADJTEST | publishes | 340, 361, 362, 364 (on the product) |
+| F-INSP | publishes | 281, 310, 311, 353 (on the product) |
+| F-PLAN | publishes | 000 (on the product) |
+| F-FAULT | publishes | 410, 420 (on the product) |
+| F-STORE | publishes | 812, 850, 890 (on the product) |
+| F-COMP | publishes | 341, 353, 361, 530, 710, 712 (on the bench) |
+| F-DISP | publishes | 997 (on the product) |
+| F-SB | publishes | 930, 933 (on the product) |
+| F-REPAIR | not applicable | The structure repair information set covers airframe structure; equipment is repaired off the product, in the component family. |
+| F-WIRING | undecided | Does the equipment carry sensors or other wiring of its own? If it does: is that wiring drawn under this node or under the system that uses the signal? |
+| F-SW | undecided | Does the equipment hold loadable software or data? It depends on the architecture. |
+
+Left to the plate or to the family's own rule: F-INTRO, F-CID, F-BR, F-FRONT, F-GENSAFE, F-GEN, F-LIST, F-STD, F-SAFE, F-LOAP, F-MATSHEET, F-MATLIST, F-LIFE, F-CHECK, F-MALLOC.
+
+## 6. Artifact types
 
 | Artifact | Kind | Name | Action that creates it | Needs | Needs, if present | Evolution | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -526,7 +669,7 @@ Kinds:
 - **support**: What maintenance and supply need besides the instructions
 - **approval**: Agreements and approvals of an authority or of an approved organisation
 
-## 6. Evolution patterns (proposal, not tied to a life cycle scale)
+## 7. Evolution patterns (proposal, not tied to a life cycle scale)
 
 | Pattern | States, in order |
 | --- | --- |
@@ -538,7 +681,7 @@ Kinds:
 | EV-SUP | drafted from the design → validated on the product → delivered → revised from service experience |
 | EV-APP | proposed → basis agreed → approved or accepted → kept valid through changes |
 
-## 7. On what the links rest
+## 8. On what the links rest
 
 | Links of the plates | S1000D | PROFILE | PRACTICE | Total |
 | --- | --- | --- | --- | --- |
@@ -546,7 +689,7 @@ Kinds:
 | plate | 5 | 46 | 84 | 135 |
 | all | 525 | 252 | 642 | 1419 |
 
-## 8. Certification profiles
+## 9. Certification profiles
 
 ### CS-25 · Large aeroplanes, EASA
 
@@ -656,8 +799,8 @@ Note: artifact types on no plate of this issue: none.
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-CAT |
-| Version | 0.6.0 |
+| Version | 0.7.0 |
 | Date | 2026-12-31 |
 | Status | Proposed. Not ratified, not audited. |
-| Generated | by atlas_build.py 0.5.0 from atlas.json (SHA-256 c89a103364e09584…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 4ad1022289738d52…). Do not edit by hand: change the source and build again. |
+| Generated | by atlas_build.py 0.6.0 from atlas.json (SHA-256 6a146c9ab8a3b6f9…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 4ad1022289738d52…). Do not edit by hand: change the source and build again. |
 | Standard read | S1000D Issue 6, owner's copy. Cited by chapter, table, code, element and attribute name. Of its names the atlas carries the short names of the systems and of the studied nodes. Every information code of the families was checked against the owner's register of information codes, statuses included (check of 2026-12-28). The list of systems and sections was taken from the owner's register of the SNS, Chap 8.2.1 and Chap 8.2.5 (2026-12-31). |
