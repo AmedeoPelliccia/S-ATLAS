@@ -1,0 +1,508 @@
+node,family,info_codes,where,artifact,artifact_code,artifact_name,kind,safety,role,gate_state,origin,basis,reference,note
+00-00,F-DESC,040,A,DEF-ARCH,DF001,Functional description and architecture,definition,no,need,,rule,PRACTICE,,
+00-00,F-DESC,040,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,
+00-00,F-DESC,040,A,DEF-ICD,DF002,Interface definition with neighbouring nodes,definition,no,need,,rule,PRACTICE,,
+00-00,F-DESC,040,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,to describe how the node is made
+00-00,F-DESC,040,A,SUP-ILLUS,SP005,Illustrations derived from the definition,support,no,need,,rule,PRACTICE,,
+00-00,F-DESC,040,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-00,F-DESC,040,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,gate,released,rule,PRACTICE,,
+00-00,F-DESC,040,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: description,
+00-00,F-INTRO,018,A,REQ-PUB,RQ003,Publication requirements and list of required data modules,requirement,no,need,,rule,S1000D,"Chap 5.3.1.2: purpose, scope and structure of the publication",
+00-00,F-INTRO,018,A,REQ-BR,RQ004,Business rule decisions of the project,requirement,no,need,,rule,S1000D,"Chap 5.3.1.2: how warnings, cautions, notes and change marks are used; updating and comments",
+00-00,F-INTRO,018,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-00,F-INTRO,018,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: introduction,
+00-00,F-CID,005 006 007 00V,D,REQ-TERM,RQ005,"Approved names, terms, abbreviations and symbols",requirement,no,need,,rule,PRACTICE,,
+00-00,F-CID,005 006 007 00V,D,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,S1000D,Chap 3.9.1: engineering drawings as the source of names,
+00-00,F-CID,005 006 007 00V,D,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,for the specifications and documents that the reader must follow
+00-00,F-CID,005 006 007 00V,D,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-00,F-CID,005 006 007 00V,D,REQ-TERM,RQ005,"Approved names, terms, abbreviations and symbols",requirement,no,gate,agreed,rule,PRACTICE,,
+00-00,F-BR,022 024,D,REQ-BR,RQ004,Business rule decisions of the project,requirement,no,need,,rule,S1000D,Chap 4.10.1: the document that records the business rules; Chap 4.10.2.4: the same rules in the form that is exchanged,
+00-00,F-BR,022 024,D,REQ-PUB,RQ003,Publication requirements and list of required data modules,requirement,no,need,,rule,PRACTICE,,the rules follow from what has to be published
+00-00,F-BR,022 024,D,REQ-BR,RQ004,Business rule decisions of the project,requirement,no,gate,agreed,rule,PRACTICE,,
+00-00,F-GENSAFE,012,A,ANA-GHAZ,AN015,Hazard areas and general precautions of the product,analysis,yes,need,,rule,PRACTICE,,
+00-00,F-GENSAFE,012,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,for the warnings that apply to many tasks
+00-00,F-GENSAFE,012,A,SUP-ILLUS,SP005,Illustrations derived from the definition,support,no,need,,rule,PRACTICE,,charts and drawings of the danger areas
+00-00,F-GENSAFE,012,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-00,F-GENSAFE,012,A,ANA-GHAZ,AN015,Hazard areas and general precautions of the product,analysis,yes,gate,issue for approval,rule,PRACTICE,,
+00-00,F-GEN,010,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-00,F-GEN,010,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,gate,released,rule,PRACTICE,,
+00-00,F-LIST,060 070,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,Chap 5.2.2.3: list of the handling equipment,
+00-00,F-LIST,060 070,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,Chap 5.2.2.3: list of the consumables,
+00-00,F-LIST,060 070,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-00,F-LIST,060 070,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: list of special tools,
+00-00,F-GEN,010,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,plate,S1000D,Chap 5.2.2.3: the data that helps to fight a fire shows where the combustible materials are,The fire-fighting data names the combustible fluids and materials that the product carries.
+00-00,F-GEN,010,A,SUP-ILLUS,SP005,Illustrations derived from the definition,support,no,need,,plate,S1000D,Chap 5.2.2.3: the data that helps to fight a fire shows where the combustible materials are,The fire-fighting data is a set of drawings that show where those fluids and materials are.
+00-00,F-GEN,010,A,ANA-GHAZ,AN015,Hazard areas and general precautions of the product,analysis,yes,need,,plate,PRACTICE,,Rescue and fire-fighting data rest on the same hazard areas as the general warnings.
+00-10,F-GEN,010,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-10,F-GEN,010,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,gate,released,rule,PRACTICE,,
+00-10,F-STD,913,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
+00-10,F-STD,913,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+00-10,F-STD,913,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+00-10,F-STD,913,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+00-10,F-STD,913,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupplies",
+00-10,F-STD,913,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-10,F-STD,913,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+00-10,F-STD,913,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: other general procedures,
+00-10,F-GEN,010,A,DEF-SCHEM,DF006,Schematics and wiring definition,definition,no,need,,plate,PRACTICE,,Grounding points and bonding paths are part of the electrical definition.
+00-10,F-GEN,010,A,ANA-ENV,AN008,Environmental and electromagnetic protection analysis,analysis,no,need,,plate,PRACTICE,,The protection against static electricity sets how the product is grounded.
+00-20,F-SAFE,560 561 760 761,A,DEF-ARCH,DF001,Functional description and architecture,definition,no,need,,rule,PRACTICE,,
+00-20,F-SAFE,560 561 760 761,A,DEF-SCHEM,DF006,Schematics and wiring definition,definition,no,need,,rule,PRACTICE,,
+00-20,F-SAFE,560 561 760 761,A,ANA-SAFETY,AN007,Safety assessment,analysis,yes,need,,rule,PRACTICE,,
+00-20,F-SAFE,560 561 760 761,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+00-20,F-SAFE,560 561 760 761,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+00-20,F-SAFE,560 561 760 761,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+00-20,F-SAFE,560 561 760 761,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-20,F-SAFE,560 561 760 761,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+00-20,F-SAFE,560 561 760 761,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: other general procedures,
+00-20,F-SAFE,560 561 760 761,A,ANA-GHAZ,AN015,Hazard areas and general precautions of the product,analysis,yes,need,,plate,PRACTICE,,The hazard areas of the product say what has to be made safe before work starts.
+00-30,F-REMINST,520 720,A,DEF-INST,DF008,Installation and rigging definition,definition,no,need,,rule,PRACTICE,,
+00-30,F-REMINST,520 720,A,ANA-MAINT,AN009,Maintainability and accessibility analysis,analysis,no,need,,rule,PRACTICE,,
+00-30,F-REMINST,520 720,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,torques and clearances
+00-30,F-REMINST,520 720,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+00-30,F-REMINST,520 720,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+00-30,F-REMINST,520 720,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupplies",
+00-30,F-REMINST,520 720,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSpares",
+00-30,F-REMINST,520 720,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+00-30,F-REMINST,520 720,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-30,F-REMINST,520 720,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+00-30,F-REMINST,520 720,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: removal and replacement,
+00-40,F-INTRO,018,A,REQ-PUB,RQ003,Publication requirements and list of required data modules,requirement,no,need,,rule,S1000D,"Chap 5.3.1.2: purpose, scope and structure of the publication",
+00-40,F-INTRO,018,A,REQ-BR,RQ004,Business rule decisions of the project,requirement,no,need,,rule,S1000D,"Chap 5.3.1.2: how warnings, cautions, notes and change marks are used; updating and comments",
+00-40,F-INTRO,018,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-40,F-INTRO,018,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: introduction,
+00-40,F-LOAP,014,A,REQ-PUB,RQ003,Publication requirements and list of required data modules,requirement,no,need,,rule,S1000D,Chap 5.2.1.20: the publications and documents of the package,
+00-40,F-LOAP,014,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-40,F-LOAP,014,A,REQ-PUB,RQ003,Publication requirements and list of required data modules,requirement,no,gate,agreed,rule,S1000D,Chap 5.2.1.20: the list is agreed with the customer,
+00-50,F-INTRO,018,A,REQ-PUB,RQ003,Publication requirements and list of required data modules,requirement,no,need,,rule,S1000D,"Chap 5.3.1.2: purpose, scope and structure of the publication",
+00-50,F-INTRO,018,A,REQ-BR,RQ004,Business rule decisions of the project,requirement,no,need,,rule,S1000D,"Chap 5.3.1.2: how warnings, cautions, notes and change marks are used; updating and comments",
+00-50,F-INTRO,018,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+00-50,F-INTRO,018,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: introduction,
+00-50,F-MATSHEET,074 077,C,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,Chap 5.2.1.17: one data sheet for each material or product,
+00-50,F-MATSHEET,074 077,C,SUP-SDS,SP007,Safety data of materials from their suppliers,support,yes,need,,rule,PRACTICE,,
+00-50,F-MATSHEET,074 077,C,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,S1000D,Chap 5.2.1.17: specification references of a data sheet,
+00-50,F-MATSHEET,074 077,C,SUP-SDS,SP007,Safety data of materials from their suppliers,support,yes,gate,delivered,rule,PRACTICE,,
+00-50,F-MATLIST,013 014 016 019,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,Chap 5.2.1.17: lists and indexes of the materials,
+00-50,F-MATLIST,013 014 016 019,A,SUP-SDS,SP007,Safety data of materials from their suppliers,support,yes,need,,rule,PRACTICE,,for the list of hazardous material
+00-50,F-MATLIST,013 014 016 019,A,SUP-SDS,SP007,Safety data of materials from their suppliers,support,yes,gate,delivered,rule,PRACTICE,,
+04-10,F-LIFE,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,the approved limitations that this data states or rests on
+04-10,F-LIFE,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+04-10,F-LIFE,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+04-10,F-LIFE,000,A,ANA-LIFE,AN016,Method for following fatigue life in service,analysis,yes,need,,plate,PRACTICE,,The steps and formulae published here are this method.
+04-10,F-LIFE,000,A,ANA-FDT,AN005,Fatigue and damage tolerance evaluation,analysis,yes,need,,plate,PRACTICE,,The lives and the rates of damage that the formulae use come out of this evaluation.
+04-20,F-LIFE,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,the approved limitations that this data states or rests on
+04-20,F-LIFE,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+04-20,F-LIFE,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+04-20,F-LIFE,000,A,REQ-USAGE,RQ006,"Assumed usage of the product: missions, utilisation and operating spectrum",requirement,yes,need,,plate,PRACTICE,,The assumed usage is what this node publishes.
+04-20,F-LIFE,000,A,ANA-LOADS,AN001,Loads analysis,analysis,no,need,,plate,PRACTICE,,The spectrum of loads that follows from the assumed usage comes out of this analysis.
+04-20,F-LIFE,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,need,,plate,S1000D,"Chap 8.2.1, Table 4",The standard gives data from the report of the maintenance review board as an example of what stands here.
+04-30,F-LIFE,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,the approved limitations that this data states or rests on
+04-30,F-LIFE,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+04-30,F-LIFE,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+04-30,F-LIFE,000,A,ANA-SAFETY,AN007,Safety assessment,analysis,yes,need,,plate,S1000D,Chap 3.9.5.2.5,The standard says that these requirements come out of the safety analysis made for certification.
+04-30,F-LIFE,000,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,plate,PROFILE,certification maintenance requirements: coordination with the scheduled tasks,"The candidates are set beside the scheduled tasks that this analysis selects, so that a task already selected can cover a candidate."
+05-00,F-INTRO,018,A,REQ-PUB,RQ003,Publication requirements and list of required data modules,requirement,no,need,,rule,S1000D,"Chap 5.3.1.2: purpose, scope and structure of the publication",
+05-00,F-INTRO,018,A,REQ-BR,RQ004,Business rule decisions of the project,requirement,no,need,,rule,S1000D,"Chap 5.3.1.2: how warnings, cautions, notes and change marks are used; updating and comments",
+05-00,F-INTRO,018,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-00,F-INTRO,018,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: introduction,
+05-00,F-CHECK,320,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 5.2.1.21,the checks rest on the analysis made for the scheduled maintenance programme
+05-00,F-CHECK,320,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-00,F-CHECK,320,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+05-00,F-INTRO,018,A,REQ-TERM,RQ005,"Approved names, terms, abbreviations and symbols",requirement,no,need,,plate,S1000D,Chap 5.2.1.6,"The introduction to the planning data must define its terms: conditions, kinds of damage, types of inspection."
+05-10,F-PLAN,000,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,preventive maintenance analysis behind the task data
+05-10,F-PLAN,000,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,task analysis results
+05-10,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,need,,rule,S1000D,"Chap 3.9.5.2.5, rqmtSource/@sourceOfRqmt",the standard's examples of where a requirement comes from name the review board
+05-10,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,
+05-10,F-PLAN,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-10,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+05-10,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,gate,approved or accepted,rule,PROFILE,scheduled maintenance requirements: approval by the authority,
+05-10,F-PLAN,000,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: scheduling information,
+05-10,F-CHECK,200,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 5.2.1.21,the checks rest on the analysis made for the scheduled maintenance programme
+05-10,F-CHECK,200,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-10,F-CHECK,200,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+05-10,F-PLAN,000,A,ANA-FDT,AN005,Fatigue and damage tolerance evaluation,analysis,yes,need,,plate,PRACTICE,,The lives of structural parts and the thresholds of structural inspections come out of this evaluation.
+05-10,F-PLAN,000,A,SUP-CMP,SP003,Supplier component data,support,no,need,,plate,PRACTICE,,The time limits of equipment come from its maker.
+05-20,F-PLAN,000,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,preventive maintenance analysis behind the task data
+05-20,F-PLAN,000,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,task analysis results
+05-20,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,need,,rule,S1000D,"Chap 3.9.5.2.5, rqmtSource/@sourceOfRqmt",the standard's examples of where a requirement comes from name the review board
+05-20,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,
+05-20,F-PLAN,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-20,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+05-20,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,gate,approved or accepted,rule,PROFILE,scheduled maintenance requirements: approval by the authority,
+05-20,F-PLAN,000,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: scheduling information,
+05-20,F-CHECK,870,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 5.2.1.21,the checks rest on the analysis made for the scheduled maintenance programme
+05-20,F-CHECK,870,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-20,F-CHECK,870,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+05-20,F-PLAN,000,A,ANA-ENV,AN008,Environmental and electromagnetic protection analysis,analysis,no,need,,plate,PROFILE,"scheduled maintenance requirements: zonal inspections, wiring, lightning and radiated fields",The lists hold zonal inspections and the tasks that keep the protection of wiring and against lightning and radiated fields; these rest on this analysis.
+05-40,F-PLAN,000,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,preventive maintenance analysis behind the task data
+05-40,F-PLAN,000,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,task analysis results
+05-40,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,need,,rule,S1000D,"Chap 3.9.5.2.5, rqmtSource/@sourceOfRqmt",the standard's examples of where a requirement comes from name the review board
+05-40,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,
+05-40,F-PLAN,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-40,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+05-40,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,gate,approved or accepted,rule,PROFILE,scheduled maintenance requirements: approval by the authority,
+05-40,F-PLAN,000,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: scheduling information,
+05-40,F-CHECK,310,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 5.2.1.21,the checks rest on the analysis made for the scheduled maintenance programme
+05-40,F-CHECK,310,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-40,F-CHECK,310,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+05-50,F-PLAN,000,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,preventive maintenance analysis behind the task data
+05-50,F-PLAN,000,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,task analysis results
+05-50,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,need,,rule,S1000D,"Chap 3.9.5.2.5, rqmtSource/@sourceOfRqmt",the standard's examples of where a requirement comes from name the review board
+05-50,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,
+05-50,F-PLAN,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-50,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+05-50,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,gate,approved or accepted,rule,PROFILE,scheduled maintenance requirements: approval by the authority,
+05-50,F-PLAN,000,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: scheduling information,
+05-50,F-CHECK,310,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 5.2.1.21,the checks rest on the analysis made for the scheduled maintenance programme
+05-50,F-CHECK,310,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-50,F-CHECK,310,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+05-50,F-PLAN,000,A,ANA-LOADS,AN001,Loads analysis,analysis,no,need,,plate,PRACTICE,,"What an event outside normal use can have loaded, and so what is to be inspected after it, comes out of this analysis."
+05-50,F-PLAN,000,A,ANA-ENV,AN008,Environmental and electromagnetic protection analysis,analysis,no,need,,plate,PRACTICE,,The inspections after a lightning strike rest on this analysis.
+05-60,F-PLAN,000,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,preventive maintenance analysis behind the task data
+05-60,F-PLAN,000,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,task analysis results
+05-60,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,need,,rule,S1000D,"Chap 3.9.5.2.5, rqmtSource/@sourceOfRqmt",the standard's examples of where a requirement comes from name the review board
+05-60,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,
+05-60,F-PLAN,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-60,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+05-60,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,gate,approved or accepted,rule,PROFILE,scheduled maintenance requirements: approval by the authority,
+05-60,F-PLAN,000,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: scheduling information,
+05-60,F-CHECK,310,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 5.2.1.21,the checks rest on the analysis made for the scheduled maintenance programme
+05-60,F-CHECK,310,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-60,F-CHECK,310,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+05-60,F-PLAN,000,A,TST-GROUND,TS007,On-product ground tests,test,no,need,,plate,PRACTICE,,What a functional check on the ground has to show after maintenance is taken from these tests.
+05-60,F-PLAN,000,A,TST-FLIGHT,TS008,Flight tests,test,no,need,,plate,PRACTICE,,What a check flight has to show is taken from these tests.
+05-80,F-MALLOC,916,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,Chap 5.2.1.6,the record of the logistics support analysis is what the allocation is built from
+05-80,F-MALLOC,916,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"Chap 3.9.5.2.5, maintAllocation: list of tools",
+05-80,F-MALLOC,916,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+05-80,F-MALLOC,916,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,gate,issue for approval,rule,PRACTICE,,
+27-30,F-DESC,040 042 043 044,A,DEF-ARCH,DF001,Functional description and architecture,definition,no,need,,rule,PRACTICE,,
+27-30,F-DESC,040 042 043 044,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,
+27-30,F-DESC,040 042 043 044,A,DEF-ICD,DF002,Interface definition with neighbouring nodes,definition,no,need,,rule,PRACTICE,,
+27-30,F-DESC,040 042 043 044,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,to describe how the node is made
+27-30,F-DESC,040 042 043 044,A,SUP-ILLUS,SP005,Illustrations derived from the definition,support,no,need,,rule,PRACTICE,,
+27-30,F-DESC,040 042 043 044,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+27-30,F-DESC,040 042 043 044,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,gate,released,rule,PRACTICE,,
+27-30,F-DESC,040 042 043 044,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: description,
+27-30,F-DATA,030 033,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,
+27-30,F-DATA,030 033,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+27-30,F-DATA,030 033,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,gate,released,rule,PRACTICE,,after the tests that confirm the values
+27-30,F-DATA,030 033,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: data relevant to maintenance,
+27-30,F-PARTS,941,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,S1000D,Chap 3.9.5.2.7,parts information drawn from a provisioning database
+27-30,F-PARTS,941,A,DEF-EBOM,DF005,Engineering parts list,definition,no,need,,rule,S1000D,Chap 3.9.5.2.7,or from engineering data
+27-30,F-PARTS,941,A,SUP-ILLUS,SP005,Illustrations derived from the definition,support,no,need,,rule,PRACTICE,,
+27-30,F-PARTS,941,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+27-30,F-PARTS,941,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,gate,released,rule,PRACTICE,,
+27-30,F-REMINST,510 520 720 730,A,DEF-INST,DF008,Installation and rigging definition,definition,no,need,,rule,PRACTICE,,
+27-30,F-REMINST,510 520 720 730,A,ANA-MAINT,AN009,Maintainability and accessibility analysis,analysis,no,need,,rule,PRACTICE,,
+27-30,F-REMINST,510 520 720 730,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,torques and clearances
+27-30,F-REMINST,510 520 720 730,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+27-30,F-REMINST,510 520 720 730,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+27-30,F-REMINST,510 520 720 730,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupplies",
+27-30,F-REMINST,510 520 720 730,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSpares",
+27-30,F-REMINST,510 520 720 730,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+27-30,F-REMINST,510 520 720 730,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+27-30,F-REMINST,510 520 720 730,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+27-30,F-REMINST,510 520 720 730,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: removal and replacement,
+27-30,F-SERV,240 242,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,PRACTICE,,which servicing and how often
+27-30,F-SERV,240 242,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
+27-30,F-SERV,240 242,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,quantities and pressures
+27-30,F-SERV,240 242,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupplies",
+27-30,F-SERV,240 242,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+27-30,F-SERV,240 242,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+27-30,F-SERV,240 242,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+27-30,F-SERV,240 242,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+27-30,F-SERV,240 242,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: servicing,
+27-30,F-ADJTEST,271 276 320 340 343 345,A,DEF-INST,DF008,Installation and rigging definition,definition,no,need,,rule,PRACTICE,,rigging data
+27-30,F-ADJTEST,271 276 320 340 343 345,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,acceptance values
+27-30,F-ADJTEST,271 276 320 340 343 345,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+27-30,F-ADJTEST,271 276 320 340 343 345,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+27-30,F-ADJTEST,271 276 320 340 343 345,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+27-30,F-ADJTEST,271 276 320 340 343 345,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+27-30,F-ADJTEST,271 276 320 340 343 345,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: testing and adjustment,
+27-30,F-INSP,281 310 311,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,PRACTICE,,which inspections and how often
+27-30,F-INSP,281 310 311,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,areas and access
+27-30,F-INSP,281 310 311,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,acceptance limits
+27-30,F-INSP,281 310 311,A,ANA-MAINT,AN009,Maintainability and accessibility analysis,analysis,no,need,,rule,PRACTICE,,
+27-30,F-INSP,281 310 311,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+27-30,F-INSP,281 310 311,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+27-30,F-INSP,281 310 311,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+27-30,F-INSP,281 310 311,A,TST-NDT,TS009,Inspection method qualification,test,no,gate,report accepted,rule,PRACTICE,,for the non-destructive examination codes
+27-30,F-INSP,281 310 311,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+27-30,F-INSP,281 310 311,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,for the inspections that are airworthiness limitations
+27-30,F-INSP,281 310 311,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: inspection,
+27-30,F-PLAN,000,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,preventive maintenance analysis behind the task data
+27-30,F-PLAN,000,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,task analysis results
+27-30,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,need,,rule,S1000D,"Chap 3.9.5.2.5, rqmtSource/@sourceOfRqmt",the standard's examples of where a requirement comes from name the review board
+27-30,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,
+27-30,F-PLAN,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+27-30,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+27-30,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,gate,approved or accepted,rule,PROFILE,scheduled maintenance requirements: approval by the authority,
+27-30,F-PLAN,000,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: scheduling information,
+27-30,F-FAULT,410 411 412 413 420 429 430,A,ANA-FAULT,AN013,Fault isolation analysis,analysis,no,need,,rule,PRACTICE,,
+27-30,F-FAULT,410 411 412 413 420 429 430,A,ANA-SAFETY,AN007,Safety assessment,analysis,yes,need,,rule,PRACTICE,,failure modes to be isolated
+27-30,F-FAULT,410 411 412 413 420 429 430,A,DEF-ARCH,DF001,Functional description and architecture,definition,no,need,,rule,PRACTICE,,
+27-30,F-FAULT,410 411 412 413 420 429 430,A,DEF-SCHEM,DF006,Schematics and wiring definition,definition,no,need,,rule,PRACTICE,,
+27-30,F-FAULT,410 411 412 413 420 429 430,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,PRACTICE,,
+27-30,F-FAULT,410 411 412 413 420 429 430,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
+27-30,F-FAULT,410 411 412 413 420 429 430,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+27-30,F-FAULT,410 411 412 413 420 429 430,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: troubleshooting,
+27-30,F-WIRING,051 054 056 057,A,DEF-SCHEM,DF006,Schematics and wiring definition,definition,no,need,,rule,PRACTICE,,
+27-30,F-WIRING,051 054 056 057,A,DEF-EBOM,DF005,Engineering parts list,definition,no,need,,rule,PRACTICE,,
+27-30,F-WIRING,051 054 056 057,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+27-30,F-WIRING,051 054 056 057,A,DEF-SCHEM,DF006,Schematics and wiring definition,definition,no,gate,released,rule,PRACTICE,,
+27-30,F-WIRING,051 054 056 057,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: wiring,
+27-30,F-COMP,341 342 530 710,C,SUP-CMP,SP003,Supplier component data,support,no,need,,rule,PRACTICE,,
+27-30,F-COMP,341 342 530 710,C,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,
+27-30,F-COMP,341 342 530 710,C,DEF-EBOM,DF005,Engineering parts list,definition,no,need,,rule,PRACTICE,,
+27-30,F-COMP,341 342 530 710,C,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,
+27-30,F-COMP,341 342 530 710,C,TST-QUAL,TS005,Equipment qualification tests,test,no,need,,rule,PRACTICE,,test values come from qualification
+27-30,F-COMP,341 342 530 710,C,TST-ACCEPT,TS006,Unit acceptance test,test,no,need,,rule,PRACTICE,,test before return to service
+27-30,F-COMP,341 342 530 710,C,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+27-30,F-COMP,341 342 530 710,C,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+27-30,F-COMP,341 342 530 710,C,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+27-30,F-COMP,341 342 530 710,C,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,verification on the bench
+27-30,F-COMP,341 342 530 710,C,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: instructions of required appliances,Only where the aircraft instructions point to the component data as the place of the instruction.
+27-30,F-STORE,812 850,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,preservation
+27-30,F-STORE,812 850,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,storage limits and life
+27-30,F-STORE,812 850,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,handling and lifting points
+27-30,F-STORE,812 850,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+27-30,F-STORE,812 850,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+27-30,F-STORE,812 850,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+27-30,F-STORE,812 850,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: storage limits and handling,
+27-30,F-DISP,997,A,SUP-EOL,SP006,End-of-life treatment definition,support,no,need,,rule,PRACTICE,,
+27-30,F-DISP,997,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
+27-30,F-DISP,997,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,PRACTICE,,
+27-30,F-DISP,997,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
+27-30,F-DISP,997,A,SUP-EOL,SP006,End-of-life treatment definition,support,no,gate,validated on the product,rule,PRACTICE,,
+27-30,F-SB,930 933,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,the changed definition
+27-30,F-SB,930 933,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+27-30,F-SB,930 933,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,PRACTICE,,kits and parts
+27-30,F-SB,930 933,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,PRACTICE,,
+27-30,F-SB,930 933,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
+27-30,F-SB,930 933,A,APP-COMPL,AP003,Compliance record,approval,yes,gate,approved or accepted,rule,PROFILE,approval of the change,
+27-30,F-SB,930 933,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+27-30,F-PLAN,000,A,ANA-SAFETY,AN007,Safety assessment,analysis,yes,need,,plate,PROFILE,system safety,Failure conditions of pitch control set the maintenance requirements that keep hidden failures from accumulating.
+27-30,F-INSP,281 310 311,A,ANA-SAFETY,AN007,Safety assessment,analysis,yes,need,,plate,PROFILE,system safety,Failure conditions of pitch control set the maintenance requirements that keep hidden failures from accumulating.
+27-30,F-DATA,030 033,A,ANA-PERF,AN002,Functional performance analysis,analysis,no,need,,plate,PRACTICE,,"Control authority, forces and actuator sizing give the travels and the settings."
+27-30,F-ADJTEST,271 276 320 340 343 345,A,TST-RIG,TS004,System integration tests on a rig,test,no,need,,plate,PRACTICE,,"Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."
+27-30,F-FAULT,410 411 412 413 420 429 430,A,TST-RIG,TS004,System integration tests on a rig,test,no,need,,plate,PRACTICE,,"Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."
+27-30,F-ADJTEST,271 276 320 340 343 345,A,TST-GROUND,TS007,On-product ground tests,test,no,need,,plate,PROFILE,operation tests of control systems,Operation of the control is tested on the product; the confirmed values enter the tests.
+27-30,F-PARTS,941,A,SUP-CMP,SP003,Supplier component data,support,no,need,,plate,PRACTICE,,Units bought from suppliers come with their own parts data.
+27-30,F-DATA,030 033,A,ANA-AEROEL,AN006,Aeroelastic stability analysis,analysis,yes,need,,plate,PRACTICE,,Free-play limits of the control come from the aeroelastic analysis made with the surface.
+27-30,F-ADJTEST,271 276 320 340 343 345,A,ANA-AEROEL,AN006,Aeroelastic stability analysis,analysis,yes,need,,plate,PRACTICE,,Free-play limits of the control come from the aeroelastic analysis made with the surface.
+27-30,,,,TST-STRUCT,TS002,Structural tests,test,no,evidence,,plate,PROFILE,limit load static tests of control systems,Static test of the control system under limit load: compliance evidence.
+27-30,,,,TST-FLIGHT,TS008,Flight tests,test,no,evidence,,plate,PRACTICE,,Handling and control are shown in flight: compliance evidence.
+32-40,F-DESC,040 041 042,A,DEF-ARCH,DF001,Functional description and architecture,definition,no,need,,rule,PRACTICE,,
+32-40,F-DESC,040 041 042,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,
+32-40,F-DESC,040 041 042,A,DEF-ICD,DF002,Interface definition with neighbouring nodes,definition,no,need,,rule,PRACTICE,,
+32-40,F-DESC,040 041 042,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,to describe how the node is made
+32-40,F-DESC,040 041 042,A,SUP-ILLUS,SP005,Illustrations derived from the definition,support,no,need,,rule,PRACTICE,,
+32-40,F-DESC,040 041 042,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+32-40,F-DESC,040 041 042,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,gate,released,rule,PRACTICE,,
+32-40,F-DESC,040 041 042,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: description,
+32-40,F-DATA,030,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,
+32-40,F-DATA,030,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+32-40,F-DATA,030,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,gate,released,rule,PRACTICE,,after the tests that confirm the values
+32-40,F-DATA,030,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: data relevant to maintenance,
+32-40,F-PARTS,941,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,S1000D,Chap 3.9.5.2.7,parts information drawn from a provisioning database
+32-40,F-PARTS,941,A,DEF-EBOM,DF005,Engineering parts list,definition,no,need,,rule,S1000D,Chap 3.9.5.2.7,or from engineering data
+32-40,F-PARTS,941,A,SUP-ILLUS,SP005,Illustrations derived from the definition,support,no,need,,rule,PRACTICE,,
+32-40,F-PARTS,941,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+32-40,F-PARTS,941,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,gate,released,rule,PRACTICE,,
+32-40,F-REMINST,520 711 720,A,DEF-INST,DF008,Installation and rigging definition,definition,no,need,,rule,PRACTICE,,
+32-40,F-REMINST,520 711 720,A,ANA-MAINT,AN009,Maintainability and accessibility analysis,analysis,no,need,,rule,PRACTICE,,
+32-40,F-REMINST,520 711 720,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,torques and clearances
+32-40,F-REMINST,520 711 720,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+32-40,F-REMINST,520 711 720,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+32-40,F-REMINST,520 711 720,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupplies",
+32-40,F-REMINST,520 711 720,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSpares",
+32-40,F-REMINST,520 711 720,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+32-40,F-REMINST,520 711 720,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+32-40,F-REMINST,520 711 720,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+32-40,F-REMINST,520 711 720,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: removal and replacement,
+32-40,F-SERV,214 242,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,PRACTICE,,which servicing and how often
+32-40,F-SERV,214 242,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
+32-40,F-SERV,214 242,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,quantities and pressures
+32-40,F-SERV,214 242,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupplies",
+32-40,F-SERV,214 242,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+32-40,F-SERV,214 242,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+32-40,F-SERV,214 242,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+32-40,F-SERV,214 242,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+32-40,F-SERV,214 242,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: servicing,
+32-40,F-ADJTEST,340 361 362 364,A,DEF-INST,DF008,Installation and rigging definition,definition,no,need,,rule,PRACTICE,,rigging data
+32-40,F-ADJTEST,340 361 362 364,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,acceptance values
+32-40,F-ADJTEST,340 361 362 364,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+32-40,F-ADJTEST,340 361 362 364,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+32-40,F-ADJTEST,340 361 362 364,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+32-40,F-ADJTEST,340 361 362 364,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+32-40,F-ADJTEST,340 361 362 364,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: testing and adjustment,
+32-40,F-INSP,281 310 311 353,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,PRACTICE,,which inspections and how often
+32-40,F-INSP,281 310 311 353,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,areas and access
+32-40,F-INSP,281 310 311 353,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,acceptance limits
+32-40,F-INSP,281 310 311 353,A,ANA-MAINT,AN009,Maintainability and accessibility analysis,analysis,no,need,,rule,PRACTICE,,
+32-40,F-INSP,281 310 311 353,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+32-40,F-INSP,281 310 311 353,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+32-40,F-INSP,281 310 311 353,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+32-40,F-INSP,281 310 311 353,A,TST-NDT,TS009,Inspection method qualification,test,no,gate,report accepted,rule,PRACTICE,,for the non-destructive examination codes
+32-40,F-INSP,281 310 311 353,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+32-40,F-INSP,281 310 311 353,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,for the inspections that are airworthiness limitations
+32-40,F-INSP,281 310 311 353,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: inspection,
+32-40,F-PLAN,000,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,preventive maintenance analysis behind the task data
+32-40,F-PLAN,000,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,task analysis results
+32-40,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,need,,rule,S1000D,"Chap 3.9.5.2.5, rqmtSource/@sourceOfRqmt",the standard's examples of where a requirement comes from name the review board
+32-40,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,
+32-40,F-PLAN,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+32-40,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+32-40,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,gate,approved or accepted,rule,PROFILE,scheduled maintenance requirements: approval by the authority,
+32-40,F-PLAN,000,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: scheduling information,
+32-40,F-FAULT,410 420,A,ANA-FAULT,AN013,Fault isolation analysis,analysis,no,need,,rule,PRACTICE,,
+32-40,F-FAULT,410 420,A,ANA-SAFETY,AN007,Safety assessment,analysis,yes,need,,rule,PRACTICE,,failure modes to be isolated
+32-40,F-FAULT,410 420,A,DEF-ARCH,DF001,Functional description and architecture,definition,no,need,,rule,PRACTICE,,
+32-40,F-FAULT,410 420,A,DEF-SCHEM,DF006,Schematics and wiring definition,definition,no,need,,rule,PRACTICE,,
+32-40,F-FAULT,410 420,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,PRACTICE,,
+32-40,F-FAULT,410 420,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
+32-40,F-FAULT,410 420,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+32-40,F-FAULT,410 420,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: troubleshooting,
+32-40,F-COMP,341 353 361 530 710 712,C,SUP-CMP,SP003,Supplier component data,support,no,need,,rule,PRACTICE,,
+32-40,F-COMP,341 353 361 530 710 712,C,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,
+32-40,F-COMP,341 353 361 530 710 712,C,DEF-EBOM,DF005,Engineering parts list,definition,no,need,,rule,PRACTICE,,
+32-40,F-COMP,341 353 361 530 710 712,C,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,
+32-40,F-COMP,341 353 361 530 710 712,C,TST-QUAL,TS005,Equipment qualification tests,test,no,need,,rule,PRACTICE,,test values come from qualification
+32-40,F-COMP,341 353 361 530 710 712,C,TST-ACCEPT,TS006,Unit acceptance test,test,no,need,,rule,PRACTICE,,test before return to service
+32-40,F-COMP,341 353 361 530 710 712,C,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+32-40,F-COMP,341 353 361 530 710 712,C,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+32-40,F-COMP,341 353 361 530 710 712,C,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+32-40,F-COMP,341 353 361 530 710 712,C,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,verification on the bench
+32-40,F-COMP,341 353 361 530 710 712,C,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: instructions of required appliances,Only where the aircraft instructions point to the component data as the place of the instruction.
+32-40,F-STORE,812 850 890,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,preservation
+32-40,F-STORE,812 850 890,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,storage limits and life
+32-40,F-STORE,812 850 890,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,handling and lifting points
+32-40,F-STORE,812 850 890,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+32-40,F-STORE,812 850 890,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+32-40,F-STORE,812 850 890,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+32-40,F-STORE,812 850 890,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: storage limits and handling,
+32-40,F-DISP,997,A,SUP-EOL,SP006,End-of-life treatment definition,support,no,need,,rule,PRACTICE,,
+32-40,F-DISP,997,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
+32-40,F-DISP,997,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,PRACTICE,,
+32-40,F-DISP,997,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
+32-40,F-DISP,997,A,SUP-EOL,SP006,End-of-life treatment definition,support,no,gate,validated on the product,rule,PRACTICE,,
+32-40,F-SB,930 933,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,the changed definition
+32-40,F-SB,930 933,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+32-40,F-SB,930 933,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,PRACTICE,,kits and parts
+32-40,F-SB,930 933,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,PRACTICE,,
+32-40,F-SB,930 933,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
+32-40,F-SB,930 933,A,APP-COMPL,AP003,Compliance record,approval,yes,gate,approved or accepted,rule,PROFILE,approval of the change,
+32-40,F-SB,930 933,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+32-40,F-COMP,341 353 361 530 710 712,C,APP-EQUIP,AP005,Equipment authorisation,approval,yes,need,,plate,PROFILE,equipment authorisation of wheels and brakes,Wheels and wheel-and-brake assemblies are authorised against a minimum performance standard. That authorisation is not an approval to install.
+32-40,F-DATA,030,A,APP-EQUIP,AP005,Equipment authorisation,approval,yes,need,,plate,PROFILE,equipment authorisation of wheels and brakes,Wheels and wheel-and-brake assemblies are authorised against a minimum performance standard. That authorisation is not an approval to install.
+32-40,F-DATA,030,A,TST-QUAL,TS005,Equipment qualification tests,test,no,need,,plate,PRACTICE,,"Qualification tests give the energy, wear and overload limits."
+32-40,F-PARTS,941,A,SUP-CMP,SP003,Supplier component data,support,no,need,,plate,PRACTICE,,The equipment manufacturer's parts and descriptive data are a source of the publications on the product.
+32-40,F-DESC,040 041 042,A,SUP-CMP,SP003,Supplier component data,support,no,need,,plate,PRACTICE,,The equipment manufacturer's parts and descriptive data are a source of the publications on the product.
+32-40,F-DATA,030,A,ANA-PERF,AN002,Functional performance analysis,analysis,no,need,,plate,PRACTICE,,Braking energy and stopping performance give the limits.
+32-40,F-PLAN,000,A,ANA-SAFETY,AN007,Safety assessment,analysis,yes,need,,plate,PROFILE,brakes and braking systems; system safety,Failure conditions of braking set any mandatory maintenance task.
+32-40,F-ADJTEST,340 361 362 364,A,TST-GROUND,TS007,On-product ground tests,test,no,need,,plate,PRACTICE,,Function and leak tightness are confirmed on the product; the confirmed values enter the checks.
+32-40,,,,TST-FLIGHT,TS008,Flight tests,test,no,evidence,,plate,PRACTICE,,Braking performance is shown in flight test: compliance evidence.
+55-20,F-DESC,040 041,A,DEF-ARCH,DF001,Functional description and architecture,definition,no,need,,rule,PRACTICE,,
+55-20,F-DESC,040 041,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,
+55-20,F-DESC,040 041,A,DEF-ICD,DF002,Interface definition with neighbouring nodes,definition,no,need,,rule,PRACTICE,,
+55-20,F-DESC,040 041,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,to describe how the node is made
+55-20,F-DESC,040 041,A,SUP-ILLUS,SP005,Illustrations derived from the definition,support,no,need,,rule,PRACTICE,,
+55-20,F-DESC,040 041,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+55-20,F-DESC,040 041,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,gate,released,rule,PRACTICE,,
+55-20,F-DESC,040 041,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: description,
+55-20,F-DATA,030,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,
+55-20,F-DATA,030,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+55-20,F-DATA,030,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,gate,released,rule,PRACTICE,,after the tests that confirm the values
+55-20,F-DATA,030,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: data relevant to maintenance,
+55-20,F-PARTS,941,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,S1000D,Chap 3.9.5.2.7,parts information drawn from a provisioning database
+55-20,F-PARTS,941,A,DEF-EBOM,DF005,Engineering parts list,definition,no,need,,rule,S1000D,Chap 3.9.5.2.7,or from engineering data
+55-20,F-PARTS,941,A,SUP-ILLUS,SP005,Illustrations derived from the definition,support,no,need,,rule,PRACTICE,,
+55-20,F-PARTS,941,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+55-20,F-PARTS,941,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,gate,released,rule,PRACTICE,,
+55-20,F-REMINST,520 540 711 720 740,A,DEF-INST,DF008,Installation and rigging definition,definition,no,need,,rule,PRACTICE,,
+55-20,F-REMINST,520 540 711 720 740,A,ANA-MAINT,AN009,Maintainability and accessibility analysis,analysis,no,need,,rule,PRACTICE,,
+55-20,F-REMINST,520 540 711 720 740,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,torques and clearances
+55-20,F-REMINST,520 540 711 720 740,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+55-20,F-REMINST,520 540 711 720 740,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+55-20,F-REMINST,520 540 711 720 740,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupplies",
+55-20,F-REMINST,520 540 711 720 740,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSpares",
+55-20,F-REMINST,520 540 711 720 740,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+55-20,F-REMINST,520 540 711 720 740,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+55-20,F-REMINST,520 540 711 720 740,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+55-20,F-REMINST,520 540 711 720 740,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: removal and replacement,
+55-20,F-SERV,242 250 257 259,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,PRACTICE,,which servicing and how often
+55-20,F-SERV,242 250 257 259,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
+55-20,F-SERV,242 250 257 259,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,quantities and pressures
+55-20,F-SERV,242 250 257 259,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupplies",
+55-20,F-SERV,242 250 257 259,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+55-20,F-SERV,242 250 257 259,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+55-20,F-SERV,242 250 257 259,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+55-20,F-SERV,242 250 257 259,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+55-20,F-SERV,242 250 257 259,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: servicing,
+55-20,F-ADJTEST,276 361,A,DEF-INST,DF008,Installation and rigging definition,definition,no,need,,rule,PRACTICE,,rigging data
+55-20,F-ADJTEST,276 361,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,acceptance values
+55-20,F-ADJTEST,276 361,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+55-20,F-ADJTEST,276 361,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+55-20,F-ADJTEST,276 361,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+55-20,F-ADJTEST,276 361,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+55-20,F-ADJTEST,276 361,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: testing and adjustment,
+55-20,F-INSP,281 283 311 353 355,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,PRACTICE,,which inspections and how often
+55-20,F-INSP,281 283 311 353 355,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,areas and access
+55-20,F-INSP,281 283 311 353 355,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,acceptance limits
+55-20,F-INSP,281 283 311 353 355,A,ANA-MAINT,AN009,Maintainability and accessibility analysis,analysis,no,need,,rule,PRACTICE,,
+55-20,F-INSP,281 283 311 353 355,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+55-20,F-INSP,281 283 311 353 355,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+55-20,F-INSP,281 283 311 353 355,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+55-20,F-INSP,281 283 311 353 355,A,TST-NDT,TS009,Inspection method qualification,test,no,gate,report accepted,rule,PRACTICE,,for the non-destructive examination codes
+55-20,F-INSP,281 283 311 353 355,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+55-20,F-INSP,281 283 311 353 355,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,for the inspections that are airworthiness limitations
+55-20,F-INSP,281 283 311 353 355,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: inspection,
+55-20,F-PLAN,000,A,ANA-PM,AN010,Preventive maintenance analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,preventive maintenance analysis behind the task data
+55-20,F-PLAN,000,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,Chap 3.9.5.2.5,task analysis results
+55-20,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,need,,rule,S1000D,"Chap 3.9.5.2.5, rqmtSource/@sourceOfRqmt",the standard's examples of where a requirement comes from name the review board
+55-20,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,need,,rule,PROFILE,airworthiness limitations,
+55-20,F-PLAN,000,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+55-20,F-PLAN,000,A,APP-AWL,AP004,Approved airworthiness limitations,approval,yes,gate,approved or accepted,rule,PROFILE,airworthiness limitations,
+55-20,F-PLAN,000,A,APP-SMR,AP008,Approved scheduled maintenance requirements,approval,yes,gate,approved or accepted,rule,PROFILE,scheduled maintenance requirements: approval by the authority,
+55-20,F-PLAN,000,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: scheduling information,
+55-20,F-REPAIR,285 286 661 662 663,A,ANA-REPAIR,AN014,Damage and repair substantiation,analysis,yes,need,,rule,PRACTICE,,
+55-20,F-REPAIR,285 286 661 662 663,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
+55-20,F-REPAIR,285 286 661 662 663,A,TST-MAT,TS001,Material and process tests,test,no,need,,rule,PRACTICE,,substantiation of repairs
+55-20,F-REPAIR,285 286 661 662 663,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupplies",
+55-20,F-REPAIR,285 286 661 662 663,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+55-20,F-REPAIR,285 286 661 662 663,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqPersons, productionMaintData",
+55-20,F-REPAIR,285 286 661 662 663,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+55-20,F-REPAIR,285 286 661 662 663,A,APP-REPAIR,AP006,Repair design approval,approval,yes,gate,approved or accepted,rule,PROFILE,repair design,
+55-20,F-REPAIR,285 286 661 662 663,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+55-20,F-REPAIR,285 286 661 662 663,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PRACTICE,,Stated by the author. No paragraph of the example profile was read for this family.
+55-20,F-STORE,170 812 850,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,preservation
+55-20,F-STORE,170 812 850,A,DEF-LIMITS,DF010,Limits and settings record,definition,yes,need,,rule,PRACTICE,,storage limits and life
+55-20,F-STORE,170 812 850,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,handling and lifting points
+55-20,F-STORE,170 812 850,A,SUP-GSE,SP001,Support equipment and tools definition,support,no,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSupportEquips",
+55-20,F-STORE,170 812 850,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,S1000D,"proced.xsd, preliminaryRqmts/reqSafety",
+55-20,F-STORE,170 812 850,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+55-20,F-STORE,170 812 850,A,APP-ICA,AP007,Release of the maintenance instructions as instructions for continued airworthiness,approval,yes,gate,approved or accepted,rule,PROFILE,instructions for continued airworthiness: storage limits and handling,
+55-20,F-DISP,997,A,SUP-EOL,SP006,End-of-life treatment definition,support,no,need,,rule,PRACTICE,,
+55-20,F-DISP,997,A,DEF-MATPROC,DF003,Material and process specifications,definition,no,need,,rule,PRACTICE,,
+55-20,F-DISP,997,A,SUP-CONS,SP002,Consumables and materials list,support,no,need,,rule,PRACTICE,,
+55-20,F-DISP,997,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
+55-20,F-DISP,997,A,SUP-EOL,SP006,End-of-life treatment definition,support,no,gate,validated on the product,rule,PRACTICE,,
+55-20,F-SB,930 933,A,DEF-GEOM,DF004,3D definition and drawings,definition,no,need,,rule,PRACTICE,,the changed definition
+55-20,F-SB,930 933,A,DEF-CONFIG,DF009,Configuration and effectivity record,definition,yes,need,,rule,S1000D,identAndStatusSection/dmStatus/applic,
+55-20,F-SB,930 933,A,SUP-PROV,SP004,Provisioning data,support,no,need,,rule,PRACTICE,,kits and parts
+55-20,F-SB,930 933,A,ANA-MTA,AN011,Maintenance task analysis,analysis,no,need,,rule,PRACTICE,,
+55-20,F-SB,930 933,A,ANA-HAZ,AN012,Task hazard analysis,analysis,yes,need,,rule,PRACTICE,,
+55-20,F-SB,930 933,A,APP-COMPL,AP003,Compliance record,approval,yes,gate,approved or accepted,rule,PROFILE,approval of the change,
+55-20,F-SB,930 933,A,TST-PROC,TS010,First verification of the procedures,test,yes,gate,report accepted,rule,S1000D,Chap 3.7 (first verification); dmStatus/qualityAssurance,
+55-20,F-DATA,030,A,ANA-AEROEL,AN006,Aeroelastic stability analysis,analysis,yes,need,,plate,PRACTICE,,"Free-play, stiffness and balance limits of a control surface come from the aeroelastic analysis."
+55-20,F-ADJTEST,276 361,A,ANA-AEROEL,AN006,Aeroelastic stability analysis,analysis,yes,need,,plate,PRACTICE,,"Free-play, stiffness and balance limits of a control surface come from the aeroelastic analysis."
+55-20,F-REPAIR,285 286 661 662 663,A,ANA-AEROEL,AN006,Aeroelastic stability analysis,analysis,yes,need,,plate,PRACTICE,,"Free-play, stiffness and balance limits of a control surface come from the aeroelastic analysis."
+55-20,F-INSP,281 283 311 353 355,A,ANA-FDT,AN005,Fatigue and damage tolerance evaluation,analysis,yes,need,,plate,PROFILE,fatigue and damage tolerance,"Structural inspections, their thresholds and intervals, and the assessment of repairs come from the fatigue and damage tolerance evaluation."
+55-20,F-PLAN,000,A,ANA-FDT,AN005,Fatigue and damage tolerance evaluation,analysis,yes,need,,plate,PROFILE,fatigue and damage tolerance,"Structural inspections, their thresholds and intervals, and the assessment of repairs come from the fatigue and damage tolerance evaluation."
+55-20,F-REPAIR,285 286 661 662 663,A,ANA-FDT,AN005,Fatigue and damage tolerance evaluation,analysis,yes,need,,plate,PROFILE,fatigue and damage tolerance,"Structural inspections, their thresholds and intervals, and the assessment of repairs come from the fatigue and damage tolerance evaluation."
+55-20,F-INSP,281 283 311 353 355,A,ANA-ENV,AN008,Environmental and electromagnetic protection analysis,analysis,no,need,,plate,PRACTICE,,"Bonding, lightning protection and corrosion protection set what is inspected and how the surface is protected."
+55-20,F-SERV,242 250 257 259,A,ANA-ENV,AN008,Environmental and electromagnetic protection analysis,analysis,no,need,,plate,PRACTICE,,"Bonding, lightning protection and corrosion protection set what is inspected and how the surface is protected."
+55-20,F-REPAIR,285 286 661 662 663,A,ANA-MASS,AN003,Mass properties,analysis,no,need,,plate,PRACTICE,,Repairs and repainting change the mass and the balance of the surface.
+55-20,F-SERV,242 250 257 259,A,ANA-MASS,AN003,Mass properties,analysis,no,need,,plate,PRACTICE,,Repairs and repainting change the mass and the balance of the surface.
+55-20,F-ADJTEST,276 361,A,TST-GROUND,TS007,On-product ground tests,test,no,need,,plate,PROFILE,installation of movable surfaces,"Travel, rigging and absence of interference are confirmed on the product; the confirmed values enter the checks."
+55-20,,,,TST-STRUCT,TS002,Structural tests,test,no,evidence,,plate,PROFILE,proof of strength of control surfaces,Limit load test of the surface with the attachment of its control: compliance evidence.
+55-20,,,,TST-STIFF,TS003,Stiffness and ground vibration tests,test,no,evidence,,plate,PRACTICE,,Stiffness and vibration tests with which the aeroelastic analysis is correlated.
