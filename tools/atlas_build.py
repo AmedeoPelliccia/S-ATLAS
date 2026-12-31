@@ -42,7 +42,7 @@ import os
 import re
 import sys
 
-TOOL_VERSION = "0.4.0"
+TOOL_VERSION = "0.5.0"
 NATURES = ("structure", "system", "equipment", "product")
 READ_LEVELS = ("content", "title", "indirect")
 CODE = re.compile(r"^[0-9A-Z]{3}$")                       # three characters; the codes for software begin with a letter
@@ -387,7 +387,10 @@ def validate(atlas, known_codes=None):
             where = f"V11 profile {prof['id']}: {e.get('ref')}"
             if e["artifact"] not in m.types:
                 out.append(f"{where}: unknown artifact '{e['artifact']}'")
-            if e["node"] != "*" and e["node"] not in m.nodes:
+            if SYSTEM.match(e["node"]):                      # an entry may hold for every plate of one system
+                if e["node"] not in m.systems:
+                    out.append(f"{where}: system {e['node']} is not in the standard's list")
+            elif e["node"] != "*" and e["node"] not in m.nodes:
                 out.append(f"{where}: node {e['node']} has no plate")
             if e["read"] not in READ_LEVELS:
                 out.append(f"{where}: reading level '{e['read']}' unknown")
@@ -407,7 +410,7 @@ def validate(atlas, known_codes=None):
                 fam = m.families[r["family"]]
                 wanted |= {x["artifact"] for x in fam["needs"] + fam["gates"] if x["basis"] == "PROFILE"}
             for art in sorted(wanted):
-                if (art, n["code"]) not in profile_keys and (art, "*") not in profile_keys:
+                if not {(art, n["code"]), (art, system_of(n["code"])), (art, "*")} & profile_keys:
                     out.append(f"V11 node {n['code']}: {art} rests on a profile, and no profile has an entry for it")
     return out
 
@@ -482,6 +485,11 @@ def refs_text(tables):
         return "; ".join(refs)
     numbers = [r.split(", Table ")[1] for r in refs]
     return f"{chapters.pop()}, Tables {', '.join(numbers[:-1])} and {numbers[-1]}"
+
+
+def scope_text(node):
+    """For which nodes an entry of a profile holds: any node, every node of one system, or one node."""
+    return "any" if node == "*" else f"system {node}" if SYSTEM.match(node) else node
 
 
 def home_of(family, code):
@@ -616,8 +624,8 @@ def render_plate(atlas, code, source_sha, codes=None, codes_sha=""):
     doc.append("## 7. Certification profiles\n")
     doc.append("The plate itself names no paragraph of a certification basis. The entries below belong to example profiles; the basis is a parameter of the programme.\n")
     for prof in atlas["profiles"]:
-        rows = [(coded(codes, e["artifact"]), e["node"] if e["node"] != "*" else "any", e.get("family") or "any", e["ref"], e["title"], e["read"], e.get("note", ""))
-                for e in prof["entries"] if e["node"] in ("*", code) and e["artifact"] in p["present"] and (not e.get("family") or e["family"] in fams)]
+        rows = [(coded(codes, e["artifact"]), scope_text(e["node"]), e.get("family") or "any", e["ref"], e["title"], e["read"], e.get("note", ""))
+                for e in prof["entries"] if e["node"] in ("*", code, system_of(code)) and e["artifact"] in p["present"] and (not e.get("family") or e["family"] in fams)]
         doc.append(f"Profile {prof['id']} ({prof['name']}). {prof.get('reading_note', '')}\n")
         doc.append(table(("Artifact", "Node", "Family", "Reference", "Title", "Read", "Note"), rows) + "\n")
     doc.append("## 8. Measure\n")
@@ -778,7 +786,7 @@ def render_catalogue(atlas, source_sha, codes=None, codes_sha=""):
         if prof.get("reading_note"):
             doc.append(prof["reading_note"] + "\n")
         doc.append(table(("Artifact", "Node", "Family", "Reference", "Title", "Read", "Note"),
-                         [(coded(codes, e["artifact"]), e["node"] if e["node"] != "*" else "any", e.get("family") or "any", e["ref"], e["title"], e["read"], e.get("note", "")) for e in prof["entries"]]) + "\n")
+                         [(coded(codes, e["artifact"]), scope_text(e["node"]), e.get("family") or "any", e["ref"], e["title"], e["read"], e.get("note", "")) for e in prof["entries"]]) + "\n")
     for line in notes(atlas):
         doc.append(f"Note: {line}.\n")
     doc.append(control("ATLAS-CAT", atlas, source_sha, [("Standard read", a["standard_read"])], codes_sha))

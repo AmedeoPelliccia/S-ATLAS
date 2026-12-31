@@ -164,6 +164,28 @@ class Valid(unittest.TestCase):
         a["profiles"][0]["entries"].pop()
         self.assertEqual(len(find(a, "V11 node 11-20")), 1)
 
+    def test_a_profile_entry_for_the_system_is_enough(self):
+        a = tiny()
+        a["profiles"][0]["entries"] = [dict(a["profiles"][0]["entries"][0], node="11")]
+        self.assertEqual(ab.validate(a), [])
+        for code in ("11-10", "11-20"):
+            self.assertIn("| E | system 11 | any | Para 1 | Title | content |  |", ab.render_plate(a, code, "f" * 64))
+        self.assertIn("| E | system 11 | any | Para 1 | Title | content |  |", ab.render_catalogue(a, "f" * 64))
+        a["profiles"][0]["entries"][0]["node"] = "12"                    # a system of the list, and not the system of the plates
+        self.assertEqual([len(find(a, f"V11 node {c}")) for c in ("11-10", "11-20")], [1, 1])
+        self.assertNotIn("| Para 1 |", ab.render_plate(a, "11-10", "f" * 64))
+        self.assertIn("| E | system 12 | any | Para 1 | Title | content |  |", ab.render_catalogue(a, "f" * 64))
+        a["profiles"][0]["entries"][0]["node"] = "13"                    # not a system of the list
+        self.assertIn("V11 profile P: Para 1: system 13 is not in the standard's list", ab.validate(a))
+        a = tiny()                                                       # the entry of a node is not shown on the other nodes of its system
+        a["profiles"][0]["entries"] = [dict(a["profiles"][0]["entries"][0], node="11-10"), dict(a["profiles"][0]["entries"][0], node="11", ref="Para 2")]
+        self.assertEqual(ab.validate(a), [])
+        self.assertIn("| E | 11-10 | any | Para 1 | Title | content |  |\n| E | system 11 | any | Para 2 | Title | content |  |", ab.render_plate(a, "11-10", "f" * 64))
+        other = ab.render_plate(a, "11-20", "f" * 64)
+        self.assertNotIn("| Para 1 |", other)
+        self.assertIn("| E | system 11 | any | Para 2 | Title | content |  |", other)
+        self.assertEqual([ab.scope_text(x) for x in ("*", "27", "J27", "27-30", "J27-30")], ["any", "system 27", "system J27", "27-30", "J27-30"])
+
     def test_information_codes_against_a_list(self):
         self.assertEqual(ab.validate(tiny(), {"040", "041", "520"}), [])
         self.assertEqual(len(find(tiny(), "is not in the list given", {"040", "520"})), 1)
