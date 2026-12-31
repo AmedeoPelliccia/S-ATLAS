@@ -1,7 +1,7 @@
 {
  "atlas": {
   "id": "ATLAS",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "date": "2026-12-31",
   "status": "Proposed. Not ratified, not audited.",
   "purpose_owner_words": "creare un'ontologia che a partire dai nodi SNS definiti in S1000D, rintracci tutti gli artefatti di ingegneria che riguardano quel nodo da produrre in tutto il suo ciclo di vita, ne descrivano l'evoluzione e le azioni da intraprendere per poterli creare",
@@ -777,7 +777,7 @@
   {
    "id": "F-SERV",
    "name": "Servicing: replenishment, lubrication, cleaning, surface protection",
-   "info_codes": ["210", "214", "215", "240", "241", "242", "243", "250", "251", "257", "258", "259"],
+   "info_codes": ["210", "212", "214", "215", "240", "241", "242", "243", "250", "251", "257", "258", "259"],
    "home": "node",
    "s1000d": {"information_set": "Chap 5.2.1.3.1; Chap 5.2.1.3.4", "schema": "proced", "codes_named_there": ["2YY", "3YY", "5YY", "010", "012", "040", "041", "060", "070", "250", "251", "257", "258", "259", "310", "350", "640"]},
    "needs": [
@@ -1589,6 +1589,7 @@
     {"family": "F-DISP", "info_codes": ["997"], "where": "A"},
     {"family": "F-SB", "info_codes": ["930", "933"], "where": "A"}
    ],
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; a function of a system holds mechanisms and no structure of its own."}],
    "undecided": [{"family": "F-SW", "question": "Does the system hold loadable software or data? It does where control is computed; the standard's definition also covers mechanical controls."}]
   },
   {
@@ -1619,421 +1620,6 @@
   }
  ],
  "nodes": [
-  {
-   "code": "55-20",
-   "label": "Elevator (structure)",
-   "nature": "structure",
-   "sns": "Chap 8.2.5, Table 40",
-   "scope_note": "In the standard this node is the movable surface hinged on the horizontal stabilizer or canard, taken as a structure: its primary members and skins, its tabs and balance devices, its access covers and fittings.",
-   "families": [
-    {"family": "F-DESC", "where": "A", "info_codes": ["040", "041"]},
-    {"family": "F-DATA", "where": "A", "info_codes": ["030"]},
-    {"family": "F-PARTS", "where": "A", "info_codes": ["941"]},
-    {"family": "F-REMINST", "where": "A", "info_codes": ["520", "540", "711", "720", "740"]},
-    {"family": "F-SERV", "where": "A", "info_codes": ["242", "250", "257", "259"]},
-    {"family": "F-ADJTEST", "where": "A", "info_codes": ["276", "361"]},
-    {"family": "F-INSP", "where": "A", "info_codes": ["281", "283", "311", "353", "355"]},
-    {"family": "F-PLAN", "where": "A", "info_codes": ["000"]},
-    {"family": "F-REPAIR", "where": "A", "info_codes": ["285", "286", "661", "662", "663"]},
-    {"family": "F-STORE", "where": "A", "info_codes": ["170", "812", "850"]},
-    {"family": "F-DISP", "where": "A", "info_codes": ["997"]},
-    {"family": "F-SB", "where": "A", "info_codes": ["930", "933"]}
-   ],
-   "not_applicable": [{"family": "F-FAULT", "why": "Faults of pitch control are isolated at system level, on plate 27-30."}, {"family": "F-SW", "why": "A structure holds no software."}, {"family": "F-SAFE", "why": "A structure has nothing to deactivate."}],
-   "undecided": [
-    {"family": "F-WIRING", "question": "Does the surface carry wiring of its own (sensors, heating, lighting)? It depends on the design."},
-    {"family": "F-COMP", "question": "Is the removed surface maintained off the product as a component, or only through the structure repair family?"}
-   ],
-   "adds": [
-    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST", "F-REPAIR"], "basis": "PRACTICE", "ref": "", "why": "Free-play, stiffness and balance limits of a control surface come from the aeroelastic analysis."},
-    {
-     "artifact": "ANA-FDT",
-     "for": ["F-INSP", "F-PLAN", "F-REPAIR"],
-     "basis": "PROFILE",
-     "ref": "fatigue and damage tolerance",
-     "why": "Structural inspections, their thresholds and intervals, and the assessment of repairs come from the fatigue and damage tolerance evaluation."
-    },
-    {"artifact": "ANA-ENV", "for": ["F-INSP", "F-SERV"], "basis": "PRACTICE", "ref": "", "why": "Bonding, lightning protection and corrosion protection set what is inspected and how the surface is protected."},
-    {"artifact": "ANA-MASS", "for": ["F-REPAIR", "F-SERV"], "basis": "PRACTICE", "ref": "", "why": "Repairs and repainting change the mass and the balance of the surface."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "installation of movable surfaces", "why": "Travel, rigging and absence of interference are confirmed on the product; the confirmed values enter the checks."},
-    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "proof of strength of control surfaces", "why": "Limit load test of the surface with the attachment of its control: compliance evidence."},
-    {"artifact": "TST-STIFF", "for": [], "basis": "PRACTICE", "ref": "", "why": "Stiffness and vibration tests with which the aeroelastic analysis is correlated."}
-   ],
-   "shared": [
-    {"artifact": "ANA-AEROEL", "with": "27-30", "why": "Actuator stiffness and free play of the control enter the same analysis."},
-    {"artifact": "ANA-AEROEL", "with": "55-10", "why": "The stabilizer and its elevator are analysed together."},
-    {"artifact": "DEF-ICD", "with": "27-30", "why": "Attachment of the actuators and of the control to the surface."},
-    {"artifact": "DEF-ICD", "with": "55-10", "why": "Hinge line and hinge fittings."},
-    {"artifact": "DEF-INST", "with": "27-30", "why": "Rigging the surface is rigging the control."},
-    {"artifact": "DEF-LIMITS", "with": "27-30", "why": "Travels and stops are one set of values."},
-    {"artifact": "TST-GROUND", "with": "27-30", "why": "Travel and interference are tested on the installed surface with its control."}
-   ],
-   "open": [
-    "Tabs and balance devices are inside this node in the standard. Whether they get plates of their own, below the grain of the standard, is the owner's decision.",
-    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, and leaves the upkeep of their structure to the structure systems (Chap 8.2.5, Table 10). This issue follows that split: function, rigging and tests on plate 27-30; structure, its inspection and repair here. Under which of the two nodes the removal and installation of the surface is published is a business rule of the programme."
-   ]
-  },
-  {
-   "code": "27-00",
-   "label": "General (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-GENERAL",
-   "scope_note": "The standard gives this node no definition. The atlas reads it as the place of what concerns the flight controls as a whole and belongs to no single section.",
-   "adds": [{"artifact": "ANA-SAFETY", "for": [], "basis": "PROFILE", "ref": "system safety", "why": "The safety assessment is made for the flight controls as a whole: compliance evidence, and the source of the failure conditions that each section uses."}],
-   "shared": [],
-   "open": ["The safety assessment of the flight controls is one analysis. Each section of the system draws its failure conditions from it; the plates do not yet show that link as a shared artifact."]
-  },
-  {
-   "code": "27-10",
-   "label": "Roll control (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-FUNCTION",
-   "scope_note": "In the standard this node covers control about the roll axis: the control wheels, cables, linkages and boosters, the surfaces themselves and their indication.",
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the surfaces are repaired at their structure node, 57-60."}],
-   "adds": [
-    {"artifact": "ANA-SAFETY", "for": ["F-PLAN", "F-INSP"], "basis": "PROFILE", "ref": "system safety", "why": "Failure conditions of roll control set the maintenance requirements that keep hidden failures from accumulating."},
-    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Control authority, forces and actuator sizing give the travels and the settings."},
-    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
-    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
-    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Free-play limits of the control come from the aeroelastic analysis made with the surface."},
-    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
-    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Handling and control are shown in flight: compliance evidence."}
-   ],
-   "shared": [
-    {"artifact": "ANA-AEROEL", "with": "57-60", "why": "Actuator stiffness and free play of the control enter the same analysis."},
-    {"artifact": "DEF-ICD", "with": "57-60", "why": "Attachment of the actuators and of the control to the surfaces."},
-    {"artifact": "DEF-INST", "with": "57-60", "why": "Rigging the surfaces is rigging the control."},
-    {"artifact": "DEF-LIMITS", "with": "57-60", "why": "Travels and stops are one set of values."},
-    {"artifact": "TST-GROUND", "with": "57-60", "why": "Travel and interference are tested on the installed surfaces with their control."},
-    {"artifact": "DEF-ICD", "with": "27-60", "why": "Where spoilers help roll control, the two controls act on the same axis."},
-    {"artifact": "DEF-ICD", "with": "27-90", "why": "Commands and feedback of the roll axis."}
-   ],
-   "open": [
-    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, but not the upkeep of their structure (Chap 8.2.5, Table 10). This issue keeps the structure of the surfaces at 57-60 and the function here.",
-    "Where spoilers help roll control, how this node and 27-60 divide the roll function is the decision of the programme.",
-    "Interfaces with the power supply and auto flight nodes are not drawn yet."
-   ]
-  },
-  {
-   "code": "27-20",
-   "label": "Yaw control (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-FUNCTION",
-   "scope_note": "In the standard this node covers control about the yaw axis: the pedals and the tab control, cables, linkages and boosters, the surfaces themselves and their position indication.",
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the surface is repaired at its structure node, 55-40."}],
-   "adds": [
-    {"artifact": "ANA-SAFETY", "for": ["F-PLAN", "F-INSP"], "basis": "PROFILE", "ref": "system safety", "why": "Failure conditions of yaw control set the maintenance requirements that keep hidden failures from accumulating."},
-    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Control authority, forces and actuator sizing give the travels and the settings."},
-    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
-    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
-    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Free-play limits of the control come from the aeroelastic analysis made with the surface."},
-    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
-    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Handling and control are shown in flight: compliance evidence."}
-   ],
-   "shared": [
-    {"artifact": "ANA-AEROEL", "with": "55-40", "why": "Actuator stiffness and free play of the control enter the same analysis."},
-    {"artifact": "DEF-ICD", "with": "55-40", "why": "Attachment of the actuators and of the control to the surface."},
-    {"artifact": "DEF-INST", "with": "55-40", "why": "Rigging the surface is rigging the control."},
-    {"artifact": "DEF-LIMITS", "with": "55-40", "why": "Travels and stops are one set of values."},
-    {"artifact": "TST-GROUND", "with": "55-40", "why": "Travel and interference are tested on the installed surface with its control."},
-    {"artifact": "DEF-ICD", "with": "27-90", "why": "Commands and feedback of the yaw axis."}
-   ],
-   "open": [
-    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, but not the upkeep of their structure (Chap 8.2.5, Table 10). This issue keeps the structure of the surfaces at 55-40 and the function here.",
-    "A yaw damper acts on this axis. Whether it belongs to this node or to system 22 depends on the architecture.",
-    "Interfaces with the power supply and auto flight nodes are not drawn yet."
-   ]
-  },
-  {
-   "code": "27-30",
-   "label": "Pitch control (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-FUNCTION",
-   "scope_note": "In the standard this node covers control about the pitch axis: the pilot's controls and tab controls, cables, linkages and boosters, the surfaces themselves, position indication, and the stall warning and recovery devices.",
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the surface is repaired on plate 55-20."}],
-   "adds": [
-    {"artifact": "ANA-SAFETY", "for": ["F-PLAN", "F-INSP"], "basis": "PROFILE", "ref": "system safety", "why": "Failure conditions of pitch control set the maintenance requirements that keep hidden failures from accumulating."},
-    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Control authority, forces and actuator sizing give the travels and the settings."},
-    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
-    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
-    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Free-play limits of the control come from the aeroelastic analysis made with the surface."},
-    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
-    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Handling and control are shown in flight: compliance evidence."}
-   ],
-   "shared": [
-    {"artifact": "ANA-AEROEL", "with": "55-20", "why": "Actuator stiffness and free play of the control enter the same analysis."},
-    {"artifact": "DEF-ICD", "with": "55-20", "why": "Attachment of the actuators and of the control to the surface."},
-    {"artifact": "DEF-INST", "with": "55-20", "why": "Rigging the surface is rigging the control."},
-    {"artifact": "DEF-LIMITS", "with": "55-20", "why": "Travels and stops are one set of values."},
-    {"artifact": "TST-GROUND", "with": "55-20", "why": "Travel and interference are tested on the installed surface with its control."},
-    {"artifact": "DEF-ICD", "with": "27-40", "why": "Pitch control and trim of the horizontal stabilizer act on the same axis."},
-    {"artifact": "DEF-ICD", "with": "27-90", "why": "Commands and feedback of the pitch axis."}
-   ],
-   "open": [
-    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, but not the upkeep of their structure (Chap 8.2.5, Table 10). This issue keeps the structure on plate 55-20 and the function here.",
-    "Stall warning and recovery devices are inside this node in the standard; the plate does not yet treat them apart.",
-    "Interfaces with the power supply and auto flight nodes are not drawn yet."
-   ]
-  },
-  {
-   "code": "27-40",
-   "label": "Horizontal stabilizers (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-FUNCTION",
-   "scope_note": "In the standard this node covers what sets and moves the horizontal stabilizer or the canard: the pilot's control, cables, screw jacks and motors, linkages, warning and position indication.",
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the stabilizer is repaired at its structure node, 55-10."}],
-   "adds": [
-    {
-     "artifact": "ANA-SAFETY",
-     "for": ["F-PLAN", "F-INSP"],
-     "basis": "PROFILE",
-     "ref": "trim systems; take-off warning; system safety",
-     "why": "Failure conditions of the stabilizer control, a runaway and the loss of its load path among them, set the maintenance requirements that keep hidden failures from accumulating."
-    },
-    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Authority, rates and actuator sizing give the travels and the settings."},
-    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
-    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
-    {"artifact": "TST-QUAL", "for": ["F-DATA", "F-INSP"], "basis": "PRACTICE", "ref": "", "why": "Qualification tests of the actuator give its wear and free-play limits and what is inspected on it."},
-    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Stiffness and free play of the actuator enter the aeroelastic analysis of the tail."},
-    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
-    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Trim and control are shown in flight: compliance evidence."}
-   ],
-   "shared": [
-    {"artifact": "ANA-AEROEL", "with": "55-10", "why": "Stiffness and free play of the actuator enter the same analysis."},
-    {"artifact": "DEF-ICD", "with": "55-10", "why": "Attachment of the actuator to the stabilizer."},
-    {"artifact": "DEF-INST", "with": "55-10", "why": "Setting the stabilizer is rigging its control."},
-    {"artifact": "DEF-LIMITS", "with": "55-10", "why": "Travels and stops are one set of values."},
-    {"artifact": "TST-GROUND", "with": "55-10", "why": "Travel and interference are tested on the installed stabilizer with its control."},
-    {"artifact": "DEF-ICD", "with": "27-30", "why": "Pitch control and trim of the horizontal stabilizer act on the same axis."},
-    {"artifact": "DEF-ICD", "with": "27-90", "why": "Commands and feedback of the stabilizer."}
-   ],
-   "open": [
-    "The standard gives this node to what sets and moves the stabilizer or the canard. A stabilizer that trims and a surface that is itself the pitch control differ in what the safety assessment covers; the plate does not yet treat the two apart.",
-    "The structure of the stabilizer is at 55-10.",
-    "Interfaces with the power supply and auto flight nodes are not drawn yet."
-   ]
-  },
-  {
-   "code": "27-50",
-   "label": "Flaps (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-FUNCTION",
-   "scope_note": "In the standard this node covers what sets and moves the flaps of the trailing edge: the pilot's control, cables, actuators, linkages, warning and position indication.",
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the flaps are repaired at their structure node, 57-50."}],
-   "adds": [
-    {
-     "artifact": "ANA-SAFETY",
-     "for": ["F-PLAN", "F-INSP"],
-     "basis": "PROFILE",
-     "ref": "flap and slat interconnection; take-off warning; system safety",
-     "why": "Failure conditions of the flap control, asymmetry and uncommanded movement among them, set the maintenance requirements that keep hidden failures from accumulating."
-    },
-    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Rates, loads on the drive and actuator sizing give the positions and the settings."},
-    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
-    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
-    {"artifact": "TST-QUAL", "for": ["F-DATA", "F-INSP"], "basis": "PRACTICE", "ref": "", "why": "Qualification tests of actuators and gearboxes give their wear and backlash limits and what is inspected on them."},
-    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
-    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "The positions and their effect on handling and performance are shown in flight: compliance evidence."}
-   ],
-   "shared": [
-    {"artifact": "DEF-ICD", "with": "57-50", "why": "Attachment of the actuators and of the drive to the surfaces."},
-    {"artifact": "DEF-INST", "with": "57-50", "why": "Rigging the surfaces is rigging the control."},
-    {"artifact": "DEF-LIMITS", "with": "57-50", "why": "Positions and stops are one set of values."},
-    {"artifact": "TST-GROUND", "with": "57-50", "why": "Travel and interference are tested on the installed surfaces with their control."},
-    {"artifact": "DEF-ICD", "with": "27-80", "why": "Where one command sets the devices of both edges, the two controls share it."}
-   ],
-   "open": [
-    "The structure of the flaps is at 57-50.",
-    "Where the flaps and the devices of the leading edge are commanded and monitored together, their common units can be published here, at 27-80 or at 27-90. Which one is a business rule of the programme.",
-    "Interfaces with the power supply and auto flight nodes are not drawn yet."
-   ]
-  },
-  {
-   "code": "27-60",
-   "label": "Spoilers, drag devices and variable aerodynamic fairings (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-FUNCTION",
-   "scope_note": "In the standard this node covers what sets and moves the spoilers, the drag devices and the fairings that change shape: the pilot's control, cables, linkages, warning and position indication.",
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the spoilers are repaired at their structure node, 57-70."}],
-   "adds": [
-    {
-     "artifact": "ANA-SAFETY",
-     "for": ["F-PLAN", "F-INSP"],
-     "basis": "PROFILE",
-     "ref": "take-off warning; system safety",
-     "why": "Failure conditions of spoilers and drag devices, uncommanded extension among them, set the maintenance requirements that keep hidden failures from accumulating."
-    },
-    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Rates, loads and actuator sizing give the positions and the settings."},
-    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
-    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
-    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
-    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "The positions and their effect on handling and performance are shown in flight: compliance evidence."}
-   ],
-   "shared": [
-    {"artifact": "DEF-ICD", "with": "57-70", "why": "Attachment of the actuators and of the drive to the surfaces."},
-    {"artifact": "DEF-INST", "with": "57-70", "why": "Rigging the surfaces is rigging the control."},
-    {"artifact": "DEF-LIMITS", "with": "57-70", "why": "Positions and stops are one set of values."},
-    {"artifact": "TST-GROUND", "with": "57-70", "why": "Travel and interference are tested on the installed surfaces with their control."},
-    {"artifact": "DEF-ICD", "with": "27-10", "why": "Where spoilers help roll control, the two controls act on the same axis."}
-   ],
-   "open": [
-    "The structure of the spoilers is at 57-70.",
-    "The node holds three kinds of device. Spoilers used in flight, spoilers used on the ground and airbrakes can differ in function and in what their failure leads to; the plate does not yet treat them apart.",
-    "Interfaces with the power supply and auto flight nodes are not drawn yet."
-   ]
-  },
-  {
-   "code": "27-70",
-   "label": "Gust lock and damper (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-FUNCTION",
-   "scope_note": "In the standard this node covers what keeps the control surfaces from being moved by wind while the vehicle is on the ground. Holding the controls through their powered boost system is outside it.",
-   "families": [
-    {"family": "F-DESC", "where": "A", "info_codes": ["040", "042"]},
-    {"family": "F-DATA", "where": "A", "info_codes": ["030"]},
-    {"family": "F-REMINST", "where": "A", "info_codes": ["520", "720"]},
-    {"family": "F-ADJTEST", "where": "A", "info_codes": ["271", "276", "320"]},
-    {"family": "F-FAULT", "where": "A", "info_codes": ["410", "420"]}
-   ],
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; this node holds none."}, {"family": "F-SW", "why": "The standard describes a device that locks or damps; it holds no software."}],
-   "undecided": [
-    {"family": "F-STORE", "question": "Does the device have units that are stored and shipped on their own?"},
-    {"family": "F-WIRING", "question": "Does the device have an electrical indication or an interlock? It depends on the design."},
-    {"family": "F-COMP", "question": "Are the units of the device maintained off the product, or only replaced?"}
-   ],
-   "adds": [
-    {
-     "artifact": "ANA-SAFETY",
-     "for": ["F-PLAN", "F-INSP"],
-     "basis": "PROFILE",
-     "ref": "control system gust locks; system safety",
-     "why": "A lock that engages in flight, or that stays engaged at take-off, is a failure condition; it sets what is checked and when."
-    },
-    {"artifact": "ANA-LOADS", "for": ["F-DATA"], "basis": "PROFILE", "ref": "ground gust conditions", "why": "Loads from gusts on the ground, with the controls locked, size the device and give its limits."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Engagement and release are tested on the product."}
-   ],
-   "shared": [],
-   "open": ["A product whose controls are held on the ground by their powered control system has no device under this node.", "Whether the device has an indication, or an interlock with take-off, is a matter of design; the plate leaves the wiring family undecided."]
-  },
-  {
-   "code": "27-80",
-   "label": "Lift augmenting (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-FUNCTION",
-   "scope_note": "In the standard this node covers what sets and moves the slots, the flaps of the leading edge and like devices that raise lift: the pilot's control, cables, actuators, linkages, warning and position indication. The flaps of the trailing edge are outside it.",
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the devices are repaired at their structure node, 57-40."}],
-   "adds": [
-    {
-     "artifact": "ANA-SAFETY",
-     "for": ["F-PLAN", "F-INSP"],
-     "basis": "PROFILE",
-     "ref": "flap and slat interconnection; take-off warning; system safety",
-     "why": "Failure conditions of the control of these devices, asymmetry and uncommanded movement among them, set the maintenance requirements that keep hidden failures from accumulating."
-    },
-    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Rates, loads on the drive and actuator sizing give the positions and the settings."},
-    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
-    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
-    {"artifact": "TST-QUAL", "for": ["F-DATA", "F-INSP"], "basis": "PRACTICE", "ref": "", "why": "Qualification tests of actuators and gearboxes give their wear and backlash limits and what is inspected on them."},
-    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
-    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "The positions and their effect on handling and performance are shown in flight: compliance evidence."}
-   ],
-   "shared": [
-    {"artifact": "DEF-ICD", "with": "57-40", "why": "Attachment of the actuators and of the drive to the surfaces."},
-    {"artifact": "DEF-INST", "with": "57-40", "why": "Rigging the surfaces is rigging the control."},
-    {"artifact": "DEF-LIMITS", "with": "57-40", "why": "Positions and stops are one set of values."},
-    {"artifact": "TST-GROUND", "with": "57-40", "why": "Travel and interference are tested on the installed surfaces with their control."},
-    {"artifact": "DEF-ICD", "with": "27-50", "why": "Where one command sets the devices of both edges, the two controls share it."}
-   ],
-   "open": [
-    "The structure of the devices is at 57-40.",
-    "Where these devices and the flaps are commanded and monitored together, their common units can be published here, at 27-50 or at 27-90. Which one is a business rule of the programme.",
-    "Interfaces with the power supply and auto flight nodes are not drawn yet."
-   ]
-  },
-  {
-   "code": "27-90",
-   "label": "Primary Flight Control System (PFCS) (system)",
-   "nature": "system",
-   "sns": "Chap 8.2.5, Table 10",
-   "archetype": "ARC-FUNCTION",
-   "scope_note": "In the standard this node gathers the controls and the computing means that serve more than one primary control surface: flight control computers, data concentrators, side sticks, bus couplers, rate and acceleration sensors.",
-   "families": [{"family": "F-ADJTEST", "where": "A", "info_codes": ["273", "320", "340", "342", "343", "345"]}, {"family": "F-SW", "where": "A", "info_codes": ["090", "550", "750", "752"]}],
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; this node holds none."}],
-   "undecided": [{"family": "F-SERV", "question": "Do the units of this node need servicing on the product, the side sticks for example, or none?"}],
-   "adds": [
-    {
-     "artifact": "ANA-SAFETY",
-     "for": ["F-PLAN", "F-INSP"],
-     "basis": "PROFILE",
-     "ref": "stability augmentation and power-operated systems; system safety",
-     "why": "Failure conditions of the computed control, its loss and an erroneous command among them, set the maintenance requirements that keep hidden failures from accumulating."
-    },
-    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Control laws and the handling analysis give the gains, the limits and the settings."},
-    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Computers, sensors and controls are integrated on a rig first; test values, the coverage of the built-in test and the isolation logic are confirmed there."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
-    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "Computers and sensors come from suppliers with their own descriptive and parts data."},
-    {"artifact": "ANA-ENV", "for": ["F-INSP"], "basis": "PRACTICE", "ref": "", "why": "Protection of the electronic control against lightning and radiated fields sets what is inspected: bonding, shielding and connectors."},
-    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Handling and control are shown in flight: compliance evidence."}
-   ],
-   "shared": [
-    {"artifact": "DEF-ICD", "with": "27-10", "why": "Commands and feedback of the roll axis."},
-    {"artifact": "DEF-ICD", "with": "27-20", "why": "Commands and feedback of the yaw axis."},
-    {"artifact": "DEF-ICD", "with": "27-30", "why": "Commands and feedback of the pitch axis."},
-    {"artifact": "DEF-ICD", "with": "27-40", "why": "Commands and feedback of the stabilizer."}
-   ],
-   "open": [
-    "The standard gives this node to controls and computing means that serve several primary surfaces. A product with mechanical controls has nothing under it.",
-    "Sensors that other systems share, air data and inertial reference among them, are outside this node; the interface is not drawn yet.",
-    "Which software is loaded on the product and which only at the supplier is not decided here.",
-    "Interfaces with the power supply and auto flight nodes are not drawn yet."
-   ]
-  },
-  {
-   "code": "32-40",
-   "label": "Wheels and brakes (equipment)",
-   "nature": "equipment",
-   "sns": "Chap 8.2.5, Table 15",
-   "archetype": "ARC-EQUIPMENT",
-   "scope_note": "In the standard this node covers what lets the vehicle roll and stop on the ground and stops the wheels after retraction; its list names bearings, tyres, valves, anti-skid devices, pressure indication and plumbing.",
-   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; wheels and brakes are repaired off the product, in the component family."}],
-   "undecided": [
-    {"family": "F-WIRING", "question": "Sensors on wheels and brakes have wiring. Is it drawn under this node or under the system that uses the signal?"},
-    {"family": "F-SW", "question": "Anti-skid devices are inside this node in the standard. Does their control software belong to this node or to a computing node? It depends on the architecture."}
-   ],
-   "adds": [
-    {
-     "artifact": "APP-EQUIP",
-     "for": ["F-COMP", "F-DATA"],
-     "basis": "PROFILE",
-     "ref": "equipment authorisation of wheels and brakes",
-     "why": "Wheels and wheel-and-brake assemblies are authorised against a minimum performance standard. That authorisation is not an approval to install."
-    },
-    {"artifact": "TST-QUAL", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Qualification tests give the energy, wear and overload limits."},
-    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "The equipment manufacturer's parts and descriptive data are a source of the publications on the product."},
-    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Braking energy and stopping performance give the limits."},
-    {"artifact": "ANA-SAFETY", "for": ["F-PLAN"], "basis": "PROFILE", "ref": "brakes and braking systems; system safety", "why": "Failure conditions of braking set any mandatory maintenance task."},
-    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Function and leak tightness are confirmed on the product; the confirmed values enter the checks."},
-    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Braking performance is shown in flight test: compliance evidence."}
-   ],
-   "shared": [{"artifact": "DEF-ICD", "with": "32-10", "why": "Axle and brake attachment of the main gear."}, {"artifact": "DEF-ICD", "with": "32-20", "why": "Axle of the nose gear."}],
-   "open": ["Tyres, wheels and brakes are three kinds of equipment inside one node of the standard. Whether each gets a plate of its own, below the grain of the standard, is the owner's decision."]
-  },
   {
    "code": "00-00",
    "label": "Product description (product)",
@@ -2426,6 +2012,644 @@
    "adds": [],
    "shared": [],
    "open": ["Whether the programme publishes a maintenance allocation is the owner's decision."]
+  },
+  {
+   "code": "27-00",
+   "label": "General (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-GENERAL",
+   "scope_note": "The standard gives this node no definition. The atlas reads it as the place of what concerns the flight controls as a whole and belongs to no single section.",
+   "adds": [{"artifact": "ANA-SAFETY", "for": [], "basis": "PROFILE", "ref": "system safety", "why": "The safety assessment is made for the flight controls as a whole: compliance evidence, and the source of the failure conditions that each section uses."}],
+   "shared": [],
+   "open": ["The safety assessment of the flight controls is one analysis. Each section of the system draws its failure conditions from it; the plates do not yet show that link as a shared artifact."]
+  },
+  {
+   "code": "27-10",
+   "label": "Roll control (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node covers control about the roll axis: the control wheels, cables, linkages and boosters, the surfaces themselves and their indication.",
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the surfaces are repaired at their structure node, 57-60."}],
+   "adds": [
+    {"artifact": "ANA-SAFETY", "for": ["F-PLAN", "F-INSP"], "basis": "PROFILE", "ref": "system safety", "why": "Failure conditions of roll control set the maintenance requirements that keep hidden failures from accumulating."},
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Control authority, forces and actuator sizing give the travels and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Free-play limits of the control come from the aeroelastic analysis made with the surface."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Handling and control are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "ANA-AEROEL", "with": "57-60", "why": "Actuator stiffness and free play of the control enter the same analysis."},
+    {"artifact": "DEF-ICD", "with": "57-60", "why": "Attachment of the actuators and of the control to the surfaces."},
+    {"artifact": "DEF-INST", "with": "57-60", "why": "Rigging the surfaces is rigging the control."},
+    {"artifact": "DEF-LIMITS", "with": "57-60", "why": "Travels and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "57-60", "why": "Travel and interference are tested on the installed surfaces with their control."},
+    {"artifact": "DEF-ICD", "with": "27-60", "why": "Where spoilers help roll control, the two controls act on the same axis."},
+    {"artifact": "DEF-ICD", "with": "27-90", "why": "Commands and feedback of the roll axis."}
+   ],
+   "open": [
+    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, but not the upkeep of their structure (Chap 8.2.5, Table 10). This issue keeps the structure of the surfaces at 57-60 and the function here.",
+    "Where spoilers help roll control, how this node and 27-60 divide the roll function is the decision of the programme.",
+    "Interfaces with the power supply and auto flight nodes are not drawn yet."
+   ]
+  },
+  {
+   "code": "27-20",
+   "label": "Yaw control (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node covers control about the yaw axis: the pedals and the tab control, cables, linkages and boosters, the surfaces themselves and their position indication.",
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the surface is repaired at its structure node, 55-40."}],
+   "adds": [
+    {"artifact": "ANA-SAFETY", "for": ["F-PLAN", "F-INSP"], "basis": "PROFILE", "ref": "system safety", "why": "Failure conditions of yaw control set the maintenance requirements that keep hidden failures from accumulating."},
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Control authority, forces and actuator sizing give the travels and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Free-play limits of the control come from the aeroelastic analysis made with the surface."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Handling and control are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "ANA-AEROEL", "with": "55-40", "why": "Actuator stiffness and free play of the control enter the same analysis."},
+    {"artifact": "DEF-ICD", "with": "55-40", "why": "Attachment of the actuators and of the control to the surface."},
+    {"artifact": "DEF-INST", "with": "55-40", "why": "Rigging the surface is rigging the control."},
+    {"artifact": "DEF-LIMITS", "with": "55-40", "why": "Travels and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "55-40", "why": "Travel and interference are tested on the installed surface with its control."},
+    {"artifact": "DEF-ICD", "with": "27-90", "why": "Commands and feedback of the yaw axis."}
+   ],
+   "open": [
+    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, but not the upkeep of their structure (Chap 8.2.5, Table 10). This issue keeps the structure of the surfaces at 55-40 and the function here.",
+    "A yaw damper acts on this axis. Whether it belongs to this node or to system 22 depends on the architecture.",
+    "Interfaces with the power supply and auto flight nodes are not drawn yet."
+   ]
+  },
+  {
+   "code": "27-30",
+   "label": "Pitch control (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node covers control about the pitch axis: the pilot's controls and tab controls, cables, linkages and boosters, the surfaces themselves, position indication, and the stall warning and recovery devices.",
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the surface is repaired on plate 55-20."}],
+   "adds": [
+    {"artifact": "ANA-SAFETY", "for": ["F-PLAN", "F-INSP"], "basis": "PROFILE", "ref": "system safety", "why": "Failure conditions of pitch control set the maintenance requirements that keep hidden failures from accumulating."},
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Control authority, forces and actuator sizing give the travels and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Free-play limits of the control come from the aeroelastic analysis made with the surface."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Handling and control are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "ANA-AEROEL", "with": "55-20", "why": "Actuator stiffness and free play of the control enter the same analysis."},
+    {"artifact": "DEF-ICD", "with": "55-20", "why": "Attachment of the actuators and of the control to the surface."},
+    {"artifact": "DEF-INST", "with": "55-20", "why": "Rigging the surface is rigging the control."},
+    {"artifact": "DEF-LIMITS", "with": "55-20", "why": "Travels and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "55-20", "why": "Travel and interference are tested on the installed surface with its control."},
+    {"artifact": "DEF-ICD", "with": "27-40", "why": "Pitch control and trim of the horizontal stabilizer act on the same axis."},
+    {"artifact": "DEF-ICD", "with": "27-90", "why": "Commands and feedback of the pitch axis."}
+   ],
+   "open": [
+    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, but not the upkeep of their structure (Chap 8.2.5, Table 10). This issue keeps the structure on plate 55-20 and the function here.",
+    "Stall warning and recovery devices are inside this node in the standard; the plate does not yet treat them apart.",
+    "Interfaces with the power supply and auto flight nodes are not drawn yet."
+   ]
+  },
+  {
+   "code": "27-40",
+   "label": "Horizontal stabilizers (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node covers what sets and moves the horizontal stabilizer or the canard: the pilot's control, cables, screw jacks and motors, linkages, warning and position indication.",
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the stabilizer is repaired at its structure node, 55-10."}],
+   "adds": [
+    {
+     "artifact": "ANA-SAFETY",
+     "for": ["F-PLAN", "F-INSP"],
+     "basis": "PROFILE",
+     "ref": "trim systems; take-off warning; system safety",
+     "why": "Failure conditions of the stabilizer control, a runaway and the loss of its load path among them, set the maintenance requirements that keep hidden failures from accumulating."
+    },
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Authority, rates and actuator sizing give the travels and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "TST-QUAL", "for": ["F-DATA", "F-INSP"], "basis": "PRACTICE", "ref": "", "why": "Qualification tests of the actuator give its wear and free-play limits and what is inspected on it."},
+    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Stiffness and free play of the actuator enter the aeroelastic analysis of the tail."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Trim and control are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "ANA-AEROEL", "with": "55-10", "why": "Stiffness and free play of the actuator enter the same analysis."},
+    {"artifact": "DEF-ICD", "with": "55-10", "why": "Attachment of the actuator to the stabilizer."},
+    {"artifact": "DEF-INST", "with": "55-10", "why": "Setting the stabilizer is rigging its control."},
+    {"artifact": "DEF-LIMITS", "with": "55-10", "why": "Travels and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "55-10", "why": "Travel and interference are tested on the installed stabilizer with its control."},
+    {"artifact": "DEF-ICD", "with": "27-30", "why": "Pitch control and trim of the horizontal stabilizer act on the same axis."},
+    {"artifact": "DEF-ICD", "with": "27-90", "why": "Commands and feedback of the stabilizer."}
+   ],
+   "open": [
+    "The standard gives this node to what sets and moves the stabilizer or the canard. A stabilizer that trims and a surface that is itself the pitch control differ in what the safety assessment covers; the plate does not yet treat the two apart.",
+    "The structure of the stabilizer is at 55-10.",
+    "Interfaces with the power supply and auto flight nodes are not drawn yet."
+   ]
+  },
+  {
+   "code": "27-50",
+   "label": "Flaps (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node covers what sets and moves the flaps of the trailing edge: the pilot's control, cables, actuators, linkages, warning and position indication.",
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the flaps are repaired at their structure node, 57-50."}],
+   "adds": [
+    {
+     "artifact": "ANA-SAFETY",
+     "for": ["F-PLAN", "F-INSP"],
+     "basis": "PROFILE",
+     "ref": "flap and slat interconnection; take-off warning; system safety",
+     "why": "Failure conditions of the flap control, asymmetry and uncommanded movement among them, set the maintenance requirements that keep hidden failures from accumulating."
+    },
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Rates, loads on the drive and actuator sizing give the positions and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "TST-QUAL", "for": ["F-DATA", "F-INSP"], "basis": "PRACTICE", "ref": "", "why": "Qualification tests of actuators and gearboxes give their wear and backlash limits and what is inspected on them."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "The positions and their effect on handling and performance are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "DEF-ICD", "with": "57-50", "why": "Attachment of the actuators and of the drive to the surfaces."},
+    {"artifact": "DEF-INST", "with": "57-50", "why": "Rigging the surfaces is rigging the control."},
+    {"artifact": "DEF-LIMITS", "with": "57-50", "why": "Positions and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "57-50", "why": "Travel and interference are tested on the installed surfaces with their control."},
+    {"artifact": "DEF-ICD", "with": "27-80", "why": "Where one command sets the devices of both edges, the two controls share it."}
+   ],
+   "open": [
+    "The structure of the flaps is at 57-50.",
+    "Where the flaps and the devices of the leading edge are commanded and monitored together, their common units can be published here, at 27-80 or at 27-90. Which one is a business rule of the programme.",
+    "Interfaces with the power supply and auto flight nodes are not drawn yet."
+   ]
+  },
+  {
+   "code": "27-60",
+   "label": "Spoilers, drag devices and variable aerodynamic fairings (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node covers what sets and moves the spoilers, the drag devices and the fairings that change shape: the pilot's control, cables, linkages, warning and position indication.",
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the spoilers are repaired at their structure node, 57-70."}],
+   "adds": [
+    {
+     "artifact": "ANA-SAFETY",
+     "for": ["F-PLAN", "F-INSP"],
+     "basis": "PROFILE",
+     "ref": "take-off warning; system safety",
+     "why": "Failure conditions of spoilers and drag devices, uncommanded extension among them, set the maintenance requirements that keep hidden failures from accumulating."
+    },
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Rates, loads and actuator sizing give the positions and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "The positions and their effect on handling and performance are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "DEF-ICD", "with": "57-70", "why": "Attachment of the actuators and of the drive to the surfaces."},
+    {"artifact": "DEF-INST", "with": "57-70", "why": "Rigging the surfaces is rigging the control."},
+    {"artifact": "DEF-LIMITS", "with": "57-70", "why": "Positions and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "57-70", "why": "Travel and interference are tested on the installed surfaces with their control."},
+    {"artifact": "DEF-ICD", "with": "27-10", "why": "Where spoilers help roll control, the two controls act on the same axis."}
+   ],
+   "open": [
+    "The structure of the spoilers is at 57-70.",
+    "The node holds three kinds of device. Spoilers used in flight, spoilers used on the ground and airbrakes can differ in function and in what their failure leads to; the plate does not yet treat them apart.",
+    "Interfaces with the power supply and auto flight nodes are not drawn yet."
+   ]
+  },
+  {
+   "code": "27-70",
+   "label": "Gust lock and damper (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node covers what keeps the control surfaces from being moved by wind while the vehicle is on the ground. Holding the controls through their powered boost system is outside it.",
+   "families": [
+    {"family": "F-DESC", "where": "A", "info_codes": ["040", "042"]},
+    {"family": "F-DATA", "where": "A", "info_codes": ["030"]},
+    {"family": "F-REMINST", "where": "A", "info_codes": ["520", "720"]},
+    {"family": "F-ADJTEST", "where": "A", "info_codes": ["271", "276", "320"]},
+    {"family": "F-FAULT", "where": "A", "info_codes": ["410", "420"]}
+   ],
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; this node holds none."}, {"family": "F-SW", "why": "The standard describes a device that locks or damps; it holds no software."}],
+   "undecided": [
+    {"family": "F-STORE", "question": "Does the device have units that are stored and shipped on their own?"},
+    {"family": "F-WIRING", "question": "Does the device have an electrical indication or an interlock? It depends on the design."},
+    {"family": "F-COMP", "question": "Are the units of the device maintained off the product, or only replaced?"}
+   ],
+   "adds": [
+    {
+     "artifact": "ANA-SAFETY",
+     "for": ["F-PLAN", "F-INSP"],
+     "basis": "PROFILE",
+     "ref": "control system gust locks; system safety",
+     "why": "A lock that engages in flight, or that stays engaged at take-off, is a failure condition; it sets what is checked and when."
+    },
+    {"artifact": "ANA-LOADS", "for": ["F-DATA"], "basis": "PROFILE", "ref": "ground gust conditions", "why": "Loads from gusts on the ground, with the controls locked, size the device and give its limits."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Engagement and release are tested on the product."}
+   ],
+   "shared": [],
+   "open": ["A product whose controls are held on the ground by their powered control system has no device under this node.", "Whether the device has an indication, or an interlock with take-off, is a matter of design; the plate leaves the wiring family undecided."]
+  },
+  {
+   "code": "27-80",
+   "label": "Lift augmenting (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node covers what sets and moves the slots, the flaps of the leading edge and like devices that raise lift: the pilot's control, cables, actuators, linkages, warning and position indication. The flaps of the trailing edge are outside it.",
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; the devices are repaired at their structure node, 57-40."}],
+   "adds": [
+    {
+     "artifact": "ANA-SAFETY",
+     "for": ["F-PLAN", "F-INSP"],
+     "basis": "PROFILE",
+     "ref": "flap and slat interconnection; take-off warning; system safety",
+     "why": "Failure conditions of the control of these devices, asymmetry and uncommanded movement among them, set the maintenance requirements that keep hidden failures from accumulating."
+    },
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Rates, loads on the drive and actuator sizing give the positions and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function, performance and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "TST-QUAL", "for": ["F-DATA", "F-INSP"], "basis": "PRACTICE", "ref": "", "why": "Qualification tests of actuators and gearboxes give their wear and backlash limits and what is inspected on them."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "limit load static tests of control systems", "why": "Static test of the control system under limit load: compliance evidence."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "The positions and their effect on handling and performance are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "DEF-ICD", "with": "57-40", "why": "Attachment of the actuators and of the drive to the surfaces."},
+    {"artifact": "DEF-INST", "with": "57-40", "why": "Rigging the surfaces is rigging the control."},
+    {"artifact": "DEF-LIMITS", "with": "57-40", "why": "Positions and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "57-40", "why": "Travel and interference are tested on the installed surfaces with their control."},
+    {"artifact": "DEF-ICD", "with": "27-50", "why": "Where one command sets the devices of both edges, the two controls share it."}
+   ],
+   "open": [
+    "The structure of the devices is at 57-40.",
+    "Where these devices and the flaps are commanded and monitored together, their common units can be published here, at 27-50 or at 27-90. Which one is a business rule of the programme.",
+    "Interfaces with the power supply and auto flight nodes are not drawn yet."
+   ]
+  },
+  {
+   "code": "27-90",
+   "label": "Primary Flight Control System (PFCS) (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 10",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node gathers the controls and the computing means that serve more than one primary control surface: flight control computers, data concentrators, side sticks, bus couplers, rate and acceleration sensors.",
+   "families": [{"family": "F-ADJTEST", "where": "A", "info_codes": ["273", "320", "340", "342", "343", "345"]}, {"family": "F-SW", "where": "A", "info_codes": ["090", "550", "750", "752"]}],
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; this node holds none."}],
+   "undecided": [{"family": "F-SERV", "question": "Do the units of this node need servicing on the product, the side sticks for example, or none?"}],
+   "adds": [
+    {
+     "artifact": "ANA-SAFETY",
+     "for": ["F-PLAN", "F-INSP"],
+     "basis": "PROFILE",
+     "ref": "stability augmentation and power-operated systems; system safety",
+     "why": "Failure conditions of the computed control, its loss and an erroneous command among them, set the maintenance requirements that keep hidden failures from accumulating."
+    },
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Control laws and the handling analysis give the gains, the limits and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Computers, sensors and controls are integrated on a rig first; test values, the coverage of the built-in test and the isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "operation tests of control systems", "why": "Operation of the control is tested on the product; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "Computers and sensors come from suppliers with their own descriptive and parts data."},
+    {"artifact": "ANA-ENV", "for": ["F-INSP"], "basis": "PRACTICE", "ref": "", "why": "Protection of the electronic control against lightning and radiated fields sets what is inspected: bonding, shielding and connectors."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Handling and control are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "DEF-ICD", "with": "27-10", "why": "Commands and feedback of the roll axis."},
+    {"artifact": "DEF-ICD", "with": "27-20", "why": "Commands and feedback of the yaw axis."},
+    {"artifact": "DEF-ICD", "with": "27-30", "why": "Commands and feedback of the pitch axis."},
+    {"artifact": "DEF-ICD", "with": "27-40", "why": "Commands and feedback of the stabilizer."}
+   ],
+   "open": [
+    "The standard gives this node to controls and computing means that serve several primary surfaces. A product with mechanical controls has nothing under it.",
+    "Sensors that other systems share, air data and inertial reference among them, are outside this node; the interface is not drawn yet.",
+    "Which software is loaded on the product and which only at the supplier is not decided here.",
+    "Interfaces with the power supply and auto flight nodes are not drawn yet."
+   ]
+  },
+  {
+   "code": "32-00",
+   "label": "General (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-GENERAL",
+   "scope_note": "The standard gives this node no definition. The atlas reads it as the place of what concerns the landing gear as a whole and belongs to no single section.",
+   "adds": [{"artifact": "ANA-SAFETY", "for": [], "basis": "PROFILE", "ref": "system safety", "why": "The safety assessment is made for the landing gear as a whole: compliance evidence, and the source of the failure conditions that each section uses."}],
+   "open": ["The safety assessment of the landing gear is one analysis. Each section of the system draws its failure conditions from it; the plates do not yet show that link as a shared artifact."]
+  },
+  {
+   "code": "32-10",
+   "label": "Main gear and doors (equipment)",
+   "nature": "equipment",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-EQUIPMENT",
+   "scope_note": "In the standard this node is the gear that carries most of the weight of the vehicle on the ground. Its list names shock struts, drag struts, the axles of a bogie, linkages, attachment bolts and the doors. The structure of the doors is kept under system 52.",
+   "families": [{"family": "F-SERV", "where": "A", "info_codes": ["212", "214", "242"]}],
+   "adds": [
+    {"artifact": "ANA-LOADS", "for": ["F-DATA"], "basis": "PROFILE", "ref": "ground loads: landing and ground handling conditions", "why": "The landing and ground handling conditions size the gear and give the limits that the data quote."},
+    {"artifact": "TST-QUAL", "for": ["F-DATA"], "basis": "PROFILE", "ref": "shock absorption tests", "why": "Drop tests show the energy that the shock struts absorb; the charging values and the limits come from them."},
+    {"artifact": "ANA-FDT", "for": ["F-PLAN", "F-INSP"], "basis": "PRACTICE", "ref": "", "why": "The legs carry fatigue loads at every landing; their lives, and the inspections that go with them, come from the fatigue evaluation."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "The manufacturer of the equipment supplies parts and descriptive data, a source of the publications on the product."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Charging values and leak tightness are confirmed on the product; the confirmed values enter the checks."}
+   ],
+   "shared": [
+    {"artifact": "DEF-ICD", "with": "32-40", "why": "Axle and brake attachment of the main gear."},
+    {"artifact": "DEF-ICD", "with": "32-30", "why": "Actuators, locks and door mechanisms attach to the leg and to the doors."},
+    {"artifact": "DEF-ICD", "with": "32-60", "why": "Sensors of position are mounted on the leg, on the locks and on the doors."},
+    {"artifact": "DEF-ICD", "with": "52-80", "why": "Structure of the gear doors."},
+    {"artifact": "ANA-LOADS", "with": "32-20", "why": "One analysis of the ground loads serves all gears."}
+   ],
+   "open": [
+    "The servicing codes assume shock struts charged with oil and nitrogen. A gear of another kind needs another selection.",
+    "The standard puts the operation and the maintenance of the gear doors under this node and their structure under system 52. How the publications of a door are split between the two is a business rule.",
+    "The lives of the legs are airworthiness limitations and are published under system 04. That the example profile asks a fatigue evaluation of the landing gear was not read; the link rests on practice.",
+    "The inspection after a hard or overweight landing is an unscheduled check. The atlas keeps such checks at 05-50 and does not repeat them here."
+   ]
+  },
+  {
+   "code": "32-20",
+   "label": "Nose/tail gear and doors (equipment)",
+   "nature": "equipment",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-EQUIPMENT",
+   "scope_note": "In the standard this node is the gear under the nose or under the tail of the vehicle. Its list names shock struts, drag struts, linkages, attachment bolts and the doors. The structure of the doors is kept under system 52.",
+   "families": [{"family": "F-SERV", "where": "A", "info_codes": ["212", "214", "242"]}],
+   "adds": [
+    {
+     "artifact": "ANA-LOADS",
+     "for": ["F-DATA"],
+     "basis": "PROFILE",
+     "ref": "ground loads: landing, ground handling, nose-wheel steering and towing",
+     "why": "The landing, ground handling, steering and towing conditions size the gear and give the limits that the data quote."
+    },
+    {"artifact": "TST-QUAL", "for": ["F-DATA"], "basis": "PROFILE", "ref": "shock absorption tests", "why": "Drop tests show the energy that the shock strut absorbs; the charging values and the limits come from them."},
+    {"artifact": "ANA-FDT", "for": ["F-PLAN", "F-INSP"], "basis": "PRACTICE", "ref": "", "why": "The leg carries fatigue loads at every landing; its lives, and the inspections that go with them, come from the fatigue evaluation."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "The manufacturer of the equipment supplies parts and descriptive data, a source of the publications on the product."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Charging values and leak tightness are confirmed on the product; the confirmed values enter the checks."}
+   ],
+   "shared": [
+    {"artifact": "DEF-ICD", "with": "32-40", "why": "Axle of the nose gear."},
+    {"artifact": "DEF-ICD", "with": "32-30", "why": "Actuators, locks and door mechanisms attach to the leg and to the doors."},
+    {"artifact": "DEF-ICD", "with": "32-50", "why": "The steering actuators act on the leg of the nose gear."},
+    {"artifact": "DEF-ICD", "with": "32-60", "why": "Sensors of position are mounted on the leg, on the locks and on the doors."},
+    {"artifact": "DEF-ICD", "with": "52-80", "why": "Structure of the gear doors."},
+    {"artifact": "ANA-LOADS", "with": "32-10", "why": "One analysis of the ground loads serves all gears."},
+    {"artifact": "ANA-LOADS", "with": "32-50", "why": "The same analysis gives the steering loads of the nose gear."}
+   ],
+   "open": [
+    "The servicing codes assume shock struts charged with oil and nitrogen. A gear of another kind needs another selection.",
+    "The standard gives one node to a nose gear and to a tail gear. A product has one of the two; the plate tells them apart nowhere.",
+    "On most products towing acts on this gear. Towing is the subject of system 09; the plates do not yet show the towing fitting as shared.",
+    "The lives of the leg and the check after a hard landing are treated as on plate 32-10."
+   ]
+  },
+  {
+   "code": "32-30",
+   "label": "Extension and retraction (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node moves the gear out and in and opens and closes its doors. Its list names the actuating mechanisms, the locks that hold the gear up and down, the trim of a bogie, bungees, the operating controls, valves, motors, cables, wiring and plumbing.",
+   "adds": [
+    {
+     "artifact": "ANA-SAFETY",
+     "for": ["F-PLAN", "F-INSP"],
+     "basis": "PROFILE",
+     "ref": "extending and retracting mechanisms; system safety",
+     "why": "Failure conditions of extension and retraction, a gear that does not come down among them, set the maintenance requirements that keep hidden failures from accumulating."
+    },
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Actuation forces and times and the loads on the locks give the settings and the limits."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Sequencing, locking and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Extension and retraction are operated on the product with the gear off the ground; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Extension and retraction are shown in flight: compliance evidence."}
+   ],
+   "shared": [
+    {"artifact": "DEF-ICD", "with": "32-10", "why": "Actuators, locks and door mechanisms attach to the leg and to the doors."},
+    {"artifact": "DEF-ICD", "with": "32-20", "why": "Actuators, locks and door mechanisms attach to the leg and to the doors."},
+    {"artifact": "DEF-ICD", "with": "32-60", "why": "The sensed position drives the sequence of gear and doors."},
+    {"artifact": "DEF-ICD", "with": "52-80", "why": "The doors that this node opens and closes."}
+   ],
+   "open": [
+    "Extension by another means when the normal one fails is part of this node in practice. The plate does not tell the two means apart; a programme may need tests and fault isolation for each.",
+    "The power that moves the gear comes from another system: hydraulic power under system 29, electrical power under system 24. The plate assumes neither and shows no shared artifact with them yet.",
+    "The example profile was read by title only: which artifacts its paragraph on extending and retracting mechanisms asks for was not read."
+   ]
+  },
+  {
+   "code": "32-40",
+   "label": "Wheels and brakes (equipment)",
+   "nature": "equipment",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-EQUIPMENT",
+   "scope_note": "In the standard this node covers what lets the vehicle roll and stop on the ground and stops the wheels after retraction; its list names bearings, tyres, valves, anti-skid devices, pressure indication and plumbing.",
+   "not_applicable": [{"family": "F-REPAIR", "why": "The structure repair information set covers airframe structure; wheels and brakes are repaired off the product, in the component family."}],
+   "undecided": [
+    {"family": "F-WIRING", "question": "Sensors on wheels and brakes have wiring. Is it drawn under this node or under the system that uses the signal?"},
+    {"family": "F-SW", "question": "Anti-skid devices are inside this node in the standard. Does their control software belong to this node or to a computing node? It depends on the architecture."}
+   ],
+   "adds": [
+    {
+     "artifact": "APP-EQUIP",
+     "for": ["F-COMP", "F-DATA"],
+     "basis": "PROFILE",
+     "ref": "equipment authorisation of wheels and brakes",
+     "why": "Wheels and wheel-and-brake assemblies are authorised against a minimum performance standard. That authorisation is not an approval to install."
+    },
+    {"artifact": "TST-QUAL", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Qualification tests give the energy, wear and overload limits."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "The equipment manufacturer's parts and descriptive data are a source of the publications on the product."},
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Braking energy and stopping performance give the limits."},
+    {"artifact": "ANA-SAFETY", "for": ["F-PLAN"], "basis": "PROFILE", "ref": "brakes and braking systems; system safety", "why": "Failure conditions of braking set any mandatory maintenance task."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Function and leak tightness are confirmed on the product; the confirmed values enter the checks."},
+    {"artifact": "TST-FLIGHT", "for": [], "basis": "PRACTICE", "ref": "", "why": "Braking performance is shown in flight test: compliance evidence."}
+   ],
+   "shared": [{"artifact": "DEF-ICD", "with": "32-10", "why": "Axle and brake attachment of the main gear."}, {"artifact": "DEF-ICD", "with": "32-20", "why": "Axle of the nose gear."}],
+   "open": ["Tyres, wheels and brakes are three kinds of equipment inside one node of the standard. Whether each gets a plate of its own, below the grain of the standard, is the owner's decision."]
+  },
+  {
+   "code": "32-50",
+   "label": "Steering and maneuvering (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node controls where the vehicle goes and how it moves on the ground. Its list names actuating cylinders, controls, the unlocking of a bogie swivel, a motor, control systems and power supplies or converters.",
+   "adds": [
+    {
+     "artifact": "ANA-SAFETY",
+     "for": ["F-PLAN", "F-INSP"],
+     "basis": "PROFILE",
+     "ref": "nose-wheel steering; system safety",
+     "why": "Failure conditions of steering, a steering that nobody commanded among them, set the maintenance requirements that keep hidden failures from accumulating."
+    },
+    {"artifact": "ANA-LOADS", "for": ["F-DATA"], "basis": "PROFILE", "ref": "ground loads: turning and nose-wheel steering", "why": "The turning and steering conditions size the actuators and their attachments and give the limits that the data quote."},
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Steering angles, rates and torques give the travels and the settings."},
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "Function and failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Steering is operated on the product; the confirmed travels and the centring enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."}
+   ],
+   "shared": [{"artifact": "DEF-ICD", "with": "32-20", "why": "The steering actuators act on the leg of the nose gear."}, {"artifact": "ANA-LOADS", "with": "32-20", "why": "The same analysis gives the steering loads of the nose gear."}],
+   "open": [
+    "Where the pedals of yaw control also steer the nose wheel, the interface with 27-20 is shared. The plate does not assume it.",
+    "The standard's list names a motor, control systems and power supplies or converters. Whether a drive of the wheels for taxiing without engine thrust belongs to this node is a question to the standard that the atlas has not settled.",
+    "Towing and pushing by a ground vehicle are the subject of system 09, not of this node."
+   ]
+  },
+  {
+   "code": "32-60",
+   "label": "Position and warning (system)",
+   "nature": "system",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-FUNCTION",
+   "scope_note": "In the standard this node shows where the gear and its doors are and warns of it. Its list names switches, relays, lights, indicators, horns and wiring.",
+   "families": [{"family": "F-ADJTEST", "where": "A", "info_codes": ["271", "320", "340", "343", "345"]}],
+   "undecided": [{"family": "F-SERV", "question": "Do the sensors and indicators of this node take any servicing? The mechanisms that they sense are serviced at their own nodes."}],
+   "adds": [
+    {
+     "artifact": "ANA-SAFETY",
+     "for": ["F-PLAN", "F-INSP"],
+     "basis": "PROFILE",
+     "ref": "extending and retracting mechanisms; flight crew alerting; system safety",
+     "why": "Failure conditions of the indication, a gear shown as locked that is not among them, set the maintenance requirements that keep hidden failures from accumulating."
+    },
+    {"artifact": "TST-RIG", "for": ["F-ADJTEST", "F-FAULT"], "basis": "PRACTICE", "ref": "", "why": "The logic of indication and warning and its failure cases are first shown on a rig; test values and isolation logic are confirmed there."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PRACTICE", "ref": "", "why": "Indication and warning are checked on the product while the gear is operated; the confirmed values enter the tests."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS"], "basis": "PRACTICE", "ref": "", "why": "Units bought from suppliers come with their own parts data."},
+    {"artifact": "ANA-ENV", "for": ["F-INSP"], "basis": "PRACTICE", "ref": "", "why": "Sensors and wiring in the gear bays and on the legs are exposed to water, debris and lightning; what protects them sets what is inspected."}
+   ],
+   "shared": [
+    {"artifact": "DEF-ICD", "with": "32-10", "why": "Sensors of position are mounted on the leg, on the locks and on the doors."},
+    {"artifact": "DEF-ICD", "with": "32-20", "why": "Sensors of position are mounted on the leg, on the locks and on the doors."},
+    {"artifact": "DEF-ICD", "with": "32-30", "why": "The sensed position drives the sequence of gear and doors."}
+   ],
+   "open": [
+    "Sensing whether the vehicle is on the ground serves many systems. The standard's list for this node does not name it; where it is published is a business rule.",
+    "Where a central system shows the position or gives the warning, that part belongs to system 31. The plate shows no shared artifact with it yet.",
+    "The example profile was read by title only: which of its paragraphs asks for the indication and which for the warning was not read."
+   ]
+  },
+  {
+   "code": "32-70",
+   "label": "Supplementary gear (equipment)",
+   "nature": "equipment",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-EQUIPMENT",
+   "scope_note": "In the standard this node holds devices that steady the vehicle on the ground and keep it from damage when it touches the ground. Its list names a shock strut, a ski block and wheels. A product without such a device has nothing under this node.",
+   "adds": [
+    {"artifact": "ANA-LOADS", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "The loads of a contact with the ground size the device and give its limits."},
+    {"artifact": "TST-QUAL", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "Where the device absorbs energy, tests show how much; its limits come from them."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "The manufacturer of the equipment supplies parts and descriptive data, a source of the publications on the product."}
+   ],
+   "open": ["Which devices a product has, a tail bumper or outriggers for example, decides whether the node is used at all.", "The selection of information codes is the archetype's. It was not checked against a product that has such a device."]
+  },
+  {
+   "code": "32-80",
+   "label": "Drag chute (equipment)",
+   "nature": "equipment",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-EQUIPMENT",
+   "scope_note": "In the standard this node helps to slow the vehicle at landing. The standard lists no parts for it. A product without a drag chute has nothing under this node.",
+   "families": [{"family": "F-ADJTEST", "where": "A", "info_codes": ["340"]}, {"family": "F-INSP", "where": "A", "info_codes": ["281", "310", "311"]}],
+   "undecided": [
+    {"family": "F-SERV", "question": "Which servicing does a drag chute take after use: repacking, drying, replacement at the end of a life? The atlas has read no source on it."},
+    {"family": "F-COMP", "question": "Is the chute packed, and its mechanism overhauled, on the bench under this node? The atlas has read no source on it."}
+   ],
+   "adds": [
+    {"artifact": "ANA-PERF", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "The deceleration that the chute gives and the speeds at which it may be used give the limits."},
+    {"artifact": "ANA-LOADS", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "The load of the deployed chute sizes its attachment and its release."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "The manufacturer of the equipment supplies parts and descriptive data, a source of the publications on the product."}
+   ],
+   "open": [
+    "The example profile is for large aeroplanes and names no paragraph for a drag chute. A programme that fits one brings its own basis.",
+    "No source on the maintenance of drag chutes was read. The plate keeps the archetype's selection where it is plausible and asks where it is not."
+   ]
+  },
+  {
+   "code": "32-90",
+   "label": "Arresting hook/Landing assistance equipment (equipment)",
+   "nature": "equipment",
+   "sns": "Chap 8.2.5, Table 15",
+   "archetype": "ARC-EQUIPMENT",
+   "scope_note": "In the standard this node moves an arresting hook out and in and shows its position; or it holds equipment that assists a landing, for which the standard names the winch-down system of a helicopter and a harpoon system. A product without such equipment has nothing under this node.",
+   "adds": [
+    {"artifact": "ANA-LOADS", "for": ["F-DATA"], "basis": "PRACTICE", "ref": "", "why": "The loads of an arrested landing, or of holding the vehicle on a deck, size the equipment and its attachment and give the limits."},
+    {"artifact": "SUP-CMP", "for": ["F-PARTS", "F-DESC"], "basis": "PRACTICE", "ref": "", "why": "The manufacturer of the equipment supplies parts and descriptive data, a source of the publications on the product."}
+   ],
+   "open": [
+    "Two kinds of equipment share the node: an arresting hook, and equipment that assists a landing on a deck. A product has one of them at most; the plate tells them apart nowhere.",
+    "The example profile is for large aeroplanes and names no paragraph for either. A programme that fits one brings its own basis.",
+    "The selection of information codes is the archetype's. No source on the maintenance of such equipment was read."
+   ]
+  },
+  {
+   "code": "55-20",
+   "label": "Elevator (structure)",
+   "nature": "structure",
+   "sns": "Chap 8.2.5, Table 40",
+   "scope_note": "In the standard this node is the movable surface hinged on the horizontal stabilizer or canard, taken as a structure: its primary members and skins, its tabs and balance devices, its access covers and fittings.",
+   "families": [
+    {"family": "F-DESC", "where": "A", "info_codes": ["040", "041"]},
+    {"family": "F-DATA", "where": "A", "info_codes": ["030"]},
+    {"family": "F-PARTS", "where": "A", "info_codes": ["941"]},
+    {"family": "F-REMINST", "where": "A", "info_codes": ["520", "540", "711", "720", "740"]},
+    {"family": "F-SERV", "where": "A", "info_codes": ["242", "250", "257", "259"]},
+    {"family": "F-ADJTEST", "where": "A", "info_codes": ["276", "361"]},
+    {"family": "F-INSP", "where": "A", "info_codes": ["281", "283", "311", "353", "355"]},
+    {"family": "F-PLAN", "where": "A", "info_codes": ["000"]},
+    {"family": "F-REPAIR", "where": "A", "info_codes": ["285", "286", "661", "662", "663"]},
+    {"family": "F-STORE", "where": "A", "info_codes": ["170", "812", "850"]},
+    {"family": "F-DISP", "where": "A", "info_codes": ["997"]},
+    {"family": "F-SB", "where": "A", "info_codes": ["930", "933"]}
+   ],
+   "not_applicable": [{"family": "F-FAULT", "why": "Faults of pitch control are isolated at system level, on plate 27-30."}, {"family": "F-SW", "why": "A structure holds no software."}, {"family": "F-SAFE", "why": "A structure has nothing to deactivate."}],
+   "undecided": [
+    {"family": "F-WIRING", "question": "Does the surface carry wiring of its own (sensors, heating, lighting)? It depends on the design."},
+    {"family": "F-COMP", "question": "Is the removed surface maintained off the product as a component, or only through the structure repair family?"}
+   ],
+   "adds": [
+    {"artifact": "ANA-AEROEL", "for": ["F-DATA", "F-ADJTEST", "F-REPAIR"], "basis": "PRACTICE", "ref": "", "why": "Free-play, stiffness and balance limits of a control surface come from the aeroelastic analysis."},
+    {
+     "artifact": "ANA-FDT",
+     "for": ["F-INSP", "F-PLAN", "F-REPAIR"],
+     "basis": "PROFILE",
+     "ref": "fatigue and damage tolerance",
+     "why": "Structural inspections, their thresholds and intervals, and the assessment of repairs come from the fatigue and damage tolerance evaluation."
+    },
+    {"artifact": "ANA-ENV", "for": ["F-INSP", "F-SERV"], "basis": "PRACTICE", "ref": "", "why": "Bonding, lightning protection and corrosion protection set what is inspected and how the surface is protected."},
+    {"artifact": "ANA-MASS", "for": ["F-REPAIR", "F-SERV"], "basis": "PRACTICE", "ref": "", "why": "Repairs and repainting change the mass and the balance of the surface."},
+    {"artifact": "TST-GROUND", "for": ["F-ADJTEST"], "basis": "PROFILE", "ref": "installation of movable surfaces", "why": "Travel, rigging and absence of interference are confirmed on the product; the confirmed values enter the checks."},
+    {"artifact": "TST-STRUCT", "for": [], "basis": "PROFILE", "ref": "proof of strength of control surfaces", "why": "Limit load test of the surface with the attachment of its control: compliance evidence."},
+    {"artifact": "TST-STIFF", "for": [], "basis": "PRACTICE", "ref": "", "why": "Stiffness and vibration tests with which the aeroelastic analysis is correlated."}
+   ],
+   "shared": [
+    {"artifact": "ANA-AEROEL", "with": "27-30", "why": "Actuator stiffness and free play of the control enter the same analysis."},
+    {"artifact": "ANA-AEROEL", "with": "55-10", "why": "The stabilizer and its elevator are analysed together."},
+    {"artifact": "DEF-ICD", "with": "27-30", "why": "Attachment of the actuators and of the control to the surface."},
+    {"artifact": "DEF-ICD", "with": "55-10", "why": "Hinge line and hinge fittings."},
+    {"artifact": "DEF-INST", "with": "27-30", "why": "Rigging the surface is rigging the control."},
+    {"artifact": "DEF-LIMITS", "with": "27-30", "why": "Travels and stops are one set of values."},
+    {"artifact": "TST-GROUND", "with": "27-30", "why": "Travel and interference are tested on the installed surface with its control."}
+   ],
+   "open": [
+    "Tabs and balance devices are inside this node in the standard. Whether they get plates of their own, below the grain of the standard, is the owner's decision.",
+    "By its definition in the standard, system 27 covers how the control surfaces work and how they are maintained, and leaves the upkeep of their structure to the structure systems (Chap 8.2.5, Table 10). This issue follows that split: function, rigging and tests on plate 27-30; structure, its inspection and repair here. Under which of the two nodes the removal and installation of the surface is published is a business rule of the programme."
+   ]
   }
  ],
  "without_plate": [
@@ -2444,7 +2668,7 @@
     "CS-ETSO: ETSO-C135a as published by EASA (ED Decision 2010/010/R).",
     "CS-25 Amendment 20: EASA's change information for that amendment, read 2026-12-28 for CS 25.1309(e), Appendix H H25.4(a)(5) and AMC 25-19. The document shows the amended text with its deletions struck through, and the page-reading tool does not show the strike-through. The consolidated text of AMC 25-19 was not read.",
     "EASA Certification Memorandum CM-MRB-001, Issue 01 of 8 February 2019, read 2026-12-29 through the page-reading tool, which gives an account of a document and not its text, here from a copy stored on 2026-10-19. It is guidance that does not bind. Whether a later issue exists was not checked. Its table of references gives the process standard of the international policy board at issue 00 of 2016; EASA's site lists Issue 02 of 1 October 2022, which was not read.",
-    "CS-25, titles of paragraphs: the contents list of the same online publication (revision of January 2023), read 2026-12-31 through the page-reading tool and in search extracts of its pages, for the paragraphs on loads, control surfaces, control systems and landing gear. Only numbers and titles were taken from it."
+    "CS-25, titles of paragraphs: the contents list of the same online publication (revision of January 2023), read 2026-12-31 through the page-reading tool and in search extracts of its pages, for the paragraphs on loads, control surfaces, control systems, landing gear and flight crew alerting. Only numbers and titles were taken from it."
    ],
    "urls": [
     "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25",
@@ -2461,7 +2685,8 @@
     "https://easa.europa.eu/cs/downloads/32285/en",
     "https://www.easa.europa.eu/en/downloads/44531/en",
     "https://www.easa.europa.eu/fr/downloads/20998/en",
-    "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=65"
+    "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=65",
+    "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=66"
    ],
    "entries": [
     {"artifact": "APP-BASIS", "node": "*", "ref": "Part 21, point 21.A.15", "title": "Application", "read": "content", "note": "The application carries a certification programme for the demonstration of compliance."},
@@ -2635,7 +2860,37 @@
     {"artifact": "ANA-LOADS", "node": "27-50", "ref": "CS 25.345; CS 25.457", "title": "High lift devices; Wing-flaps", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."},
     {"artifact": "ANA-LOADS", "node": "27-60", "ref": "CS 25.373", "title": "Speed control devices", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."},
     {"artifact": "ANA-LOADS", "node": "27-70", "ref": "CS 25.415", "title": "Ground gust conditions", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."},
-    {"artifact": "ANA-LOADS", "node": "27-80", "ref": "CS 25.345", "title": "High lift devices", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."}
+    {"artifact": "ANA-LOADS", "node": "27-80", "ref": "CS 25.345", "title": "High lift devices", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."},
+    {"artifact": "ANA-SAFETY", "node": "32", "ref": "CS 25.1309", "title": "Equipment, systems and installations", "read": "content", "note": "Read in part: certification maintenance requirements are established under its point (e)."},
+    {"artifact": "ANA-SAFETY", "node": "32-30", "ref": "CS 25.729", "title": "Extending and retracting mechanisms", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."},
+    {"artifact": "ANA-SAFETY", "node": "32-50", "ref": "CS 25.745", "title": "Nose-wheel steering", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."},
+    {
+     "artifact": "ANA-SAFETY",
+     "node": "32-60",
+     "ref": "CS 25.729; CS 25.1322",
+     "title": "Extending and retracting mechanisms; Flight Crew Alerting",
+     "read": "title",
+     "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."
+    },
+    {
+     "artifact": "ANA-LOADS",
+     "node": "32-10",
+     "ref": "CS 25.473; CS 25.479; CS 25.481; CS 25.483; CS 25.485; CS 25.489",
+     "title": "Landing load conditions and assumptions; Level landing conditions; Tail-down landing conditions; One-gear landing conditions; Side load conditions; Ground handling conditions",
+     "read": "title",
+     "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."
+    },
+    {
+     "artifact": "ANA-LOADS",
+     "node": "32-20",
+     "ref": "CS 25.473; CS 25.479; CS 25.489; CS 25.499; CS 25.509",
+     "title": "Landing load conditions and assumptions; Level landing conditions; Ground handling conditions; Nose-wheel yaw and steering; Towing Loads",
+     "read": "title",
+     "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."
+    },
+    {"artifact": "ANA-LOADS", "node": "32-50", "ref": "CS 25.495; CS 25.499", "title": "Turning; Nose-wheel yaw and steering", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."},
+    {"artifact": "TST-QUAL", "node": "32-10", "ref": "CS 25.723", "title": "Shock absorption tests", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."},
+    {"artifact": "TST-QUAL", "node": "32-20", "ref": "CS 25.723", "title": "Shock absorption tests", "read": "title", "note": "Number and title as in the contents list of EASA's online publication, read 2026-12-31."}
    ],
    "reading_note": "Read: content = the paragraph was read on the publisher's page through the page-reading tool, which returns an automatic account of the page and not a verbatim copy; title = only number and title were confirmed; indirect = known only through another document, named in the note."
   }
