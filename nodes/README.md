@@ -4,7 +4,7 @@
 
 The systems of S1000D Issue 6 that the atlas covers: the generic SNS (Chap 8.2.1) and the SNS of air vehicles, engines and equipment (Chap 8.2.5). The page of a system lists its sections. A section has a page of its own once the atlas has studied it. That page says which publications the node needs, which engineering artifacts each of them needs, and what must have been approved before release.
 
-**Studied so far**: 20 sections of 548, in 6 systems of 89: [00](00/README.md), [04](04/README.md), [05](05/README.md), [27](27/README.md), [32](32/README.md), [55](55/README.md).
+**Studied so far**: 29 sections of 548, in 6 systems of 89: [00](00/README.md), [04](04/README.md), [05](05/README.md), [27](27/README.md), [32](32/README.md), [55](55/README.md).
 
 | System | Name | Listed in | Sections | Studied |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ The systems of S1000D Issue 6 that the atlas covers: the generic SNS (Chap 8.2.1
 | [24](24/README.md) | Electrical power | Chap 8.2.5, Table 7 | 10 | — |
 | [25](25/README.md) | Equipment/furnishings | Chap 8.2.5, Table 8 | 8 | — |
 | [26](26/README.md) | Fire protection | Chap 8.2.5, Table 9 | 4 | — |
-| [27](27/README.md) | Flight controls | Chap 8.2.5, Table 10 | 10 | 1 |
+| [27](27/README.md) | Flight controls | Chap 8.2.5, Table 10 | 10 | 10 |
 | [28](28/README.md) | Fuel | Chap 8.2.5, Table 11 | 7 | — |
 | [29](29/README.md) | Hydraulic power | Chap 8.2.5, Table 12 | 4 | — |
 | [30](30/README.md) | Ice and rain protection | Chap 8.2.5, Table 13 | 9 | — |
@@ -100,7 +100,7 @@ The systems of S1000D Issue 6 that the atlas covers: the generic SNS (Chap 8.2.1
 
 Of the standard's list the atlas carries the codes of systems and sections, the short names of the systems, and the chapter and table that list them. The name of a section enters when the section is studied.
 
-Nodes with a page: 20. Artifact types on at least one page: 62 of 63. On every page: 0.
+Nodes with a page: 29. Artifact types on at least one page: 63 of 63. On every page: 0.
 
 Every link of every page is a row of [links.csv](links.csv).
 
@@ -109,9 +109,9 @@ Every link of every page is a row of [links.csv](links.csv).
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-IDX |
-| Version | 0.5.0 |
+| Version | 0.6.0 |
 | Date | 2026-12-31 |
 | Status | Proposed. Not ratified, not audited. |
-| Generated | by atlas_build.py 0.4.0 from atlas.json (SHA-256 595cc61245ffc9d0…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 efd0cd503d08789f…). Do not edit by hand: change the source and build again. |
+| Generated | by atlas_build.py 0.5.0 from atlas.json (SHA-256 c89a103364e09584…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 4ad1022289738d52…). Do not edit by hand: change the source and build again. |
 
-Generated for ATLAS 0.5.0. Nothing here is ratified.
+Generated for ATLAS 0.6.0. Nothing here is ratified.

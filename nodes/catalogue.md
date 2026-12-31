@@ -542,9 +542,9 @@ Kinds:
 
 | Links of the plates | S1000D | PROFILE | PRACTICE | Total |
 | --- | --- | --- | --- | --- |
-| rule | 208 | 80 | 165 | 453 |
-| plate | 5 | 14 | 35 | 54 |
-| all | 213 | 94 | 200 | 507 |
+| rule | 520 | 206 | 558 | 1284 |
+| plate | 5 | 46 | 84 | 135 |
+| all | 525 | 252 | 642 | 1419 |
 
 ## 8. Certification profiles
 
@@ -559,6 +559,7 @@ Editions read:
 - CS-ETSO: ETSO-C135a as published by EASA (ED Decision 2010/010/R).
 - CS-25 Amendment 20: EASA's change information for that amendment, read 2026-12-28 for CS 25.1309(e), Appendix H H25.4(a)(5) and AMC 25-19. The document shows the amended text with its deletions struck through, and the page-reading tool does not show the strike-through. The consolidated text of AMC 25-19 was not read.
 - EASA Certification Memorandum CM-MRB-001, Issue 01 of 8 February 2019, read 2026-12-29 through the page-reading tool, which gives an account of a document and not its text, here from a copy stored on 2026-10-19. It is guidance that does not bind. Whether a later issue exists was not checked. Its table of references gives the process standard of the international policy board at issue 00 of 2016; EASA's site lists Issue 02 of 1 October 2022, which was not read.
+- CS-25, titles of paragraphs: the contents list of the same online publication (revision of January 2023), read 2026-12-31 through the page-reading tool and in search extracts of its pages, for the paragraphs on loads, control surfaces, control systems and landing gear. Only numbers and titles were taken from it.
 
 Pages read:
 
@@ -576,6 +577,7 @@ Pages read:
 - <https://easa.europa.eu/cs/downloads/32285/en>
 - <https://www.easa.europa.eu/en/downloads/44531/en>
 - <https://www.easa.europa.eu/fr/downloads/20998/en>
+- <https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-large-aeroplanes-cs-25?page=65>
 
 Read: content = the paragraph was read on the publisher's page through the page-reading tool, which returns an automatic account of the page and not a verbatim copy; title = only number and title were confirmed; indirect = known only through another document, named in the note.
 
@@ -606,16 +608,16 @@ Read: content = the paragraph was read on the publisher's page through the page-
 | AN005 ANA-FDT | 55-20 | any | CS 25.571 | Damage tolerance and fatigue evaluation of structure | content | Inspections derived from the evaluation go into the Airworthiness Limitations Section. |
 | AN008 ANA-ENV | 55-20 | any | CS 25.581 | Lightning protection | title |  |
 | AN008 ANA-ENV | 55-20 | any | CS 25.899 | Electrical bonding and protection against static electricity | title |  |
-| AN006 ANA-AEROEL | 55-20 | any | CS 25.629 | Aeroelastic stability requirements | indirect | Known only through a mention in EASA certification memorandum CM-S-001, which is about bird strike; the paragraph itself was not read. |
+| AN006 ANA-AEROEL | 55-20 | any | CS 25.629 | Aeroelastic stability requirements | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. The paragraph itself was not read. |
 | TS002 TST-STRUCT | 55-20 | any | CS 25.651 | Proof of strength | content | Limit load tests of control surfaces, including the fitting to which the control is attached. |
 | TS007 TST-GROUND | 55-20 | any | CS 25.655 | Installation | content | No interference between movable tail surfaces over their full travel. |
 | AN004 ANA-STRESS | 55-20 | any | CS 25.657 | Hinges | content | Bearing ratings, and strength and rigidity for loads along the hinge line. |
-| AN007 ANA-SAFETY | 27-30 | any | CS 25.671 | General (control systems) | title |  |
-| AN007 ANA-SAFETY | 27-30 | any | CS 25.1309 | Equipment, systems and installations | content | Read in part: certification maintenance requirements are established under its point (e). |
-| AP004 APP-AWL | 27-30 | any | AMC 25-19 | Certification Maintenance Requirements | indirect | Known through EASA's change information for CS-25 Amendment 20, which shows the amended text with its deletions; the reading tool does not tell deleted text from new text. As read there: such a requirement is a scheduled task set at certification as a limitation; as a rule it comes from the safety analysis; a coordination committee sets the candidates beside the tasks of the maintenance review board; a change after certification needs approval. Whether the star categories remain in the current text was not settled. |
-| AN001 ANA-LOADS | 27-30 | any | CS 25.395; CS 25.397 | Control system; Control system loads | title |  |
-| TS002 TST-STRUCT | 27-30 | any | CS 25.681 | Limit load static tests | title |  |
-| TS007 TST-GROUND | 27-30 | any | CS 25.683 | Operation tests | title |  |
+| AN007 ANA-SAFETY | system 27 | any | CS 25.671 | General (control systems) | title | A search extract of AMC 25.671 on EASA's page says that the paragraph covers every flight control system installation: primary, secondary, trim, lift, drag, feel and stability augmentation. |
+| AN007 ANA-SAFETY | system 27 | any | CS 25.1309 | Equipment, systems and installations | content | Read in part: certification maintenance requirements are established under its point (e). |
+| AP004 APP-AWL | system 27 | any | AMC 25-19 | Certification Maintenance Requirements | indirect | Known through EASA's change information for CS-25 Amendment 20, which shows the amended text with its deletions; the reading tool does not tell deleted text from new text. As read there: such a requirement is a scheduled task set at certification as a limitation; as a rule it comes from the safety analysis; a coordination committee sets the candidates beside the tasks of the maintenance review board; a change after certification needs approval. Whether the star categories remain in the current text was not settled. |
+| AN001 ANA-LOADS | system 27 | any | CS 25.395; CS 25.397 | Control system; Control system loads | title |  |
+| TS002 TST-STRUCT | system 27 | any | CS 25.681 | Limit load static tests | title |  |
+| TS007 TST-GROUND | system 27 | any | CS 25.683 | Operation tests | title |  |
 | AP005 APP-EQUIP | 32-40 | any | ETSO-C135a | Large aeroplane wheels and wheel and brake assemblies | content | A minimum performance standard. Meeting it is not an approval to install on a large aeroplane. |
 | AN002 ANA-PERF | 32-40 | any | CS 25.731; CS 25.733 | Wheels; Tyres | title |  |
 | AN007 ANA-SAFETY | 32-40 | any | CS 25.735 | Brakes and braking systems | title |  |
@@ -627,16 +629,35 @@ Read: content = the paragraph was read on the publisher's page through the page-
 | AN010 ANA-PM | 04-30 | any | AMC 25-19 | Certification Maintenance Requirements | indirect | Known through EASA's change information for CS-25 Amendment 20, which shows the amended text with its deletions; the reading tool does not tell deleted text from new text. As read there: such a requirement is a scheduled task set at certification as a limitation; as a rule it comes from the safety analysis; a coordination committee sets the candidates beside the tasks of the maintenance review board; a change after certification needs approval. Whether the star categories remain in the current text was not settled. |
 | AP008 APP-SMR | any | any | EASA CM-MRB-001 Issue 01 | Maintenance Review Board Report / Maintenance Type Board Report development process | content | A certification memorandum: guidance that does not bind. As read there: to meet the scheduling information of Appendix H, H25.3(b)(1), the maker may use the process of a maintenance review board or of a maintenance type board; the memorandum recommends the first for large aeroplanes above 15 000 kg of maximum take-off mass (6.1.1); the report holds the initial minimum scheduled requirements and EASA approves it (1.1, 7.1); parts with a life limit follow the data sheet of the type certificate or the airworthiness limitations section (7.4.8). |
 | AN008 ANA-ENV | 05-20 | any | EASA CM-MRB-001 Issue 01, 7.4.8 | Sections of the report: systems and powerplant, structure, zonal inspections | content | As read there, the analyses for wiring and for lightning and radiated fields feed these sections; they are not sections of their own. |
+| AN007 ANA-SAFETY | 27-90 | any | CS 25.672 | Stability augmentation and automatic and power-operated systems | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| DF010 DEF-LIMITS | system 27 | any | CS 25.675 | Stops | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN007 ANA-SAFETY | 27-40 | any | CS 25.677 | Trim systems | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN007 ANA-SAFETY | 27-70 | any | CS 25.679 | Control system gust locks | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| DF004 DEF-GEOM | system 27 | any | CS 25.685; CS 25.689; CS 25.693 | Control system details; Cable systems; Joints | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| DF001 DEF-ARCH | 27-50 | any | CS 25.697; CS 25.699 | Lift and drag devices, controls; Lift and drag device indicator | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| DF001 DEF-ARCH | 27-60 | any | CS 25.697; CS 25.699 | Lift and drag devices, controls; Lift and drag device indicator | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| DF001 DEF-ARCH | 27-80 | any | CS 25.697; CS 25.699 | Lift and drag devices, controls; Lift and drag device indicator | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN007 ANA-SAFETY | 27-50 | any | CS 25.701 | Flap and slat interconnection | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN007 ANA-SAFETY | 27-80 | any | CS 25.701 | Flap and slat interconnection | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN007 ANA-SAFETY | 27-40 | any | CS 25.703 | Take-off warning system | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN007 ANA-SAFETY | 27-50 | any | CS 25.703 | Take-off warning system | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN007 ANA-SAFETY | 27-60 | any | CS 25.703 | Take-off warning system | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN007 ANA-SAFETY | 27-80 | any | CS 25.703 | Take-off warning system | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN001 ANA-LOADS | 27-20 | any | CS 25.351; CS 25.353 | Yaw manoeuvre conditions; Rudder control reversal conditions | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN001 ANA-LOADS | 27-50 | any | CS 25.345; CS 25.457 | High lift devices; Wing-flaps | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN001 ANA-LOADS | 27-60 | any | CS 25.373 | Speed control devices | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN001 ANA-LOADS | 27-70 | any | CS 25.415 | Ground gust conditions | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
+| AN001 ANA-LOADS | 27-80 | any | CS 25.345 | High lift devices | title | Number and title as in the contents list of EASA's online publication, read 2026-12-31. |
 
-Note: artifact types on no plate of this issue: DEF-SW.
+Note: artifact types on no plate of this issue: none.
 
 ## Document control
 
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-CAT |
-| Version | 0.5.0 |
+| Version | 0.6.0 |
 | Date | 2026-12-31 |
 | Status | Proposed. Not ratified, not audited. |
-| Generated | by atlas_build.py 0.4.0 from atlas.json (SHA-256 595cc61245ffc9d0…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 efd0cd503d08789f…). Do not edit by hand: change the source and build again. |
+| Generated | by atlas_build.py 0.5.0 from atlas.json (SHA-256 c89a103364e09584…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 4ad1022289738d52…). Do not edit by hand: change the source and build again. |
 | Standard read | S1000D Issue 6, owner's copy. Cited by chapter, table, code, element and attribute name. Of its names the atlas carries the short names of the systems and of the studied nodes. Every information code of the families was checked against the owner's register of information codes, statuses included (check of 2026-12-28). The list of systems and sections was taken from the owner's register of the SNS, Chap 8.2.1 and Chap 8.2.5 (2026-12-31). |

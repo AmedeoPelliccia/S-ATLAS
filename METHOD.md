@@ -117,7 +117,7 @@ A node is studied by adding its plate to `nodes` in the source. `check` then com
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-MTH |
-| Version | 0.2.0 |
+| Version | 0.2.1 |
 | Date | 2026-12-31 |
 | Status | Proposed. Not ratified, not audited. |
-| Applies to | ATLAS 0.5.0, built by `atlas_build.py` 0.4.0 |
+| Applies to | ATLAS 0.6.0, built by `atlas_build.py` 0.5.0 |
