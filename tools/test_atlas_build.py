@@ -50,6 +50,7 @@ def tiny():
              "s1000d": {"information_set": "Chap 2", "schema": "two", "codes_named_there": []},
              "needs": [{"artifact": "B", "basis": "PRACTICE", "ref": "", "note": ""}],
              "gates": [{"artifact": "D", "state": "s2", "basis": "PRACTICE", "ref": "", "note": ""}], "safety_note": "Nothing here bears on safety."}],
+        "archetypes": [],
         "nodes": [
             {"code": "11-10", "label": "First node", "nature": "structure", "sns": "Chap 1.2, Table 1", "scope_note": "Scope one.",
              "families": [{"family": "F1", "where": "A", "info_codes": ["040"]}],
@@ -391,10 +392,13 @@ class Rendering(unittest.TestCase):
     def test_plate_shows_matrix_marks_and_mirror(self):
         text = ab.render_plate(tiny(), "11-10", "f" * 64)
         self.assertTrue(text.startswith("# 11-10 · First node\n\n[System 11](README.md) · [All systems](../README.md) · [Catalogue](../catalogue.md) · [Method](../../METHOD.md)\n\n## In short\n"))
-        self.assertIn("## Document control\n\n| Field | Value |\n| --- | --- |\n| Document ID | ATLAS-PLT-11-10 |\n| Version | 0.0.1 |", text)
+        self.assertIn("## Document control\n\n| Field | Value |\n| --- | --- |\n| Document ID | ATLAS-PLT-11-10 |\n| Version | content ", text)
         self.assertLess(text.index("## 9. How the node's own artifacts connect"), text.index("## Document control"))     # the content first, the table that identifies it last
         self.assertIn("| Node | 11-10, as S1000D Issue 6 lists it (Chap 1.2, Table 1). The nature in brackets is the atlas's own classing. |", text)
-        self.assertTrue(text.endswith("Generated for T 0.0.1. Nothing on this plate is ratified.\n"))
+        self.assertTrue(text.endswith("The nature in brackets is the atlas's own classing. |\n\nNothing on this plate is ratified.\n"))
+        self.assertIn("Not applicable, as this plate says:\n\n- F2 (Second family): Not here.\n", text)
+        self.assertNotIn("by a rule written once", text)                                    # nothing on this plate comes from an archetype or from a family
+        self.assertIn("| F1 | First family | 040 | on the product | the node | Chap 1 | plate |", text)
         self.assertIn("| B | Name B | N |", text)
         self.assertIn("| ▲ C | Name C | N |", text)
         self.assertIn("| D | Name D | n |", text)
@@ -465,8 +469,11 @@ class Rendering(unittest.TestCase):
         self.assertNotIn("parole", "".join(ab.outputs(a, "f" * 64).values()))             # the owner's words stay in the source; the pages are in one language
         self.assertEqual([line for line in text.splitlines() if line.startswith("## ")],
                          ["## 1. Purpose", "## 2. Rules of the method (proposal)", "## 3. Families of information codes", "## 4. Common rules: what each family needs",
-                          "## 5. Artifact types", "## 6. Evolution patterns (proposal, not tied to a life cycle scale)", "## 7. On what the links rest",
-                          "## 8. Certification profiles", "## Document control"])
+                          "## 5. Archetypes", "## 6. Artifact types", "## 7. Evolution patterns (proposal, not tied to a life cycle scale)",
+                          "## 8. On what the links rest", "## 9. Certification profiles", "## Document control"])
+        self.assertIn("## 5. Archetypes\n\nAn archetype is a pattern written once", text)
+        self.assertIn("(rule R9).\n\nNone in this issue.\n\n## 6. Artifact types", text)
+        self.assertNotIn("What a family says for every node", text)
         self.assertIn("Note: artifact types on no plate of this issue: X.", text)
 
     def test_list_of_systems(self):
@@ -509,14 +516,15 @@ class Rendering(unittest.TestCase):
         self.assertTrue(text.startswith("# 11 · Eleven\n\n[All systems](../README.md) · [Catalogue](../catalogue.md) · [Method](../../METHOD.md)\n\n## In short\n\n"
                                         "- **Listed** in Chap 1.2, Table 1 of S1000D Issue 6, with 3 sections.\n- **Studied**: 2 of 3.\n"
                                         "- **Status**: proposed. Not ratified, not audited.\n\n## Sections\n\n| Section | Name | Publishes | Needs | Still open |\n"))
-        self.assertIn("| [11-10](11-10.md) | First node | 1 information code in 1 family | 5 artifact types, 2 ▲ | 1 open point, 0 undecided families |\n"
-                      "| [11-20](11-20.md) | Second node | 3 information codes in 2 families | 5 artifact types, 2 ▲ | 0 open points, 0 undecided families |\n"
-                      "| 11-90 | *not studied yet* | — | — | — |\n\nThe name of a section that is not studied yet is in the table of the standard. ▲ marks a safety-relevant artifact type.\n", text)
+        self.assertIn("| [11-10](11-10.md) | First node | 1 information code in 1 family | 5 artifact types, 2 ▲ | 1 open point, 0 questions of its own |\n"
+                      "| [11-20](11-20.md) | Second node | 3 information codes in 2 families | 5 artifact types, 2 ▲ | 0 open points, 0 questions of its own |\n"
+                      "| 11-90 | *not studied yet* | — | — | — |\n\nThe name of a section that is not studied yet is in the table of the standard. ▲ marks a safety-relevant artifact type. "
+                      "A question that an archetype or a family asks once, for all plates, is not counted under Still open.\n", text)
         for absent in ("Left to projects", "these ranges", "Kept unavailable", "## Table"):
             self.assertNotIn(absent, text)
         self.assertIn("## Document control\n\n| Field | Value |\n| --- | --- |\n| Document ID | ATLAS-SNS-11 |", text)
-        self.assertIn("Artifact codes from the register of ATLAS-ART-001", text)
-        self.assertTrue(text.endswith("Generated for T 0.0.1. Nothing here is ratified.\n"))
+        self.assertNotIn("Artifact codes from the register", text)
+        self.assertTrue(text.endswith("Do not edit by hand: change the source and build again. |\n\nNothing here is ratified.\n"))
         other = ab.render_system(tiny(), "12", "f" * 64)
         self.assertTrue(other.startswith("# 12 · Twelve / Twelve, other kind\n"))
         self.assertIn("- **Listed** in Chap 1.2, Tables 2 and 3 of S1000D Issue 6, with 2 sections.\n- **Studied**: 0 of 2.\n", other)
@@ -538,7 +546,7 @@ class Rendering(unittest.TestCase):
         self.assertEqual(ab.validate(a), [])
         full = ab.render_system(a, "11", "f" * 64)
         self.assertIn("- **Studied**: 2 of 2.\n", full)
-        self.assertIn("0 undecided families |\n\n▲ marks a safety-relevant artifact type.\n\n## Document control\n", full)
+        self.assertIn("0 questions of its own |\n\n▲ marks a safety-relevant artifact type. A question that an archetype or a family asks once, for all plates, is not counted under Still open.\n\n## Document control\n", full)
         self.assertNotIn("not studied yet", full)
         self.assertIn("| Document ID | ATLAS-SNS-12 |", other)
         a = tiny()
@@ -549,7 +557,7 @@ class Rendering(unittest.TestCase):
         a["without_plate"] = [{"code": "11-90", "why": "A reason | with a bar."}]
         self.assertEqual(ab.validate(a), [])
         page = ab.render_system(a, "11", "f" * 64)
-        self.assertIn("| 11-90 | *read, no page yet* | — | — | A reason \\| with a bar. |\n\n▲ marks a safety-relevant artifact type.\n\n## Document control", page)
+        self.assertIn("| 11-90 | *read, no page yet* | — | — | A reason \\| with a bar. |\n\n▲ marks a safety-relevant artifact type. A question that an archetype or a family asks once, for all plates, is not counted under Still open.\n\n## Document control", page)
         self.assertNotIn("The name of a section that is not studied yet", page)             # the section that was read does not wait for a name
         b = tiny()                                                                           # the sentence counts every table of the system, not the last one
         b["sns"]["systems"][1]["tables"].reverse()
@@ -580,7 +588,8 @@ class Rendering(unittest.TestCase):
         self.assertIn("- **Publishes** 1 information code in 1 family: 040.", top)
         self.assertIn("- **Needs** 5 artifact types, 2 of them safety-relevant (▲).", top)
         self.assertIn("- **Waits for** 1 gate, the states that must be reached before publication:\n  - ▲ Name E (AP001 E): s2\n", top)
-        self.assertIn("- **Open**: 1 open point, 0 undecided families.", top)
+        self.assertIn("- **Archetype**: none. The plate itself places 2 of 2 families.\n", top)
+        self.assertIn("- **Open**: 1 open point, 0 questions of its own.\n", top)
         self.assertIn("- **Status**: proposed. Not ratified, not audited.", top)
         self.assertLess(text.index("## In short"), text.index("**Safety First.**"))
         self.assertIn("A lower-case letter marks a need or a gate that this plate adds to the common rules.", text)
@@ -600,7 +609,7 @@ class Rendering(unittest.TestCase):
             self.skipTest("the source does not accept one code in two families of a node: " + "; ".join(ab.validate(a))[:200])
         second = ab.render_plate(tiny(), "11-20", "f" * 64)
         self.assertIn("- **Publishes** 3 information codes in 2 families: 040, 041, 520.", second)
-        self.assertIn("- **Open**: 0 open points, 0 undecided families.", second)
+        self.assertIn("- **Open**: 0 open points, 0 questions of its own.", second)
         a = tiny()
         a["nodes"][0]["undecided"] = [{"family": "F1", "question": "Which?"}]
         a["nodes"][0]["families"] = []
@@ -611,17 +620,17 @@ class Rendering(unittest.TestCase):
         self.assertIn("- **Publishes** nothing in this issue: every family is not applicable or undecided here.", empty)
         self.assertNotIn("**Needs**", empty)
         self.assertNotIn("**Waits for**", empty)
-        self.assertIn("| [11-10](11-10.md) | First node | nothing yet | — | 1 open point, 1 undecided family |", ab.render_system(a, "11", "f" * 64))
+        self.assertIn("| [11-10](11-10.md) | First node | nothing yet | — | 1 open point, 1 question of its own |", ab.render_system(a, "11", "f" * 64))
         self.assertIn("Nodes with a page: 2. Artifact types on at least one page: 5 of 6. On every page: 0.", ab.render_systems(a, "f" * 64))
         a = tiny()
         a["families"][1]["gates"].append({"artifact": "E", "state": "s2", "basis": "PROFILE", "ref": "approval", "note": ""})   # the gate of the first family again
         self.assertEqual(ab.validate(a), [])
         twice = ab.render_plate(a, "11-20", "f" * 64)
-        self.assertIn("- **Waits for** 2 gates, the states that must be reached before publication:\n  - ▲ Name E (E): s2\n  - Name D (D): s2\n- **Open**", twice)
+        self.assertIn("- **Waits for** 2 gates, the states that must be reached before publication:\n  - ▲ Name E (E): s2\n  - Name D (D): s2\n- **Archetype**: none. The plate itself places 2 of 2 families.\n- **Open**", twice)
         a["families"][1]["gates"][-1]["state"] = "s1"                                       # another state of the same artifact is another line
         self.assertEqual(ab.validate(a), [])
         self.assertIn("- **Waits for** 3 gates, the states that must be reached before publication:\n  - ▲ Name E (E): s2\n  - Name D (D): s2\n  - ▲ Name E (E): s1\n", ab.render_plate(a, "11-20", "f" * 64))
-        self.assertIn("- **Open**: 1 open point, 1 undecided family.", empty)
+        self.assertIn("- **Open**: 1 open point, 1 question of its own.", empty)
 
     def test_a_family_stands_at_the_node_on_the_pages_of_its_home_system(self):
         self.assertEqual([ab.home_of(f, c) for f in ({"home": "05"}, {"home": "node"}, {}) for c in ("05-10", "55-20", "J05-10")],
@@ -661,7 +670,7 @@ class Rendering(unittest.TestCase):
         coded = ab.outputs(tiny(), "f" * 64, CODES, "c" * 64)
         self.assertEqual(coded["README.md"], ab.render_systems(tiny(), "f" * 64, CODES, "c" * 64))
         self.assertEqual(coded["12/README.md"], ab.render_system(tiny(), "12", "f" * 64, CODES, "c" * 64))
-        self.assertIn("Artifact codes from the register of ATLAS-ART-001", coded["12/README.md"])
+        self.assertNotIn("Artifact codes from the register", coded["12/README.md"])           # the page of a system names its content, not the issue it stands in
         self.assertIn("Artifact codes from the register of ATLAS-ART-001", coded["README.md"])
         self.assertIn(",AN001,", coded["links.csv"])
 
@@ -676,7 +685,8 @@ class WithCodes(unittest.TestCase):
 
     def test_plate_shows_the_code_in_front_of_the_identifier(self):
         text = ab.render_plate(tiny(), "11-10", "s" * 64, CODES, "c" * 64)
-        self.assertIn("Artifact codes from the register of ATLAS-ART-001 (SHA-256 cccccccccccccccc…).", text)
+        self.assertNotIn("Artifact codes from the register", text)                         # the register is named in the list of systems and in the catalogue
+        self.assertIn("ATLAS-ART-001 (SHA-256 cccccccccccccccc…).", ab.render_systems(tiny(), "s" * 64, CODES, "c" * 64))
         self.assertIn("| ▲ AN001 C | Name C |", text)
         self.assertIn("| DF001 B | Name B | N |", text)                                    # the table of families against artifacts
         self.assertIn("| ▲ AN001 C | Name C | N |", text)
@@ -791,7 +801,7 @@ class CommandLine(unittest.TestCase):
     def test_check(self):
         code, out, _ = self.run_tool("check", self.src)
         self.assertEqual(code, 0)
-        self.assertIn("check: no finding (6 artifact types, 2 families, 2 plates)", out)
+        self.assertIn("check: no finding (6 artifact types, 2 families, 0 archetypes, 2 plates)", out)
         self.assertIn("note: artifact types on no plate of this issue: X", out)
         bad = tiny()
         bad["nodes"][1]["shared"] = []
@@ -827,8 +837,8 @@ class CommandLine(unittest.TestCase):
         with open(os.path.join(out, "11", "11-10.md"), encoding="utf-8") as f:
             plate = f.read()
         self.assertIn("| DF001 B | Name B |", plate)
-        with open(reg, "rb") as f:
-            self.assertIn(f"Artifact codes from the register of ATLAS-ART-001 (SHA-256 {ab.sha(f.read())[:16]}…).", plate)
+        with open(reg, "rb") as f, open(os.path.join(out, "README.md"), encoding="utf-8") as index:
+            self.assertIn(f"Artifact codes from the register of ATLAS-ART-001 (SHA-256 {ab.sha(f.read())[:16]}…).", index.read())
         with open(os.path.join(out, "catalogue.md"), encoding="utf-8") as f:
             self.assertIn("| TS002 X | test | Name X | Make X | RQ001 | — | EV1 |", f.read())
         with open(os.path.join(out, "links.csv"), encoding="utf-8") as f:
@@ -953,7 +963,8 @@ class CommandLine(unittest.TestCase):
         code, out, _ = self.run_tool("stats", self.src)
         self.assertEqual(code, 0)
         self.assertIn("11-10: links from rules 3, added by the plate 1, evidence only 0, share from rules 75.0%; artifact types 5, through the rules alone 4", out)
-        self.assertEqual(out.splitlines()[-1], "coverage: 2 sections of 5 studied, in 1 system of 2; read without a page: 0")
+        self.assertEqual(out.splitlines()[-2:], ["coverage: 2 sections of 5 studied, in 1 system of 2; read without a page: 0",
+                                                 "families placed on the plates: 4; by the plates themselves 4, by archetypes 0, by the families 0"])
         self.assertEqual(self.run_tool("query", self.src, "node", "11-10")[0], 0)
         code, out, _ = self.run_tool("query", self.src, "system", "12")
         self.assertEqual((code, out.splitlines()), (0, ["12 Twelve (Chap 1.2, Table 2): 0 sections, 0 studied", "12 Twelve, other kind (Chap 1.2, Table 3): 2 sections, 0 studied",
@@ -964,10 +975,10 @@ class CommandLine(unittest.TestCase):
         a = tiny()
         a["without_plate"] = [{"code": "11-90", "why": "A reason."}]
         self.write(a)
-        self.assertEqual(self.run_tool("stats", self.src)[1].splitlines()[-1], "coverage: 2 sections of 5 studied, in 1 system of 2; read without a page: 1")
+        self.assertEqual(self.run_tool("stats", self.src)[1].splitlines()[-2], "coverage: 2 sections of 5 studied, in 1 system of 2; read without a page: 1")
         self.write(tiny())
         code, _, err = self.run_tool("query", self.src, "system")
-        self.assertEqual((code, err.strip()), (2, "query needs: node CODE | system CODE | artifact ID | family ID | order CODE | shared"))
+        self.assertEqual((code, err.strip()), (2, "query needs: node CODE | system CODE | artifact ID | family ID | archetype ID | order CODE | shared"))
         self.assertEqual(self.run_tool("query", self.src, "shared")[0], 0)
         self.assertEqual(self.run_tool("query", self.src, "node")[0], 2)
         self.assertEqual(self.run_tool("query", self.src, "node", "00-00")[0], 2)
@@ -989,6 +1000,274 @@ class CommandLine(unittest.TestCase):
         with open(self.src, "w", encoding="utf-8") as f:
             f.write("{not json")
         self.assertEqual(self.run_tool("check", self.src)[0], 2)
+
+
+def patterned():
+    """The invented atlas with a third family that states a default, and one archetype that both plates follow."""
+    a = tiny()
+    a["method_rules"].append({"id": "R9", "name": "Written once", "text": "Once."})
+    a["families"].append({"id": "F3", "name": "Third family", "info_codes": ["520"], "home": "node",
+                          "s1000d": {"information_set": "Chap 3", "schema": "three", "codes_named_there": ["520"]},
+                          "needs": [{"artifact": "B", "basis": "PRACTICE", "ref": "", "note": ""}],
+                          "gates": [{"artifact": "D", "state": "s2", "basis": "PRACTICE", "ref": "", "note": ""}], "safety_note": "Nothing here bears on safety.",
+                          "default": {"undecided": "A question for every node?"}})
+    a["archetypes"] = [{"id": "ARC-ONE", "name": "First kind", "what": "A kind of section.", "drawn_from": "11-20",
+                        "families": [{"family": "F1", "where": "A", "info_codes": ["040", "041"]}],
+                        "not_applicable": [{"family": "F2", "why": "Not for this kind."}]}]
+    one, two = a["nodes"]
+    one["archetype"] = two["archetype"] = "ARC-ONE"
+    del one["not_applicable"], one["undecided"]                       # F2 comes from the archetype, F3 from the family
+    two["families"] = [{"family": "F2", "where": "C", "info_codes": ["520"]}]
+    del two["not_applicable"], two["undecided"]
+    return a
+
+
+class Archetypes(unittest.TestCase):
+    def test_the_invented_atlas_with_an_archetype_has_no_finding(self):
+        self.assertEqual(ab.validate(patterned()), [])
+
+    def test_a_plate_is_written_out_in_full(self):
+        src = patterned()
+        res = ab.resolve(src)
+        one, two = res["nodes"]
+        self.assertEqual(one["families"], [{"family": "F1", "where": "A", "info_codes": ["040"], "origin": "plate"}])        # the plate's own statement counts first
+        self.assertEqual(one["not_applicable"], [{"family": "F2", "why": "Not for this kind.", "origin": "archetype"}])
+        self.assertEqual(one["undecided"], [{"family": "F3", "question": "A question for every node?", "origin": "family"}])
+        self.assertEqual(two["families"], [{"family": "F1", "where": "A", "info_codes": ["040", "041"], "origin": "archetype"},
+                                           {"family": "F2", "where": "C", "info_codes": ["520"], "origin": "plate"}])       # in the order of the families
+        self.assertEqual((two["not_applicable"], [r["family"] for r in two["undecided"]]), ([], ["F3"]))
+        self.assertEqual(src, patterned())                                # the source itself is left as it was
+        self.assertIs(ab.resolve(res), res)                               # a resolved source is not resolved again
+        self.assertNotIn("origin", json.dumps(src))
+        with self.assertRaises(ValueError):
+            ab.validate(res)                                              # the check reads the source as it is written
+        odd = patterned()
+        odd["nodes"][1]["not_applicable"] = [{"family": "F9", "why": "Unknown."}]
+        self.assertEqual(ab.resolve(odd)["nodes"][1]["not_applicable"][-1], {"family": "F9", "why": "Unknown.", "origin": "plate"})    # an unknown family stays to be named
+        twice = patterned()
+        twice["nodes"][0]["not_applicable"] = [{"family": "F1", "why": "Said second."}]
+        self.assertEqual(ab.resolve(twice)["nodes"][0]["families"][0]["info_codes"], ["040"])      # of two statements about a family the first is used
+        self.assertEqual(find(twice, "V07 node 11-10: family F1 appears more than once"), ["V07 node 11-10: family F1 appears more than once"])
+
+    def test_what_a_plate_inherits_counts_everywhere(self):
+        a = patterned()
+        a["nodes"][0]["families"] = []                                    # both plates now take F1 from the archetype
+        a["nodes"][0]["adds"] = []
+        self.assertEqual(ab.validate(a), [])
+        self.assertEqual(ab.notes(a), ["artifact types on no plate of this issue: X"])
+        self.assertIn("Nodes with a page: 2. Artifact types on at least one page: 5 of 6. On every page: 4.\n", ab.render_systems(a, "f" * 64))
+        self.assertIn("11-10,F1,040 041,A,B,", ab.render_csv(a))
+        self.assertEqual(ab.query(a, "node", "11-10")[0], "11-10 First node: 4 artifact types for 1 families")
+        self.assertIn("| rule | 2 | 2 | 4 | 8 |\n", ab.render_catalogue(a, "f" * 64))        # the catalogue counts the links of the plates as they stand in full
+
+    def test_the_archetype_counts_before_the_family(self):
+        a = patterned()
+        a["archetypes"][0]["undecided"] = [{"family": "F3", "question": "A question of this kind?"}]
+        self.assertEqual(ab.validate(a), [])
+        self.assertEqual(ab.resolve(a)["nodes"][0]["undecided"], [{"family": "F3", "question": "A question of this kind?", "origin": "archetype"}])
+        a["nodes"][0]["not_applicable"] = [{"family": "F3", "why": "Not at this node."}]
+        self.assertEqual(ab.validate(a), [])
+        one = ab.resolve(a)["nodes"][0]
+        self.assertEqual((one["undecided"], one["not_applicable"][1]), ([], {"family": "F3", "why": "Not at this node.", "origin": "plate"}))
+
+    def test_each_plate_takes_its_own_archetype(self):
+        a = patterned()
+        a["archetypes"].insert(0, {"id": "ARC-TWO", "name": "Second kind", "what": "Another kind.", "not_applicable": [{"family": "F1", "why": "Not for the second kind."}]})
+        a["nodes"][1]["archetype"] = "ARC-TWO"
+        a["nodes"][0]["shared"], a["nodes"][1]["shared"] = a["nodes"][0]["shared"][1:], []      # the second plate no longer holds the shared analysis
+        self.assertEqual(ab.validate(a), [])
+        one, two = ab.resolve(a)["nodes"]
+        self.assertEqual(([r["family"] for r in one["families"]], one["not_applicable"][0]["why"]), (["F1"], "Not for this kind."))
+        self.assertEqual(([r["family"] for r in two["families"]], two["not_applicable"]), (["F2"], [{"family": "F1", "why": "Not for the second kind.", "origin": "archetype"}]))
+        self.assertEqual(ab.Model(ab.resolve(a)).followers("ARC-TWO"), ["11-20"])
+        text = ab.render_catalogue(a, "f" * 64)
+        self.assertLess(text.index("### ARC-TWO"), text.index("### ARC-ONE"))                # in the order of the source
+        self.assertIn("### ARC-TWO\n\n**Second kind.** Another kind.\n\nFollowed by: [11-20](11/11-20.md).\n", text)
+
+    def test_a_default_of_a_family(self):
+        self.assertEqual(ab.family_default({"id": "F", "default": {"not_applicable": "Why."}}), ("not_applicable", {"family": "F", "why": "Why."}))
+        self.assertEqual(ab.family_default({"id": "F", "default": {"undecided": "What?"}}), ("undecided", {"family": "F", "question": "What?"}))
+        for bad in ({}, {"undecided": ""}, {"not_applicable": ""}, {"undecided": "What?", "not_applicable": "Why."}, {"families": "x"}, "text", None):
+            self.assertIsNone(ab.family_default({"id": "F", "default": bad}), bad)
+        self.assertIsNone(ab.family_default({"id": "F"}))
+
+    def test_each_fault_of_an_archetype_gives_its_finding(self):
+        def fault(change, needle, count=1):
+            a = patterned()
+            change(a)
+            found = find(a, needle)
+            self.assertEqual(len(found), count, (needle, ab.validate(a)))
+
+        arch = lambda a: a["archetypes"][0]                                                   # noqa: E731
+        fault(lambda a: a.pop("archetypes"), "V01 source: section 'archetypes' is missing")
+        fault(lambda a: a["families"][2].update(default={"undecided": ""}), "V14 family F3: a default says in words")
+        fault(lambda a: a["families"][2].update(default={"undecided": "What?", "not_applicable": "Why."}), "V14 family F3: a default says in words")
+        fault(lambda a: a["families"][2].update(default={"applied": "yes"}), "V14 family F3: a default says in words")
+        fault(lambda a: a["families"][2].pop("default"), "V07 node 11-10: family F3 is neither applied, nor not applicable, nor undecided")
+        fault(lambda a: a["families"][2].pop("default"), "V07 node 11-20: family F3 is neither applied")
+        fault(lambda a: arch(a).update(id="ARC-one"), "V14 archetype 'ARC-one': not an identifier of the form ARC-NAME")
+        fault(lambda a: arch(a).update(id="PAT-ONE"), "not an identifier of the form ARC-NAME")
+        fault(lambda a: a["archetypes"].append(dict(arch(a))), "V02 archetype ARC-ONE: identifier used twice")
+        fault(lambda a: arch(a).update(name=""), "V14 archetype ARC-ONE: name or description missing")
+        fault(lambda a: arch(a).pop("what"), "V14 archetype ARC-ONE: name or description missing")
+        fault(lambda a: arch(a).update(drawn_from="11-90"), "V14 archetype ARC-ONE: drawn from 11-90, which has no plate")
+        fault(lambda a: arch(a)["not_applicable"].append({"family": "F9", "why": "x"}), "V03 archetype ARC-ONE: unknown family 'F9'")
+        fault(lambda a: arch(a)["not_applicable"].append({"family": "F1", "why": "x"}), "V07 archetype ARC-ONE: family F1 appears more than once")
+        fault(lambda a: arch(a)["not_applicable"][0].update(why=""), "V07 archetype ARC-ONE: F2 is not applicable without a reason")
+        fault(lambda a: arch(a).update(undecided=[{"family": "F3", "question": ""}]), "V07 archetype ARC-ONE: F3 is undecided without a question")
+        fault(lambda a: arch(a)["families"][0].update(where="Z"), "V04 archetype ARC-ONE: F1 has no known item location")
+        fault(lambda a: arch(a)["families"][0].update(info_codes=[]), "V04 archetype ARC-ONE: F1 is applied with no information code")
+        fault(lambda a: arch(a)["families"][0].update(info_codes=["040", "520"]), "V04 archetype ARC-ONE: information code 520 is not a code of F1")
+        fault(lambda a: arch(a).update(undecided=[{"family": "F3", "question": "A question for every node?"}]), "V14 archetype ARC-ONE: F3 says what the family says for every node")
+        fault(lambda a: a["archetypes"].append({"id": "ARC-TWO", "name": "Second kind", "what": "Another.", "not_applicable": [{"family": "F2", "why": "No."}]}),
+              "V14 archetype ARC-TWO: no plate follows it")
+        fault(lambda a: a["archetypes"].append({"id": "ARC-TWO", "name": "Second kind", "what": "Another."}), "V14 archetype ARC-TWO: places no family")
+        fault(lambda a: a["nodes"][0].update(archetype="ARC-TWO"), "V14 node 11-10: follows 'ARC-TWO', which is not an archetype")
+        fault(lambda a: a["nodes"][0].update(not_applicable=[{"family": "F2", "why": "Not for this kind."}]),
+              "V14 node 11-10: F2 is stated on the plate and says what the plate gets anyway from its archetype")
+        fault(lambda a: a["nodes"][1].update(undecided=[{"family": "F3", "question": "A question for every node?"}]),
+              "V14 node 11-20: F3 is stated on the plate and says what the plate gets anyway from its family")
+        fault(lambda a: a["nodes"][1].update(not_applicable=[{"family": "F2", "why": "x"}]), "V07 node 11-20: family F2 appears more than once")
+        fault(lambda a: a["nodes"][1].update(not_applicable=[{"family": "F9", "why": "x"}]), "V03 node 11-20: unknown family 'F9'")
+        fault(lambda a: a["nodes"][1]["families"][0].update(info_codes=["040"]), "V04 node 11-20: information code 040 is not a code of F2")
+
+    def test_a_fault_of_an_archetype_is_reported_once_and_not_on_every_plate(self):
+        a = patterned()
+        a["archetypes"][0]["families"][0]["info_codes"] = ["040", "520"]
+        self.assertEqual([f for f in ab.validate(a) if "520" in f], ["V04 archetype ARC-ONE: information code 520 is not a code of F1"])
+
+    def test_a_plate_without_statements_of_its_own(self):
+        a = patterned()
+        a["nodes"][1]["families"] = []                                    # an empty list and a missing list are the same
+        self.assertEqual(find(a, "V04"), [])
+        self.assertEqual([r["origin"] for r in ab.resolve(a)["nodes"][1]["not_applicable"]], ["archetype"])
+        del a["nodes"][1]["families"]
+        self.assertEqual(ab.resolve(a)["nodes"][1]["families"][0]["origin"], "archetype")
+
+    def test_plate_names_its_archetype_and_who_places_each_family(self):
+        text = ab.render_plate(patterned(), "11-10", "f" * 64)
+        top = text[text.index("## In short"):text.index("## 1. The node")]
+        self.assertIn("- **Archetype**: [First kind](../catalogue.md#arc-one) (ARC-ONE). The plate itself places 1 of 3 families: F1.\n", top)
+        self.assertIn("- **Open**: 1 open point, 0 questions of its own; 1 more question is asked once for all plates, in the [catalogue](../catalogue.md).\n", top)
+        self.assertIn("| F1 | First family | 040 | on the product | the node | Chap 1 | plate |", text)
+        self.assertNotIn("as this plate says", text)
+        self.assertIn("Not applicable by a rule written once, with the reason in the [catalogue](../catalogue.md): by the archetype F2.\n", text)
+        self.assertIn("Undecided, and asked once for all plates in the [catalogue](../catalogue.md): by the family itself F3.\n", text)
+        self.assertNotIn("Not for this kind.", text)                      # the reason stands once, in the catalogue
+        other = ab.render_plate(patterned(), "11-20", "f" * 64)
+        self.assertIn("The plate itself places 1 of 3 families: F2.\n", other)
+        self.assertIn("| F1 | First family | 040, 041† | on the product | the node | Chap 1 | archetype |\n| F2 | Second family | 520† | on the bench | generic system 05 | Chap 2 | plate |", other)
+        self.assertNotIn("Not applicable", other)
+        a = patterned()
+        a["nodes"][0]["undecided"] = [{"family": "F3", "question": "A question of this node?"}]
+        a["archetypes"][0]["undecided"] = [{"family": "F3", "question": "Never read."}]
+        own = ab.render_plate(a, "11-10", "f" * 64)
+        self.assertIn("- **Open**: 1 open point, 1 question of its own.\n", own)
+        self.assertIn("Undecided, asked by this plate:\n\n- F3 (Third family): A question of this node?\n", own)
+        self.assertIn("The plate itself places 2 of 3 families: F1, F3.\n", own)
+        self.assertIn("Undecided, and asked once for all plates in the [catalogue](../catalogue.md): by the archetype F3.\n", ab.render_plate(a, "11-20", "f" * 64))
+        a = patterned()
+        a["nodes"][0]["not_applicable"] = [{"family": "F3", "why": "No."}]
+        del a["nodes"][1]["families"]
+        a["archetypes"][0]["not_applicable"] = []
+        a["families"][1]["default"] = {"not_applicable": "Elsewhere."}
+        self.assertEqual(ab.validate(a), [])
+        both = ab.render_plate(a, "11-10", "f" * 64)
+        self.assertIn("Not applicable, as this plate says:\n\n- F3 (Third family): No.\n\nNot applicable by a rule written once, with the reason in the [catalogue](../catalogue.md): by the family itself F2.\n", both)
+        self.assertIn("The plate itself places 0 of 3 families.\n", ab.render_plate(a, "11-20", "f" * 64))
+
+    def test_page_of_a_system_counts_the_questions_of_the_plate_alone(self):
+        a = patterned()
+        a["nodes"][0]["undecided"] = [{"family": "F3", "question": "A question of this node?"}]
+        text = ab.render_system(a, "11", "f" * 64)
+        self.assertIn("| 1 open point, 1 question of its own |\n", text)
+        self.assertIn("| 0 open points, 0 questions of its own |\n", text)
+
+    def test_catalogue_lists_the_archetypes_and_the_defaults(self):
+        text = ab.render_catalogue(patterned(), "f" * 64)
+        self.assertIn("What a family says for every node that states nothing else (rule R9):\n\n| Family | Says | Reason or question |\n| --- | --- | --- |\n"
+                      "| F3 | undecided | A question for every node? |\n", text)
+        self.assertIn("(rule R9).\n\n### ARC-ONE\n\n**First kind.** A kind of section. Drawn from the plate [11-20](11/11-20.md).\n\nFollowed by: [11-10](11/11-10.md), [11-20](11/11-20.md).\n\n"
+                      "| Family | Says | Information codes, reason or question |\n| --- | --- | --- |\n| F1 | publishes | 040, 041 (on the product) |\n"
+                      "| F2 | not applicable | Not for this kind. |\n\nLeft to the plate or to the family's own rule: F3.\n\n## 6. Artifact types", text)
+        self.assertNotIn("None in this issue.", text)
+        a = patterned()
+        a["archetypes"][0].pop("drawn_from")
+        a["archetypes"][0]["undecided"] = [{"family": "F3", "question": "A question of this kind?"}]
+        a["families"][1]["default"] = {"not_applicable": "Elsewhere."}
+        text = ab.render_catalogue(a, "f" * 64)
+        self.assertIn("**First kind.** A kind of section.\n\nFollowed by", text)
+        self.assertIn("| F3 | undecided | A question of this kind? |\n\n## 6. Artifact types", text)       # every family placed: no line on what is left
+        self.assertIn("| F2 | not applicable | Elsewhere. |\n| F3 | undecided | A question for every node? |\n", text)
+
+    def test_a_page_names_its_content_and_changes_only_with_it(self):
+        a = patterned()
+        for name in ("11/11-10.md", "11/11-20.md", "11/README.md", "12/README.md"):
+            text = ab.outputs(a, "f" * 64)[name]
+            body, tail = text[:text.index("## Document control")], text[text.index("## Document control"):]
+            self.assertIn(f"| Version | content {ab.sha(body)[:16]}: the first 16 characters of the SHA-256 of the text above this heading. "
+                          "The issue of the atlas and its date stand in the list of systems. |\n| Status | Proposed. Not ratified, not audited. |\n"
+                          "| Generated | by atlas_build.py from atlas.json. Do not edit by hand: change the source and build again. |\n", tail)
+            for absent in ("0.0.1", "2000-01-01", ab.TOOL_VERSION, "ffffffff"):
+                self.assertNotIn(absent, text, (name, absent))
+        b = patterned()
+        b["atlas"].update(version="9.9.9", date="2099-01-01")
+        b["nodes"][1]["open"] = ["A new open point."]
+        before, after = ab.outputs(a, "f" * 64), ab.outputs(b, "e" * 64, CODES, "c" * 64)
+        plain = ab.outputs(b, "e" * 64)
+        self.assertEqual(sorted(n for n in before if before[n] != plain[n]), ["11/11-20.md", "11/README.md", "README.md", "catalogue.md"])
+        self.assertEqual(before["12/README.md"], after["12/README.md"])       # a page without artifact codes is the same with a register
+        self.assertIn("| Version | 9.9.9 |\n| Date | 2099-01-01 |", plain["README.md"])
+        self.assertIn(f"by atlas_build.py {ab.TOOL_VERSION} from atlas.json (SHA-256 eeeeeeeeeeeeeeee…).", plain["catalogue.md"])
+
+    def test_query_and_stats_know_the_archetypes(self):
+        self.assertEqual(ab.query(patterned(), "archetype", "ARC-ONE"),
+                         ["ARC-ONE First kind: followed by 11-10, 11-20", "  F1          publishes: 040, 041", "  F2          not applicable",
+                          "  plate 11-10 places itself: F1", "  plate 11-20 places itself: F2"])
+        a = patterned()
+        del a["nodes"][1]["families"]
+        a["archetypes"][0]["not_applicable"] = []
+        a["families"][1]["default"] = {"not_applicable": "Elsewhere."}
+        self.assertEqual(ab.query(a, "archetype", "ARC-ONE")[-1], "  plate 11-20 places itself: nothing")
+        with self.assertRaises(KeyError):
+            ab.query(patterned(), "archetype", "ARC-TWO")
+        self.assertEqual(ab.query(patterned(), "family", "F3")[-2:], ["  plate 11-10: undecided", "  plate 11-20: undecided"])
+        self.assertEqual(ab.Model(ab.resolve(patterned())).followers("ARC-ONE"), ["11-10", "11-20"])
+        self.assertEqual(ab.Model(ab.resolve(tiny())).followers("ARC-ONE"), [])
+
+
+class CommandLineWithArchetypes(CommandLine):
+    """The same calls on the invented atlas that has an archetype: nothing of the command line depends on how a plate is written."""
+
+    def setUp(self):
+        super().setUp()
+        self.write(patterned())
+
+    def test_check(self):
+        code, out, _ = self.run_tool("check", self.src)
+        self.assertEqual((code, out.splitlines()[0]), (0, "check: no finding (6 artifact types, 3 families, 1 archetype, 2 plates)"))
+
+    def test_stats_and_queries(self):
+        code, out, _ = self.run_tool("stats", self.src)
+        self.assertEqual((code, out.splitlines()[-1]), (0, "families placed on the plates: 6; by the plates themselves 2, by archetypes 2, by the families 2"))
+        code, out, _ = self.run_tool("query", self.src, "archetype", "ARC-ONE")
+        self.assertEqual((code, out.splitlines()[0]), (0, "ARC-ONE First kind: followed by 11-10, 11-20"))
+        self.assertEqual(self.run_tool("query", self.src, "archetype", "ARC-TWO")[0], 2)
+        self.assertEqual(self.run_tool("query", self.src, "archetype")[0], 2)
+
+    def test_plan_writes_nothing_and_apply_then_verify(self):
+        out = os.path.join(self.dir, "gen")
+        self.assertEqual(self.run_tool("apply", self.src, "--out", out)[0], 0)
+        self.assertEqual(self.run_tool("verify", self.src, "--out", out)[0], 0)
+        self.assertEqual(self.run_tool("apply", self.src, "--out", out, "--replace")[0], 0)      # its own pages are recognised by the line of the tool
+        for name in ("11/11-10.md", "11/README.md", "README.md", "catalogue.md", "links.csv"):
+            self.assertTrue(ab.written_by_this_tool(os.path.join(out, *name.split("/")), name), name)
+        a = patterned()
+        a["nodes"][0]["archetype"] = "ARC-TWO"
+        self.write(a)
+        code, text, _ = self.run_tool("apply", self.src, "--out", os.path.join(self.dir, "other"))
+        self.assertEqual((code, os.path.exists(os.path.join(self.dir, "other"))), (1, False))       # a source with a finding generates nothing
+        self.assertIn("V14 node 11-10: follows 'ARC-TWO', which is not an archetype", text)
 
 
 if __name__ == "__main__":

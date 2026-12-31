@@ -14,19 +14,22 @@ plan prints what apply would do and writes nothing. apply never writes over a fi
 --info-codes names a register of information codes with the columns code and status; the information codes
 that the atlas uses and that this register does not give as "defined" are then reported.
 Exit status: 0 done, 1 something to look at, 2 wrong call or input not accepted.
-Standard library only; --xlsx needs openpyxl.
+Standard library only; --xlsx needs openpyxl. The plates are read as atlas_build.py writes them out in full
+(a plate may follow an archetype), so atlas_build.py has to stand in the same folder.
 """
 import argparse
 import csv
 import datetime
 import hashlib
+import importlib.util
 import io
 import json
 import os
 import re
 import sys
 
-TOOL_VERSION = "0.1.1"
+TOOL_VERSION = "0.1.2"
+BUILD_TOOL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "atlas_build.py")
 DOC_ID = "ATLAS-ART-001"
 # Class of the code and the kind of artifact it stands for in the atlas. The order is the order of the register.
 CLASSES = (("RQ", "requirement"), ("DF", "definition"), ("AN", "analysis"), ("TS", "test"),
@@ -57,10 +60,23 @@ def is_date(text):
 
 
 # ------------------------------------------------------------------ atlas source
+def written_out(data):
+    """The source with every plate written out in full, as atlas_build.py does it: what a plate takes from its archetype
+    or from a family counts like what it states itself."""
+    if not os.path.isfile(BUILD_TOOL):
+        raise ValueError("atlas_build.py has to stand beside this tool: it writes out the plates that follow an archetype")
+    spec = importlib.util.spec_from_file_location("atlas_build", BUILD_TOOL)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.resolve(data)
+
+
 class Atlas:
     """The atlas source with its look-up tables. Read only; holds no judgement of its own."""
 
     def __init__(self, data):
+        if isinstance(data, dict):
+            data = written_out(data)
         try:
             self.version = str(data["atlas"]["version"])
             self.types, self.families, self.nodes = data["artifact_types"], data["families"], data["nodes"]
