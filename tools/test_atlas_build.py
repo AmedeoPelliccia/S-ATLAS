@@ -27,6 +27,11 @@ def art(i, needs, safety=False, opt=()):
             "needs_if_present": list(opt), "evolution": "EV1", "safety": safety, "note": ""}
 
 
+def listed(system, name, sections, ref="Chap 1.2, Table 1"):
+    """One system of the standard's list, with one table."""
+    return {"code": system, "tables": [{"ref": ref, "name": name, "sections": sections, "ranges": [], "project": [], "reserved": [], "note": ""}]}
+
+
 def tiny():
     return {
         "atlas": {"id": "T", "version": "0.0.1", "date": "2000-01-01", "status": "Invented.", "purpose_owner_words": "parole", "purpose": "Purpose.", "standard_read": "None."},
@@ -46,19 +51,29 @@ def tiny():
              "needs": [{"artifact": "B", "basis": "PRACTICE", "ref": "", "note": ""}],
              "gates": [{"artifact": "D", "state": "s2", "basis": "PRACTICE", "ref": "", "note": ""}], "safety_note": "Nothing here bears on safety."}],
         "nodes": [
-            {"code": "11-10", "label": "First node", "nature": "structure", "sns": "Table 1", "scope_note": "Scope one.",
+            {"code": "11-10", "label": "First node", "nature": "structure", "sns": "Chap 1.2, Table 1", "scope_note": "Scope one.",
              "families": [{"family": "F1", "where": "A", "info_codes": ["040"]}],
              "not_applicable": [{"family": "F2", "why": "Not here."}], "undecided": [],
              "adds": [{"artifact": "D", "for": ["F1"], "basis": "PRACTICE", "ref": "", "why": "Because."}],
              "shared": [{"artifact": "C", "with": "11-20", "why": "Same analysis."}, {"artifact": "B", "with": "11-90", "why": "Neighbour."}],
              "open": ["An open point."]},
-            {"code": "11-20", "label": "Second node", "nature": "system", "sns": "Table 1", "scope_note": "Scope two.",
+            {"code": "11-20", "label": "Second node", "nature": "system", "sns": "Chap 1.2, Table 1", "scope_note": "Scope two.",
              "families": [{"family": "F1", "where": "A", "info_codes": ["040", "041"]}, {"family": "F2", "where": "C", "info_codes": ["520"]}],
              "not_applicable": [], "undecided": [], "adds": [],
              "shared": [{"artifact": "C", "with": "11-10", "why": "Same analysis."}], "open": []}],
+        "sns": {"standard": "S1000D Issue 6", "scope": "an invented list (Chap 1.2)", "carried": "What is carried.",
+                "systems": [listed("11", "Eleven", ["11-10", "11-20", "11-90"]),
+                            {"code": "12", "tables": [
+                                {"ref": "Chap 1.2, Table 2", "name": "Twelve", "sections": [], "ranges": [], "project": [], "reserved": [], "note": ""},
+                                {"ref": "Chap 1.2, Table 3", "name": "Twelve, other kind", "sections": ["12-00", "12-10"], "ranges": ["12-20 to 12-40 and 12-60 to 12-70"],
+                                 "project": ["12-50"], "reserved": ["12-80"], "note": "A note on this table."}]}]},
+        "without_plate": [],
         "profiles": [{"id": "P", "name": "Profile", "scope": "Example.", "editions": ["Edition 1"], "urls": ["https://example.org/a b"],
                       "reading_note": "How the entries were read.",
                       "entries": [{"artifact": "E", "node": "*", "ref": "Para 1", "title": "Title", "read": "content", "note": ""}]}]}
+
+
+FILES = ["11/11-10.md", "11/11-20.md", "11/README.md", "12/README.md", "README.md", "catalogue.md", "links.csv"]   # what the invented atlas generates
 
 
 def find(atlas, needle, codes=None):
@@ -209,8 +224,64 @@ class Valid(unittest.TestCase):
                 if sh["with"] == "11-20":
                     sh["with"] = "J11-20"
         a["nodes"][1]["code"] = "J11-20"
+        a["sns"]["systems"].append(listed("J11", "Eleven, civil", ["J11-20"]))
         self.assertEqual(ab.validate(a), [])
         self.assertIn("J11/J11-20.md", ab.outputs(a, "f" * 64))
+        self.assertIn("J11/README.md", ab.outputs(a, "f" * 64))
+        for good in ("11", "J23", "A1"):
+            self.assertTrue(ab.SYSTEM.match(good), good)
+        for bad in ("1", "JJ23", "11-10", "1a", ""):
+            self.assertFalse(ab.SYSTEM.match(bad), bad)
+        for good in ("Chap 8.2.5, Table 40", "Chap 8, Table 3"):
+            self.assertTrue(ab.TABLE_REF.match(good), good)
+        for bad in ("Table 40", "Chap 8.2.5 Table 40", "Chap 8.2.5, Table", "Chap 8.2.5, Table 40 ", "chap 8.2.5, Table 40", "Chap 8..5, Table 4"):
+            self.assertFalse(ab.TABLE_REF.match(bad), bad)
+
+    def test_standards_list_is_checked(self):
+        def found(change):
+            a = tiny()
+            change(a)
+            return ab.validate(a)
+        table3 = lambda a: a["sns"]["systems"][1]["tables"][1]
+        table1 = lambda a: a["sns"]["systems"][0]["tables"][0]
+        self.assertEqual(found(lambda a: a.pop("sns")), ["V01 source: section 'sns' is missing"])
+        self.assertEqual(found(lambda a: a.pop("without_plate")), ["V01 source: section 'without_plate' is missing"])
+        for key in ("standard", "scope", "carried"):
+            self.assertEqual(found(lambda a: a["sns"].update({key: ""})), [f"V12 list of systems: '{key}' is missing or empty"])
+        self.assertIn("V12 list of systems: 'systems' is missing or empty", found(lambda a: a["sns"].update(systems=[])))
+        self.assertEqual(found(lambda a: a["sns"]["systems"].append(listed("1", "One", []))), ["V12 system '1': not a system code"])
+        self.assertEqual(found(lambda a: a["sns"]["systems"].append(listed("11", "Again", []))), ["V12 system 11: listed twice"])
+        self.assertEqual(found(lambda a: a["sns"]["systems"][1].update(tables=[])), ["V12 system 12: no table"])
+        self.assertEqual(found(lambda a: table3(a).update(ref="Table 3")), ["V12 system 12: 'Table 3' is not a chapter and a table"])
+        self.assertEqual(found(lambda a: table3(a).update(ref="Chap 1.2, Table 2")), ["V12 system 12: Chap 1.2, Table 2 listed twice"])
+        self.assertEqual(found(lambda a: table3(a).update(name="")), ["V12 system 12, Chap 1.2, Table 3: the name is empty"])
+        self.assertEqual(found(lambda a: table3(a)["sections"].append("13-30")), ["V12 system 12, Chap 1.2, Table 3: '13-30' is not a section of this system"])
+        self.assertEqual(found(lambda a: table3(a)["sections"].append("12-1a")), ["V12 system 12, Chap 1.2, Table 3: '12-1a' is not a section of this system"])
+        self.assertEqual(found(lambda a: table3(a).update(sections=["12-10", "12-00"])), ["V12 system 12, Chap 1.2, Table 3: the sections are not in order, or one is listed twice"])
+        self.assertEqual(found(lambda a: table3(a).update(sections=["12-00", "12-00", "12-10"])), ["V12 system 12, Chap 1.2, Table 3: the sections are not in order, or one is listed twice"])
+        for key in ("ranges", "project", "reserved"):
+            for wrong in ("12-20 thru 12-40", "11-20 to 11-40", "12-20 to", "12-20 and", "12-2", "12-20 to 12-40 and 11-60"):
+                self.assertEqual(found(lambda a: table3(a)[key].append(wrong)),
+                                 [f"V12 system 12, Chap 1.2, Table 3: '{wrong}' under '{key}' is not a section or a range of this system"])
+            self.assertEqual(found(lambda a: table3(a)[key].append("12-00")), [f"V12 system 12, Chap 1.2, Table 3: 12-00 is a section and stands under '{key}' too"])
+            self.assertEqual(found(lambda a: table3(a)[key].append("12-90")), [])
+            self.assertEqual(found(lambda a: table3(a)[key].append("12-85 to 12-90 and 12-95")), [])
+        self.assertEqual(found(lambda a: table1(a).update(sections=["11-10", "11-90"])),
+                         ["V12 node 11-10: shares C with 11-20, which is not a section in the standard's list", "V12 node 11-20: not a section in the standard's list"])
+        self.assertEqual(found(lambda a: a["nodes"][0].update(sns="Chap 1.2, Table 7")), ["V12 node 11-10: names 'Chap 1.2, Table 7', and the list has it in Chap 1.2, Table 1"])
+        self.assertEqual(found(lambda a: a["sns"]["systems"][0]["tables"].append(dict(table1(a), ref="Chap 1.2, Table 9", name="Other"))), [])   # a section may stand in two tables of its system
+
+    def test_sections_without_a_plate_are_checked(self):
+        def found(entries):
+            a = tiny()
+            a["without_plate"] = entries
+            return ab.validate(a)
+        self.assertEqual(found([{"code": "11-90", "why": "A reason."}]), [])
+        self.assertEqual(found([{"code": "11-95", "why": "A reason."}]), ["V13 section '11-95': without a plate, and not a section in the standard's list"])
+        self.assertEqual(found([{"code": "11-10", "why": "A reason."}]), ["V13 section 11-10: has a plate and is listed among the sections without one"])
+        self.assertEqual(found([{"code": "11-90", "why": ""}]), ["V13 section 11-90: without a plate, and no reason is given"])
+        self.assertEqual(found([{"code": "11-90", "why": "A reason."}, {"code": "11-90", "why": "Another."}]), ["V13 section 11-90: listed twice among the sections without a plate"])
+        self.assertEqual(found([{"code": "12-20", "why": "A reason."}]), ["V13 section '12-20': without a plate, and not a section in the standard's list"])   # a range is not a section
 
     def test_reference_is_not_asked_of_practice(self):
         a = tiny()
@@ -297,10 +368,10 @@ class Computation(unittest.TestCase):
 class Rendering(unittest.TestCase):
     def test_plate_shows_matrix_marks_and_mirror(self):
         text = ab.render_plate(tiny(), "11-10", "f" * 64)
-        self.assertTrue(text.startswith("# 11-10 · First node\n\n[All nodes](../README.md) · [Catalogue](../catalogue.md) · [Method](../../METHOD.md)\n\n## In short\n"))
+        self.assertTrue(text.startswith("# 11-10 · First node\n\n[System 11](README.md) · [All systems](../README.md) · [Catalogue](../catalogue.md) · [Method](../../METHOD.md)\n\n## In short\n"))
         self.assertIn("## Document control\n\n| Field | Value |\n| --- | --- |\n| Document ID | ATLAS-PLT-11-10 |\n| Version | 0.0.1 |", text)
         self.assertLess(text.index("## 9. How the node's own artifacts connect"), text.index("## Document control"))     # the content first, the table that identifies it last
-        self.assertIn("| Node | 11-10, as S1000D Issue 6 lists it (Table 1). The nature in brackets is the atlas's own classing. |", text)
+        self.assertIn("| Node | 11-10, as S1000D Issue 6 lists it (Chap 1.2, Table 1). The nature in brackets is the atlas's own classing. |", text)
         self.assertTrue(text.endswith("Generated for T 0.0.1. Nothing on this plate is ratified.\n"))
         self.assertIn("| B | Name B | N |", text)
         self.assertIn("| ▲ C | Name C | N |", text)
@@ -365,7 +436,7 @@ class Rendering(unittest.TestCase):
         self.assertIn("Named: 2 of 3 codes.", text)
         self.assertIn("- F1: A remark.", text)
         self.assertIn("- <https://example.org/a%20b>", text)
-        self.assertTrue(text.startswith("# Catalogue: rules, families and artifact types\n\n[All nodes](README.md) · [Method](../METHOD.md)\n\n## 1. Purpose\n"))
+        self.assertTrue(text.startswith("# Catalogue: rules, families and artifact types\n\n[All systems](README.md) · [Method](../METHOD.md)\n\n## 1. Purpose\n"))
         self.assertIn("## Document control\n\n| Field | Value |\n| --- | --- |\n| Document ID | ATLAS-CAT |", text)
         self.assertIn("| Standard read | None. |", text)
         self.assertIn("## 1. Purpose\n\nPurpose.\n", text)
@@ -376,24 +447,110 @@ class Rendering(unittest.TestCase):
                           "## 8. Certification profiles", "## Document control"])
         self.assertIn("Note: artifact types on no plate of this issue: X.", text)
 
-    def test_list_of_nodes(self):
-        text = ab.render_nodes(tiny(), "f" * 64)
-        self.assertTrue(text.startswith("# Nodes\n\n[Catalogue](catalogue.md) · [Method](../METHOD.md)\n\nOne page for each node"))
+    def test_list_of_systems(self):
+        text = ab.render_systems(tiny(), "f" * 64)
+        self.assertTrue(text.startswith("# Systems\n\n[Catalogue](catalogue.md) · [Method](../METHOD.md)\n\n"
+                                        "The systems of S1000D Issue 6 that the atlas covers: an invented list (Chap 1.2). The page of a system lists its sections. "))
+        self.assertIn("\n**Studied so far**: 2 sections of 5, in 1 system of 2: [11](11/README.md).\n", text)
+        self.assertIn("| System | Name | Listed in | Sections | Studied |\n| --- | --- | --- | --- | --- |\n| [11](11/README.md) | Eleven | Chap 1.2, Table 1 | 3 | 2 |\n"
+                      "| [12](12/README.md) | Twelve / Twelve, other kind | Chap 1.2, Tables 2 and 3 | 2 | — |\n\nWhat is carried.\n", text)
         self.assertIn("## Document control\n\n| Field | Value |\n| --- | --- |\n| Document ID | ATLAS-IDX |", text)
-        self.assertIn("## System 11\n\n| Node | Name | Publishes | Needs | Still open |", text)
-        self.assertIn("| [11-10](11/11-10.md) | First node | 1 information code in 1 family | 5 artifact types, 2 ▲ | 1 open point, 0 undecided families |", text)
-        self.assertIn("| [11-20](11/11-20.md) | Second node | 3 information codes in 2 families |", text)
         self.assertIn("Nodes with a page: 2. Artifact types on at least one page: 5 of 6. On every page: 5.", text)
         self.assertIn("[links.csv](links.csv)", text)
+        self.assertTrue(text.endswith("Generated for T 0.0.1. Nothing here is ratified.\n"))
         a = tiny()
         for n in a["nodes"]:
             for sh in n["shared"]:
                 if sh["with"] == "11-20":
                     sh["with"] = "J11-20"
         a["nodes"][1]["code"] = "J11-20"
-        text = ab.render_nodes(a, "f" * 64)
-        self.assertLess(text.index("## System 11\n"), text.index("## System J11\n"))
-        self.assertIn("| [J11-20](J11/J11-20.md) |", text)
+        a["sns"]["systems"].insert(0, listed("J11", "Eleven, civil", ["J11-20"]))             # the list is shown in the order of the codes, whatever the order of the source
+        self.assertEqual(ab.validate(a), [])
+        text = ab.render_systems(a, "f" * 64)
+        self.assertLess(text.index("| [11](11/README.md) | Eleven | Chap 1.2, Table 1 | 3 | 1 |"), text.index("| [12](12/README.md) |"))
+        self.assertLess(text.index("| [12](12/README.md) |"), text.index("| [J11](J11/README.md) | Eleven, civil | Chap 1.2, Table 1 | 1 | 1 |"))
+        self.assertIn("**Studied so far**: 2 sections of 6, in 2 systems of 3: [11](11/README.md), [J11](J11/README.md).\n", text)
+        a = tiny()
+        a["nodes"] = []
+        text = ab.render_systems(a, "f" * 64)
+        self.assertIn("**Studied so far**: 0 sections of 5, in 0 systems of 2.\n", text)
+        self.assertIn("| [11](11/README.md) | Eleven | Chap 1.2, Table 1 | 3 | — |", text)
+        self.assertNotIn("Nodes with a page", text)
+        a = tiny()
+        a["nodes"] = a["nodes"][:1]
+        a["nodes"][0]["shared"] = []
+        self.assertIn("**Studied so far**: 1 section of 5, in 1 system of 2: [11](11/README.md).\n", ab.render_systems(a, "f" * 64))
+        self.assertEqual(ab.Model(tiny()).coverage(), (5, 2, ["11"]))
+
+    def test_page_of_a_system(self):
+        text = ab.render_system(tiny(), "11", "f" * 64, CODES, "c" * 64)
+        self.assertTrue(text.startswith("# 11 · Eleven\n\n[All systems](../README.md) · [Catalogue](../catalogue.md) · [Method](../../METHOD.md)\n\n## In short\n\n"
+                                        "- **Listed** in Chap 1.2, Table 1 of S1000D Issue 6, with 3 sections.\n- **Studied**: 2 of 3.\n"
+                                        "- **Status**: proposed. Not ratified, not audited.\n\n## Sections\n\n| Section | Name | Publishes | Needs | Still open |\n"))
+        self.assertIn("| [11-10](11-10.md) | First node | 1 information code in 1 family | 5 artifact types, 2 ▲ | 1 open point, 0 undecided families |\n"
+                      "| [11-20](11-20.md) | Second node | 3 information codes in 2 families | 5 artifact types, 2 ▲ | 0 open points, 0 undecided families |\n"
+                      "| 11-90 | *not studied yet* | — | — | — |\n\nThe name of a section that is not studied yet is in the table of the standard. ▲ marks a safety-relevant artifact type.\n", text)
+        for absent in ("Left to projects", "these ranges", "Kept unavailable", "## Table"):
+            self.assertNotIn(absent, text)
+        self.assertIn("## Document control\n\n| Field | Value |\n| --- | --- |\n| Document ID | ATLAS-SNS-11 |", text)
+        self.assertIn("Artifact codes from the register of ATLAS-ART-001", text)
+        self.assertTrue(text.endswith("Generated for T 0.0.1. Nothing here is ratified.\n"))
+        other = ab.render_system(tiny(), "12", "f" * 64)
+        self.assertTrue(other.startswith("# 12 · Twelve / Twelve, other kind\n"))
+        self.assertIn("- **Listed** in Chap 1.2, Tables 2 and 3 of S1000D Issue 6, with 2 sections.\n- **Studied**: 0 of 2.\n", other)
+        self.assertIn("## Table 2 · Twelve\n\nThis table of the standard names no section.\n\n## Table 3 · Twelve, other kind\n\nNot studied yet: 12-00, 12-10.\n\n"
+                      "One entry of the table covers each of these ranges: 12-20 to 12-40 and 12-60 to 12-70.\n\nLeft to projects by the standard: 12-50.\n\n"
+                      "Kept unavailable by the standard: 12-80.\n\nA note on this table.\n\n"
+                      "The name of a section that is not studied yet is in the table of the standard.\n\n## Document control\n", other)
+        for absent in ("## Sections", "| Section |", "▲"):
+            self.assertNotIn(absent, other)                                                    # no table of dashes, and no mark that nothing on the page uses
+        a = tiny()                                                                           # a system for which the standard names no section
+        a["sns"]["systems"][1]["tables"] = a["sns"]["systems"][1]["tables"][:1]
+        self.assertEqual(ab.validate(a), [])
+        empty = ab.render_system(a, "12", "f" * 64)
+        self.assertIn("- **Listed** in Chap 1.2, Table 2 of S1000D Issue 6, with no section.\n- **Studied**: nothing to study at the level of sections.\n", empty)
+        self.assertIn("## Sections\n\nThis table of the standard names no section.\n\n## Document control\n", empty)
+        a = tiny()                                                                           # every section studied: nothing waits for a name
+        a["sns"]["systems"][0]["tables"][0]["sections"] = ["11-10", "11-20"]
+        a["nodes"][0]["shared"] = a["nodes"][0]["shared"][:1]
+        self.assertEqual(ab.validate(a), [])
+        full = ab.render_system(a, "11", "f" * 64)
+        self.assertIn("- **Studied**: 2 of 2.\n", full)
+        self.assertIn("0 undecided families |\n\n▲ marks a safety-relevant artifact type.\n\n## Document control\n", full)
+        self.assertNotIn("not studied yet", full)
+        self.assertIn("| Document ID | ATLAS-SNS-12 |", other)
+        a = tiny()
+        a["sns"]["systems"][1]["tables"][1]["ranges"].append("12-90")
+        a["sns"]["systems"][1]["tables"][1]["project"].append("12-91 to 12-95")
+        self.assertIn("these ranges: 12-20 to 12-40 and 12-60 to 12-70; 12-90.\n\nLeft to projects by the standard: 12-50; 12-91 to 12-95.\n", ab.render_system(a, "12", "f" * 64))
+        a = tiny()                                                                           # a section that was read and has no plate says why
+        a["without_plate"] = [{"code": "11-90", "why": "A reason | with a bar."}]
+        self.assertEqual(ab.validate(a), [])
+        page = ab.render_system(a, "11", "f" * 64)
+        self.assertIn("| 11-90 | *read, no page yet* | — | — | A reason \\| with a bar. |\n\n▲ marks a safety-relevant artifact type.\n\n## Document control", page)
+        self.assertNotIn("The name of a section that is not studied yet", page)             # the section that was read does not wait for a name
+        b = tiny()                                                                           # the sentence counts every table of the system, not the last one
+        b["sns"]["systems"][1]["tables"].reverse()
+        self.assertEqual(ab.validate(b), [])
+        self.assertIn("This table of the standard names no section.\n\nThe name of a section that is not studied yet is in the table of the standard.\n\n## Document control",
+                      ab.render_system(b, "12", "f" * 64))
+        a["nodes"] = []                                                                      # a section that was read keeps the table even where no section has a page
+        text = ab.render_system(a, "11", "f" * 64)
+        self.assertIn("| 11-10 | *not studied yet* | — | — | — |\n| 11-20 | *not studied yet* | — | — | — |\n| 11-90 | *read, no page yet* | — | — | A reason \\| with a bar. |\n\n"
+                      "The name of a section that is not studied yet is in the table of the standard.\n\n## Document control", text)
+        a = tiny()                                                                           # a plate belongs to the table that it names
+        a["sns"]["systems"][0]["tables"].append({"ref": "Chap 1.2, Table 9", "name": "Eleven, other kind", "sections": ["11-10"], "ranges": [], "project": [], "reserved": [], "note": ""})
+        self.assertEqual(ab.validate(a), [])
+        text = ab.render_system(a, "11", "f" * 64)
+        self.assertIn("## Table 9 · Eleven, other kind\n\nNot studied yet: 11-10.\n", text)
+        self.assertIn("## Table 1 · Eleven\n\n| Section | Name | Publishes | Needs | Still open |\n| --- | --- | --- | --- | --- |\n| [11-10](11-10.md) | First node |", text)
+        self.assertIn("- **Listed** in Chap 1.2, Tables 1 and 9 of S1000D Issue 6, with 3 sections.\n- **Studied**: 2 of 3.", text)
+        self.assertEqual(ab.Model(a).coverage(), (5, 2, ["11"]))
+        self.assertIn("| [11](11/README.md) | Eleven / Eleven, other kind | Chap 1.2, Tables 1 and 9 | 3 | 2 |", ab.render_systems(a, "f" * 64))
+        self.assertEqual(ab.refs_text([{"ref": "Chap 1.2, Table 1"}]), "Chap 1.2, Table 1")
+        self.assertEqual(ab.refs_text([{"ref": "Chap 1.2, Table 1"}, {"ref": "Chap 3, Table 4"}]), "Chap 1.2, Table 1; Chap 3, Table 4")
+        self.assertEqual(ab.refs_text([{"ref": "Chap 1.2, Table 1"}, {"ref": "Chap 1.2, Table 2"}, {"ref": "Chap 1.2, Table 5"}]), "Chap 1.2, Tables 1, 2 and 5")
+        self.assertEqual(ab.system_names({"tables": [{"name": "One"}, {"name": "One"}, {"name": "Two"}]}), "One / Two")
 
     def test_summary_at_the_top_of_a_page(self):
         text = ab.render_plate(tiny(), "11-10", "f" * 64, CODES, "c" * 64)
@@ -416,7 +573,7 @@ class Rendering(unittest.TestCase):
         a["nodes"][1]["families"][1]["info_codes"].append("040")
         if ab.validate(a) == []:
             self.assertIn("- **Publishes** 3 information codes in 2 families: 040, 041, 520.", ab.render_plate(a, "11-20", "f" * 64))
-            self.assertIn("| [11-20](11/11-20.md) | Second node | 3 information codes in 2 families |", ab.render_nodes(a, "f" * 64))
+            self.assertIn("| [11-20](11-20.md) | Second node | 3 information codes in 2 families |", ab.render_system(a, "11", "f" * 64))
         else:
             self.skipTest("the source does not accept one code in two families of a node: " + "; ".join(ab.validate(a))[:200])
         second = ab.render_plate(tiny(), "11-20", "f" * 64)
@@ -432,8 +589,8 @@ class Rendering(unittest.TestCase):
         self.assertIn("- **Publishes** nothing in this issue: every family is not applicable or undecided here.", empty)
         self.assertNotIn("**Needs**", empty)
         self.assertNotIn("**Waits for**", empty)
-        self.assertIn("| [11-10](11/11-10.md) | First node | nothing yet | — | 1 open point, 1 undecided family |", ab.render_nodes(a, "f" * 64))
-        self.assertIn("Nodes with a page: 2. Artifact types on at least one page: 5 of 6. On every page: 0.", ab.render_nodes(a, "f" * 64))
+        self.assertIn("| [11-10](11-10.md) | First node | nothing yet | — | 1 open point, 1 undecided family |", ab.render_system(a, "11", "f" * 64))
+        self.assertIn("Nodes with a page: 2. Artifact types on at least one page: 5 of 6. On every page: 0.", ab.render_systems(a, "f" * 64))
         a = tiny()
         a["families"][1]["gates"].append({"artifact": "E", "state": "s2", "basis": "PROFILE", "ref": "approval", "note": ""})   # the gate of the first family again
         self.assertEqual(ab.validate(a), [])
@@ -453,6 +610,7 @@ class Rendering(unittest.TestCase):
             for sh in n["shared"]:
                 sh["with"] = "05-" + sh["with"][3:]
             n["code"] = "05-" + n["code"][3:]
+        a["sns"]["systems"].append(listed("05", "Five", ["05-10", "05-20", "05-90"]))
         self.assertEqual(ab.validate(a), [])
         text = ab.render_plate(a, "05-20", "f" * 64)
         self.assertIn("| F2 | Second family | 520† | on the bench | the node | Chap 2 |", text)       # system 05 is the home of this family
@@ -472,13 +630,16 @@ class Rendering(unittest.TestCase):
 
     def test_outputs_are_named_and_stable(self):
         files = ab.outputs(tiny(), "f" * 64)
-        self.assertEqual(list(files), ["11/11-10.md", "11/11-20.md", "README.md", "catalogue.md", "links.csv"])
+        self.assertEqual(list(files), FILES)
         self.assertEqual(files, ab.outputs(tiny(), "f" * 64))
-        self.assertEqual(files, {"README.md": ab.render_nodes(tiny(), "f" * 64), "catalogue.md": ab.render_catalogue(tiny(), "f" * 64),
+        self.assertEqual(files, {"README.md": ab.render_systems(tiny(), "f" * 64), "catalogue.md": ab.render_catalogue(tiny(), "f" * 64),
                                  "links.csv": ab.render_csv(tiny()), "11/11-10.md": ab.render_plate(tiny(), "11-10", "f" * 64),
-                                 "11/11-20.md": ab.render_plate(tiny(), "11-20", "f" * 64)})
+                                 "11/11-20.md": ab.render_plate(tiny(), "11-20", "f" * 64),
+                                 "11/README.md": ab.render_system(tiny(), "11", "f" * 64), "12/README.md": ab.render_system(tiny(), "12", "f" * 64)})
         coded = ab.outputs(tiny(), "f" * 64, CODES, "c" * 64)
-        self.assertEqual(coded["README.md"], ab.render_nodes(tiny(), "f" * 64, CODES, "c" * 64))
+        self.assertEqual(coded["README.md"], ab.render_systems(tiny(), "f" * 64, CODES, "c" * 64))
+        self.assertEqual(coded["12/README.md"], ab.render_system(tiny(), "12", "f" * 64, CODES, "c" * 64))
+        self.assertIn("Artifact codes from the register of ATLAS-ART-001", coded["12/README.md"])
         self.assertIn("Artifact codes from the register of ATLAS-ART-001", coded["README.md"])
         self.assertIn(",AN001,", coded["links.csv"])
 
@@ -573,6 +734,8 @@ class Queries(unittest.TestCase):
         self.assertIn("  needs: B; if present: D", art_lines)
         self.assertIn("  families that need it by rule: F1", art_lines)
         self.assertIn("  plates: 11-10, 11-20", art_lines)
+        a["without_plate"] = [{"code": "11-90", "why": "A reason."}]
+        self.assertEqual(ab.query(a, "system", "11"), ["11 Eleven (Chap 1.2, Table 1): 3 sections, 2 studied", "  11-10  First node", "  11-20  Second node", "  11-90  read, no page yet"])
         fam = ab.query(a, "family", "F2")
         self.assertIn("  plate 11-10: not applicable", fam)
         self.assertIn("  plate 11-20: applied", fam)
@@ -680,15 +843,15 @@ class CommandLine(unittest.TestCase):
         before = sorted(os.listdir(self.dir))
         code, out, _ = self.run_tool("plan", self.src)
         self.assertEqual(code, 0)
-        self.assertIn("5 files, nothing written", out)
+        self.assertIn("7 files, nothing written", out)
         self.assertIn("11/11-10.md", out)
         self.assertEqual(sorted(os.listdir(self.dir)), before)
         target = os.path.join(self.dir, "gen")
         code, out, _ = self.run_tool("apply", self.src, "--out", target)
-        self.assertEqual((code, ab.existing(target)), (0, ["11/11-10.md", "11/11-20.md", "README.md", "catalogue.md", "links.csv"]))
+        self.assertEqual((code, ab.existing(target)), (0, FILES))
         code, out, _ = self.run_tool("verify", self.src, "--out", target)
         self.assertEqual(code, 0)
-        self.assertIn("verify: 5 files equal", out)
+        self.assertIn("verify: 7 files equal", out)
         with open(self.src, "rb") as f:
             source_sha = ab.sha(f.read())
         with open(os.path.join(target, "11", "11-10.md"), "rb") as f:
@@ -708,7 +871,7 @@ class CommandLine(unittest.TestCase):
         self.assertEqual(self.run_tool("verify", self.src, "--out", target)[0], 1)
         code, out, _ = self.run_tool("apply", self.src, "--out", target, "--replace")
         self.assertEqual(code, 0)
-        self.assertEqual(out.splitlines(), [f"applied: 5 files written to {target}", "99/old.md: not generated by this source, left in place"])
+        self.assertEqual(out.splitlines(), [f"applied: 7 files written to {target}", "99/old.md: not generated by this source, left in place"])
         self.assertTrue(os.path.isfile(os.path.join(target, "99", "old.md")))
         code, out, _ = self.run_tool("verify", self.src, "--out", target)
         self.assertEqual((code, out.splitlines()), (1, ["99/old.md: not generated by this source"]))
@@ -768,7 +931,21 @@ class CommandLine(unittest.TestCase):
         code, out, _ = self.run_tool("stats", self.src)
         self.assertEqual(code, 0)
         self.assertIn("11-10: links from rules 3, added by the plate 1, evidence only 0, share from rules 75.0%; artifact types 5, through the rules alone 4", out)
+        self.assertEqual(out.splitlines()[-1], "coverage: 2 sections of 5 studied, in 1 system of 2; read without a page: 0")
         self.assertEqual(self.run_tool("query", self.src, "node", "11-10")[0], 0)
+        code, out, _ = self.run_tool("query", self.src, "system", "12")
+        self.assertEqual((code, out.splitlines()), (0, ["12 Twelve (Chap 1.2, Table 2): 0 sections, 0 studied", "12 Twelve, other kind (Chap 1.2, Table 3): 2 sections, 0 studied",
+                                                        "  12-00  not studied yet", "  12-10  not studied yet"]))
+        code, out, _ = self.run_tool("query", self.src, "system", "11")
+        self.assertEqual((code, out.splitlines()), (0, ["11 Eleven (Chap 1.2, Table 1): 3 sections, 2 studied", "  11-10  First node", "  11-20  Second node", "  11-90  not studied yet"]))
+        self.assertEqual(self.run_tool("query", self.src, "system", "99")[0], 2)
+        a = tiny()
+        a["without_plate"] = [{"code": "11-90", "why": "A reason."}]
+        self.write(a)
+        self.assertEqual(self.run_tool("stats", self.src)[1].splitlines()[-1], "coverage: 2 sections of 5 studied, in 1 system of 2; read without a page: 1")
+        self.write(tiny())
+        code, _, err = self.run_tool("query", self.src, "system")
+        self.assertEqual((code, err.strip()), (2, "query needs: node CODE | system CODE | artifact ID | family ID | order CODE | shared"))
         self.assertEqual(self.run_tool("query", self.src, "shared")[0], 0)
         self.assertEqual(self.run_tool("query", self.src, "node")[0], 2)
         self.assertEqual(self.run_tool("query", self.src, "node", "00-00")[0], 2)

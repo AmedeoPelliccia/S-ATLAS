@@ -1,6 +1,6 @@
 # Catalogue: rules, families and artifact types
 
-[All nodes](README.md) · [Method](../METHOD.md)
+[All systems](README.md) · [Method](../METHOD.md)
 
 ## 1. Purpose
 
@@ -18,7 +18,7 @@ Starting from the SNS nodes that S1000D defines, trace every engineering artifac
 | R5 | Types, not instances | The atlas holds types of artifacts. The artifacts of one aircraft or serial belong to a programme. |
 | R6 | One artifact, written once | An artifact that serves several nodes is one type. Each plate says with which nodes it is shared, and the other plate says the same. |
 | R7 | Programme-agnostic | Paragraphs of a certification basis are kept in a profile, outside the rules and the plates' needs. |
-| R8 | No text of the standard | Of S1000D the atlas carries codes, chapter references, element names and the short names of nodes. Definitions and descriptions are in the atlas's own words. |
+| R8 | No text of the standard | Of S1000D the atlas carries codes, chapter references, element names, the short names of the systems and the short names of the nodes that it has studied. A section that is not studied yet is carried by its code and by the table that lists it. Definitions and descriptions are in the atlas's own words. |
 
 Bases of a link:
 
@@ -635,8 +635,8 @@ Note: artifact types on no plate of this issue: DEF-SW.
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-CAT |
-| Version | 0.4.1 |
-| Date | 2026-12-30 |
+| Version | 0.5.0 |
+| Date | 2026-12-31 |
 | Status | Proposed. Not ratified, not audited. |
-| Generated | by atlas_build.py 0.3.0 from atlas.json (SHA-256 c5688110e9dd845e…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 efd0cd503d08789f…). Do not edit by hand: change the source and build again. |
-| Standard read | S1000D Issue 6, owner's copy. Cited by chapter, code, element and attribute name only. Every information code of the families was checked against the owner's register of information codes, statuses included (check of 2026-12-28). |
+| Generated | by atlas_build.py 0.4.0 from atlas.json (SHA-256 595cc61245ffc9d0…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 efd0cd503d08789f…). Do not edit by hand: change the source and build again. |
+| Standard read | S1000D Issue 6, owner's copy. Cited by chapter, table, code, element and attribute name. Of its names the atlas carries the short names of the systems and of the studied nodes. Every information code of the families was checked against the owner's register of information codes, statuses included (check of 2026-12-28). The list of systems and sections was taken from the owner's register of the SNS, Chap 8.2.1 and Chap 8.2.5 (2026-12-31). |
