@@ -2,14 +2,14 @@
 """ATLAS build tool: checks the source file of the atlas and generates its plates.
 
 Standard library only. The source (atlas.json) is the single source of truth; the page
-of every node, the list of nodes, the catalogue and the flat table of links are generated
-from it.
+of every studied node, the page of every system, the list of systems, the catalogue and
+the flat table of links are generated from it.
 
     python atlas_build.py check  atlas.json [--info-codes FILE]
     python atlas_build.py plan   atlas.json [--codes REGISTER.csv]
     python atlas_build.py apply  atlas.json [--codes REGISTER.csv] --out DIR [--replace]
     python atlas_build.py verify atlas.json [--codes REGISTER.csv] --out DIR
-    python atlas_build.py query  atlas.json node CODE | artifact ID | family ID | order CODE | shared
+    python atlas_build.py query  atlas.json node CODE | system CODE | artifact ID | family ID | order CODE | shared
     python atlas_build.py stats  atlas.json
     python atlas_build.py fmt    atlas.json [--write]
 
@@ -24,7 +24,8 @@ apply   writes those files into a directory that does not exist yet or is empty.
         stands where a page would go stops the run before anything is written.
 verify  compares an existing directory with what apply would write.
 query   answers the questions the atlas is built for.
-stats   measures how much of each plate comes from the common rules.
+stats   measures how much of each plate comes from the common rules, and how much of the
+        standard's list is studied.
 fmt     prints the source in its canonical layout; --write replaces the file.
 --codes names the register of artifact codes (ATLAS-ART-001). The generated files then
         show the code of each artifact type beside its identifier.
@@ -41,7 +42,7 @@ import os
 import re
 import sys
 
-TOOL_VERSION = "0.3.0"
+TOOL_VERSION = "0.4.0"
 NATURES = ("structure", "system", "equipment", "product")
 READ_LEVELS = ("content", "title", "indirect")
 CODE = re.compile(r"^[0-9A-Z]{3}$")                       # three characters; the codes for software begin with a letter
@@ -55,6 +56,8 @@ def named_by(code, tokens):
     return any(tok == code or (tok not in LITERAL and len(tok) == len(code) and all(t in "XY" or t == c for t, c in zip(tok, code)))
                for tok in tokens)
 NODE = re.compile(r"^[0-9A-Z]?[0-9A-Z]{2}-[0-9A-Z]{2}$")     # system code of two characters, or three with a material item category code in front
+SYSTEM = re.compile(r"^[0-9A-Z]?[0-9A-Z]{2}$")
+TABLE_REF = re.compile(r"^Chap [0-9]+(\.[0-9]+)*, Table [0-9]+$")   # where the standard lists a system: the plates name their table in the same words
 
 
 # ------------------------------------------------------------------ source
@@ -93,6 +96,31 @@ class Model:
         self.families = {f["id"]: f for f in atlas.get("families", [])}
         self.nodes = {n["code"]: n for n in atlas.get("nodes", [])}
         self.patterns = atlas.get("evolution_patterns", {})
+        self.systems = {}
+        for s in atlas.get("sns", {}).get("systems") or []:
+            self.systems.setdefault(s.get("code", ""), s)          # a system listed twice is a finding; the first entry is the one used
+        self.read_only = {x.get("code", ""): x for x in atlas.get("without_plate") or []}   # sections that were read and have no plate, with the reason
+
+    def listed(self, code):
+        """The tables of the standard's list that name this section."""
+        system = self.systems.get(code.split("-")[0])
+        return [t for t in system.get("tables") or [] if code in t.get("sections", [])] if system else []
+
+    def studied(self, table):
+        """The sections of a table that have a plate. A plate belongs to the table that it names."""
+        return [c for c in table.get("sections", []) if c in self.nodes and self.nodes[c].get("sns") == table.get("ref")]
+
+    def coverage(self):
+        """(sections in the list, sections with a plate, systems with at least one plate)"""
+        total, done, systems = 0, 0, []
+        for sc in sorted(self.systems):
+            tables = self.systems[sc].get("tables") or []
+            studied = {c for t in tables for c in self.studied(t)}
+            total += len({c for t in tables for c in t.get("sections", [])})
+            done += len(studied)
+            if studied:
+                systems.append(sc)
+        return total, done, systems
 
     def edges(self, ident, present=None):
         """What an artifact type needs: always, plus the optional needs that are present."""
@@ -162,7 +190,7 @@ def validate(atlas, known_codes=None):
     """Findings as text, in a fixed order. An empty list means the source holds together."""
     out = []
     m = Model(atlas)
-    for key in ("atlas", "method_rules", "bases", "kinds", "evolution_patterns", "item_locations", "artifact_types", "families", "nodes", "profiles"):
+    for key in ("atlas", "method_rules", "bases", "kinds", "evolution_patterns", "item_locations", "artifact_types", "families", "nodes", "profiles", "sns", "without_plate"):
         if key not in atlas:
             out.append(f"V01 source: section '{key}' is missing")
     if out:
@@ -292,6 +320,67 @@ def validate(atlas, known_codes=None):
             other = m.nodes.get(s["with"])
             if other and not any(o["artifact"] == s["artifact"] and o["with"] == code for o in other.get("shared", [])):
                 out.append(f"V08 node {code}: shares {s['artifact']} with {s['with']}, but plate {s['with']} does not say the same")
+    sns = atlas["sns"]
+    for key in ("standard", "scope", "carried", "systems"):
+        if not sns.get(key):
+            out.append(f"V12 list of systems: '{key}' is missing or empty")
+    listed_systems = set()
+    for s in sns.get("systems") or []:
+        sc = s.get("code", "")
+        if not SYSTEM.match(sc):
+            out.append(f"V12 system '{sc}': not a system code")
+            continue
+        if sc in listed_systems:
+            out.append(f"V12 system {sc}: listed twice")
+        listed_systems.add(sc)
+        if not s.get("tables"):
+            out.append(f"V12 system {sc}: no table")
+        one = rf"{re.escape(sc)}-[0-9A-Z]{{2}}"
+        span = re.compile(rf"^{one}( to {one})?( and {one}( to {one})?)*$")
+        refs = set()
+        for t in s.get("tables") or []:
+            ref = t.get("ref", "")
+            if not TABLE_REF.match(ref):
+                out.append(f"V12 system {sc}: '{ref}' is not a chapter and a table")
+            if ref in refs:
+                out.append(f"V12 system {sc}: {ref} listed twice")
+            refs.add(ref)
+            if not t.get("name"):
+                out.append(f"V12 system {sc}, {ref}: the name is empty")
+            sections = t.get("sections", [])
+            for c in sections:
+                if not NODE.match(c) or c.split("-")[0] != sc:
+                    out.append(f"V12 system {sc}, {ref}: '{c}' is not a section of this system")
+            if sorted(set(sections)) != sections:
+                out.append(f"V12 system {sc}, {ref}: the sections are not in order, or one is listed twice")
+            for key in ("ranges", "project", "reserved"):
+                for x in t.get(key, []):
+                    if not span.match(x):
+                        out.append(f"V12 system {sc}, {ref}: '{x}' under '{key}' is not a section or a range of this system")
+                    elif x in sections:
+                        out.append(f"V12 system {sc}, {ref}: {x} is a section and stands under '{key}' too")
+    for n in atlas["nodes"]:
+        code = n["code"]
+        tables = m.listed(code)
+        if not tables:
+            out.append(f"V12 node {code}: not a section in the standard's list")
+        elif n.get("sns") not in [t.get("ref") for t in tables]:
+            out.append(f"V12 node {code}: names '{n.get('sns')}', and the list has it in {' and '.join(t.get('ref', '') for t in tables)}")
+        for s in n.get("shared", []):
+            if NODE.match(s["with"]) and s["with"] != code and not m.listed(s["with"]):
+                out.append(f"V12 node {code}: shares {s['artifact']} with {s['with']}, which is not a section in the standard's list")
+    seen = set()
+    for x in atlas["without_plate"]:
+        code = x.get("code", "")
+        if code in seen:
+            out.append(f"V13 section {code}: listed twice among the sections without a plate")
+        seen.add(code)
+        if not m.listed(code):
+            out.append(f"V13 section '{code}': without a plate, and not a section in the standard's list")
+        if code in m.nodes:
+            out.append(f"V13 section {code}: has a plate and is listed among the sections without one")
+        if not x.get("why"):
+            out.append(f"V13 section {code}: without a plate, and no reason is given")
     profile_keys = set()
     for prof in atlas["profiles"]:
         for e in prof["entries"]:
@@ -372,6 +461,29 @@ def page_of(code):
     return f"{system_of(code)}/{code}.md"
 
 
+def system_page(system):
+    return f"{system}/README.md"
+
+
+def system_names(system):
+    """The names that the standard gives to a system: one for each of its tables."""
+    names = []
+    for t in system["tables"]:
+        if t["name"] not in names:
+            names.append(t["name"])
+    return " / ".join(names)
+
+
+def refs_text(tables):
+    """'Chap 8.2.5, Table 40', or 'Chap 8.2.5, Tables 54, 55, 56 and 57' when the tables stand in one chapter."""
+    refs = [t["ref"] for t in tables]
+    chapters = {r.split(", Table ")[0] for r in refs}
+    if len(refs) == 1 or len(chapters) != 1:
+        return "; ".join(refs)
+    numbers = [r.split(", Table ")[1] for r in refs]
+    return f"{chapters.pop()}, Tables {', '.join(numbers[:-1])} and {numbers[-1]}"
+
+
 def home_of(family, code):
     """Where the data modules of a family stand for a node: "node", or the generic system that they are published under.
     On a page of that system itself they stand at the node."""
@@ -441,7 +553,7 @@ def render_plate(atlas, code, source_sha, codes=None, codes_sha=""):
     p = m.plate(code)
     n, st = p["node"], m.stats(code)
     a = atlas["atlas"]
-    nav = f"[All nodes](../README.md) · [Catalogue](../catalogue.md) · [Method](../{METHOD_FROM_PAGES})"
+    nav = f"[System {system_of(code)}](README.md) · [All systems](../README.md) · [Catalogue](../catalogue.md) · [Method](../{METHOD_FROM_PAGES})"
     doc = [heading(f"{code} · {n['label']}", nav), in_short(m, p, codes)]
     r0 = next(r for r in atlas["method_rules"] if r["id"] == "R0")
     doc.append(f"**{r0['name']}.** {r0['text']} Safety-relevant artifacts carry the mark ▲ on this plate.\n")
@@ -529,34 +641,83 @@ def render_plate(atlas, code, source_sha, codes=None, codes_sha=""):
     return "\n".join(doc)
 
 
-def render_nodes(atlas, source_sha, codes=None, codes_sha=""):
-    """The list of the nodes that have a page, system by system."""
+def node_row(m, code):
+    """What the page of a system says about a studied section. The link is seen from the folder of the system."""
+    n, present = m.nodes[code], m.plate(code)["present"]
+    info = {c for r in n["families"] for c in r["info_codes"]}
+    return (f"[{code}]({code}.md)", n["label"],
+            f"{count(len(info), 'information code', 'information codes')} in {count(len(n['families']), 'family', 'families')}" if info else "nothing yet",
+            f"{count(len(present), 'artifact type', 'artifact types')}, {sum(1 for x in present if m.types[x]['safety'])} ▲" if present else "—",
+            f"{count(len(n.get('open', [])), 'open point', 'open points')}, {count(len(n.get('undecided', [])), 'undecided family', 'undecided families')}")
+
+
+def render_systems(atlas, source_sha, codes=None, codes_sha=""):
+    """Every system of the standard's list, with how much of each the atlas has studied."""
     m = Model(atlas)
-    a = atlas["atlas"]
+    a, sns = atlas["atlas"], atlas["sns"]
     nav = f"[Catalogue](catalogue.md) · [Method]({METHOD_FROM_PAGES})"
-    doc = [heading("Nodes", nav)]
-    doc.append("One page for each node of the S1000D Standard Numbering System studied so far. A page says which publications the node needs, "
+    doc = [heading("Systems", nav)]
+    doc.append(f"The systems of {sns['standard']} that the atlas covers: {sns['scope']}. The page of a system lists its sections. "
+               "A section has a page of its own once the atlas has studied it. That page says which publications the node needs, "
                "which engineering artifacts each of them needs, and what must have been approved before release.\n")
-    by_system = {}
-    for code in sorted(m.nodes):
-        by_system.setdefault(system_of(code), []).append(code)
-    for system in sorted(by_system):
-        doc.append(f"## System {system}\n")
-        rows = []
-        for code in by_system[system]:
-            n, present = m.nodes[code], m.plate(code)["present"]
-            info = {c for r in n["families"] for c in r["info_codes"]}
-            rows.append((f"[{code}]({page_of(code)})", n["label"],
-                         f"{count(len(info), 'information code', 'information codes')} in {count(len(n['families']), 'family', 'families')}" if info else "nothing yet",
-                         f"{count(len(present), 'artifact type', 'artifact types')}, {sum(1 for x in present if m.types[x]['safety'])} ▲" if present else "—",
-                         f"{count(len(n.get('open', [])), 'open point', 'open points')}, {count(len(n.get('undecided', [])), 'undecided family', 'undecided families')}"))
-        doc.append(table(("Node", "Name", "Publishes", "Needs", "Still open"), rows) + "\n")
+    total, done, with_study = m.coverage()
+    doc.append(f"**Studied so far**: {count(done, 'section', 'sections')} of {total}, in {count(len(with_study), 'system', 'systems')} of {len(m.systems)}"
+               + (": " + ", ".join(f"[{sc}]({system_page(sc)})" for sc in with_study) if with_study else "") + ".\n")
+    rows = []
+    for sc in sorted(m.systems):
+        s = m.systems[sc]
+        rows.append((f"[{sc}]({system_page(sc)})", system_names(s), refs_text(s["tables"]), len({c for t in s["tables"] for c in t["sections"]}),
+                     len({c for t in s["tables"] for c in m.studied(t)}) or "—"))
+    doc.append(table(("System", "Name", "Listed in", "Sections", "Studied"), rows) + "\n")
+    doc.append(sns["carried"] + "\n")
     sets = [m.plate(c)["present"] for c in sorted(m.nodes)]
     if sets:
         union, inter = set().union(*sets), set(sets[0]).intersection(*sets[1:])
         doc.append(f"Nodes with a page: {len(m.nodes)}. Artifact types on at least one page: {len(union)} of {len(m.types)}. On every page: {len(inter)}.\n")
-    doc.append("▲ marks a safety-relevant artifact type. Every link of every page is a row of [links.csv](links.csv).\n")
+    doc.append("Every link of every page is a row of [links.csv](links.csv).\n")
     doc.append(control("ATLAS-IDX", atlas, source_sha, [], codes_sha))
+    doc.append(f"Generated for {a['id']} {a['version']}. Nothing here is ratified.\n")
+    return "\n".join(doc)
+
+
+def render_system(atlas, sc, source_sha, codes=None, codes_sha=""):
+    """The page of one system: its sections as the standard lists them, and what the atlas has studied of them."""
+    m = Model(atlas)
+    a, sns, s = atlas["atlas"], atlas["sns"], m.systems[sc]
+    nav = f"[All systems](../README.md) · [Catalogue](../catalogue.md) · [Method](../{METHOD_FROM_PAGES})"
+    doc = [heading(f"{sc} · {system_names(s)}", nav)]
+    sections = sorted({c for t in s["tables"] for c in t["sections"]})
+    studied = sorted({c for t in s["tables"] for c in m.studied(t)})
+    doc.append("\n".join(["## In short\n",
+                          f"- **Listed** in {refs_text(s['tables'])} of {sns['standard']}, with {count(len(sections), 'section', 'sections') if sections else 'no section'}.",
+                          f"- **Studied**: {len(studied)} of {len(sections)}." if sections else "- **Studied**: nothing to study at the level of sections.",
+                          "- **Status**: proposed. Not ratified, not audited.\n"]))
+    waiting = False
+    for t in s["tables"]:
+        doc.append(f"## {t['ref'].split(', ')[1]} · {t['name']}\n" if len(s["tables"]) > 1 else "## Sections\n")
+        here = m.studied(t)
+        rows = [node_row(m, c) if c in here else (c, "*read, no page yet*", "—", "—", m.read_only[c]["why"]) if c in m.read_only
+                else (c, "*not studied yet*", "—", "—", "—") for c in t["sections"]]
+        waiting = waiting or any(c not in here and c not in m.read_only for c in t["sections"])
+        if not rows:
+            doc.append("This table of the standard names no section.\n")
+        elif any(c in here or c in m.read_only for c in t["sections"]):
+            doc.append(table(("Section", "Name", "Publishes", "Needs", "Still open"), rows) + "\n")
+        else:                                                   # nothing to say about any section yet: one line, not a table of dashes
+            doc.append(f"Not studied yet: {', '.join(t['sections'])}.\n")
+        if t.get("ranges"):
+            doc.append(f"One entry of the table covers each of these ranges: {'; '.join(t['ranges'])}.\n")
+        if t.get("project"):
+            doc.append(f"Left to projects by the standard: {'; '.join(t['project'])}.\n")
+        if t.get("reserved"):
+            doc.append(f"Kept unavailable by the standard: {'; '.join(t['reserved'])}.\n")
+        if t.get("note"):
+            doc.append(t["note"] + "\n")
+    closing = (["The name of a section that is not studied yet is in the table of the standard."] if waiting else []) \
+        + (["▲ marks a safety-relevant artifact type."] if studied else [])
+    if closing:
+        doc.append(" ".join(closing) + "\n")
+    doc.append(control(f"ATLAS-SNS-{sc}", atlas, source_sha, [], codes_sha))
     doc.append(f"Generated for {a['id']} {a['version']}. Nothing here is ratified.\n")
     return "\n".join(doc)
 
@@ -564,7 +725,7 @@ def render_nodes(atlas, source_sha, codes=None, codes_sha=""):
 def render_catalogue(atlas, source_sha, codes=None, codes_sha=""):
     m = Model(atlas)
     a = atlas["atlas"]
-    nav = f"[All nodes](README.md) · [Method]({METHOD_FROM_PAGES})"
+    nav = f"[All systems](README.md) · [Method]({METHOD_FROM_PAGES})"
     doc = [heading("Catalogue: rules, families and artifact types", nav)]
     doc.append("## 1. Purpose\n")
     doc.append(f"{a['purpose']}\n")
@@ -656,10 +817,13 @@ def render_csv(atlas, codes=None):
 
 
 def outputs(atlas, source_sha, codes=None, codes_sha=""):
-    """path -> text of every generated file; the page of a node stands in the folder of its system."""
-    out = {"README.md": render_nodes(atlas, source_sha, codes, codes_sha), "catalogue.md": render_catalogue(atlas, source_sha, codes, codes_sha),
+    """path -> text of every generated file; the page of a system and the pages of its studied nodes stand in the folder of the system."""
+    m = Model(atlas)
+    out = {"README.md": render_systems(atlas, source_sha, codes, codes_sha), "catalogue.md": render_catalogue(atlas, source_sha, codes, codes_sha),
            "links.csv": render_csv(atlas, codes)}
-    for code in sorted(Model(atlas).nodes):
+    for sc in sorted(m.systems):
+        out[system_page(sc)] = render_system(atlas, sc, source_sha, codes, codes_sha)
+    for code in sorted(m.nodes):
         out[page_of(code)] = render_plate(atlas, code, source_sha, codes, codes_sha)
     return dict(sorted(out.items()))
 
@@ -696,6 +860,11 @@ def query(atlas, what, arg):
         for x in p["order"]:
             fams = sorted({l[0] for l in p["links"] if l[1] == x})
             lines.append(f"  {x:11s} {m.types[x]['name']}" + (f"  <- {', '.join(fams)}" if fams else ""))
+    elif what == "system":
+        for t in m.systems[arg]["tables"]:
+            here = m.studied(t)
+            lines.append(f"{arg} {t['name']} ({t['ref']}): {count(len(t['sections']), 'section', 'sections')}, {len(here)} studied")
+            lines += [f"  {c}  {m.nodes[c]['label'] if c in here else 'read, no page yet' if c in m.read_only else 'not studied yet'}" for c in t["sections"]]
     elif what == "order":
         p = m.plate(arg)
         for i, x in enumerate(p["order"], 1):
@@ -784,10 +953,13 @@ def main(argv=None):
             s = m.stats(code)
             print(f"{code}: links from rules {s['links_rule']}, added by the plate {s['links_plate']}, evidence only {s['evidence_only']}, "
                   f"share from rules {s['share_links']:.1%}; artifact types {s['artifacts']}, through the rules alone {s['artifacts_rule']}")
+        total, done, with_study = m.coverage()
+        print(f"coverage: {count(done, 'section', 'sections')} of {total} studied, in {count(len(with_study), 'system', 'systems')} of {len(m.systems)}; "
+              f"read without a page: {len(m.read_only)}")
         return 0
     if a.command == "query":
         if not a.rest or (a.rest[0] != "shared" and len(a.rest) != 2):
-            print("query needs: node CODE | artifact ID | family ID | order CODE | shared", file=sys.stderr)
+            print("query needs: node CODE | system CODE | artifact ID | family ID | order CODE | shared", file=sys.stderr)
             return 2
         try:
             lines = query(atlas, a.rest[0], a.rest[1] if len(a.rest) > 1 else None)

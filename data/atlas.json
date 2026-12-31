@@ -1,12 +1,12 @@
 {
  "atlas": {
   "id": "ATLAS",
-  "version": "0.4.1",
-  "date": "2026-12-30",
+  "version": "0.5.0",
+  "date": "2026-12-31",
   "status": "Proposed. Not ratified, not audited.",
   "purpose_owner_words": "creare un'ontologia che a partire dai nodi SNS definiti in S1000D, rintracci tutti gli artefatti di ingegneria che riguardano quel nodo da produrre in tutto il suo ciclo di vita, ne descrivano l'evoluzione e le azioni da intraprendere per poterli creare",
   "purpose": "Starting from the SNS nodes that S1000D defines, trace every engineering artifact that concerns a node over its whole life cycle, describe how each artifact evolves, and name the actions needed to create it.",
-  "standard_read": "S1000D Issue 6, owner's copy. Cited by chapter, code, element and attribute name only. Every information code of the families was checked against the owner's register of information codes, statuses included (check of 2026-12-28)."
+  "standard_read": "S1000D Issue 6, owner's copy. Cited by chapter, table, code, element and attribute name. Of its names the atlas carries the short names of the systems and of the studied nodes. Every information code of the families was checked against the owner's register of information codes, statuses included (check of 2026-12-28). The list of systems and sections was taken from the owner's register of the SNS, Chap 8.2.1 and Chap 8.2.5 (2026-12-31)."
  },
  "method_rules": [
   {
@@ -21,7 +21,11 @@
   {"id": "R5", "name": "Types, not instances", "text": "The atlas holds types of artifacts. The artifacts of one aircraft or serial belong to a programme."},
   {"id": "R6", "name": "One artifact, written once", "text": "An artifact that serves several nodes is one type. Each plate says with which nodes it is shared, and the other plate says the same."},
   {"id": "R7", "name": "Programme-agnostic", "text": "Paragraphs of a certification basis are kept in a profile, outside the rules and the plates' needs."},
-  {"id": "R8", "name": "No text of the standard", "text": "Of S1000D the atlas carries codes, chapter references, element names and the short names of nodes. Definitions and descriptions are in the atlas's own words."}
+  {
+   "id": "R8",
+   "name": "No text of the standard",
+   "text": "Of S1000D the atlas carries codes, chapter references, element names, the short names of the systems and the short names of the nodes that it has studied. A section that is not studied yet is carried by its code and by the table that lists it. Definitions and descriptions are in the atlas's own words."
+  }
  ],
  "bases": {
   "S1000D": "The standard's text or schema asks for this input. The reference gives the chapter or the element, as read in the owner's copy of Issue 6.",
@@ -1313,6 +1317,172 @@
    "note": "One allocation for the product, at 05-80."
   }
  ],
+ "sns": {
+  "standard": "S1000D Issue 6",
+  "scope": "the generic SNS (Chap 8.2.1) and the SNS of air vehicles, engines and equipment (Chap 8.2.5)",
+  "carried": "Of the standard's list the atlas carries the codes of systems and sections, the short names of the systems, and the chapter and table that list them. The name of a section enters when the section is studied.",
+  "systems": [
+   {"code": "00", "tables": [{"ref": "Chap 8.2.1, Table 3", "name": "Product - General", "sections": ["00-00", "00-10", "00-20", "00-30", "00-40", "00-41", "00-42", "00-50", "00-90"], "ranges": [], "project": ["00-60 to 00-80"], "reserved": [], "note": ""}]},
+   {"code": "04", "tables": [{"ref": "Chap 8.2.1, Table 4", "name": "Worthiness (fit for purpose) limitations", "sections": ["04-00", "04-10", "04-20", "04-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "05", "tables": [{"ref": "Chap 8.2.1, Table 5", "name": "Scheduled/unscheduled maintenance", "sections": ["05-00", "05-10", "05-20", "05-40", "05-50", "05-60", "05-80"], "ranges": [], "project": ["05-30"], "reserved": [], "note": ""}]},
+   {"code": "06", "tables": [{"ref": "Chap 8.2.1, Table 6", "name": "Dimensions and areas", "sections": ["06-00", "06-10", "06-20", "06-30", "06-40", "06-50"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "07", "tables": [{"ref": "Chap 8.2.1, Table 7", "name": "Lifting, shoring, recovering and transporting", "sections": ["07-00", "07-10", "07-20", "07-30", "07-40", "07-50"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "08", "tables": [{"ref": "Chap 8.2.1, Table 8", "name": "Leveling and weighing", "sections": ["08-00", "08-10", "08-20", "08-30", "08-40", "08-50"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "09", "tables": [{"ref": "Chap 8.2.1, Table 9", "name": "Handling and maneuvering", "sections": ["09-00", "09-10", "09-20"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "10", "tables": [{"ref": "Chap 8.2.1, Table 10", "name": "Parking, mooring, storing and return to service", "sections": ["10-00", "10-10", "10-20", "10-30", "10-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "11", "tables": [{"ref": "Chap 8.2.1, Table 11", "name": "Placards and markings", "sections": ["11-00", "11-10", "11-20", "11-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "12", "tables": [{"ref": "Chap 8.2.1, Table 12", "name": "Servicing", "sections": ["12-00", "12-10", "12-20", "12-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {
+    "code": "14",
+    "tables": [
+     {
+      "ref": "Chap 8.2.1, Table 13",
+      "name": "Product loading and offloading",
+      "sections": ["14-00", "14-10", "14-20", "14-30", "14-31", "14-32", "14-33", "14-34", "14-35", "14-40", "14-41", "14-42", "14-43", "14-44", "14-45", "14-46", "14-47", "14-48", "14-50"],
+      "ranges": [],
+      "project": [],
+      "reserved": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "code": "15",
+    "tables": [
+     {
+      "ref": "Chap 8.2.1, Table 14",
+      "name": "Crew information",
+      "sections": ["15-00", "15-10", "15-20", "15-30", "15-40", "15-41", "15-42", "15-43", "15-44", "15-45", "15-46", "15-47", "15-48", "15-49", "15-50", "15-60", "15-70", "15-80"],
+      "ranges": [],
+      "project": [],
+      "reserved": [],
+      "note": ""
+     }
+    ]
+   },
+   {"code": "16", "tables": [{"ref": "Chap 8.2.1, Table 15", "name": "Change of role", "sections": ["16-00", "16-10"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "18", "tables": [{"ref": "Chap 8.2.1, Table 16", "name": "Vibration and noise analysis and attenuation", "sections": ["18-00", "18-10", "18-20", "18-30", "18-40", "18-50", "18-60"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "20", "tables": [{"ref": "Chap 8.2.5, Table 3", "name": "Standard practices - Airframe systems", "sections": ["20-00"], "ranges": ["20-10 to 20-90"], "project": [], "reserved": [], "note": ""}]},
+   {"code": "21", "tables": [{"ref": "Chap 8.2.5, Table 4", "name": "Environmental control", "sections": ["21-00", "21-10", "21-20", "21-30", "21-40", "21-50", "21-60", "21-70", "21-80", "21-90"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "22", "tables": [{"ref": "Chap 8.2.5, Table 5", "name": "Auto flight", "sections": ["22-00", "22-10", "22-20", "22-30", "22-40", "22-50"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "23", "tables": [{"ref": "Chap 8.2.5, Table 6", "name": "Communications", "sections": ["23-00", "23-10", "23-15", "23-20", "23-30", "23-40", "23-50", "23-60", "23-70", "23-80"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "24", "tables": [{"ref": "Chap 8.2.5, Table 7", "name": "Electrical power", "sections": ["24-00", "24-10", "24-20", "24-30", "24-40", "24-50", "24-60", "24-70", "24-80", "24-90"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "25", "tables": [{"ref": "Chap 8.2.5, Table 8", "name": "Equipment/furnishings", "sections": ["25-00", "25-10", "25-20", "25-30", "25-40", "25-50", "25-60", "25-80"], "ranges": [], "project": ["25-70"], "reserved": [], "note": ""}]},
+   {"code": "26", "tables": [{"ref": "Chap 8.2.5, Table 9", "name": "Fire protection", "sections": ["26-00", "26-10", "26-20", "26-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "27", "tables": [{"ref": "Chap 8.2.5, Table 10", "name": "Flight controls", "sections": ["27-00", "27-10", "27-20", "27-30", "27-40", "27-50", "27-60", "27-70", "27-80", "27-90"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "28", "tables": [{"ref": "Chap 8.2.5, Table 11", "name": "Fuel", "sections": ["28-00", "28-10", "28-20", "28-30", "28-40", "28-50", "28-60"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "29", "tables": [{"ref": "Chap 8.2.5, Table 12", "name": "Hydraulic power", "sections": ["29-00", "29-10", "29-20", "29-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "30", "tables": [{"ref": "Chap 8.2.5, Table 13", "name": "Ice and rain protection", "sections": ["30-00", "30-10", "30-20", "30-30", "30-40", "30-50", "30-60", "30-70", "30-80"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "31", "tables": [{"ref": "Chap 8.2.5, Table 14", "name": "Indicating/Recording systems", "sections": ["31-00", "31-10", "31-20", "31-30", "31-40", "31-50", "31-60", "31-70"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "32", "tables": [{"ref": "Chap 8.2.5, Table 15", "name": "Landing gear", "sections": ["32-00", "32-10", "32-20", "32-30", "32-40", "32-50", "32-60", "32-70", "32-80", "32-90"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "33", "tables": [{"ref": "Chap 8.2.5, Table 16", "name": "Lights", "sections": ["33-00", "33-10", "33-20", "33-30", "33-40", "33-50"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "34", "tables": [{"ref": "Chap 8.2.5, Table 17", "name": "Navigation", "sections": ["34-00", "34-10", "34-20", "34-30", "34-40", "34-50", "34-60", "34-70"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "35", "tables": [{"ref": "Chap 8.2.5, Table 18", "name": "Oxygen", "sections": ["35-00", "35-10", "35-20", "35-30", "35-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "36", "tables": [{"ref": "Chap 8.2.5, Table 19", "name": "Pneumatic", "sections": ["36-00", "36-10", "36-20"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "37", "tables": [{"ref": "Chap 8.2.5, Table 20", "name": "Vacuum", "sections": ["37-00", "37-10", "37-20"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "38", "tables": [{"ref": "Chap 8.2.5, Table 21", "name": "Water/waste", "sections": ["38-00", "38-10", "38-20", "38-30", "38-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "39", "tables": [{"ref": "Chap 8.2.5, Table 22", "name": "Attack system management", "sections": ["39-00", "39-10", "39-20", "39-30", "39-40", "39-50", "39-60", "39-70"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "40", "tables": [{"ref": "Chap 8.2.5, Table 23", "name": "Operational attack functions", "sections": ["40-00", "40-10", "40-20", "40-30", "40-40", "40-50", "40-60", "40-70"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "41", "tables": [{"ref": "Chap 8.2.5, Table 24", "name": "Water ballast", "sections": ["41-00", "41-10", "41-20", "41-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {
+    "code": "42",
+    "tables": [
+     {"ref": "Chap 8.2.5, Table 25", "name": "Cross-technical attack functions", "sections": ["42-00", "42-10", "42-20", "42-30", "42-40", "42-50", "42-60", "42-70"], "ranges": [], "project": [], "reserved": [], "note": ""},
+     {"ref": "Chap 8.2.5, Table 26", "name": "Integrated modular avionics", "sections": ["42-00", "42-20", "42-30"], "ranges": [], "project": [], "reserved": [], "note": "With this table the standard requires the material item category code (Chap 4.3.3)."}
+    ]
+   },
+   {"code": "43", "tables": [{"ref": "Chap 8.2.5, Table 27", "name": "Tactical communications", "sections": ["43-00", "43-10", "43-20", "43-30", "43-40", "43-50", "43-60", "43-70", "43-80", "43-90"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "44", "tables": [{"ref": "Chap 8.2.5, Table 28", "name": "Cabin systems", "sections": ["44-00", "44-10", "44-20", "44-30", "44-40", "44-50", "44-60"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {
+    "code": "45",
+    "tables": [
+     {
+      "ref": "Chap 8.2.5, Table 29",
+      "name": "Central maintenance system (CMS)",
+      "sections": ["45-00", "45-45"],
+      "ranges": ["45-04 to 45-19", "45-20 to 45-44 and 45-46 to 45-49", "45-50 to 45-59", "45-60 to 45-69", "45-70 to 45-89", "45-91 to 45-99"],
+      "project": [],
+      "reserved": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "code": "46",
+    "tables": [
+     {"ref": "Chap 8.2.5, Table 30", "name": "Systems integration and display", "sections": ["46-00", "46-10", "46-20", "46-30"], "ranges": ["46-40 to 46-79"], "project": [], "reserved": [], "note": ""},
+     {
+      "ref": "Chap 8.2.5, Table 31",
+      "name": "Information system",
+      "sections": ["46-00", "46-10", "46-20", "46-30", "46-40", "46-50"],
+      "ranges": [],
+      "project": [],
+      "reserved": [],
+      "note": "With this table the standard requires the material item category code (Chap 4.3.3)."
+     }
+    ]
+   },
+   {"code": "47", "tables": [{"ref": "Chap 8.2.5, Table 32", "name": "Liquid nitrogen", "sections": ["47-00", "47-10", "47-20", "47-30", "47-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "48", "tables": [{"ref": "Chap 8.2.5, Table 33", "name": "In-flight refueling tanker", "sections": ["48-00", "48-10", "48-20", "48-30", "48-40", "48-50", "48-60"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "49", "tables": [{"ref": "Chap 8.2.5, Table 34", "name": "Airborne auxiliary power", "sections": ["49-00", "49-10", "49-20", "49-30", "49-40", "49-50", "49-60", "49-70", "49-80", "49-90"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "50", "tables": [{"ref": "Chap 8.2.5, Table 35", "name": "Cargo and accessory compartment", "sections": ["50-00", "50-10", "50-20", "50-30", "50-40", "50-50", "50-60"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "51", "tables": [{"ref": "Chap 8.2.5, Table 36", "name": "Standard practices - Structures", "sections": ["51-00", "51-10", "51-20", "51-30", "51-40", "51-50", "51-60", "51-70", "51-80"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "52", "tables": [{"ref": "Chap 8.2.5, Table 37", "name": "Doors", "sections": ["52-00", "52-10", "52-20", "52-30", "52-40", "52-50", "52-60", "52-70", "52-80"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "53", "tables": [{"ref": "Chap 8.2.5, Table 38", "name": "Fuselage", "sections": ["53-00"], "ranges": ["53-10 to 53-90"], "project": [], "reserved": [], "note": ""}]},
+   {"code": "54", "tables": [{"ref": "Chap 8.2.5, Table 39", "name": "Nacelles/Pylons", "sections": ["54-00", "54-90"], "ranges": ["54-10 to 54-40", "54-50 to 54-80"], "project": [], "reserved": [], "note": ""}]},
+   {"code": "55", "tables": [{"ref": "Chap 8.2.5, Table 40", "name": "Stabilizers", "sections": ["55-00", "55-10", "55-20", "55-30", "55-40", "55-50"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "56", "tables": [{"ref": "Chap 8.2.5, Table 41", "name": "Windows and canopies", "sections": ["56-00", "56-10", "56-20", "56-30", "56-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "57", "tables": [{"ref": "Chap 8.2.5, Table 42", "name": "Wings", "sections": ["57-00", "57-10", "57-20", "57-30", "57-40", "57-50", "57-60", "57-70", "57-80"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "60", "tables": [{"ref": "Chap 8.2.5, Table 43", "name": "Standard practices - Propeller/Rotor", "sections": ["60-00"], "ranges": ["60-10 to 60-90"], "project": [], "reserved": [], "note": ""}]},
+   {"code": "61", "tables": [{"ref": "Chap 8.2.5, Table 44", "name": "Propellers/Propulsors", "sections": ["61-00", "61-10", "61-20", "61-30", "61-40", "61-50"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "62", "tables": [{"ref": "Chap 8.2.5, Table 45", "name": "Main rotors", "sections": ["62-00", "62-10", "62-20", "62-30", "62-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "63", "tables": [{"ref": "Chap 8.2.5, Table 46", "name": "Main rotor drives", "sections": ["63-00", "63-10", "63-20", "63-30", "63-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "64", "tables": [{"ref": "Chap 8.2.5, Table 47", "name": "Tail rotor", "sections": ["64-00", "64-10", "64-20", "64-30", "64-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "65", "tables": [{"ref": "Chap 8.2.5, Table 48", "name": "Tail rotor drive", "sections": ["65-00", "65-10", "65-20", "65-40"], "ranges": [], "project": [], "reserved": ["65-30"], "note": ""}]},
+   {"code": "66", "tables": [{"ref": "Chap 8.2.5, Table 49", "name": "Folding blades/Pylon", "sections": ["66-00", "66-10", "66-20", "66-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "67", "tables": [{"ref": "Chap 8.2.5, Table 50", "name": "Rotors flight control", "sections": ["67-00", "67-10", "67-20", "67-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {
+    "code": "68",
+    "tables": [{"ref": "Chap 8.2.5, Table 51", "name": "Integrated flight and propulsion controls (IFPCS)", "sections": ["68-00", "68-10", "68-20", "68-30", "68-40", "68-50", "68-60", "68-90"], "ranges": [], "project": [], "reserved": [], "note": ""}]
+   },
+   {"code": "70", "tables": [{"ref": "Chap 8.2.5, Table 52", "name": "Standard practices - Engine", "sections": ["70-00", "70-10", "70-20", "70-30", "70-40", "70-50", "70-60", "70-70", "70-80"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "71", "tables": [{"ref": "Chap 8.2.5, Table 53", "name": "Power plant", "sections": ["71-00", "71-10", "71-20", "71-30", "71-40", "71-50", "71-60", "71-70", "71-80"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {
+    "code": "72",
+    "tables": [
+     {"ref": "Chap 8.2.5, Table 54", "name": "Engine", "sections": [], "ranges": [], "project": [], "reserved": [], "note": ""},
+     {"ref": "Chap 8.2.5, Table 55", "name": "Engine turbine/turboprop Ducted fan/inducted fan", "sections": ["72-00", "72-10", "72-20", "72-30", "72-40", "72-50", "72-60", "72-70", "72-80", "72-90"], "ranges": [], "project": [], "reserved": [], "note": ""},
+     {"ref": "Chap 8.2.5, Table 56", "name": "Engine reciprocating", "sections": ["72-00", "72-10", "72-20", "72-30", "72-40", "72-50"], "ranges": [], "project": [], "reserved": [], "note": ""},
+     {"ref": "Chap 8.2.5, Table 57", "name": "Engine electric", "sections": ["72-00", "72-10", "72-20", "72-30", "72-40", "72-50"], "ranges": [], "project": [], "reserved": [], "note": ""}
+    ]
+   },
+   {"code": "73", "tables": [{"ref": "Chap 8.2.5, Table 58", "name": "Engine fuel and control", "sections": ["73-00", "73-10", "73-20", "73-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "74", "tables": [{"ref": "Chap 8.2.5, Table 59", "name": "Ignition", "sections": ["74-00", "74-10", "74-20", "74-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "75", "tables": [{"ref": "Chap 8.2.5, Table 60", "name": "Air", "sections": ["75-00", "75-10", "75-20", "75-30", "75-40", "75-50"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "76", "tables": [{"ref": "Chap 8.2.5, Table 61", "name": "Engine controls", "sections": ["76-00", "76-10", "76-20"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "77", "tables": [{"ref": "Chap 8.2.5, Table 62", "name": "Engine indicating", "sections": ["77-00", "77-10", "77-20", "77-30", "77-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "78", "tables": [{"ref": "Chap 8.2.5, Table 63", "name": "Exhaust", "sections": ["78-00", "78-10", "78-20", "78-30", "78-40", "78-50", "78-60"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "79", "tables": [{"ref": "Chap 8.2.5, Table 64", "name": "Oil", "sections": ["79-00", "79-10", "79-20", "79-30"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "80", "tables": [{"ref": "Chap 8.2.5, Table 65", "name": "Starting", "sections": ["80-00", "80-10"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "81", "tables": [{"ref": "Chap 8.2.5, Table 66", "name": "Turbines", "sections": ["81-00", "81-10", "81-20"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "82", "tables": [{"ref": "Chap 8.2.5, Table 67", "name": "Water injection", "sections": ["82-00", "82-10", "82-20", "82-30", "82-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "83", "tables": [{"ref": "Chap 8.2.5, Table 68", "name": "Accessory gearboxes", "sections": ["83-00", "83-10", "83-20"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "84", "tables": [{"ref": "Chap 8.2.5, Table 69", "name": "Propulsion augmentation", "sections": ["84-00", "84-10"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "85", "tables": [{"ref": "Chap 8.2.5, Table 70", "name": "Fuel cell system", "sections": ["85-00", "85-10", "85-20", "85-30", "85-40", "85-50", "85-60", "85-70"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "86", "tables": [{"ref": "Chap 8.2.5, Table 71", "name": "Lift system", "sections": ["86-00", "86-10", "86-20", "86-30", "86-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "87", "tables": [{"ref": "Chap 8.2.5, Table 72", "name": "Propulsion battery", "sections": ["87-00", "87-10", "87-20", "87-30", "87-40", "87-50", "87-60"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "90", "tables": [{"ref": "Chap 8.2.5, Table 73", "name": "Recovery", "sections": ["90-00", "90-10", "90-20", "90-30", "90-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "91", "tables": [{"ref": "Chap 8.2.5, Table 74", "name": "Air vehicle wiring", "sections": [], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "92", "tables": [{"ref": "Chap 8.2.5, Table 75", "name": "Radar", "sections": ["92-00", "92-10", "92-20", "92-30", "92-40", "92-50", "92-60", "92-70", "92-80"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "93", "tables": [{"ref": "Chap 8.2.5, Table 76", "name": "Surveillance", "sections": ["93-00", "93-10", "93-20", "93-30", "93-40", "93-50", "93-60", "93-70", "93-80", "93-90"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "94", "tables": [{"ref": "Chap 8.2.5, Table 77", "name": "Weapons system", "sections": ["94-00", "94-10", "94-30", "94-50", "94-70"], "ranges": [], "project": ["94-20", "94-40", "94-60"], "reserved": [], "note": ""}]},
+   {"code": "95", "tables": [{"ref": "Chap 8.2.5, Table 78", "name": "Crew escape and safety", "sections": ["95-00", "95-10", "95-20", "95-30", "95-50", "95-60", "95-70"], "ranges": [], "project": ["95-40"], "reserved": [], "note": ""}]},
+   {"code": "96", "tables": [{"ref": "Chap 8.2.5, Table 79", "name": "Missiles, drones and telemetry", "sections": ["96-00", "96-10", "96-20", "96-30", "96-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "97", "tables": [{"ref": "Chap 8.2.5, Table 80", "name": "Image recording", "sections": ["97-00", "97-10", "97-20", "97-30", "97-40", "97-50", "97-60", "97-70"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "98", "tables": [{"ref": "Chap 8.2.5, Table 81", "name": "Meteorological and atmospheric research", "sections": ["98-00", "98-10", "98-20", "98-30", "98-40"], "ranges": [], "project": [], "reserved": [], "note": ""}]},
+   {"code": "99", "tables": [{"ref": "Chap 8.2.5, Table 82", "name": "Electronic warfare", "sections": ["99-00", "99-10", "99-30", "99-50", "99-70", "99-80"], "ranges": [], "project": ["99-20", "99-40", "99-60"], "reserved": [], "note": ""}]}
+  ]
+ },
  "nodes": [
   {
    "code": "55-20",
@@ -2373,6 +2543,11 @@
    "shared": [],
    "open": ["Whether the programme publishes a maintenance allocation is the owner's decision."]
   }
+ ],
+ "without_plate": [
+  {"code": "00-41", "why": "The chapters read give this node a definition and no information code. Which information codes it takes, if any, is open."},
+  {"code": "00-42", "why": "The chapters read give this node a definition and no information code. Which information codes it takes, if any, is open."},
+  {"code": "00-90", "why": "The standard gives this node to battle damage assessment and repair (Chap 5.2.1.14). Whether that subject is in the scope of the atlas is for the owner to decide."}
  ],
  "profiles": [
   {

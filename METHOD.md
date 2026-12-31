@@ -1,14 +1,15 @@
 # Method
 
-[Home](README.md) · [All nodes](nodes/README.md) · [Catalogue](nodes/catalogue.md)
+[Home](README.md) · [All systems](nodes/README.md) · [Catalogue](nodes/catalogue.md)
 
 How a page of the atlas is read, what it rests on and how it is built. Everything here is a proposal. Section 8 says what has not been checked.
 
-## 1. Five terms
+## 1. Six terms
 
 | Term | Meaning |
 | --- | --- |
-| Node | A system or subsystem of the S1000D Standard Numbering System, as the standard lists it: 55-20, for example. The atlas adds no node of its own. |
+| System | A system of the S1000D Standard Numbering System, as the standard lists it: 55, for example. The atlas lists every system of the generic SNS and of the SNS of air vehicles, engines and equipment. |
+| Node | A section of a system, as the standard lists it: 55-20, for example. A node has a page once the atlas has studied it. The atlas adds no node of its own. |
 | Family | A group of information codes that need the same things upstream: the description codes 040 and 041, for example. What a family needs is written once, for all nodes. |
 | Artifact type | A kind of engineering artifact: a requirement, a definition, an analysis, a test, a production record, a support record or an approval. The atlas holds types. The artifacts of one aircraft belong to its programme. |
 | Need and gate | A need is an artifact that the content of a publication requires. A gate is a state that an artifact must have reached before the publication is released. |
@@ -40,6 +41,8 @@ A page opens with **In short**: what the node publishes, what that takes, which 
 
 The common rules of every family, and every artifact type with its action, are in the [catalogue](nodes/catalogue.md). Every link of every page is one row of [links.csv](nodes/links.csv).
 
+The page of a system lists the sections that the standard gives to that system. A studied section links to its page. A section that was read and has no page says why. Every other section stands there by its code alone, because its name is in the table of the standard. The page also says which codes the standard leaves to projects.
+
 ## 3. What a link rests on
 
 Each need and each gate names its basis.
@@ -60,10 +63,10 @@ Safety First stands above every other aim. Every family names a safety-relevant 
 
 | From the standard, Issue 6 | The atlas's own proposal |
 | --- | --- |
-| The codes and the short names of the nodes | The families and what each of them needs |
-| The information codes | The artifact types, their actions and their codes |
-| References to chapters, elements and attributes | The links with the basis PRACTICE |
-| | The evolution patterns |
+| The codes of all systems and sections | The families and what each of them needs |
+| The short names of the systems, and of the nodes that are studied | The artifact types, their actions and their codes |
+| The information codes | The links with the basis PRACTICE |
+| References to chapters, tables, elements and attributes | The evolution patterns |
 
 The atlas carries none of the standard's text. Definitions and descriptions are in the atlas's own words, and a reader needs a copy of the standard to follow the references.
 
@@ -92,14 +95,17 @@ python -I -B tools/atlas_build.py plan data/atlas.json --codes data/artifact-cod
 python -I -B tools/atlas_build.py apply data/atlas.json --codes data/artifact-codes.csv --out nodes --replace
 ```
 
-`plan` writes nothing and lists what `apply` would write. `apply --replace` writes over the pages that it generates and deletes nothing. When a new artifact type needs a code, `atlas_codes.py apply` writes a new register beside the old one. `atlas_build.py query` answers single questions from the source, such as `query data/atlas.json node 55-20`.
+`plan` writes nothing and lists what `apply` would write. `apply --replace` writes over the pages that it generated before and deletes nothing. When a new artifact type needs a code, `atlas_codes.py apply` writes a new register beside the old one. `atlas_build.py query` answers single questions from the source, such as `query data/atlas.json node 55-20` or `query data/atlas.json system 55`.
+
+A node is studied by adding its plate to `nodes` in the source. `check` then compares it with the standard's list: the code has to be a section of that list, and the plate has to name the table that lists it.
 
 ## 8. Status and limits
 
 - **Nothing is ratified.** The owner has not yet ratified any page, family, artifact type or code.
 - **No audit yet.** The content was drafted by an AI model (Claude) under the owner's direction. A second, independent reading has not been made, and no specialist has reviewed it.
-- **Coverage is partial.** The [list of nodes](nodes/README.md) shows what is studied. Every other node of the standard is missing.
-- **The standard was read in one copy of Issue 6.** A check of the information codes against a register of the standard's list was made outside this repository. That register and the working tables of each study hold text of the standard, so they stay private.
+- **Coverage is partial.** The [list of systems](nodes/README.md) counts the sections that are studied. Most are not.
+- **A code has one page.** The standard gives some systems more than one table, and a code can stand in several of them with different meanings. Today the atlas can study such a code for one table only.
+- **The standard was read in one copy of Issue 6.** The list of systems and sections comes from a register of the standard's tables, and the information codes were checked against a register of the standard's list. Both registers and the working tables of each study hold text of the standard, so they stay outside this repository.
 - **Paragraphs of CS-25 were read through an automatic account of the publisher's pages**, not through a verbatim copy. Each profile entry says how it was read.
 - **The evolution patterns are not tied to a life cycle scale.**
 - **Nothing generates a data module.** The atlas says what a publication needs. It does not write one.
@@ -111,7 +117,7 @@ python -I -B tools/atlas_build.py apply data/atlas.json --codes data/artifact-co
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-MTH |
-| Version | 0.1.0 |
-| Date | 2026-12-30 |
+| Version | 0.2.0 |
+| Date | 2026-12-31 |
 | Status | Proposed. Not ratified, not audited. |
-| Applies to | ATLAS 0.4.1, built by `atlas_build.py` 0.3.0 |
+| Applies to | ATLAS 0.5.0, built by `atlas_build.py` 0.4.0 |
