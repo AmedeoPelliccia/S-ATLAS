@@ -810,8 +810,8 @@ Note: artifact types on no plate of this issue: none.
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-CAT |
-| Version | 0.8.0 |
+| Version | 0.8.1 |
 | Date | 2026-12-31 |
 | Status | Proposed. Not ratified, not audited. |
-| Generated | by atlas_build.py 0.6.0 from atlas.json (SHA-256 c9ef4afd358ef574…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 0dac8a215751141f…). Do not edit by hand: change the source and build again. |
+| Generated | by atlas_build.py 0.6.0 from atlas.json (SHA-256 d6a72b87359f2027…). Artifact codes from the register of ATLAS-ART-001 (SHA-256 0dac8a215751141f…). Do not edit by hand: change the source and build again. |
 | Standard read | S1000D Issue 6, owner's copy. Cited by chapter, table, code, element and attribute name. Of its names the atlas carries the short names of the systems and of the studied nodes. Every information code of the families was checked against the owner's register of information codes, statuses included (check of 2026-12-28). The list of systems and sections was taken from the owner's register of the SNS, Chap 8.2.1 and Chap 8.2.5 (2026-12-31). |

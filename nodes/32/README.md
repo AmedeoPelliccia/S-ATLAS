@@ -20,7 +20,7 @@
 | [32-50](32-50.md) | Steering and maneuvering (system) | 43 information codes in 14 families | 43 artifact types, 10 ▲ | 3 open points, 0 questions of its own |
 | [32-60](32-60.md) | Position and warning (system) | 40 information codes in 13 families | 43 artifact types, 10 ▲ | 3 open points, 1 question of its own |
 | [32-70](32-70.md) | Supplementary gear (equipment) | 31 information codes in 13 families | 40 artifact types, 10 ▲ | 2 open points, 0 questions of its own |
-| [32-80](32-80.md) | Drag chute (equipment) | 21 information codes in 11 families | 40 artifact types, 10 ▲ | 2 open points, 2 questions of its own |
+| [32-80](32-80.md) | Drag chute (equipment) | 21 information codes in 11 families | 40 artifact types, 10 ▲ | 3 open points, 2 questions of its own |
 | [32-90](32-90.md) | Arresting hook/Landing assistance equipment (equipment) | 31 information codes in 13 families | 40 artifact types, 10 ▲ | 3 open points, 0 questions of its own |
 
 ▲ marks a safety-relevant artifact type. A question that an archetype or a family asks once, for all plates, is not counted under Still open.
@@ -30,7 +30,7 @@
 | Field | Value |
 | --- | --- |
 | Document ID | ATLAS-SNS-32 |
-| Version | content 9a93cd9f885ab30d: the first 16 characters of the SHA-256 of the text above this heading. The issue of the atlas and its date stand in the list of systems. |
+| Version | content 34afaa0eeb9f14ae: the first 16 characters of the SHA-256 of the text above this heading. The issue of the atlas and its date stand in the list of systems. |
 | Status | Proposed. Not ratified, not audited. |
 | Generated | by atlas_build.py from atlas.json. Do not edit by hand: change the source and build again. |
 

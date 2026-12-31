@@ -1,7 +1,7 @@
 {
  "atlas": {
   "id": "ATLAS",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "date": "2026-12-31",
   "status": "Proposed. Not ratified, not audited.",
   "purpose_owner_words": "creare un'ontologia che a partire dai nodi SNS definiti in S1000D, rintracci tutti gli artefatti di ingegneria che riguardano quel nodo da produrre in tutto il suo ciclo di vita, ne descrivano l'evoluzione e le azioni da intraprendere per poterli creare",
@@ -2577,7 +2577,8 @@
    ],
    "open": [
     "The example profile is for large aeroplanes and names no paragraph for a drag chute. A programme that fits one brings its own basis.",
-    "No source on the maintenance of drag chutes was read. The plate keeps the archetype's selection where it is plausible and asks where it is not."
+    "No source on the maintenance of drag chutes was read. The plate keeps the archetype's selection where it is plausible and asks where it is not.",
+    "In its chapter on the cross-servicing information set the standard codes drag chutes at this node with information code 700 (Chap 5.2.2.3). The atlas does not treat that information set, so the plate does not apply the code."
    ]
   },
   {
